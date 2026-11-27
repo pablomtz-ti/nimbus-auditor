@@ -1,0 +1,1488 @@
+{
+  "doc_code": "POL-SEC-002",
+  "doc_code_source": "portada",
+  "title": "Política de Control de Accesos",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "1.0",
+  "tipo_documento": "Política temática",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.210 / .240",
+  "clausulas_declaradas": [
+    "IS.I.OR.210",
+    "IS.I.OR.240"
+  ],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-02-28",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-11-07",
+      "autor": "C. Medrano",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-02-22",
+      "autor": "X. Montiel",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "X. Montiel",
+      "fecha": "2026-02-22"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-02-25"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-02-28"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/02_politicas_y_estandares/Doc_019_POL-SEC-002_politica_de_control_de_accesos_SINTETICO.pdf",
+  "file_name": "Doc_019_POL-SEC-002_politica_de_control_de_accesos_SINTETICO.pdf",
+  "sha256": "bb53bdad37fcffaac693f016fcd131a376dd67d74a8d0d454e4f43dbf611c4d7",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:26+00:00",
+    "seconds": 8.21,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 376,
+      "cambiados": 8,
+      "sin_palabras": 4
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"POL-SEC-002 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Política de Control de Accesos\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>POL-SEC-002</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Política temática</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.210 / .240</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-11-07</td>\n<td>C. Medrano</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-02-22</td>\n<td>X. Montiel</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n### Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>X. Montiel</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-02-25</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-02-28</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEsta política establece los principios y las directrices para la gestión de identidades y de accesos a\nlos sistemas incluidos en el alcance del ISMS de NIMBUS Aerospace. Desarrolla la política ISMS-POL-\nNIMBUS en lo relativo al control de accesos y se aplica junto con el procedimiento PR-SEC-020.\n\nEl control de accesos es una de las medidas de tratamiento de riesgos con mayor efecto sobre la\nseguridad operacional: un acceso indebido a un sistema de control o de planificación puede\ntraducirse en una acción insegura sobre la aeronave. Por ello, las directrices de esta política son de\nobligado cumplimiento para todo el personal, propio o de terceros.\n\n\n## 2. Alcance\n\nEsta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS\nde NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los\nparámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece\nen caso de discrepancia.\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-002 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n## 3. Documentos relacionados\n\n\n<table>\n<caption>Tabla 1. Documentos relacionados.</caption>\n<tr>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política del sistema de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>MAN-ISMS-001</td>\n<td>Manual de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad</td>\n</tr>\n</table>\n\n\n## 4. Definiciones\n\n\n<table>\n<caption>Tabla 2. Definiciones.</caption>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>Directriz</td>\n<td>Regla de obligado cumplimiento identificada como DIR-nn</td>\n</tr>\n<tr>\n<td>Propietario del sistema</td>\n<td>Persona responsable de la aplicación de las medidas de seguridad en un sistema</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>Responsable de Seguridad de la Información</td>\n</tr>\n<tr>\n<td>Excepción</td>\n<td>Autorización temporal y documentada para no aplicar una directriz</td>\n</tr>\n<tr>\n<td>Sistema</td>\n<td>Cualquier sistema de información incluido en el alcance del ISMS</td>\n</tr>\n</table>\n\n\n## 5. Principios\n\n· Mínimo privilegio: cada persona dispone únicamente de los accesos necesarios para su\nfunción.\n\n· Necesidad de conocer: el acceso a la información se concede por necesidad justificada.\n\n· Segregación de funciones: quien solicita un acceso no lo aprueba ni lo ejecuta.\n\n· Trazabilidad: toda acción debe poder atribuirse a una persona identificada.\n\n· Revisión continua: los accesos se revisan de forma periódica y se revocan cuando dejan de\nser necesarios.\n\n\n## 6. Obligaciones del personal\n\n· Conocer y aplicar las directrices de esta política que afectan a su función.\n\n· Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad\nque detecte.\n\n· No desactivar ni eludir las medidas de seguridad implantadas.\n\n· Colaborar en las auditorías y en las revisiones que afecten a su área.\n\n\n## 7. Directrices\n\nLas directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR\nque desarrolla.\n\n\n### 7.1 Identidad y control de accesos\n\nLa mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales,\nautenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del\nacceso como su alcance, y permiten atribuir cada acción a una persona.\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-002 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nDIR-01 - Cada usuario del sistema debe disponer de un identificador único y personal; quedan\nprohibidas las cuentas compartidas. (IS.I.OR.210)\n\nDIR-02 - Todo acceso remoto y todo acceso privilegiado al sistema tendrá que requerir\nautenticación multifactor (MFA). (IS.I.OR.210)\n\nDIR-03 - El acceso a las funciones del sistema debe concederse mediante control de acceso\nbasado en roles (RBAC) y según el principio de mínimo privilegio. (IS.I.OR.225)\n\nDIR-04 - Los derechos de acceso al sistema deben ser revisados por su propietario al menos cada\n12 meses. (IS.I.OR.210)\n\nDIR-05 - Los accesos al sistema deben revocarse en un máximo de 24 horas tras la baja o el\ncambio de función del personal. (IS.I.OR.210)\n\nDIR-06 - Las sesiones interactivas del sistema deberán bloquearse automáticamente tras 2 horas\nde inactividad. (IS.I.OR.210)\n\nDIR-07 - Las contraseñas del sistema tendrán que tener una longitud mínima de 14 caracteres y\nla cuenta tendrá que bloquearse tras 5 intentos fallidos consecutivos. (IS.I.OR.210)\n\nDIR-08 - Las cuentas privilegiadas del sistema tendrán que ser nominativas, estar separadas de\nlas cuentas de uso ordinario y su uso tendrá que quedar registrado. (IS.I.OR.210)\n\nDIR-09 - Deberá aplicarse segregación de funciones: quien solicita un acceso al sistema no podrá\naprobarlo. (IS.I.OR.210)\n\nDIR-10 - Las cuentas de servicio del sistema deberán estar inventariadas, tener un propietario y\nno permitir el inicio de sesión interactivo. (IS.I.OR.210)\n\nDIR-11 - Los accesos de terceros al sistema deben estar limitados en el tiempo, ser aprobados por\nel propietario y estar supervisados. (IS.I.OR.210)\n\nDIR-12 - Todo uso del acceso de emergencia al sistema deberá registrarse, justificarse y ser\nrevisado por el RSI en un máximo de 5 días laborables. (IS.I.OR.210)\n\nDIR-13 - Toda alta o modificación de acceso al sistema tendrá que tramitarse mediante solicitud\naprobada conforme a PR-SEC-020. (IS.I.OR.210)\n\n\n### 7.2 Arquitectura de red y bastionado\n\nLa segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.\nLas vías de entrada desde el exterior deben ser pocas, conocidas y controladas.\n\nDIR-14 - El mantenimiento remoto del sistema debe realizarse exclusivamente a través de la\npasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)\n\n\n### 7.3 Registro, auditoría y conservación\n\nLos registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de\ngestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el\nperiodo exigido.\n\nDIR-15 - Cada sistema debería registrar, en la medida de lo posible, los intentos de acceso.\n(IS.I.OR.245)\n\nDIR-16 - Cada sistema debe registrar todas las acciones privilegiadas y los cambios de\nconfiguración de seguridad. (IS.I.OR.245)\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-002 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n### 7.4 Personal y competencia\n\nLas medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular\ninvoluntariamente cualquier control, por lo que la formación debe ser previa al acceso y\nmantenerse vigente.\n\nDIR-17 - El personal deberá recibir formación en seguridad de la información dentro de los 12\nmeses siguientes a la concesión de acceso al sistema. (IS.I.OR.240)\n\n\n### 7.5 Protección de la información\n\nNo toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más\nexigentes donde el daño sería mayor y controlar su salida del sistema.\n\nDIR-18 - El acceso a los datos del sistema debe limitarse según la necesidad de conocer.\n(IS.I.OR.210)\n\nDIR-19 - Para tareas de mantenimiento urgente se permitirá el acceso remoto al sistema\nmediante usuario y contraseña. (IS.I.OR.210)\n\n\n## 8. Supuestos de aplicación\n\nLos supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No\nañaden obligaciones nuevas.\n\nIncorporación de una persona. Antes de crear ninguna cuenta se comprueba que la persona ha\ncompletado la formación de su rol. La solicitud la aprueba el propietario del sistema, que no puede\nser quien la presenta, y la cuenta se crea con el rol mínimo necesario.\n\nCambio de función. El cambio se trata como una baja del rol anterior seguida de un alta en el\nnuevo: los accesos anteriores se retiran dentro del plazo de revocación y los nuevos siguen el\ncircuito ordinario de solicitud y aprobación.\n\nAcceso de un proveedor. El acceso se concede por una ventana de tiempo determinada, a través\nde la pasarela de mantenimiento y con autenticación multifactor. Al cerrarse la ventana el acceso\ncaduca sin intervención manual.\n\nUso del acceso de emergencia. Se utiliza solo cuando no hay otra vía para restablecer una\nfunción crítica. Su uso queda registrado y el RSI lo revisa después, contrastando la justificación con\nlas acciones realizadas.\n\n\n## 9. Aplicación por subsistema\n\nLa política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para\ncada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.\n\n\n<table>\n<caption>Tabla 3. Aplicación por subsistema.</caption>\n<tr>\n<th>Subsistema</th>\n<th>Especificación</th>\n<th>Activos de mayor relevancia</th>\n</tr>\n<tr>\n<td>C2L - Enlace de Mando y Control</td>\n<td>SRS-SEC-C2L</td>\n<td>Controlador de enlace; Módulo criptográfico del enlace; Modems RF y satelital</td>\n</tr>\n<tr>\n<td>MPS - Sistema de Planificación de Misión</td>\n<td>SRS-SEC-MPS</td>\n<td>Planes de misión aprobados; Servidor de validación de planes; Bases de datos cartográficas</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-002 v1.0 - DOCUMENTO SINTÉTICO (IndesAhack)\" -->\n\n\n<table>\n<tr>\n<th>Subsistema</th>\n<th>Especificación</th>\n<th>Activos de mayor relevancia</th>\n</tr>\n<tr>\n<td>MDR - Repositorio de Datos de Misión</td>\n<td>SRS-SEC-MDR</td>\n<td>Clúster de almacenamiento; Catálogo de misiones; Servicio de exportación</td>\n</tr>\n<tr>\n<td>OPC - Consolas de Operador</td>\n<td>SRS-SEC-OPC</td>\n<td>Estaciones de trabajo de operador; Servidor de sesiones; Dispositivos de autenticación</td>\n</tr>\n<tr>\n<td>RMG - Pasarela de Mantenimiento Remoto</td>\n<td>SRS-SEC-RMG</td>\n<td>Servidor de salto; Grabaciones de sesiones; Gestor de accesos temporales</td>\n</tr>\n<tr>\n<td>TLM - Procesado de Telemetría</td>\n<td>SRS-SEC-TLM</td>\n<td>Decodificadores de telemetría; Motor de procesado; Bus de distribución</td>\n</tr>\n<tr>\n<td>XIG - Pasarela de Interfaces Externas</td>\n<td>SRS-SEC-XIG</td>\n<td>Proxy de interfaces; Motor de validación de esquemas; Zona de cuarentena</td>\n</tr>\n<tr>\n<td>IAM - Servicio de Identidad y Accesos</td>\n<td>SRS-SEC-IAM</td>\n<td>Directorio de identidades; Proveedor de identidad; Servicio de MFA</td>\n</tr>\n<tr>\n<td>SLM - Registro y Monitorización de Seguridad</td>\n<td>SRS-SEC-SLM</td>\n<td>Recolectores de registros; Almacén de registros; Motor de correlación</td>\n</tr>\n<tr>\n<td>SUS - Servicio de Actualización de Software</td>\n<td>SRS-SEC-SUS</td>\n<td>Repositorio de paquetes; Servicio y claves de firma; Orquestador de despliegues</td>\n</tr>\n</table>\n\n\n## 10. Proceso\n\nEl proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en\neste orden: solicitud; aprobación del propietario; alta en IAM; revisión periódica; revocación. La\nfigura siguiente lo resume.\n\n\n<figure>\n<figcaption>Figura 1. Etapas del proceso que desarrolla la política.</figcaption>\n\nSolicitud\n\nAprobación del\npropietario\n\nAlta en IAM\n\nRevocación\n\n</figure>\n\n\n## 11. Roles y responsabilidades\n\nLas responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde\ncuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.\n\n\n<table>\n<caption>Tabla 4. Matriz RACI.</caption>\n<tr>\n<th>Actividad</th>\n<th>Dirección</th>\n<th>RSI</th>\n<th>Propietario del sistema</th>\n<th>Personal</th>\n</tr>\n<tr>\n<td>Aprobación de solicitudes de acceso</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Alta y modificación de cuentas</td>\n<td>I</td>\n<td>I</td>\n<td>R</td>\n<td>C</td>\n</tr>\n<tr>\n<td>Revisión periódica de accesos</td>\n<td>A</td>\n<td>R</td>\n<td>C</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Revocación por baja o cambio de función</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Gestión de cuentas privilegiadas</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Autorización de accesos de terceros</td>\n<td>C</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n</table>\n\n\n## 12. Indicadores\n\nEl cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices\nde esta política.\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-002 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<caption>Tabla 5. Indicadores de cumplimiento.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n<th>Directriz</th>\n</tr>\n<tr>\n<td>Accesos remotos y privilegiados con MFA</td>\n<td>100 %</td>\n<td>Trimestral</td>\n<td>DIR-02</td>\n</tr>\n<tr>\n<td>Bajas revocadas en menos de 15 días</td>\n<td>100 %</td>\n<td>Trimestral</td>\n<td>DIR-05</td>\n</tr>\n</table>\n\n\n## 13. Excepciones\n\nToda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el\nRSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una\nvigencia máxima de 12 meses y se registran en el registro de excepciones.\n\n\n## 14. Cumplimiento y revisión\n\nEl incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización\ny, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.\n\nEsta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos\nen la organización, en los sistemas o en el entorno de amenazas.\n\n<!-- PageFooter=\"Fin del documento POL-SEC-002 v1.0.\" -->\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política establece los principios y las directrices para la gestión de identidades y de accesos a los sistemas incluidos en el alcance del ISMS de NIMBUS Aerospace. Desarrolla la política ISMS-POL-NIMBUS en lo relativo al control de accesos y se aplica junto con el procedimiento PR-SEC-020.\nEl control de accesos es una de las medidas de tratamiento de riesgos con mayor efecto sobre la seguridad operacional: un acceso indebido a un sistema de control o de planificación puede traducirse en una acción insegura sobre la aeronave. Por ello, las directrices de esta política son de obligado cumplimiento para todo el personal, propio o de terceros.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece en caso de discrepancia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Documentos relacionados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Definiciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Principios",
+      "level": 1,
+      "page": 2,
+      "text": "Mínimo privilegio: cada persona dispone únicamente de los accesos necesarios para su función.\nNecesidad de conocer: el acceso a la información se concede por necesidad justificada.\nSegregación de funciones: quien solicita un acceso no lo aprueba ni lo ejecuta.\nTrazabilidad: toda acción debe poder atribuirse a una persona identificada.\nRevisión continua: los accesos se revisan de forma periódica y se revocan cuando dejan de ser necesarios.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Obligaciones del personal",
+      "level": 1,
+      "page": 2,
+      "text": "Conocer y aplicar las directrices de esta política que afectan a su función.\nComunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad que detecte.\nNo desactivar ni eludir las medidas de seguridad implantadas.\nColaborar en las auditorías y en las revisiones que afecten a su área.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Directrices",
+      "level": 1,
+      "page": 2,
+      "text": "Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR que desarrolla.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.1",
+      "title": "Identidad y control de accesos",
+      "level": 2,
+      "page": 2,
+      "text": "La mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales, autenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del acceso como su alcance, y permiten atribuir cada acción a una persona.\nDIR-01 — Cada usuario del sistema debe disponer de un identificador único y personal; quedan prohibidas las cuentas compartidas. (IS.I.OR.210)\nDIR-02 — Todo acceso remoto y todo acceso privilegiado al sistema tendrá que requerir autenticación multifactor (MFA). (IS.I.OR.210)\nDIR-03 — El acceso a las funciones del sistema debe concederse mediante control de acceso basado en roles (RBAC) y según el principio de mínimo privilegio. (IS.I.OR.225)\nDIR-04 — Los derechos de acceso al sistema deben ser revisados por su propietario al menos cada 12 meses. (IS.I.OR.210)\nDIR-05 — Los accesos al sistema deben revocarse en un máximo de 24 horas tras la baja o el cambio de función del personal. (IS.I.OR.210)\nDIR-06 — Las sesiones interactivas del sistema deberán bloquearse automáticamente tras 2 horas de inactividad. (IS.I.OR.210)\nDIR-07 — Las contraseñas del sistema tendrán que tener una longitud mínima de 14 caracteres y la cuenta tendrá que bloquearse tras 5 intentos fallidos consecutivos. (IS.I.OR.210)\nDIR-08 — Las cuentas privilegiadas del sistema tendrán que ser nominativas, estar separadas de las cuentas de uso ordinario y su uso tendrá que quedar registrado. (IS.I.OR.210)\nDIR-09 — Deberá aplicarse segregación de funciones: quien solicita un acceso al sistema no podrá aprobarlo. (IS.I.OR.210)\nDIR-10 — Las cuentas de servicio del sistema deberán estar inventariadas, tener un propietario y no permitir el inicio de sesión interactivo. (IS.I.OR.210)\nDIR-11 — Los accesos de terceros al sistema deben estar limitados en el tiempo, ser aprobados por el propietario y estar supervisados. (IS.I.OR.210)\nDIR-12 — Todo uso del acceso de emergencia al sistema deberá registrarse, justificarse y ser revisado por el RSI en un máximo de 5 días laborables. (IS.I.OR.210)\nDIR-13 — Toda alta o modificación de acceso al sistema tendrá que tramitarse mediante solicitud aprobada conforme a PR-SEC-020. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210",
+        "IS.I.OR.225"
+      ]
+    },
+    {
+      "ref": "§7.2",
+      "title": "Arquitectura de red y bastionado",
+      "level": 2,
+      "page": 3,
+      "text": "La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta. Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.\nDIR-14 — El mantenimiento remoto del sistema debe realizarse exclusivamente a través de la pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7.3",
+      "title": "Registro, auditoría y conservación",
+      "level": 2,
+      "page": 3,
+      "text": "Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el periodo exigido.\nDIR-15 — Cada sistema debería registrar, en la medida de lo posible, los intentos de acceso. (IS.I.OR.245)\nDIR-16 — Cada sistema debe registrar todas las acciones privilegiadas y los cambios de configuración de seguridad. (IS.I.OR.245)",
+      "clausulas": [
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§7.4",
+      "title": "Personal y competencia",
+      "level": 2,
+      "page": 4,
+      "text": "Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y mantenerse vigente.\nDIR-17 — El personal deberá recibir formación en seguridad de la información dentro de los 12 meses siguientes a la concesión de acceso al sistema. (IS.I.OR.240)",
+      "clausulas": [
+        "IS.I.OR.240"
+      ]
+    },
+    {
+      "ref": "§7.5",
+      "title": "Protección de la información",
+      "level": 2,
+      "page": 4,
+      "text": "No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más exigentes donde el daño sería mayor y controlar su salida del sistema.\nDIR-18 — El acceso a los datos del sistema debe limitarse según la necesidad de conocer. (IS.I.OR.210)\nDIR-19 — Para tareas de mantenimiento urgente se permitirá el acceso remoto al sistema mediante usuario y contraseña. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§8",
+      "title": "Supuestos de aplicación",
+      "level": 1,
+      "page": 4,
+      "text": "Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No añaden obligaciones nuevas.\nIncorporación de una persona. Antes de crear ninguna cuenta se comprueba que la persona ha completado la formación de su rol. La solicitud la aprueba el propietario del sistema, que no puede ser quien la presenta, y la cuenta se crea con el rol mínimo necesario.\nCambio de función. El cambio se trata como una baja del rol anterior seguida de un alta en el nuevo: los accesos anteriores se retiran dentro del plazo de revocación y los nuevos siguen el circuito ordinario de solicitud y aprobación.\nAcceso de un proveedor. El acceso se concede por una ventana de tiempo determinada, a través de la pasarela de mantenimiento y con autenticación multifactor. Al cerrarse la ventana el acceso caduca sin intervención manual.\nUso del acceso de emergencia. Se utiliza solo cuando no hay otra vía para restablecer una función crítica. Su uso queda registrado y el RSI lo revisa después, contrastando la justificación con las acciones realizadas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Aplicación por subsistema",
+      "level": 1,
+      "page": 4,
+      "text": "La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Proceso",
+      "level": 1,
+      "page": 5,
+      "text": "El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en este orden: solicitud; aprobación del propietario; alta en IAM; revisión periódica; revocación. La figura siguiente lo resume.",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Roles y responsabilidades",
+      "level": 1,
+      "page": 5,
+      "text": "Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Indicadores",
+      "level": 1,
+      "page": 5,
+      "text": "El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices de esta política.",
+      "clausulas": []
+    },
+    {
+      "ref": "§13",
+      "title": "Excepciones",
+      "level": 1,
+      "page": 6,
+      "text": "Toda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el RSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una vigencia máxima de 12 meses y se registran en el registro de excepciones.",
+      "clausulas": []
+    },
+    {
+      "ref": "§14",
+      "title": "Cumplimiento y revisión",
+      "level": 1,
+      "page": 6,
+      "text": "El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.\nEsta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos en la organización, en los sistemas o en el entorno de amenazas.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "DIR-01",
+      "ubicacion": "DIR-01 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6218,
+        "y0": 0.6224,
+        "x1": 7.3317,
+        "y1": 0.9948
+      },
+      "text": "DIR-01 — Cada usuario del sistema debe disponer de un identificador único y personal; quedan prohibidas las cuentas compartidas. (IS.I.OR.210)",
+      "enunciado": "Cada usuario del sistema debe disponer de un identificador único y personal; quedan prohibidas las cuentas compartidas. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-02",
+      "ubicacion": "DIR-02 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6198,
+        "y0": 1.142,
+        "x1": 6.8002,
+        "y1": 1.5159
+      },
+      "text": "DIR-02 — Todo acceso remoto y todo acceso privilegiado al sistema tendrá que requerir autenticación multifactor (MFA). (IS.I.OR.210)",
+      "enunciado": "Todo acceso remoto y todo acceso privilegiado al sistema tendrá que requerir autenticación multifactor (MFA). (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-03",
+      "ubicacion": "DIR-03 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6219,
+        "y0": 1.6617,
+        "x1": 7.1674,
+        "y1": 2.0455
+      },
+      "text": "DIR-03 — El acceso a las funciones del sistema debe concederse mediante control de acceso basado en roles (RBAC) y según el principio de mínimo privilegio. (IS.I.OR.225)",
+      "enunciado": "El acceso a las funciones del sistema debe concederse mediante control de acceso basado en roles (RBAC) y según el principio de mínimo privilegio. (IS.I.OR.225)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.225"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-04",
+      "ubicacion": "DIR-04 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6223,
+        "y0": 2.1814,
+        "x1": 7.5718,
+        "y1": 2.5524
+      },
+      "text": "DIR-04 — Los derechos de acceso al sistema deben ser revisados por su propietario al menos cada 12 meses. (IS.I.OR.210)",
+      "enunciado": "Los derechos de acceso al sistema deben ser revisados por su propietario al menos cada 12 meses. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-05",
+      "ubicacion": "DIR-05 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6228,
+        "y0": 2.6952,
+        "x1": 7.2086,
+        "y1": 3.0796
+      },
+      "text": "DIR-05 — Los accesos al sistema deben revocarse en un máximo de 24 horas tras la baja o el cambio de función del personal. (IS.I.OR.210)",
+      "enunciado": "Los accesos al sistema deben revocarse en un máximo de 24 horas tras la baja o el cambio de función del personal. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 24.0,
+          "unit": "h",
+          "raw": "24 horas"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-06",
+      "ubicacion": "DIR-06 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6221,
+        "y0": 3.2288,
+        "x1": 7.5631,
+        "y1": 3.5963
+      },
+      "text": "DIR-06 — Las sesiones interactivas del sistema deberán bloquearse automáticamente tras 2 horas de inactividad. (IS.I.OR.210)",
+      "enunciado": "Las sesiones interactivas del sistema deberán bloquearse automáticamente tras 2 horas de inactividad. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 2.0,
+          "unit": "h",
+          "raw": "2 horas"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-07",
+      "ubicacion": "DIR-07 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6184,
+        "y0": 3.7516,
+        "x1": 7.4866,
+        "y1": 4.1282
+      },
+      "text": "DIR-07 — Las contraseñas del sistema tendrán que tener una longitud mínima de 14 caracteres y la cuenta tendrá que bloquearse tras 5 intentos fallidos consecutivos. (IS.I.OR.210)",
+      "enunciado": "Las contraseñas del sistema tendrán que tener una longitud mínima de 14 caracteres y la cuenta tendrá que bloquearse tras 5 intentos fallidos consecutivos. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 14.0,
+          "unit": "caracteres",
+          "raw": "14 caracteres"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-08",
+      "ubicacion": "DIR-08 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6218,
+        "y0": 4.2746,
+        "x1": 7.4588,
+        "y1": 4.6468
+      },
+      "text": "DIR-08 — Las cuentas privilegiadas del sistema tendrán que ser nominativas, estar separadas de las cuentas de uso ordinario y su uso tendrá que quedar registrado. (IS.I.OR.210)",
+      "enunciado": "Las cuentas privilegiadas del sistema tendrán que ser nominativas, estar separadas de las cuentas de uso ordinario y su uso tendrá que quedar registrado. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-09",
+      "ubicacion": "DIR-09 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6196,
+        "y0": 4.7904,
+        "x1": 7.5577,
+        "y1": 5.17
+      },
+      "text": "DIR-09 — Deberá aplicarse segregación de funciones: quien solicita un acceso al sistema no podrá aprobarlo. (IS.I.OR.210)",
+      "enunciado": "Deberá aplicarse segregación de funciones: quien solicita un acceso al sistema no podrá aprobarlo. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-10",
+      "ubicacion": "DIR-10 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6221,
+        "y0": 5.3105,
+        "x1": 7.4691,
+        "y1": 5.6981
+      },
+      "text": "DIR-10 — Las cuentas de servicio del sistema deberán estar inventariadas, tener un propietario y no permitir el inicio de sesión interactivo. (IS.I.OR.210)",
+      "enunciado": "Las cuentas de servicio del sistema deberán estar inventariadas, tener un propietario y no permitir el inicio de sesión interactivo. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-11",
+      "ubicacion": "DIR-11 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6219,
+        "y0": 5.8301,
+        "x1": 7.6241,
+        "y1": 6.2159
+      },
+      "text": "DIR-11 — Los accesos de terceros al sistema deben estar limitados en el tiempo, ser aprobados por el propietario y estar supervisados. (IS.I.OR.210)",
+      "enunciado": "Los accesos de terceros al sistema deben estar limitados en el tiempo, ser aprobados por el propietario y estar supervisados. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-12",
+      "ubicacion": "DIR-12 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.622,
+        "y0": 6.3502,
+        "x1": 7.1762,
+        "y1": 6.7427
+      },
+      "text": "DIR-12 — Todo uso del acceso de emergencia al sistema deberá registrarse, justificarse y ser revisado por el RSI en un máximo de 5 días laborables. (IS.I.OR.210)",
+      "enunciado": "Todo uso del acceso de emergencia al sistema deberá registrarse, justificarse y ser revisado por el RSI en un máximo de 5 días laborables. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 5.0,
+          "unit": "d",
+          "raw": "5 días"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-13",
+      "ubicacion": "DIR-13 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6203,
+        "y0": 6.8707,
+        "x1": 7.4697,
+        "y1": 7.257
+      },
+      "text": "DIR-13 — Toda alta o modificación de acceso al sistema tendrá que tramitarse mediante solicitud aprobada conforme a PR-SEC-020. (IS.I.OR.210)",
+      "enunciado": "Toda alta o modificación de acceso al sistema tendrá que tramitarse mediante solicitud aprobada conforme a PR-SEC-020. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [
+        "PR-SEC-020"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-14",
+      "ubicacion": "DIR-14 (§7.2)",
+      "section_ref": "§7.2",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6214,
+        "y0": 8.3299,
+        "x1": 7.2402,
+        "y1": 8.7036
+      },
+      "text": "DIR-14 — El mantenimiento remoto del sistema debe realizarse exclusivamente a través de la pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)",
+      "enunciado": "El mantenimiento remoto del sistema debe realizarse exclusivamente a través de la pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-15",
+      "ubicacion": "DIR-15 (§7.3)",
+      "section_ref": "§7.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6216,
+        "y0": 9.9646,
+        "x1": 7.1191,
+        "y1": 10.3399
+      },
+      "text": "DIR-15 — Cada sistema debería registrar, en la medida de lo posible, los intentos de acceso. (IS.I.OR.245)",
+      "enunciado": "Cada sistema debería registrar, en la medida de lo posible, los intentos de acceso. (IS.I.OR.245)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "en la medida de lo posible"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-16",
+      "ubicacion": "DIR-16 (§7.3)",
+      "section_ref": "§7.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6217,
+        "y0": 10.4953,
+        "x1": 6.8121,
+        "y1": 10.8651
+      },
+      "text": "DIR-16 — Cada sistema debe registrar todas las acciones privilegiadas y los cambios de configuración de seguridad. (IS.I.OR.245)",
+      "enunciado": "Cada sistema debe registrar todas las acciones privilegiadas y los cambios de configuración de seguridad. (IS.I.OR.245)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-17",
+      "ubicacion": "DIR-17 (§7.4)",
+      "section_ref": "§7.4",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.6217,
+        "y0": 1.7095,
+        "x1": 7.2841,
+        "y1": 2.082
+      },
+      "text": "DIR-17 — El personal deberá recibir formación en seguridad de la información dentro de los 12 meses siguientes a la concesión de acceso al sistema. (IS.I.OR.240)",
+      "enunciado": "El personal deberá recibir formación en seguridad de la información dentro de los 12 meses siguientes a la concesión de acceso al sistema. (IS.I.OR.240)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.240"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-18",
+      "ubicacion": "DIR-18 (§7.5)",
+      "section_ref": "§7.5",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.6231,
+        "y0": 3.158,
+        "x1": 6.9383,
+        "y1": 3.5343
+      },
+      "text": "DIR-18 — El acceso a los datos del sistema debe limitarse según la necesidad de conocer. (IS.I.OR.210)",
+      "enunciado": "El acceso a los datos del sistema debe limitarse según la necesidad de conocer. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-19",
+      "ubicacion": "DIR-19 (§7.5)",
+      "section_ref": "§7.5",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.6218,
+        "y0": 3.6798,
+        "x1": 6.9484,
+        "y1": 4.0594
+      },
+      "text": "DIR-19 — Para tareas de mantenimiento urgente se permitirá el acceso remoto al sistema mediante usuario y contraseña. (IS.I.OR.210)",
+      "enunciado": "Para tareas de mantenimiento urgente se permitirá el acceso remoto al sistema mediante usuario y contraseña. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6238,
+        "y0": 1.5261,
+        "x1": 7.6464,
+        "y1": 3.0197
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "POL-SEC-002"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Política temática"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.210 / .240"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6309,
+        "y0": 4.4588,
+        "x1": 7.631,
+        "y1": 5.225
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-11-07",
+          "Autor": "C. Medrano",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-02-22",
+          "Autor": "X. Montiel",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6235,
+        "y0": 5.7555,
+        "x1": 7.6414,
+        "y1": 6.7823
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "X. Montiel",
+          "Fecha": "2026-02-22"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-02-25"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-02-28"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Documentos relacionados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.624,
+        "y0": 1.3923,
+        "x1": 7.6419,
+        "y1": 2.4026
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del sistema de gestión de seguridad de la información"
+        },
+        {
+          "Código": "MAN-ISMS-001",
+          "Título": "Manual de gestión de seguridad de la información"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        "STD-SEC-001"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§3), «MAN-ISMS-001»",
+        "Tabla 1 (§3), STD-SEC-001"
+      ],
+      "id_column": "Código",
+      "merged_from": 1,
+      "row_check": "ok 1/1",
+      "column_types": {
+        "Código": "id",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS"
+        },
+        {
+          "Código": "MAN-ISMS-001"
+        },
+        {
+          "Código": "STD-SEC-001"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Definiciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6197,
+        "y0": 3.4369,
+        "x1": 7.6374,
+        "y1": 5.0869
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "Directriz",
+          "Definición": "Regla de obligado cumplimiento identificada como DIR-nn"
+        },
+        {
+          "Término": "Propietario del sistema",
+          "Definición": "Persona responsable de la aplicación de las medidas de seguridad en un sistema"
+        },
+        {
+          "Término": "RSI",
+          "Definición": "Responsable de Seguridad de la Información"
+        },
+        {
+          "Término": "Excepción",
+          "Definición": "Autorización temporal y documentada para no aplicar una directriz"
+        },
+        {
+          "Término": "Sistema",
+          "Definición": "Cualquier sistema de información incluido en el alcance del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «Directriz»",
+        "Tabla 2 (§4), «Propietario del sistema»",
+        "Tabla 2 (§4), «RSI»",
+        "Tabla 2 (§4), «Excepción»",
+        "Tabla 2 (§4), «Sistema»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 3. Aplicación por subsistema.",
+      "pages": [
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.6228,
+        "y0": 9.5532,
+        "x1": 7.6415,
+        "y1": 10.8126
+      },
+      "regions": [],
+      "columns": [
+        "Subsistema",
+        "Especificación",
+        "Activos de mayor relevancia"
+      ],
+      "rows": [
+        {
+          "Subsistema": "C2L — Enlace de Mando y Control",
+          "Especificación": "SRS-SEC-C2L",
+          "Activos de mayor relevancia": "Controlador de enlace; Módulo criptográfico del enlace; Módems RF y satelital"
+        },
+        {
+          "Subsistema": "MPS — Sistema de Planificación de Misión",
+          "Especificación": "SRS-SEC-MPS",
+          "Activos de mayor relevancia": "Planes de misión aprobados; Servidor de validación de planes; Bases de datos cartográficas"
+        },
+        {
+          "Subsistema": "MDR — Repositorio de Datos de Misión",
+          "Especificación": "SRS-SEC-MDR",
+          "Activos de mayor relevancia": "Clúster de almacenamiento; Catálogo de misiones; Servicio de exportación"
+        },
+        {
+          "Subsistema": "OPC — Consolas de Operador",
+          "Especificación": "SRS-SEC-OPC",
+          "Activos de mayor relevancia": "Estaciones de trabajo de operador; Servidor de sesiones; Dispositivos de autenticación"
+        },
+        {
+          "Subsistema": "RMG — Pasarela de Mantenimiento Remoto",
+          "Especificación": "SRS-SEC-RMG",
+          "Activos de mayor relevancia": "Servidor de salto; Grabaciones de sesiones; Gestor de accesos temporales"
+        },
+        {
+          "Subsistema": "TLM — Procesado de Telemetría",
+          "Especificación": "SRS-SEC-TLM",
+          "Activos de mayor relevancia": "Decodificadores de telemetría; Motor de procesado; Bus de distribución"
+        },
+        {
+          "Subsistema": "XIG — Pasarela de Interfaces Externas",
+          "Especificación": "SRS-SEC-XIG",
+          "Activos de mayor relevancia": "Proxy de interfaces; Motor de validación de esquemas; Zona de cuarentena"
+        },
+        {
+          "Subsistema": "IAM — Servicio de Identidad y Accesos",
+          "Especificación": "SRS-SEC-IAM",
+          "Activos de mayor relevancia": "Directorio de identidades; Proveedor de identidad; Servicio de MFA"
+        },
+        {
+          "Subsistema": "SLM — Registro y Monitorización de Seguridad",
+          "Especificación": "SRS-SEC-SLM",
+          "Activos de mayor relevancia": "Recolectores de registros; Almacén de registros; Motor de correlación"
+        },
+        {
+          "Subsistema": "SUS — Servicio de Actualización de Software",
+          "Especificación": "SRS-SEC-SUS",
+          "Activos de mayor relevancia": "Repositorio de paquetes; Servicio y claves de firma; Orquestador de despliegues"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§9), «C2L — Enlace de Mando y Control»",
+        "Tabla 3 (§9), «MPS — Sistema de Planificación de Misión»",
+        "Tabla 3 (§9), «MDR — Repositorio de Datos de Misión»",
+        "Tabla 3 (§9), «OPC — Consolas de Operador»",
+        "Tabla 3 (§9), «RMG — Pasarela de Mantenimiento Remoto»",
+        "Tabla 3 (§9), «TLM — Procesado de Telemetría»",
+        "Tabla 3 (§9), «XIG — Pasarela de Interfaces Externas»",
+        "Tabla 3 (§9), «IAM — Servicio de Identidad y Accesos»",
+        "Tabla 3 (§9), «SLM — Registro y Monitorización de Seguridad»",
+        "Tabla 3 (§9), «SUS — Servicio de Actualización de Software»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Subsistema": "texto",
+        "Especificación": "texto",
+        "Activos de mayor relevancia": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 4. Matriz RACI.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6312,
+        "y0": 7.9329,
+        "x1": 7.6381,
+        "y1": 9.6645
+      },
+      "regions": [],
+      "columns": [
+        "Actividad",
+        "Dirección",
+        "RSI",
+        "Propietario del sistema",
+        "Personal"
+      ],
+      "rows": [
+        {
+          "Actividad": "Aprobación de solicitudes de acceso",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Alta y modificación de cuentas",
+          "Dirección": "I",
+          "RSI": "I",
+          "Propietario del sistema": "R",
+          "Personal": "C"
+        },
+        {
+          "Actividad": "Revisión periódica de accesos",
+          "Dirección": "A",
+          "RSI": "R",
+          "Propietario del sistema": "C",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Revocación por baja o cambio de función",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Gestión de cuentas privilegiadas",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Autorización de accesos de terceros",
+          "Dirección": "C",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§11), «Aprobación de solicitudes de acceso»",
+        "Tabla 4 (§11), «Alta y modificación de cuentas»",
+        "Tabla 4 (§11), «Revisión periódica de accesos»",
+        "Tabla 4 (§11), «Revocación por baja o cambio de función»",
+        "Tabla 4 (§11), «Gestión de cuentas privilegiadas»",
+        "Tabla 4 (§11), «Autorización de accesos de terceros»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Actividad": "texto",
+        "Dirección": "enumerado",
+        "RSI": "enumerado",
+        "Propietario del sistema": "enumerado",
+        "Personal": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "i",
+          "Propietario del sistema": "r",
+          "Personal": "c"
+        },
+        {
+          "Dirección": "a",
+          "RSI": "r",
+          "Propietario del sistema": "c",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "c",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 5. Indicadores de cumplimiento.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6243,
+        "y0": 0.938,
+        "x1": 7.635,
+        "y1": 1.7051
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo",
+        "Medición",
+        "Directriz"
+      ],
+      "rows": [
+        {
+          "Indicador": "Accesos remotos y privilegiados con MFA",
+          "Objetivo": "100 %",
+          "Medición": "Trimestral",
+          "Directriz": "DIR-02"
+        },
+        {
+          "Indicador": "Bajas revocadas en menos de 15 días",
+          "Objetivo": "100 %",
+          "Medición": "Trimestral",
+          "Directriz": "DIR-05"
+        }
+      ],
+      "row_ids": [
+        "DIR-02",
+        "DIR-05"
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§12), DIR-02",
+        "Tabla 5 (§12), DIR-05"
+      ],
+      "id_column": "Directriz",
+      "merged_from": 1,
+      "row_check": "ok 2/2",
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "numero",
+        "Medición": "texto",
+        "Directriz": "id"
+      },
+      "typed_rows": [
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-02"
+        },
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-05"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§10)",
+      "section_ref": "§10",
+      "caption": "Figura 1. Etapas del proceso que desarrolla la política.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.08,
+        "y0": 5.5916,
+        "x1": 7.1696,
+        "y1": 6.1608
+      },
+      "png_path": "figuras/POL-SEC-002/Figura_1.png",
+      "ocr_labels": [
+        "Solicitud",
+        "Aprobación del propietario",
+        "Alta en IAM",
+        "Revocación"
+      ],
+      "nearby_text": "El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en este orden: solicitud; aprobación del propietario; alta en IAM; revisión periódica; revocación. La figura siguiente lo resume.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "DIR-13",
+      "destino": "PR-SEC-020",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "§1",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-020",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7.1",
+      "destino": "PR-SEC-020",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL",
+    "ISMS-POL-NIMBUS",
+    "MAN-ISMS-001",
+    "PR-SEC-020",
+    "SRS-SEC-C2L",
+    "SRS-SEC-IAM",
+    "SRS-SEC-MDR",
+    "SRS-SEC-MPS",
+    "SRS-SEC-OPC",
+    "SRS-SEC-RMG",
+    "SRS-SEC-SLM",
+    "SRS-SEC-SUS",
+    "SRS-SEC-TLM",
+    "SRS-SEC-XIG",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "DIR-01",
+    "DIR-02",
+    "DIR-03",
+    "DIR-04",
+    "DIR-05",
+    "DIR-06",
+    "DIR-07",
+    "DIR-08",
+    "DIR-09",
+    "DIR-10",
+    "DIR-11",
+    "DIR-12",
+    "DIR-13",
+    "DIR-14",
+    "DIR-15",
+    "DIR-16",
+    "DIR-17",
+    "DIR-18",
+    "DIR-19",
+    "POL-SEC-002",
+    "PR-SEC-020",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "C. Medrano",
+    "E. Pascual",
+    "M. Arroyo",
+    "X. Montiel"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

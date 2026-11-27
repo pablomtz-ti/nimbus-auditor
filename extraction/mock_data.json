@@ -1,0 +1,58 @@
+[
+  {
+    "doc_code": "REG-VUL-2026",
+    "version": "1.0",
+    "title": "Registro de vulnerabilidades (MOCK)",
+    "family": "05_registros_operativos",
+    "file_path": "mock/05_registros_operativos/Doc_048_REG-VUL-2026_mock.pdf",
+    "sha256": "mock-reg-vul",
+    "is_scanned": false,
+    "n_pages": 2,
+    "doc_date": "2026-09-30",
+    "cutoff_date": "2026-09-30",
+    "markdown": "# REG-VUL-2026 · Registro de vulnerabilidades (MOCK)\nFecha de corte: 2026-09-30\n\nTabla 1. Registro de vulnerabilidades\n\n| ID | Sistema | Severidad | Fecha de detección | Fecha de corrección | Estado |\n|---|---|---|---|---|---|\n| VUL-2026-071 | C2L | Crítica | 2026-02-01 | 2026-04-03 | Cerrada |\n| VUL-2026-010 | MPS | Crítica | 2026-03-10 | 2026-03-13 | Cerrada |\n| VUL-2026-211 | IAM | Alta | 2026-05-02 | 2026-07-06 | Cerrada |\n| VUL-2026-050 | TLM | Media | 2026-06-01 | 2026-06-21 | Cerrada |\n",
+    "sections": [{"ref": "§2", "title": "Registro", "page": 1, "text": ""}],
+    "requirements": [],
+    "tables": [
+      {
+        "table_ref": "Tabla 1",
+        "section_ref": null,
+        "page": 1,
+        "caption": "Registro de vulnerabilidades",
+        "columns": ["ID", "Sistema", "Severidad", "Fecha de detección", "Fecha de corrección", "Estado"],
+        "rows": [
+          {"ID": "VUL-2026-071", "Sistema": "C2L", "Severidad": "Crítica", "Fecha de detección": "2026-02-01", "Fecha de corrección": "2026-04-03", "Estado": "Cerrada"},
+          {"ID": "VUL-2026-010", "Sistema": "MPS", "Severidad": "Crítica", "Fecha de detección": "2026-03-10", "Fecha de corrección": "2026-03-13", "Estado": "Cerrada"},
+          {"ID": "VUL-2026-211", "Sistema": "IAM", "Severidad": "Alta", "Fecha de detección": "2026-05-02", "Fecha de corrección": "2026-07-06", "Estado": "Cerrada"},
+          {"ID": "VUL-2026-050", "Sistema": "TLM", "Severidad": "Media", "Fecha de detección": "2026-06-01", "Fecha de corrección": "2026-06-21", "Estado": "Cerrada"}
+        ]
+      }
+    ],
+    "figures": [],
+    "known_ids": ["VUL-2026-010", "VUL-2026-050", "VUL-2026-071", "VUL-2026-211"],
+    "warnings": ["MOCK: datos inventados para desarrollo"]
+  },
+  {
+    "doc_code": "SRS-SEC-C2L",
+    "version": "2.0",
+    "title": "Especificación de requisitos de seguridad C2L (MOCK)",
+    "family": "01_especificaciones",
+    "file_path": "mock/01_especificaciones/Doc_006_SRS-SEC-C2L_mock.pdf",
+    "sha256": "mock-srs-c2l",
+    "is_scanned": false,
+    "n_pages": 1,
+    "doc_date": "2026-03-01",
+    "cutoff_date": null,
+    "markdown": "# SRS-SEC-C2L (MOCK)\n\n## §6.4 Control de accesos\nC2L-SEC-024 Los accesos se revisarán cada 12 meses. [IS.I.OR.210]\nC2L-SEC-025 Los accesos se revocarán en un plazo de 72 horas tras la baja. [IS.I.OR.210]\nC2L-SEC-026 La sesión se bloqueará tras 2 horas de inactividad. [IS.I.OR.210]\n",
+    "sections": [{"ref": "§6.4", "title": "Control de accesos", "page": 1, "text": ""}],
+    "requirements": [
+      {"req_id": "C2L-SEC-024", "section_ref": "§6.4", "page": 1, "text": "Los accesos se revisarán cada 12 meses.", "cited_clauses": ["IS.I.OR.210"], "refs": []},
+      {"req_id": "C2L-SEC-025", "section_ref": "§6.4", "page": 1, "text": "Los accesos se revocarán en un plazo de 72 horas tras la baja.", "cited_clauses": ["IS.I.OR.210"], "refs": []},
+      {"req_id": "C2L-SEC-026", "section_ref": "§6.4", "page": 1, "text": "La sesión se bloqueará tras 2 horas de inactividad.", "cited_clauses": ["IS.I.OR.210"], "refs": []}
+    ],
+    "tables": [],
+    "figures": [],
+    "known_ids": ["C2L-SEC-024", "C2L-SEC-025", "C2L-SEC-026"],
+    "warnings": ["MOCK: datos inventados para desarrollo"]
+  }
+]

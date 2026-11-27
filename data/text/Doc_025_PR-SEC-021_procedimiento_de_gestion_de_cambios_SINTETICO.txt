@@ -1,0 +1,535 @@
+<<PAGE 1>>
+Procedimiento de Gestión de Cambios
+NIMBUS Aerospace
+Documento
+PR-SEC-021
+Versión
+2.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Procedimiento
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.255
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-08-02
+Q. Echeverría
+Borrador inicial
+1.0
+2025-11-09
+Z. Olmedo
+Primera emisión aprobada
+2.0
+2026-02-17
+G. Rivas
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+G. Rivas
+2026-02-17
+Revisado
+M. Arroyo (RSI)
+2026-02-20
+Aprobado
+E. Pascual (Dirección)
+2026-02-23
+1. Objeto
+Este procedimiento regula la solicitud, evaluación, aprobación, implantación y verificación de los
+cambios en los sistemas y en el propio ISMS.
+Todo cambio puede degradar una medida de seguridad existente. Por ello ningún cambio se
+implanta sin haber evaluado antes su impacto en la seguridad de la información y sin la aprobación
+de una persona distinta de quien lo solicita.
+2. Alcance
+Este procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS
+Aerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que
+describe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en
+caso de discrepancia.
+3. Documentos de referencia
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 9
+
+<<PAGE 2>>
+Tabla 1. Documentos de referencia.
+Código
+Título
+Reglamento (UE) 2023/203
+Part-IS.I.OR.255
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad, versión 3.0
+LISTA-DOC
+Lista maestra de documentos del ISMS
+PR-SEC-029
+Procedimiento de control de registros
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Actividad
+Cada uno de los pasos numerados del capítulo de desarrollo
+Plazo
+Tiempo máximo para completar una actividad, contado desde el fin de la
+anterior salvo indicación expresa
+Registro
+Evidencia documental de que una actividad se ha realizado
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Autoridad competente
+Autoridad de supervisión designada conforme al Reglamento (UE)
+2023/203
+5. Criterios generales
+Todas las actividades se registran en la herramienta corporativa correspondiente; no se
+admiten registros en soportes personales.
+Los plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al
+RSI antes de su vencimiento.
+Las situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este
+procedimiento.
+Quien ejecuta una actividad no verifica ni aprueba su propio trabajo.
+Las desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.
+6. Roles
+Tabla 3. Roles que intervienen.
+Rol
+Actividades a su cargo
+Solicitante
+solicitud de cambio
+Gestor de cambios
+clasificación; verificación posterior; cierre
+RSI
+evaluación del impacto en la seguridad
+Administrador del sistema
+plan de pruebas y de marcha atrás; implantación; pruebas en entorno no
+operativo
+Comité de cambios
+aprobación; revisión de cambios de emergencia
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 9
+
+<<PAGE 3>>
+7. Desarrollo
+La tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado.
+Cada actividad se describe a continuación de la tabla.
+Tabla 4. Actividades del procedimiento.
+N.º
+Actividad
+Responsable
+Plazo
+Registro
+1
+Solicitud de cambio
+Solicitante
+—
+Solicitud de cambio
+(RFC)
+2
+Clasificación
+Gestor de cambios
+2 días laborables
+RFC clasificada
+3
+Evaluación del impacto en la
+seguridad
+RSI
+5 días laborables
+Informe de impacto
+4
+Plan de pruebas y de marcha
+atrás (opcional)
+Administrador del
+sistema
+—
+Plan de pruebas y
+marcha atrás
+5
+Aprobación
+Comité de cambios
+Siguiente sesión
+semanal
+Acta del comité
+6
+Implantación
+Administrador del
+sistema
+En la ventana aprobada
+Registro de
+implantación
+7
+Pruebas en entorno no
+operativo
+Administrador del
+sistema
+—
+Informe de pruebas
+8
+Verificación posterior
+Gestor de cambios
+5 días laborables
+Verificación posterior
+9
+Revisión de cambios de
+emergencia
+Comité de cambios
+30 días
+Acta de revisión
+retrospectiva
+10
+Cierre
+Gestor de cambios
+—
+RFC cerrada
+7.1 Solicitud de cambio
+El solicitante registra la solicitud con la descripción del cambio, su justificación y los sistemas
+afectados.
+La actividad se da por finalizada cuando el registro «Solicitud de cambio (RFC)» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Solicitante. Registro: Solicitud de cambio (RFC).
+Evidencia: registro «Solicitud de cambio (RFC)», disponible para la actividad siguiente y para
+las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.2 Clasificación
+El gestor de cambios clasifica el cambio como normal, mayor o de emergencia, y determina si
+afecta al ISMS.
+La actividad se da por finalizada cuando el registro «RFC clasificada» está completo y archivado. Si
+no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del
+vencimiento y la desviación queda registrada.
+Responsable: Gestor de cambios. Registro: RFC clasificada.
+Evidencia: registro «RFC clasificada», disponible para la actividad siguiente y para las
+auditorías.
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 9
+
+<<PAGE 4>>
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.3 Evaluación del impacto en la seguridad
+El RSI evalúa el impacto del cambio sobre las medidas de seguridad y sobre la evaluación de
+riesgos. La evaluación es siempre previa a la implantación.
+La actividad se da por finalizada cuando el registro «Informe de impacto» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Informe de impacto.
+Evidencia: registro «Informe de impacto», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.4 Plan de pruebas y de marcha atrás
+Esta actividad es opcional y se realiza cuando la disponibilidad de recursos lo permite. Se define
+cómo se probará el cambio y cómo se volverá al estado anterior si falla.
+La actividad se da por finalizada cuando el registro «Plan de pruebas y marcha atrás» está completo
+y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Administrador del sistema. Registro: Plan de pruebas y marcha atrás.
+Evidencia: registro «Plan de pruebas y marcha atrás», disponible para la actividad siguiente y
+para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.5 Aprobación
+El cambio es aprobado por el comité de cambios a la vista del informe de impacto. Ningún miembro
+puede aprobar un cambio que haya solicitado.
+La actividad se da por finalizada cuando el registro «Acta del comité» está completo y archivado. Si
+no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del
+vencimiento y la desviación queda registrada.
+Responsable: Comité de cambios. Registro: Acta del comité.
+Evidencia: registro «Acta del comité», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.6 Implantación
+El cambio se despliega en la ventana aprobada, a través del servicio de actualización cuando se
+trata de software.
+La actividad se da por finalizada cuando el registro «Registro de implantación» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Administrador del sistema. Registro: Registro de implantación.
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 9
+
+<<PAGE 5>>
+Evidencia: registro «Registro de implantación», disponible para la actividad siguiente y para
+las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.7 Pruebas en entorno no operativo
+El cambio se prueba en preproducción conforme al plan. Solo los cambios con pruebas satisfactorias
+pasan a implantación.
+La actividad se da por finalizada cuando el registro «Informe de pruebas» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Administrador del sistema. Registro: Informe de pruebas.
+Evidencia: registro «Informe de pruebas», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.8 Verificación posterior
+Se comprueba que el cambio ha producido el resultado esperado y que las medidas de seguridad
+siguen operativas.
+La actividad se da por finalizada cuando el registro «Verificación posterior» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Gestor de cambios. Registro: Verificación posterior.
+Evidencia: registro «Verificación posterior», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.9 Revisión de cambios de emergencia
+Los cambios de emergencia se registran siempre y se revisan retrospectivamente en un máximo de
+5 días laborables.
+La actividad se da por finalizada cuando el registro «Acta de revisión retrospectiva» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Comité de cambios. Registro: Acta de revisión retrospectiva.
+Evidencia: registro «Acta de revisión retrospectiva», disponible para la actividad siguiente y
+para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.10 Cierre
+El cambio se cierra con todas sus evidencias y se actualiza la documentación afectada.
+La actividad se da por finalizada cuando el registro «RFC cerrada» está completo y archivado. Si no
+puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del
+vencimiento y la desviación queda registrada.
+Responsable: Gestor de cambios. Registro: RFC cerrada.
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 9
+
+<<PAGE 6>>
+Evidencia: registro «RFC cerrada», disponible para la actividad siguiente y para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+8. Diagrama de flujo
+La figura siguiente representa la secuencia de actividades del procedimiento.
+Figura 1. Diagrama de flujo del procedimiento.
+9. Registros
+Los registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros
+del ISMS se conservan al menos 5 años.
+Tabla 5. Registros del procedimiento.
+Registro
+Responsable
+Conservación
+Solicitud de cambio (RFC)
+Solicitante
+5 años
+RFC clasificada
+Gestor de cambios
+5 años
+Informe de impacto
+RSI
+5 años
+Plan de pruebas y marcha atrás
+Administrador del sistema
+5 años
+Acta del comité
+Comité de cambios
+5 años
+Registro de implantación
+Administrador del sistema
+5 años
+Informe de pruebas
+Administrador del sistema
+5 años
+Verificación posterior
+Gestor de cambios
+5 años
+Acta de revisión retrospectiva
+Comité de cambios
+5 años
+RFC cerrada
+Gestor de cambios
+5 años
+10. Entradas y salidas
+Tabla 6. Entradas y salidas del procedimiento.
+Tipo
+Elemento
+Origen o destino
+Entrada
+Evento o solicitud que inicia «Solicitud de cambio»
+Solicitante
+Entrada
+Parámetros y plazos de STD-SEC-001
+Estándar corporativo
+Salida
+Verificación posterior
+Archivo de registros del ISMS
+Salida
+Acta de revisión retrospectiva
+Archivo de registros del ISMS
+Salida
+RFC cerrada
+Archivo de registros del ISMS
+11. Indicadores
+Tabla 7. Indicadores del procedimiento.
+Indicador
+Objetivo
+Medición
+Actividades ejecutadas dentro de plazo
+≥ 95 %
+Trimestral
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 9
+
+<<PAGE 7>>
+Indicador
+Objetivo
+Medición
+Registros completos y archivados
+100 %
+Semestral
+Desviaciones detectadas en auditoría interna
+0 no conformidades mayores
+Anual
+12. Relación con otros procedimientos
+Tabla 8. Relación con otros procedimientos.
+Procedimiento
+Relación
+PR-SEC-020
+Gestión de Accesos
+PR-SEC-022
+Gestión de Vulnerabilidades y Parches
+PR-SEC-023
+Copias de Seguridad y Recuperación
+PR-SEC-024
+Gestión de Claves Criptográficas
+PR-SEC-025
+Evaluación y Tratamiento de Riesgos
+PR-SEC-026
+Reporte Externo a la Autoridad Competente
+PR-SEC-027
+Supervisión de Proveedores
+PR-SEC-028
+Formación y Concienciación
+PR-SEC-029
+Control de Registros
+PR-SEC-030
+Auditoría Interna del ISMS
+PR-SEC-031
+Respuesta a Hallazgos de la Autoridad Competente
+PR-SEC-012
+Respuesta a incidentes
+Cuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el
+esquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como
+un cambio; y todos los registros que genera se conservan conforme al procedimiento de control de
+registros.
+13. Formulario de registro
+Cada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.
+Tabla 9. Campos mínimos del registro.
+Campo
+Descripción
+Obligatorio
+Identificador
+Código único de la ejecución
+Sí
+Fecha y hora de inicio
+Momento en que se inicia la primera actividad
+Sí
+Sistema afectado
+Sistema o sistemas dentro del alcance
+Sí
+Responsable de cada actividad
+Persona que la ejecuta
+Sí
+Fecha y hora de cada actividad
+Permite comprobar el cumplimiento de los plazos
+Sí
+Evidencias
+Referencia a los registros generados
+Sí
+Desviaciones
+Plazos superados y su justificación
+Cuando
+existan
+Fecha de cierre
+Momento en que finaliza la última actividad
+Sí
+14. Lista de comprobación para auditoría
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 9
+
+<<PAGE 8>>
+La auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de
+la tabla siguiente.
+Tabla 10. Lista de comprobación.
+N.º
+Comprobación
+Evidencia esperada
+1
+¿Se ha realizado la actividad «solicitud de cambio» y existe su
+registro?
+Solicitud de cambio (RFC)
+2
+¿Se ha realizado la actividad «clasificación» y existe su
+registro?
+RFC clasificada
+3
+¿Se ha realizado la actividad «evaluación del impacto en la
+seguridad» y existe su registro?
+Informe de impacto
+4
+¿Se ha realizado la actividad «plan de pruebas y de marcha
+atrás» y existe su registro?
+Plan de pruebas y marcha atrás
+5
+¿Se ha realizado la actividad «aprobación» y existe su
+registro?
+Acta del comité
+6
+¿Se ha realizado la actividad «implantación» y existe su
+registro?
+Registro de implantación
+7
+¿Se ha realizado la actividad «pruebas en entorno no
+operativo» y existe su registro?
+Informe de pruebas
+8
+¿Se ha realizado la actividad «verificación posterior» y existe
+su registro?
+Verificación posterior
+9
+¿Se ha realizado la actividad «revisión de cambios de
+emergencia» y existe su registro?
+Acta de revisión retrospectiva
+10
+¿Se ha realizado la actividad «cierre» y existe su registro?
+RFC cerrada
+11
+¿Constan la fecha y la hora de cada actividad, de modo que
+puedan comprobarse los plazos?
+Marcas de tiempo del registro
+12
+¿Se han comunicado al RSI las desviaciones de plazo antes de
+su vencimiento?
+Registro de desviaciones
+13
+¿Están archivados todos los registros conforme a PR-SEC-029?
+Archivo de registros del ISMS
+15. Preguntas frecuentes
+¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede
+justificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las
+aprobaciones previstas.
+¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la
+asume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo
+trabajo.
+¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la
+actividad indique expresamente otro origen.
+¿Quién decide ante una discrepancia entre este procedimiento y otro documento?
+Prevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve
+la corrección del documento que corresponda.
+¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS,
+con análisis de causa y acción correctiva.
+16. Revisión del procedimiento
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 9
+
+<<PAGE 9>>
+Este procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la
+organización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.
+Fin del documento PR-SEC-021 v2.0.
+PR-SEC-021 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 9

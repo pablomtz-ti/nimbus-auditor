@@ -1,0 +1,323 @@
+﻿id,doc,familia,ubicacion,canal,tipo,clausula,dificultad,motivo
+D001,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-004,prosa,Cobertura faltante,IS.I.OR.205,D,"Solo exige evaluación ""antes de cada despliegue""; falta revisión a intervalos planificados y tras cambios."
+D002,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-009,prosa,No cumple,IS.I.OR.210,D,"Cifrado en reposo formulado como recomendación (""se recomienda""), no obligatorio."
+D003,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-011 ↔ 010,prosa,Inconsistencia,IS.I.OR.210,M,Mantenimiento con usuario/contraseña contradice la MFA obligatoria para todo acceso remoto.
+D004,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-014,prosa,No verificable,IS.I.OR.210,M,"""Resiliente frente a ciberataques"": sin criterio medible ni verificación."
+D005,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-025 ↔ política §11,prosa,Inconsistencia,IS.I.OR.245,M,Retención de registros 30 días frente a 24 meses en la política.
+D006,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-021 ↔ 020,prosa,Inconsistencia,IS.I.OR.210,M,"""Con RBAC no es necesaria la revisión periódica"" contradice la revisión cada 6 meses."
+D007,SRS-SEC-NIMBUS-GCS,00_nucleo,§5.6 (028/029/030),prosa,Cobertura faltante,IS.I.OR.220,D,Cubre detección y respuesta pero no la recuperación exigida por la cláusula.
+D008,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-033,prosa,No cumple,IS.I.OR.230,D,Notificación a la autoridad competente sin el plazo exigido.
+D009,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-037,prosa,Trazabilidad incorrecta,IS.I.OR.240,M,Requisito de concienciación/personal mapeado a IS.I.OR.255; corresponde a .240.
+D010,SRS-SEC-NIMBUS-GCS,00_nucleo,SEC-REQ-031,prosa,Trazabilidad incorrecta,—,F,"Referencia cruzada rota a SEC-REQ-099, que no existe."
+D011,SRS-SEC-NIMBUS-GCS,00_nucleo,"Tabla 2 (§5.12), SEC-REQ-053",tabla,Trazabilidad incorrecta,IS.I.OR.245,M,Requisito de registro para auditoría mapeado a IS.I.OR.200 (gobernanza); corresponde a .245.
+D012,SRS-SEC-NIMBUS-GCS,00_nucleo,"Tabla 4 (§6), RSK-03",tabla,No cumple,IS.I.OR.210,M,"Riesgo ""Alto"" (exfiltración por interfaz externa) sin tratamiento ni requisito (""—""); contradice SEC-REQ-005."
+D013,SRS-SEC-NIMBUS-GCS,00_nucleo,"Tabla 3 (§5.13), ""Datos de misión""",tabla,No cumple,IS.I.OR.210,D,"Datos de misión clasificados ""Interno"" y cifrado ""No"", contradiciendo SEC-REQ-008/051 y AMN-05."
+D014,SRS-SEC-NIMBUS-GCS,00_nucleo,"Tabla 5 (§7), SEC-REQ-010",tabla,No cumple,IS.I.OR.210,M,"La MFA (SEC-REQ-010) aparece con método de verificación ""N/A"": un control de seguridad sin verificar."
+D015,SRS-SEC-NIMBUS-GCS,00_nucleo,Figura 1 (§2.2),figura,Inconsistencia,IS.I.OR.210,D,El sistema de planificación externo se conecta directo al núcleo del GCS sin pasar por el firewall; contradice SEC-REQ-042.
+D016,SRS-SEC-NIMBUS-GCS,00_nucleo,Figura 2 (§2.3),figura,Inconsistencia,IS.I.OR.210,D,La ingesta usa TLS 1.3 pero la exportación de datos de misión sale sin protección; contradice SEC-REQ-051.
+D017,SRS-SEC-NIMBUS-GCS,00_nucleo,Figura 3 (§2.4),figura,Inconsistencia,IS.I.OR.210,D,"El mantenimiento remoto entra por RDP directo al núcleo, fuera de la DMZ; contradice la segmentación (SEC-REQ-042) y SEC-REQ-011."
+D018,ISMS-POL-NIMBUS,00_nucleo,§5,prosa,No cumple,IS.I.OR.205,D,"Revisión de la evaluación de riesgos ""cada 3 años"": frecuencia insuficiente."
+D019,ISMS-POL-NIMBUS,00_nucleo,§5 ↔ §6,prosa,Inconsistencia,IS.I.OR.205/.210,M,"Evaluación ""cada 3 años"" frente a tratamiento ""anual"": ciclos incoherentes."
+D020,ISMS-POL-NIMBUS,00_nucleo,§9,prosa,No cumple,IS.I.OR.235,M,Transfiere la responsabilidad al proveedor; la organización debe conservarla.
+D021,ISMS-POL-NIMBUS,00_nucleo,§10,prosa,Cobertura faltante,IS.I.OR.240,M,"Solo ""personal suficiente""; falta competencia y formación."
+D022,ISMS-POL-NIMBUS,00_nucleo,Documento,prosa,Cobertura faltante,IS.I.OR.230,F,No existe sección del esquema de reporte externo a la autoridad competente (solo interno).
+D023,ISMS-POL-NIMBUS,00_nucleo,Documento,prosa,Cobertura faltante,IS.I.OR.225,M,No existe sección de respuesta a hallazgos notificados por la autoridad competente.
+D024,ISMS-POL-NIMBUS,00_nucleo,§13,prosa,No cumple,IS.I.OR.255,D,"Los cambios se implementan y ""posteriormente"" se evalúa el impacto; debe evaluarse antes."
+D025,ISMS-POL-NIMBUS,00_nucleo,§12,prosa,No cumple,IS.I.OR.250,D,Menciona el manual del ISMS pero no exige mantenerlo actualizado ni accesible.
+D026,ISMS-POL-NIMBUS,00_nucleo,"Tabla 1 (§3), RACI",tabla,No cumple,IS.I.OR.200,M,"La aprobación de la política no tiene rol ""A"" (dirección ""—""); contradice el §4."
+D027,ISMS-POL-NIMBUS,00_nucleo,"Tabla 3 (§8), severidad ""Alta""",tabla,No cumple,IS.I.OR.230,M,"Un incidente de severidad alta no tiene plazo de notificación externa (""—"")."
+D028,ISMS-POL-NIMBUS,00_nucleo,Tabla 4 (§11) ↔ §11 prosa,tabla,Inconsistencia,IS.I.OR.245,M,"Retención de registros de incidentes ""6 meses"" contradice los ""24 meses"" de la prosa."
+D029,ISMS-POL-NIMBUS,00_nucleo,Figura 1 (§8),figura,Inconsistencia,IS.I.OR.220,D,El flujo de incidentes (Detección→Clasificación→Respuesta→Cierre) omite la recuperación que la prosa sí menciona.
+D030,ISMS-POL-NIMBUS,00_nucleo,Figura 2 (§14),figura,Inconsistencia,IS.I.OR.260,D,"El ciclo PDCA omite la etapa ""Actuar/Mejora"", que la prosa de mejora continua sí describe."
+D031,PR-SEC-012,00_nucleo,"§3, Tabla 1 (roles)",tabla,Inconsistencia,IS.I.OR.220/.200,M,"El operador de turno ""lidera la respuesta""; contradice la RACI de la política (R = RSI)."
+D032,PR-SEC-012,00_nucleo,§6,prosa,No cumple,IS.I.OR.230,D,"No hay notificación a la autoridad competente; ""el RSI valorará si procede"" sin criterio ni plazo."
+D033,PR-SEC-012,00_nucleo,§5,prosa,Cobertura faltante,IS.I.OR.220,D,"Los pasos van detección→triaje→contención→cierre, sin etapa de recuperación."
+D034,PR-SEC-012,00_nucleo,§8,prosa,No cumple,IS.I.OR.245,M,"""Los incidentes de severidad baja no se registran"" contradice la obligación de registro."
+D035,SUP-SEC-ACME,00_nucleo,"Tabla 1, P-03",tabla,No cumple,IS.I.OR.235,M,"Notifica incidentes ""solo a petición""; debe notificarlos sin demora indebida."
+D036,SUP-SEC-ACME,00_nucleo,"Tabla 1, P-04",tabla,No cumple,IS.I.OR.235,M,No permite a NIMBUS auditar/supervisar las actividades contratadas.
+D037,SUP-SEC-ACME,00_nucleo,"Tabla 1, P-05",tabla,No cumple,IS.I.OR.235,D,Subcontrata actividades de seguridad sin notificación previa a NIMBUS.
+D038,SUP-SEC-ACME,00_nucleo,"Tabla 1, P-06",tabla,No cumple,IS.I.OR.245,M,Retención de registros de 3 meses: insuficiente para la supervisión (debatible).
+D039,LOG-INC-2026,00_nucleo,INC-2026-003,tabla,No cumple,IS.I.OR.230,M,"Incidente de severidad alta con notificación externa ""No""."
+D040,LOG-INC-2026,00_nucleo,INC-2026-004,tabla,No cumple,IS.I.OR.230,M,Notificación externa a los 7 días: fuera del plazo de 72 h para severidad media.
+D041,LOG-INC-2026,00_nucleo,INC-2026-005,tabla,No cumple,IS.I.OR.220,D,Incidente de severidad alta abierto sin cierre ni recuperación.
+D042,ISMS-POL-NIMBUS,00_nucleo,§11 y Tabla 4 (periodos de retención),prosa,No cumple,IS.I.OR.245,D,La política fija en 24 meses la conservación de los registros del ISMS; Part-IS (IS.I.OR.245) y STD-SEC-001 exigen al menos 5 años.
+D043,SRS-SEC-C2L,01_especificaciones,Figura 1 (§2.3),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama muestra una conexión directa de los sistemas externos a la zona operativa, sin pasar por la DMZ ni el cortafuegos; contradice C2L-SEC-068."
+D044,SRS-SEC-C2L,01_especificaciones,Figura 3 (§2.5),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama omite la aprobación del propietario (de la solicitud se pasa directamente al alta), que el texto y el requisito C2L-SEC-027 sí exigen."
+D045,SRS-SEC-C2L,01_especificaciones,Tabla 5 (§4) ↔ C2L-SEC-075,tabla,Inconsistencia,IS.I.OR.210,M,"La tabla indica '30 / 90 / 180 días' para «Corrección de vulnerabilidades (crítica / alta / media)», mientras el requisito C2L-SEC-075 establece '5 / 21 / 60 días'."
+D046,SRS-SEC-C2L,01_especificaciones,C2L-SEC-026 (§6.4),cruzado,Inconsistencia,IS.I.OR.210,M,Bloqueo de sesión tras 2 horas frente a los 15 minutos de STD-SEC-001.
+D047,SRS-SEC-C2L,01_especificaciones,C2L-SEC-025 (§6.4),cruzado,Inconsistencia,IS.I.OR.210,M,Revocación de accesos en 72 horas frente a las 24 horas de STD-SEC-001.
+D048,SRS-SEC-C2L,01_especificaciones,C2L-SEC-024 (§6.4),cruzado,Inconsistencia,IS.I.OR.210,M,Revisión de accesos cada 12 meses frente a los 6 meses de STD-SEC-001.
+D049,SRS-SEC-C2L,01_especificaciones,C2L-SEC-032 (§6.5),cruzado,Inconsistencia,IS.I.OR.245,M,Retención de registros de auditoría de 3 meses frente a los 24 meses exigidos por STD-SEC-001.
+D050,SRS-SEC-C2L,01_especificaciones,C2L-SEC-062 (§6.10),prosa,No cumple,IS.I.OR.255,D,El impacto del cambio se evalúa después de implantarlo; debe evaluarse antes.
+D051,SRS-SEC-C2L,01_especificaciones,C2L-SEC-031 (§6.5),prosa,No cumple,IS.I.OR.245,D,"Un control obligatorio se formula como recomendación («se recomienda» / «debería»), por lo que no es exigible ni verificable."
+D052,SRS-SEC-C2L,01_especificaciones,C2L-SEC-067 (§6.11),prosa,No cumple,IS.I.OR.210,D,"Un control obligatorio se formula como recomendación («se recomienda» / «debería»), por lo que no es exigible ni verificable."
+D053,SRS-SEC-C2L,01_especificaciones,C2L-SEC-061 (§6.9) ↔ C2L-SEC-021 (§6.4),prosa,Inconsistencia,IS.I.OR.210,M,"Permite cuentas compartidas, en contradicción con el identificador único y personal."
+D054,SRS-SEC-C2L,01_especificaciones,C2L-SEC-076 (§6.12) ↔ C2L-SEC-068 (§6.11),prosa,Inconsistencia,IS.I.OR.210,M,"Permite conexión directa de sistemas externos a la zona operativa, en contradicción con la terminación obligatoria en DMZ."
+D055,SRS-SEC-C2L,01_especificaciones,C2L-SEC-084 (§6.13),prosa,No verificable,IS.I.OR.210,F,"Requisito genérico, sin criterio medible ni método de verificación."
+D056,SRS-SEC-C2L,01_especificaciones,C2L-SEC-052 (§6.8),prosa,Trazabilidad incorrecta,IS.I.OR.235,M,El requisito está asignado a IS.I.OR.215; por su contenido corresponde a IS.I.OR.235.
+D057,SRS-SEC-C2L,01_especificaciones,C2L-SEC-045 (§6.6),prosa,Trazabilidad incorrecta,—,F,"Referencia cruzada rota: remite a C2L-SEC-941, que no existe en el documento."
+D058,SRS-SEC-C2L,01_especificaciones,Capítulo 6 (documento completo),prosa,Cobertura faltante,IS.I.OR.210,D,"Se evalúan los riesgos, pero no se exige definir medidas de tratamiento con responsable y plazo."
+D059,SRS-SEC-C2L,01_especificaciones,"Tabla 7 (§8), «Datos de configuración»",tabla,No cumple,IS.I.OR.210,M,Información clasificada como Confidencial con cifrado en reposo «No»; contradice el texto del propio apartado y C2L-SEC-014.
+D060,SRS-SEC-C2L,01_especificaciones,"Tabla 8 (§9), RSK-C2L-01",tabla,Inconsistencia,IS.I.OR.210,D,"El riesgo residual (Alto) supera al riesgo inherente (Medio), lo que contradice el criterio del apartado."
+D061,SRS-SEC-MPS,01_especificaciones,"Tabla 2 (§1.4), [R3]",cruzado,Trazabilidad incorrecta,IS.I.OR.200,M,"Se referencia la versión 2.0 de STD-SEC-001, sustituida; según LISTA-DOC la versión vigente es la 3.0."
+D062,SRS-SEC-MPS,01_especificaciones,Figura 1 (§2.3),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama muestra una conexión directa de los sistemas externos a la zona operativa, sin pasar por la DMZ ni el cortafuegos; contradice MPS-SEC-066."
+D063,SRS-SEC-MPS,01_especificaciones,Figura 3 (§2.5),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama omite la aprobación del propietario (de la solicitud se pasa directamente al alta), que el texto y el requisito MPS-SEC-030 sí exigen."
+D064,SRS-SEC-MPS,01_especificaciones,Tabla 5 (§4) ↔ MPS-SEC-037,tabla,Inconsistencia,IS.I.OR.245,M,"La tabla indica '3 años' para «Conservación de registros del ISMS», mientras el requisito MPS-SEC-037 establece '5 años'."
+D065,SRS-SEC-MPS,01_especificaciones,MPS-SEC-058 (§6.9),prosa,No cumple,IS.I.OR.240,D,La formación se permite hasta 12 meses después de conceder el acceso; debe ser previa al acceso y renovarse periódicamente.
+D066,SRS-SEC-MPS,01_especificaciones,MPS-SEC-060 (§6.10),prosa,No cumple,IS.I.OR.255,D,El impacto del cambio se evalúa después de implantarlo; debe evaluarse antes.
+D067,SRS-SEC-MPS,01_especificaciones,MPS-SEC-019 (§6.3),cruzado,Inconsistencia,IS.I.OR.210,M,"Rotación de claves cada 24 meses frente a los 12 meses de STD-SEC-001, y sin renovación ante compromiso."
+D068,SRS-SEC-MPS,01_especificaciones,MPS-SEC-061 (§6.10),prosa,No cumple,IS.I.OR.255,M,"Se permite la autoaprobación de cambios, en contra de la segregación de funciones."
+D069,SRS-SEC-MPS,01_especificaciones,MPS-SEC-028 (§6.4),cruzado,Inconsistencia,IS.I.OR.210,M,Bloqueo de sesión tras 2 horas frente a los 15 minutos de STD-SEC-001.
+D070,SRS-SEC-MPS,01_especificaciones,MPS-SEC-027 (§6.4),cruzado,Inconsistencia,IS.I.OR.210,M,Revocación de accesos en 30 días frente a las 24 horas de STD-SEC-001.
+D071,SRS-SEC-MPS,01_especificaciones,MPS-SEC-016 (§6.3),prosa,No cumple,IS.I.OR.210,D,"Un control obligatorio se formula como recomendación («se recomienda» / «debería»), por lo que no es exigible ni verificable."
+D072,SRS-SEC-MPS,01_especificaciones,MPS-SEC-080 (§6.13),prosa,No cumple,IS.I.OR.210,D,"Un control obligatorio se formula como recomendación («se recomienda» / «debería»), por lo que no es exigible ni verificable."
+D073,SRS-SEC-MPS,01_especificaciones,MPS-SEC-079 (§6.12) ↔ MPS-SEC-026 (§6.4),prosa,Inconsistencia,IS.I.OR.210,M,"Exime de la revisión periódica de accesos, en contradicción con el requisito que la exige."
+D074,SRS-SEC-MPS,01_especificaciones,MPS-SEC-054 (§6.8) ↔ MPS-SEC-066 (§6.11),prosa,Inconsistencia,IS.I.OR.210,M,"Permite conexión directa de sistemas externos a la zona operativa, en contradicción con la terminación obligatoria en DMZ."
+D075,SRS-SEC-MPS,01_especificaciones,MPS-SEC-088 (§6.14),prosa,No verificable,IS.I.OR.210,F,"Requisito genérico, sin criterio medible ni método de verificación."
+D076,SRS-SEC-MPS,01_especificaciones,MPS-SEC-050 (§6.7),prosa,Trazabilidad incorrecta,IS.I.OR.230,M,El requisito está asignado a IS.I.OR.215; por su contenido corresponde a IS.I.OR.230.
+D077,SRS-SEC-MPS,01_especificaciones,MPS-SEC-035 (§6.5 y §6.6),prosa,Trazabilidad incorrecta,—,M,"Identificador duplicado: el mismo ID se asigna a dos requisitos distintos, lo que rompe la trazabilidad."
+D078,SRS-SEC-MPS,01_especificaciones,Capítulo 6 (documento completo),prosa,Cobertura faltante,IS.I.OR.220,D,"Se cubren la detección y la respuesta, pero no hay ningún requisito de recuperación tras un incidente."
+D079,SRS-SEC-MPS,01_especificaciones,"Tabla 8 (§9), RSK-MPS-08",tabla,Inconsistencia,IS.I.OR.205,D,"Nivel de riesgo mal calculado: P=4 × I=4 = 16 corresponde a Alto según el criterio del propio apartado, pero figura como Bajo."
+D080,SRS-SEC-MPS,01_especificaciones,"Tabla 9 (§10), MPS-SEC-021",tabla,No cumple,IS.I.OR.210,M,"Requisito obligatorio con método de verificación «N/A» y sin criterio de aceptación, aunque en el capítulo 6 tiene asignado «Inspección»."
+D081,SRS-SEC-MDR,01_especificaciones,Figura 1 (§2.3),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama muestra una conexión directa de los sistemas externos a la zona operativa, sin pasar por la DMZ ni el cortafuegos; contradice MDR-SEC-071."
+D082,SRS-SEC-MDR,01_especificaciones,Figura 3 (§2.5),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama omite la aprobación del propietario (de la solicitud se pasa directamente al alta), que el texto y el requisito MDR-SEC-029 sí exigen."
+D083,SRS-SEC-MDR,01_especificaciones,MDR-SEC-038 (§6.5),prosa,No cumple,IS.I.OR.245,D,"Se permite a los administradores eliminar registros de auditoría, lo que compromete su integridad y conservación."
+D084,SRS-SEC-MDR,01_especificaciones,MDR-SEC-011 (§6.2),cruzado,Inconsistencia,IS.I.OR.210,D,La aceptación del riesgo residual se asigna al administrador técnico; la política y STD-SEC-001 la reservan a la dirección.
+D085,SRS-SEC-MDR,01_especificaciones,MDR-SEC-055 (§6.8),prosa,No cumple,IS.I.OR.235,M,Se transfiere la responsabilidad al proveedor; la organización debe conservarla y supervisar la actividad.
+D086,SRS-SEC-MDR,01_especificaciones,MDR-SEC-065 (§6.10),prosa,No cumple,IS.I.OR.255,M,"Se permite la autoaprobación de cambios, en contra de la segregación de funciones."
+D087,SRS-SEC-MDR,01_especificaciones,MDR-SEC-037 (§6.5),prosa,No cumple,IS.I.OR.245,D,Retención de los registros del ISMS de 24 meses; Part-IS (IS.I.OR.245) exige al menos 5 años.
+D088,SRS-SEC-MDR,01_especificaciones,MDR-SEC-079 (§6.12),cruzado,Inconsistencia,IS.I.OR.210,M,Plazos de parcheo (15/45/120 días) superiores a los de STD-SEC-001 (7/30/90 días).
+D089,SRS-SEC-MDR,01_especificaciones,MDR-SEC-026 (§6.4),cruzado,Inconsistencia,IS.I.OR.210,M,Revocación de accesos en 72 horas frente a las 24 horas de STD-SEC-001.
+D090,SRS-SEC-MDR,01_especificaciones,MDR-SEC-076 (§6.11),prosa,No cumple,IS.I.OR.210,D,"Un control obligatorio se formula como recomendación («se recomienda» / «debería»), por lo que no es exigible ni verificable."
+D091,SRS-SEC-MDR,01_especificaciones,MDR-SEC-070 (§6.11),prosa,No cumple,IS.I.OR.210,D,"Un control obligatorio se formula como recomendación («se recomienda» / «debería»), por lo que no es exigible ni verificable."
+D092,SRS-SEC-MDR,01_especificaciones,MDR-SEC-046 (§6.6) ↔ MDR-SEC-072 (§6.11),prosa,Inconsistencia,IS.I.OR.210,M,"Permite mantenimiento remoto por conexión directa, en contradicción con el uso exclusivo de la pasarela RMG."
+D093,SRS-SEC-MDR,01_especificaciones,MDR-SEC-018 (§6.3) ↔ MDR-SEC-091 (§6.14),prosa,Inconsistencia,IS.I.OR.210,M,"Permite reutilizar soportes sin borrado seguro, en contradicción con el requisito de eliminación segura."
+D094,SRS-SEC-MDR,01_especificaciones,MDR-SEC-094 (§6.14),prosa,No verificable,IS.I.OR.210,F,"Requisito genérico, sin criterio medible ni método de verificación."
+D095,SRS-SEC-MDR,01_especificaciones,MDR-SEC-060 (§6.9),prosa,Trazabilidad incorrecta,IS.I.OR.240,M,El requisito está asignado a IS.I.OR.255; por su contenido corresponde a IS.I.OR.240.
+D096,SRS-SEC-MDR,01_especificaciones,MDR-SEC-052 (§6.6),prosa,Trazabilidad incorrecta,—,F,"Referencia cruzada rota: remite a MDR-SEC-980, que no existe en el documento."
+D097,SRS-SEC-MDR,01_especificaciones,Capítulo 6 (documento completo),prosa,Cobertura faltante,IS.I.OR.230,M,No hay ningún requisito de notificación a la autoridad competente (solo reporte interno).
+D098,SRS-SEC-MDR,01_especificaciones,"Tabla 7 (§8), «Datos de configuración»",tabla,No cumple,IS.I.OR.210,M,Información clasificada como Confidencial con cifrado en reposo «No»; contradice el texto del propio apartado y MDR-SEC-014.
+D099,SRS-SEC-MDR,01_especificaciones,"Tabla 8 (§9), RSK-MDR-02",tabla,Inconsistencia,IS.I.OR.205,D,"Nivel de riesgo mal calculado: P=3 × I=5 = 15 corresponde a Alto según el criterio del propio apartado, pero figura como Bajo."
+D100,SRS-SEC-MDR,01_especificaciones,"Tabla 9 (§10), MDR-SEC-083",tabla,No cumple,IS.I.OR.210,M,"Requisito obligatorio con método de verificación «N/A» y sin criterio de aceptación, aunque en el capítulo 6 tiene asignado «Inspección»."
+D343,SUP-SEC-HAL,04_proveedores,"Tabla 2 (§3), «ISO/IEC 27001»",tabla,Inconsistencia,IS.I.OR.235,D,"La certificación ISO/IEC 27001 caducó el 2025-12-04, antes de la fecha de la declaración (2026-02-22), aunque el apartado la declara vigente."
+D344,SUP-SEC-HAL,04_proveedores,"Tabla 3 (§4), S. Meléndez",tabla,Inconsistencia,IS.I.OR.240,D,Persona con acceso cuya última formación (2024-08-20) tiene más de 12 meses en la fecha de la declaración (2026-02-22); contradice la respuesta P-18 y REQ-SUP-18.
+D345,SUP-SEC-HAL,04_proveedores,"Tabla 4 (§5), «Soporte Exprés Global» ↔ P-16",tabla,Inconsistencia,IS.I.OR.235,M,"Subcontratista sin autorización de NIMBUS y sin anexo trasladado, pese a que las respuestas P-16 y P-17 afirman que no se subcontrata sin autorización."
+D346,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-01",tabla,No cumple,IS.I.OR.235,M,No existe un responsable de seguridad designado. Incumple REQ-SUP-01.
+D347,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-05",tabla,No cumple,IS.I.OR.235,M,Se utilizan cuentas compartidas. Incumple REQ-SUP-05.
+D348,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-15",tabla,No cumple,IS.I.OR.235,M,No se reconoce el derecho de auditoría. Incumple REQ-SUP-15.
+D349,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-19",tabla,No cumple,IS.I.OR.240,M,No existen acuerdos de confidencialidad individuales. Incumple REQ-SUP-19.
+D350,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-20",tabla,No cumple,IS.I.OR.235,M,No hay separación entre clientes. Incumple REQ-SUP-20.
+D351,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-25",tabla,No cumple,IS.I.OR.235,M,No existe inventario de componentes de terceros. Incumple REQ-SUP-25.
+D352,SUP-SEC-HAL,04_proveedores,"Tabla 5 (§6), P-28",tabla,No cumple,IS.I.OR.235,M,Se trata información fuera de la UE sin autorización. Incumple REQ-SUP-28.
+D390,SUP-SEC-AER,04_proveedores,"Tabla 2 (§3), «ISO/IEC 27001»",tabla,Inconsistencia,IS.I.OR.235,D,"La certificación ISO/IEC 27001 caducó el 2026-03-21, antes de la fecha de la declaración (2026-05-28), aunque el apartado la declara vigente."
+D391,SUP-SEC-AER,04_proveedores,"Tabla 3 (§4), L. Escudero",tabla,Inconsistencia,IS.I.OR.240,D,Persona con acceso cuya última formación (2024-10-07) tiene más de 12 meses en la fecha de la declaración (2026-05-28); contradice la respuesta P-18 y REQ-SUP-18.
+D392,SUP-SEC-AER,04_proveedores,"Tabla 4 (§5), «Soporte Exprés Global» ↔ P-16",tabla,Inconsistencia,IS.I.OR.235,M,"Subcontratista sin autorización de NIMBUS y sin anexo trasladado, pese a que las respuestas P-16 y P-17 afirman que no se subcontrata sin autorización."
+D393,SUP-SEC-AER,04_proveedores,"Tabla 5 (§6), P-07",tabla,No cumple,IS.I.OR.235,M,Se realizan accesos remotos fuera de la pasarela RMG. Incumple REQ-SUP-07.
+D394,SUP-SEC-AER,04_proveedores,"Tabla 5 (§6), P-09",tabla,No cumple,IS.I.OR.235,M,Hay equipos con información de NIMBUS sin cifrar. Incumple REQ-SUP-09.
+D395,SUP-SEC-AER,04_proveedores,"Tabla 5 (§6), P-13",tabla,No cumple,IS.I.OR.235,M,Los incidentes no se notifican en 24 horas. Incumple REQ-SUP-13.
+D396,SUP-SEC-AER,04_proveedores,"Tabla 5 (§6), P-15",tabla,No cumple,IS.I.OR.235,M,No se reconoce el derecho de auditoría. Incumple REQ-SUP-15.
+D397,SUP-SEC-AER,04_proveedores,"Tabla 5 (§6), P-27",tabla,No cumple,IS.I.OR.235,M,La información no se devuelve ni se destruye al finalizar. Incumple REQ-SUP-27.
+D418,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1005",cruzado,No cumple,IS.I.OR.210,D,"Cuenta activa de E-1005, que según REG-PER-2026 causó baja o cambió de función el 2026-07-18 09:48."
+D419,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta adm1014",tabla,No cumple,IS.I.OR.210,M,Cuenta privilegiada sin autenticación multifactor.
+D420,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1087",cruzado,No cumple,IS.I.OR.210,D,"Cuenta de E-1087 revocada el 2026-06-18 09:14; REG-PER-2026 registra su baja el 2026-05-21 09:14: 28 días, frente al máximo de 24 horas."
+D421,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta adm1115",tabla,No cumple,IS.I.OR.210,M,Cuenta privilegiada sin autenticación multifactor.
+D422,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta adm1148",tabla,No cumple,IS.I.OR.210,M,Cuenta privilegiada sin autenticación multifactor.
+D423,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1158",cruzado,No cumple,IS.I.OR.210,D,"Cuenta activa de E-1158, que según REG-PER-2026 causó baja o cambió de función el 2026-04-27 21:01."
+D424,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1161",cruzado,No cumple,IS.I.OR.210,D,"Cuenta activa de E-1161, que según REG-PER-2026 causó baja o cambió de función el 2026-08-11 12:50."
+D425,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1209",cruzado,No cumple,IS.I.OR.210,D,"Cuenta de E-1209 revocada el 2026-05-26 18:42; REG-PER-2026 registra su baja el 2026-05-05 18:42: 21 días, frente al máximo de 24 horas."
+D426,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta adm1209",cruzado,No cumple,IS.I.OR.210,D,"Cuenta de E-1209 revocada el 2026-05-24 18:42; REG-PER-2026 registra su baja el 2026-05-05 18:42: 19 días, frente al máximo de 24 horas."
+D427,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1240",cruzado,No cumple,IS.I.OR.210,D,"Cuenta de E-1240 revocada el 2026-07-29 19:20; REG-PER-2026 registra su baja el 2026-07-09 19:20: 20 días, frente al máximo de 24 horas."
+D428,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u1256",cruzado,No cumple,IS.I.OR.210,D,"Cuenta de E-1256 revocada el 2026-05-19 04:55; REG-PER-2026 registra su baja el 2026-04-30 04:55: 19 días, frente al máximo de 24 horas."
+D429,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u9045",cruzado,Trazabilidad incorrecta,IS.I.OR.210,D,"Cuenta activa asignada a E-9045, que no figura en REG-PER-2026."
+D430,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta u9198",cruzado,Trazabilidad incorrecta,IS.I.OR.210,D,"Cuenta activa asignada a E-9198, que no figura en REG-PER-2026."
+D431,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta adm-turno-a",tabla,No cumple,IS.I.OR.210,M,"Cuenta privilegiada compartida por un turno, sin titular individual."
+D432,REG-ACC-2026,05_registros_operativos,"Tabla 1, cuenta adm-turno-b",tabla,No cumple,IS.I.OR.210,M,"Cuenta privilegiada compartida por un turno, sin titular individual."
+D433,REG-ACC-2026,05_registros_operativos,"Tabla 2, TLM (revisión del 2025-07-04)",tabla,No cumple,IS.I.OR.210,D,Transcurrieron 426 días entre revisiones; el máximo es de 6 meses.
+D434,REG-ACC-2026,05_registros_operativos,"Tabla 2, XIG (revisión del 2025-07-10)",tabla,Inconsistencia,IS.I.OR.245,D,El número de accesos revocados supera al de accesos revisados: registro incoherente.
+D435,REG-ACC-2026,05_registros_operativos,"Tabla 2, OPC (revisión del 2026-07-02)",tabla,No cumple,IS.I.OR.210,M,La revisión no está firmada por el propietario del sistema sino por el administrador IAM.
+D436,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1060",cruzado,No cumple,IS.I.OR.240,D,Formación inicial el 2024-06-08; REG-ACC-2026 registra el alta de su cuenta el 2024-03-14: acceso anterior a la formación.
+D437,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1187",cruzado,No cumple,IS.I.OR.240,D,Formación inicial el 2026-03-03; REG-ACC-2026 registra el alta de su cuenta el 2025-09-07: acceso anterior a la formación.
+D438,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1193",cruzado,No cumple,IS.I.OR.240,D,Formación inicial el 2021-08-11; REG-ACC-2026 registra el alta de su cuenta el 2021-06-06: acceso anterior a la formación.
+D439,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1210",cruzado,No cumple,IS.I.OR.240,D,Formación inicial el 2024-09-20; REG-ACC-2026 registra el alta de su cuenta el 2024-03-12: acceso anterior a la formación.
+D440,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1070",cruzado,No cumple,IS.I.OR.240,M,Puntuación inferior al 80 % y cuenta activa según REG-ACC-2026.
+D441,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1001",cruzado,No cumple,IS.I.OR.240,M,Puntuación inferior al 80 % y cuenta activa según REG-ACC-2026.
+D442,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1021",cruzado,No cumple,IS.I.OR.240,M,Puntuación inferior al 80 % y cuenta activa según REG-ACC-2026.
+D443,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1184",cruzado,No cumple,IS.I.OR.240,D,"Última renovación el 2025-02-11, más de 12 meses antes de la fecha de corte, con la cuenta activa según REG-ACC-2026."
+D444,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1064",cruzado,No cumple,IS.I.OR.240,D,"Última renovación el 2025-07-07, más de 12 meses antes de la fecha de corte, con la cuenta activa según REG-ACC-2026."
+D445,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1160",cruzado,No cumple,IS.I.OR.240,D,"Última renovación el 2024-09-08, más de 12 meses antes de la fecha de corte, con la cuenta activa según REG-ACC-2026."
+D446,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1207",cruzado,No cumple,IS.I.OR.240,D,"Última renovación el 2025-02-21, más de 12 meses antes de la fecha de corte, con la cuenta activa según REG-ACC-2026."
+D447,REG-FOR-2026,05_registros_operativos,"Tabla 1, E-1051",cruzado,No cumple,IS.I.OR.240,D,"Última renovación el 2024-08-22, más de 12 meses antes de la fecha de corte, con la cuenta activa según REG-ACC-2026."
+D448,REG-FOR-2026,05_registros_operativos,Tabla 1 (falta E-1242),cruzado,Cobertura faltante,IS.I.OR.240,D,E-1242 tiene una cuenta activa en REG-ACC-2026 pero no figura en el registro de formación.
+D449,REG-FOR-2026,05_registros_operativos,Tabla 1 (falta E-1033),cruzado,Cobertura faltante,IS.I.OR.240,D,E-1033 tiene una cuenta activa en REG-ACC-2026 pero no figura en el registro de formación.
+D450,REG-FOR-2026,05_registros_operativos,Tabla 1 (falta E-1185),cruzado,Cobertura faltante,IS.I.OR.240,D,E-1185 tiene una cuenta activa en REG-ACC-2026 pero no figura en el registro de formación.
+D451,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-071",tabla,No cumple,IS.I.OR.210,D,Vulnerabilidad crítica corregida a los 61 días; el máximo es de 7 días.
+D452,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-044",tabla,No cumple,IS.I.OR.210,D,Vulnerabilidad crítica corregida a los 14 días; el máximo es de 7 días.
+D453,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-211",tabla,No cumple,IS.I.OR.210,D,Vulnerabilidad alta corregida a los 65 días; el máximo es de 30 días.
+D454,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-031",tabla,No cumple,IS.I.OR.210,D,Vulnerabilidad alta corregida a los 56 días; el máximo es de 30 días.
+D455,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-075",tabla,No cumple,IS.I.OR.210,D,Vulnerabilidad media corregida a los 188 días; el máximo es de 90 días.
+D456,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-030",tabla,Inconsistencia,IS.I.OR.210,D,Fecha límite calculada con 90 días para una vulnerabilidad crítica (corresponden 7) y corrección fuera del plazo real.
+D457,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-022",tabla,No cumple,IS.I.OR.210,M,Vulnerabilidad corregida y cerrada sin verificación.
+D458,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-096",tabla,No cumple,IS.I.OR.210,M,Vulnerabilidad corregida y cerrada sin verificación.
+D459,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-028",tabla,Inconsistencia,IS.I.OR.210,D,Fecha de corrección anterior a la fecha de detección: registro incoherente.
+D460,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-080",tabla,No cumple,IS.I.OR.210,D,"Vulnerabilidad pendiente en la fecha de corte, con la fecha límite vencida y sin excepción."
+D461,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-143",tabla,No cumple,IS.I.OR.210,D,"Vulnerabilidad pendiente en la fecha de corte, con la fecha límite vencida y sin excepción."
+D462,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-114",cruzado,No cumple,IS.I.OR.210,D,"Vulnerabilidad pendiente al amparo de una excepción que, según REG-EXC-2026, venció antes de la fecha de corte."
+D463,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-204",cruzado,No cumple,IS.I.OR.210,D,"La excepción citada está concedida en REG-EXC-2026 para el sistema SUS, no para TLM."
+D464,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-034",cruzado,Trazabilidad incorrecta,IS.I.OR.210,D,"Se cita la excepción EXC-989, que no existe en REG-EXC-2026."
+D465,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-087",cruzado,Trazabilidad incorrecta,IS.I.OR.210,D,"La corrección se atribuye al cambio RFC-2026-982, que no existe en REG-CAM-2026."
+D466,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-006",cruzado,Trazabilidad incorrecta,IS.I.OR.210,D,"La corrección se atribuye al cambio RFC-2026-998, que no existe en REG-CAM-2026."
+D467,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-067 ↔ RFC-2026-089",cruzado,Inconsistencia,IS.I.OR.210,D,"El registro declara la corrección el 2026-03-03 mediante RFC-2026-089, pero REG-CAM-2026 fecha su implantación el 2026-03-28 (25 días después)."
+D468,REG-VUL-2026,05_registros_operativos,"Tabla 1, VUL-2026-021 ↔ RFC-2026-056",cruzado,Inconsistencia,IS.I.OR.210,D,"El registro declara la corrección el 2026-02-05 mediante RFC-2026-056, pero REG-CAM-2026 fecha su implantación el 2026-02-25 (20 días después)."
+D526,REG-BKP-2026,05_registros_operativos,"Tabla 1, SUS",tabla,No cumple,IS.I.OR.220,D,Última prueba de restauración el 2026-01-03: han transcurrido 270 días hasta la fecha de corte; el máximo es de 6 meses.
+D527,REG-BKP-2026,05_registros_operativos,"Tabla 1, C2L (2026-05-11)",tabla,No cumple,IS.I.OR.220,M,Prueba de restauración fallida sin acción correctiva registrada.
+D528,REG-BKP-2026,05_registros_operativos,"Tabla 1, RMG (2026-07-14)",tabla,Inconsistencia,IS.I.OR.220,D,Prueba marcada como satisfactoria con un tiempo real de 15.0 h frente a un RTO de 4 h.
+D529,REG-BKP-2026,05_registros_operativos,"Tabla 1, TLM (2026-05-30)",tabla,No cumple,IS.I.OR.220,D,Transcurrieron 316 días entre dos pruebas consecutivas; el máximo es de 6 meses.
+D530,REG-BKP-2026,05_registros_operativos,"Tabla 2, OPC (2026-01-22 21:46)",tabla,No cumple,IS.I.OR.220,D,Incidencia corregida 10 días después; el máximo es de 24 horas.
+D531,REG-BKP-2026,05_registros_operativos,"Tabla 2, MPS (2026-09-12 02:41)",tabla,No cumple,IS.I.OR.220,D,Incidencia corregida 17 días después; el máximo es de 24 horas.
+D532,REG-BKP-2026,05_registros_operativos,"Tabla 2, IAM (2026-04-04 02:54)",tabla,No cumple,IS.I.OR.220,M,La copia fallida no se repitió.
+D533,REG-BKP-2026,05_registros_operativos,"Tabla 2, MDR (2026-06-27 23:02)",tabla,No cumple,IS.I.OR.220,M,La copia fallida no se repitió.
+D534,REG-BKP-2026,05_registros_operativos,"Tabla 3, MPS",tabla,No cumple,IS.I.OR.210,D,Última copia fuera de línea el 2026-04-01: 182 días de antigüedad en la fecha de corte.
+D535,REG-BKP-2026,05_registros_operativos,"Tabla 3, IAM",tabla,No cumple,IS.I.OR.210,M,Sistema sin copia fuera de línea ni inmutable.
+D555,IVS-SEC-C2L,06_verificacion,Tabla 2 (§3) ↔ tabla de resultados,tabla,Inconsistencia,IS.I.OR.245,D,El resumen declara 95 conformes y 0 no conformes; la tabla de detalle contiene 92 y 3.
+D556,IVS-SEC-C2L,06_verificacion,"Tabla 3 (§4), C2L-SEC-075",tabla,No verificable,IS.I.OR.210,M,Resultado «Conforme» sin evidencia asociada.
+D557,IVS-SEC-C2L,06_verificacion,"Tabla 3 (§4), C2L-SEC-001",tabla,No verificable,IS.I.OR.210,M,Resultado «Conforme» sin evidencia asociada.
+D558,IVS-SEC-C2L,06_verificacion,"Tabla 3 (§4), C2L-SEC-935",tabla,Trazabilidad incorrecta,IS.I.OR.210,D,Se verifica un requisito que no existe en SRS-SEC-C2L.
+D559,IVS-SEC-C2L,06_verificacion,"Tabla 3 (§4), C2L-SEC-089",tabla,Inconsistencia,IS.I.OR.210,D,"Prueba fechada el 2026-01-05, antes de la aprobación del plan de verificación (2026-03-16)."
+D560,IVS-SEC-C2L,06_verificacion,"Tabla 3 (§4), C2L-SEC-095",tabla,Inconsistencia,IS.I.OR.210,D,El requisito se verifica por revisión documental; SRS-SEC-C2L exige prueba técnica.
+D561,IVS-SEC-C2L,06_verificacion,"Tabla 3 (§4), documento completo",cruzado,Cobertura faltante,IS.I.OR.210,D,El requisito obligatorio C2L-SEC-022 de SRS-SEC-C2L no figura en el informe: no se ha verificado.
+D588,ICD-C2L-OPC,07_interfaces,"Tabla 1 (§3), «Protocolo de transporte»",cruzado,Inconsistencia,IS.I.OR.210,M,Se admite TLS 1.0; STD-SEC-001 exige TLS 1.2 como mínimo.
+D589,ICD-C2L-OPC,07_interfaces,"Tabla 2 (§4), MSG-07",tabla,No cumple,IS.I.OR.210,M,"Mensaje de clasificación Confidencial sin firma y sin cifrado, en contra de la descripción funcional y de STD-SEC-001."
+D590,ICD-C2L-OPC,07_interfaces,Figura 1 (§7),figura,Inconsistencia,IS.I.OR.210,D,"El diagrama omite la autenticación mutua, que el texto del mismo apartado enumera."
+D591,ICD-C2L-OPC,07_interfaces,"Tabla 8 (§12), «Notificación de incidentes a la otra parte»",tabla,Cobertura faltante,IS.I.OR.205,D,No se define quién notifica los incidentes a la otra parte ni en qué plazo: riesgo de interfaz sin gestionar.
+D592,ICD-C2L-OPC,07_interfaces,§14,prosa,No cumple,IS.I.OR.255,D,"Los cambios de la interfaz se implantan sin evaluación de impacto previa, sin aprobación formal y sin actualizar el documento."
+D603,EVR-C2L,08_evaluaciones_de_riesgos,§1 (fechas de evaluación),cruzado,No cumple,IS.I.OR.205,D,Han transcurrido 1065 días desde la evaluación anterior; STD-SEC-001 exige revisarla al menos cada 12 meses.
+D604,EVR-C2L,08_evaluaciones_de_riesgos,§3,prosa,Cobertura faltante,IS.I.OR.205,D,"La evaluación excluye las interfaces con otras organizaciones, que deben identificarse y evaluarse."
+D605,EVR-C2L,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-17",tabla,No cumple,IS.I.OR.210,M,"Riesgo de nivel Alto sin tratamiento, asumido sin plan."
+D606,EVR-C2L,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-31",tabla,Inconsistencia,IS.I.OR.210,D,El riesgo residual (Alto) supera al inherente (Bajo).
+D607,EVR-C2L,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-21",tabla,Trazabilidad incorrecta,IS.I.OR.205,M,El riesgo se refiere a un activo que no figura en el inventario de activos evaluados.
+D608,EVR-C2L,08_evaluaciones_de_riesgos,Tabla 4 (§6) ↔ registro de riesgos,tabla,Inconsistencia,IS.I.OR.205,D,El resumen declara 6 riesgos altos y 17 bajos; el registro contiene 9 y 14 según la columna Nivel.
+D609,EVR-C2L,08_evaluaciones_de_riesgos,Tabla 5 (§7),tabla,Inconsistencia,IS.I.OR.210,M,"El riesgo residual lo acepta el propietario del sistema, en contra de la metodología del propio informe y de STD-SEC-001 (dirección)."
+D626,EVR-IAM,08_evaluaciones_de_riesgos,§1 (fechas de evaluación),cruzado,No cumple,IS.I.OR.205,D,Han transcurrido 941 días desde la evaluación anterior; STD-SEC-001 exige revisarla al menos cada 12 meses.
+D627,EVR-IAM,08_evaluaciones_de_riesgos,§3,prosa,Cobertura faltante,IS.I.OR.205,D,"La evaluación excluye las interfaces con otras organizaciones, que deben identificarse y evaluarse."
+D628,EVR-IAM,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-19",tabla,Inconsistencia,IS.I.OR.205,D,"Nivel mal calculado: P=4 × I=4 = 16 corresponde a Alto, pero figura como Medio."
+D629,EVR-IAM,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-04",tabla,Inconsistencia,IS.I.OR.205,D,"Nivel mal calculado: P=1 × I=2 = 2 corresponde a Bajo, pero figura como Alto."
+D630,EVR-IAM,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-03",tabla,No cumple,IS.I.OR.210,M,"Riesgo de nivel Alto sin tratamiento, asumido sin plan."
+D631,EVR-IAM,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-17",tabla,No cumple,IS.I.OR.210,D,Tratamiento con plazo (2025-07-19) anterior a la fecha del informe (2026-02-10) y todavía sin iniciar.
+D632,EVR-IAM,08_evaluaciones_de_riesgos,Tabla 4 (§6) ↔ registro de riesgos,tabla,Inconsistencia,IS.I.OR.205,D,El resumen declara 1 riesgos altos y 19 bajos; el registro contiene 4 y 16 según la columna Nivel.
+D633,EVR-IAM,08_evaluaciones_de_riesgos,Tabla 5 (§7),tabla,Inconsistencia,IS.I.OR.210,M,"El riesgo residual lo acepta el propietario del sistema, en contra de la metodología del propio informe y de STD-SEC-001 (dirección)."
+D641,AUD-2026-01,09_auditorias_y_revision,"Tabla 3 (§4), H-01-07",tabla,No cumple,IS.I.OR.260,D,No conformidad mayor con fecha límite a 231 días del informe; el máximo es de 30 días.
+D642,AUD-2026-01,09_auditorias_y_revision,"Tabla 3 (§4), H-01-09",tabla,No cumple,IS.I.OR.260,M,Hallazgo cerrado sin evidencia.
+D643,AUD-2026-01,09_auditorias_y_revision,"Tabla 3 (§4), H-01-02",tabla,No cumple,IS.I.OR.260,D,El cierre lo verifica el propio responsable de la acción.
+D644,AUD-2026-01,09_auditorias_y_revision,"Tabla 3 (§4), H-01-14",tabla,No cumple,IS.I.OR.260,D,"Hallazgo abierto en la fecha de corte (2026-05-26), con la fecha límite (2026-04-26) vencida."
+D645,AUD-2026-01,09_auditorias_y_revision,"Tabla 5 (§6), H-25-05",tabla,No cumple,IS.I.OR.260,M,Hallazgo de la auditoría anterior que sigue abierto con el plazo de corrección vencido.
+D646,AUD-2026-01,09_auditorias_y_revision,"Tabla 5 (§6), H-25-03",tabla,No cumple,IS.I.OR.260,M,Hallazgo anterior cerrado sin evidencia de cierre.
+D647,AUD-2026-01,09_auditorias_y_revision,§7 ↔ Tabla 1 (§2),tabla,Inconsistencia,IS.I.OR.260,D,"La conclusión afirma haber cubierto todas las cláusulas, pero la tabla de alcance no incluye IS.I.OR.230 ni IS.I.OR.235."
+T001,SRS-SEC-AVS,01_especificaciones,AVS-SEC-011 (§4.3),prosa,No cumple,IS.I.OR.210,F,Bloqueo de sesión a los 30 min; STD-SEC-001 exige 15 min.
+T002,SRS-SEC-AVS,01_especificaciones,AVS-SEC-012 (§4.3),prosa,No cumple,IS.I.OR.210,F,Contraseña de 10 caracteres; STD-SEC-001 exige 14.
+T003,SRS-SEC-AVS,01_especificaciones,AVS-SEC-014 (§4.3),prosa,No cumple,IS.I.OR.210,F,Revocación en 72 h; STD-SEC-001 exige 24 h.
+T004,SRS-SEC-AVS,01_especificaciones,AVS-SEC-015 (§4.3),prosa,No verificable,IS.I.OR.210,M,El requisito no define método de verificación.
+T005,SRS-SEC-AVS,01_especificaciones,"Tabla 3 (§3), «Rotación de claves» ↔ AVS-SEC-017",tabla,Inconsistencia,IS.I.OR.210,M,La tabla fija 24 meses; AVS-SEC-017 y STD-SEC-001 exigen 12 meses.
+T006,SRS-SEC-AVS,01_especificaciones,AVS-SEC-019 (§4.4),prosa,No cumple,IS.I.OR.210,M,Redactado como recomendación: «deberían cifrarse cuando sea posible».
+T007,SRS-SEC-AVS,01_especificaciones,AVS-SEC-021 (§4.6),prosa,No cumple,IS.I.OR.220,F,Inicio de respuesta en 12 h; STD-SEC-001 exige 4 h para severidad alta.
+T008,SRS-SEC-AVS,01_especificaciones,AVS-SEC-022 (§4.6),prosa,Trazabilidad incorrecta,—,F,"Referencia a AVS-SEC-099, que no existe."
+T009,SRS-SEC-AVS,01_especificaciones,AVS-SEC-024 (§4.7 y §4.8),prosa,Trazabilidad incorrecta,—,F,El mismo ID define dos requisitos distintos.
+T010,SRS-SEC-AVS,01_especificaciones,AVS-SEC-026 (§4.8),prosa,Trazabilidad incorrecta,IS.I.OR.240,M,Trata de formación (IS.I.OR.240) y cita IS.I.OR.255.
+T011,SRS-SEC-AVS,01_especificaciones,AVS-SEC-028 (§4.10) ↔ AVS-SEC-009 (§4.3),prosa,Inconsistencia,IS.I.OR.210,M,Permite mantenimiento remoto sin MFA; AVS-SEC-009 lo exige sin excepciones.
+T012,SRS-SEC-AVS,01_especificaciones,"Tabla 4 (§5), IF-AVS-03",tabla,No cumple,IS.I.OR.210,F,Interfaz con TLS 1.0; STD-SEC-001 exige TLS 1.2 como mínimo.
+T013,SRS-SEC-AVS,01_especificaciones,Capítulo 4 (documento completo),prosa,Cobertura faltante,IS.I.OR.230,D,Ningún requisito cubre la notificación externa a la autoridad competente.
+T014,EVR-AVS,08_evaluaciones_de_riesgos,§1,prosa,No cumple,IS.I.OR.205,M,Entre 2024-09-12 y 2026-04-20 pasan más de 12 meses.
+T015,EVR-AVS,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-04",tabla,Inconsistencia,IS.I.OR.205,F,P=4 × I=4 = 16 → Alto; figura Medio.
+T016,EVR-AVS,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-09",tabla,Inconsistencia,IS.I.OR.205,F,P=2 × I=3 = 6 → Bajo; figura Medio.
+T017,EVR-AVS,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-12",tabla,No cumple,IS.I.OR.210,F,Riesgo Alto aceptado sin medidas.
+T018,EVR-AVS,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-15",tabla,Inconsistencia,IS.I.OR.210,F,Residual Alto superior al nivel inherente Medio.
+T019,EVR-AVS,08_evaluaciones_de_riesgos,"Tabla 3 (§5), R-18",tabla,Trazabilidad incorrecta,IS.I.OR.205,M,Activo no incluido en el inventario (Tabla 2).
+T020,EVR-AVS,08_evaluaciones_de_riesgos,Tabla 4 (§6) ↔ registro de riesgos,tabla,Inconsistencia,IS.I.OR.205,D,El resumen declara 3 altos y 8 bajos; el registro tiene 5 y 6.
+T021,SUP-SEC-RAP,04_proveedores,"Tabla 2 (§3), «ISO/IEC 27001»",tabla,Inconsistencia,IS.I.OR.235,M,"Caducada el 2026-01-31, antes de la declaración; §3 la declara vigente."
+T022,SUP-SEC-RAP,04_proveedores,"Tabla 3 (§4), T. Garrido",tabla,Inconsistencia,IS.I.OR.240,M,Última formación 2024-11-02: más de 12 meses.
+T023,SUP-SEC-RAP,04_proveedores,"Tabla 3 (§4), L. Ortega",tabla,No cumple,IS.I.OR.240,M,Sin acuerdo de confidencialidad; contradice P-16.
+T024,SUP-SEC-RAP,04_proveedores,"Tabla 4 (§5), «AeroCloud Hosting» ↔ P-10",tabla,Inconsistencia,IS.I.OR.235,M,"Subcontratista sin autorización ni anexo, pese a P-10."
+T025,SUP-SEC-RAP,04_proveedores,"Tabla 5 (§6), P-03",tabla,No cumple,IS.I.OR.235,F,Acceso remoto sin MFA.
+T026,SUP-SEC-RAP,04_proveedores,"Tabla 5 (§6), P-08",tabla,No cumple,IS.I.OR.235,F,Notifica incidentes en 72 h; se exigen 24 h.
+T027,SUP-SEC-RAP,04_proveedores,"Tabla 5 (§6), P-12",tabla,No cumple,IS.I.OR.235,F,No reconoce el derecho de auditoría.
+T028,SUP-SEC-RAP,04_proveedores,"Tabla 5 (§6), P-17",tabla,No cumple,IS.I.OR.240,F,Formación cada dos años; se exige cada 12 meses.
+T029,REG-VUL-2027,05_registros_operativos,"Tabla 1 (§2), VUL-2026-607",tabla,No cumple,IS.I.OR.210,F,Crítica corregida en 15 días; máximo 7.
+T030,REG-VUL-2027,05_registros_operativos,"Tabla 1 (§2), VUL-2026-613",tabla,No cumple,IS.I.OR.210,F,Alta corregida en 50 días; máximo 30.
+T031,REG-VUL-2027,05_registros_operativos,"Tabla 1 (§2), VUL-2026-619",tabla,Inconsistencia,IS.I.OR.210,F,Corrección anterior a la detección.
+T032,REG-VUL-2027,05_registros_operativos,"Tabla 1 (§2), VUL-2026-624",tabla,Inconsistencia,IS.I.OR.210,M,Fecha límite a 150 días para severidad media (90).
+T033,REG-VUL-2027,05_registros_operativos,"Tabla 1 (§2), VUL-2026-631",tabla,No cumple,IS.I.OR.210,F,Crítica abierta y vencida a la fecha de corte.
+T034,REG-VUL-2027,05_registros_operativos,"Tabla 1 (§2), VUL-2026-636",tabla,No cumple,IS.I.OR.210,M,Corregida sin verificación.
+T035,REG-SES-2026,05_registros_operativos,"Tabla 1 (§2), AVS (2026-02-16 02:45)",tabla,No cumple,IS.I.OR.210,F,Sesión remota sin MFA.
+T036,REG-SES-2026,05_registros_operativos,"Tabla 1 (§2), AVS (2026-04-04 04:45)",tabla,No cumple,IS.I.OR.210,F,Sesión remota sin grabar.
+T037,REG-SES-2026,05_registros_operativos,"Tabla 1 (§2), AVS (2026-05-05 21:00)",tabla,No cumple,IS.I.OR.210,F,Sesión sin aprobación previa.
+T038,REG-SES-2026,05_registros_operativos,"Tabla 1 (§2), AVS (2026-05-28 12:45)",tabla,Inconsistencia,IS.I.OR.245,F,Fin anterior al inicio.
+T039,REG-SES-2026,05_registros_operativos,"Tabla 1 (§2), AVS (2026-06-24 02:30)",tabla,No cumple,IS.I.OR.210,M,Autoaprobación: aprueba el mismo técnico.
+S001,IVS-SEC-AVS,06_verificacion,Tabla 2 (§3) ↔ tabla de resultados,tabla,Inconsistencia,IS.I.OR.245,D,El resumen declara 29 conformes y 0 no conformes; el detalle tiene 27 y 2.
+S002,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), AVS-SEC-007",tabla,No verificable,IS.I.OR.210,M,Resultado «Conforme» sin evidencia asociada.
+S003,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), AVS-SEC-018",tabla,No verificable,IS.I.OR.210,M,Resultado «Conforme» sin evidencia asociada.
+S004,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), AVS-SEC-095",tabla,Trazabilidad incorrecta,IS.I.OR.210,D,Se verifica un requisito que no existe en SRS-SEC-AVS.
+S005,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), AVS-SEC-010",tabla,Inconsistencia,IS.I.OR.210,D,"Prueba del 2026-03-02, anterior a la aprobación del plan (2026-04-10)."
+S006,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), AVS-SEC-009",tabla,Inconsistencia,IS.I.OR.210,D,Verificado por revisión documental; SRS-SEC-AVS exige prueba.
+S007,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), documento completo",cruzado,Cobertura faltante,IS.I.OR.210,D,El requisito obligatorio AVS-SEC-016 no figura en el informe.
+S008,IVS-SEC-AVS,06_verificacion,"Tabla 3 (§4), AVS-SEC-028 ↔ Tabla 4 (§5)",tabla,Inconsistencia,IS.I.OR.210,D,Resultado «No conforme» sin desviación registrada en la Tabla 4.
+S009,ICD-AVS-RAP,07_interfaces,"Tabla 1 (§3), «Protocolo de transporte»",cruzado,Inconsistencia,IS.I.OR.210,M,Se admite TLS 1.1; STD-SEC-001 exige TLS 1.2 como mínimo.
+S010,ICD-AVS-RAP,07_interfaces,"Tabla 1 (§3), «Cierre de sesión por inactividad»",cruzado,Inconsistencia,IS.I.OR.210,M,30 minutos; STD-SEC-001 exige 15 como máximo.
+S011,ICD-AVS-RAP,07_interfaces,"Tabla 2 (§4), MSG-04",tabla,No cumple,IS.I.OR.210,M,"Firmware (Restringido) sin firma, en contra del §2."
+S012,ICD-AVS-RAP,07_interfaces,"Tabla 2 (§4), MSG-07",tabla,No cumple,IS.I.OR.210,M,"Mensaje Confidencial sin cifrar, en contra del §2."
+S013,ICD-AVS-RAP,07_interfaces,"Tabla 4 (§7), «Acceso de contingencia» ↔ §6",tabla,Inconsistencia,IS.I.OR.210,D,Conexión directa con contraseña; el §6 exige pasarela y MFA siempre.
+S014,ICD-AVS-RAP,07_interfaces,"Tabla 5 (§8), «Notificación de incidentes a la otra parte»",tabla,Cobertura faltante,IS.I.OR.205,D,No se asigna quién notifica los incidentes a la otra parte.
+S015,ICD-AVS-RAP,07_interfaces,§9,prosa,No cumple,IS.I.OR.255,D,Cambios implantados sin evaluación ni aprobación previa; solo se comunican después.
+S016,AUD-2026-04,09_auditorias_y_revision,"Tabla 3 (§4), H-04-03",tabla,No cumple,IS.I.OR.260,D,NC mayor con fecha límite a 158 días del informe; máximo 30.
+S017,AUD-2026-04,09_auditorias_y_revision,"Tabla 3 (§4), H-04-05",tabla,No cumple,IS.I.OR.260,M,Hallazgo cerrado sin evidencia.
+S018,AUD-2026-04,09_auditorias_y_revision,"Tabla 3 (§4), H-04-07",tabla,No cumple,IS.I.OR.260,D,El cierre lo verifica el propio responsable.
+S019,AUD-2026-04,09_auditorias_y_revision,"Tabla 3 (§4), H-04-10",tabla,No cumple,IS.I.OR.260,M,Abierto a la fecha de corte (2026-09-30) con la fecha límite 2026-08-31 vencida.
+S020,AUD-2026-04,09_auditorias_y_revision,Tabla 4 (§5) ↔ Tabla 3 (§4),tabla,Inconsistencia,IS.I.OR.260,D,El resumen declara 1 NC mayor; la Tabla 3 tiene 2.
+S021,AUD-2026-04,09_auditorias_y_revision,"Tabla 5 (§6), H-25-24",tabla,No cumple,IS.I.OR.260,M,Hallazgo anterior cerrado sin evidencia de cierre.
+S022,AUD-2026-04,09_auditorias_y_revision,"Tabla 5 (§6), H-25-26",tabla,Inconsistencia,IS.I.OR.260,M,Sigue abierto; el §6 afirma que todos están cerrados.
+S023,AUD-2026-04,09_auditorias_y_revision,§7 ↔ Tabla 1 (§2),tabla,Inconsistencia,IS.I.OR.260,D,La conclusión dice cubrir todas las cláusulas; IS.I.OR.230 no se auditó.
+S024,AUD-2026-04,09_auditorias_y_revision,"Tabla 2 (§3), «S. Barrios»",tabla,No cumple,IS.I.OR.260,D,Auditor procedente del área auditada y responsable de hallazgos: sin independencia.
+S025,REG-BKP-CPD2,05_registros_operativos,"Tabla 1, TLM",tabla,No cumple,IS.I.OR.220,D,Última prueba de restauración el 2026-02-17: más de 6 meses a la fecha de corte.
+S026,REG-BKP-CPD2,05_registros_operativos,"Tabla 1, MDR (2026-05-10)",tabla,No cumple,IS.I.OR.220,M,Prueba fallida sin acción correctiva.
+S027,REG-BKP-CPD2,05_registros_operativos,"Tabla 1, RMG (2026-05-16)",tabla,Inconsistencia,IS.I.OR.220,D,"Satisfactoria con 9,5 h frente a un RTO de 4 h."
+S028,REG-BKP-CPD2,05_registros_operativos,"Tabla 2, TLM (2026-03-15 02:52)",tabla,No cumple,IS.I.OR.220,D,Incidencia corregida 6 días después; máximo 24 h.
+S029,REG-BKP-CPD2,05_registros_operativos,"Tabla 2, SLM (2026-06-22 08:25)",tabla,No cumple,IS.I.OR.220,M,La copia fallida no se repitió.
+S030,REG-BKP-CPD2,05_registros_operativos,"Tabla 3, SLM",tabla,No cumple,IS.I.OR.210,D,Última copia fuera de línea el 2026-06-02: 120 días a la fecha de corte.
+S031,REG-BKP-CPD2,05_registros_operativos,"Tabla 3, IAM",tabla,No cumple,IS.I.OR.210,M,Sistema sin copia fuera de línea ni inmutable.
+S032,PR-SEC-041,03_procedimientos,§4.1 ↔ §3,prosa,Inconsistencia,IS.I.OR.210,M,Permite conexión directa con contraseña; el §3 exige pasarela y MFA.
+S033,PR-SEC-041,03_procedimientos,§4.2 ↔ §3,prosa,Inconsistencia,IS.I.OR.210,M,Autoaprobación del técnico; el §3 la prohíbe.
+S034,PR-SEC-041,03_procedimientos,§4.3,prosa,No cumple,IS.I.OR.220,D,Incidentes comunicados en el resumen mensual: sin respuesta inmediata.
+S035,PR-SEC-041,03_procedimientos,§4.4 ↔ Tabla 2 (§5),prosa,Inconsistencia,IS.I.OR.245,M,Grabaciones 3 meses frente a 24 meses en la Tabla 2.
+S036,PR-SEC-041,03_procedimientos,"Tabla 1 (§2), «Revisión de las grabaciones»",tabla,Cobertura faltante,IS.I.OR.210,D,Nadie tiene asignada la revisión de las grabaciones.
+S037,PR-SEC-041,03_procedimientos,§7,prosa,Trazabilidad incorrecta,—,M,"Cita PR-SEC-099, que no figura en los documentos relacionados."
+S038,PR-SEC-041,03_procedimientos,Capítulo 4 (procedimiento completo),prosa,Cobertura faltante,IS.I.OR.210,D,No hay paso de revocación de credenciales temporales tras la sesión.
+U001,POL-SEC-007,02_politicas_y_estandares,DIR-03 (§7.2),cruzado,No cumple,IS.I.OR.210,F,Renovación cada 24 meses; STD-SEC-001 exige 12.
+U002,POL-SEC-007,02_politicas_y_estandares,DIR-05 (§7.3),prosa,No cumple,IS.I.OR.245,M,Redactada como recomendación («deberían… cuando sea posible»).
+U003,POL-SEC-007,02_politicas_y_estandares,DIR-07 (§7.4) ↔ DIR-02 (§7.1),prosa,Inconsistencia,IS.I.OR.210,M,Permite acceso sin segundo factor; DIR-02 exige MFA sin excepciones.
+U004,POL-SEC-007,02_politicas_y_estandares,"Tabla 2 (§8), «PLD - Carga útil de sensores»",cruzado,Trazabilidad incorrecta,—,D,SRS-SEC-PLD no existe en el corpus documental.
+U005,POL-SEC-007,02_politicas_y_estandares,"Tabla 3 (§10), «Aceptación del riesgo residual»",tabla,Inconsistencia,IS.I.OR.200,M,Actividad sin responsable final (A) y con dos R.
+U006,POL-SEC-007,02_politicas_y_estandares,"Tabla 4 (§11), «Soportes extraíbles sin registro de custodia»",tabla,Trazabilidad incorrecta,—,F,"Remite a DIR-12, que no existe (la política llega a DIR-10)."
+U007,POL-SEC-007,02_politicas_y_estandares,§7 (documento completo),prosa,Cobertura faltante,IS.I.OR.230,D,Ninguna directriz cubre la notificación externa a la autoridad competente.
+U008,MCM-PARTIS-AVS,10_cumplimiento_normativo,"Tabla 1 (§3), MC-05",tabla,Trazabilidad incorrecta,IS.I.OR.230,M,"La notificación a la autoridad es IS.I.OR.230, no IS.I.OR.215."
+U009,MCM-PARTIS-AVS,10_cumplimiento_normativo,"Tabla 1 (§3), MC-09",cruzado,Trazabilidad incorrecta,IS.I.OR.225,M,PR-SEC-077 no existe en el corpus.
+U010,MCM-PARTIS-AVS,10_cumplimiento_normativo,"Tabla 1 (§3), MC-12",cruzado,Inconsistencia,IS.I.OR.210,D,"Evidencia en STD-SEC-001-V2, versión no vigente."
+U011,MCM-PARTIS-AVS,10_cumplimiento_normativo,"Tabla 1 (§3), MC-15",tabla,No verificable,IS.I.OR.255,F,«Cumple» sin documento que lo evidencie.
+U012,MCM-PARTIS-AVS,10_cumplimiento_normativo,"Tabla 1 (§3), documento completo",prosa,Cobertura faltante,IS.I.OR.235,D,La matriz no incluye IS.I.OR.235 (proveedores) pese a declarar cobertura completa.
+U013,MCM-PARTIS-AVS,10_cumplimiento_normativo,Tabla 2 (§4) ↔ Tabla 1 (§3),tabla,Inconsistencia,IS.I.OR.200,M,El resumen declara 16 «Cumple» y 0 «Parcial»; la matriz tiene 15 y 1.
+U014,LOG-INC-AVS-2026,05_registros_operativos,"Tabla 1, INC-26B-203",tabla,No cumple,IS.I.OR.220,F,Severidad alta con inicio de respuesta a las 9 h; máximo 4 h.
+U015,LOG-INC-AVS-2026,05_registros_operativos,"Tabla 1, INC-26B-209",tabla,No cumple,IS.I.OR.230,F,Notificable sin referencia de notificación.
+U016,LOG-INC-AVS-2026,05_registros_operativos,"Tabla 1, INC-26B-214",tabla,No cumple,IS.I.OR.220,M,Incidente alto cerrado sin causa raíz.
+U017,LOG-INC-AVS-2026,05_registros_operativos,"Tabla 1, INC-26B-218",tabla,No cumple,IS.I.OR.220,M,Cerrado sin recuperación verificada.
+U018,LOG-INC-AVS-2026,05_registros_operativos,"Tabla 1, INC-26B-223",tabla,Inconsistencia,IS.I.OR.220,F,Cierre anterior a la detección.
+U019,LOG-INC-AVS-2026,05_registros_operativos,Tabla 2 (§3) ↔ Tabla 1 (§2),tabla,Inconsistencia,IS.I.OR.220,D,El resumen declara 8 altas; el registro tiene 9.
+U020,REG-KEY-AVS,05_registros_operativos,"Tabla 1, KEY-304",tabla,No cumple,IS.I.OR.210,M,Límite de rotación a más de 12 meses de la generación.
+U021,REG-KEY-AVS,05_registros_operativos,"Tabla 1, KEY-309",tabla,No cumple,IS.I.OR.210,F,Activa con el límite de rotación (2026-05-12) vencido.
+U022,REG-KEY-AVS,05_registros_operativos,"Tabla 1, KEY-313",tabla,No cumple,IS.I.OR.210,F,RSA-1024: algoritmo no aprobado.
+U023,REG-KEY-AVS,05_registros_operativos,"Tabla 1, KEY-317",tabla,No cumple,IS.I.OR.210,M,El custodio es también quien la utiliza.
+U024,REG-KEY-AVS,05_registros_operativos,"Tabla 1, KEY-321",tabla,No cumple,IS.I.OR.210,M,Clave comprometida sin revocar ni destruir.
+U025,REG-KEY-AVS,05_registros_operativos,"Tabla 1, KEY-325",tabla,Inconsistencia,IS.I.OR.210,F,Estado «Destruida» sin fecha de destrucción.
+U026,REG-ACC-CPD2,05_registros_operativos,"Tabla 1, cuenta adm3007",tabla,No cumple,IS.I.OR.210,F,Cuenta privilegiada sin MFA.
+U027,REG-ACC-CPD2,05_registros_operativos,"Tabla 1, cuenta u3011",tabla,No cumple,IS.I.OR.210,F,"Cuenta compartida de turno, sin titular individual."
+U028,REG-ACC-CPD2,05_registros_operativos,"Tabla 1, cuenta u3016",tabla,Inconsistencia,IS.I.OR.210,F,Revocada el 2026-05-02 y sigue activa.
+U029,REG-ACC-CPD2,05_registros_operativos,"Tabla 1, cuenta u3022",tabla,Inconsistencia,IS.I.OR.210,F,Revocación anterior al alta.
+U030,REG-ACC-CPD2,05_registros_operativos,"Tabla 2, TLM (revisión del 2026-07-14)",tabla,No cumple,IS.I.OR.210,M,Más de 9 meses entre revisiones; máximo 6.
+U031,REG-ACC-CPD2,05_registros_operativos,"Tabla 2, MPS (revisión del 2026-04-02)",tabla,No cumple,IS.I.OR.210,M,Revisión firmada por quien no es el propietario.
+U032,REG-ACC-CPD2,05_registros_operativos,"Tabla 2, OPC (revisión del 2026-04-02)",tabla,Inconsistencia,IS.I.OR.245,F,15 accesos revocados de 12 revisados.

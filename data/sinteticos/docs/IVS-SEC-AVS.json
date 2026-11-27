@@ -1,0 +1,1058 @@
+{
+  "doc_code": "IVS-SEC-AVS",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de veriﬁcación de seguridad",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "06_verificacion",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-06-05",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-05-25",
+      "autor": "T. Galindo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-06-05",
+      "autor": "T. Galindo",
+      "cambios": "Edición aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "T. Galindo",
+      "fecha": "2026-06-01"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "R. Calvo",
+      "fecha": "2026-06-03"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-06-05"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth2/pdfs/IVS-SEC-AVS_prueba_SINTETICO.pdf",
+  "file_name": "IVS-SEC-AVS_prueba_SINTETICO.pdf",
+  "sha256": "8fbac2f9ce90aab2bac1a8c0c8f69265b49e1cc3db9ee8691c517306471c066e",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:15:58+00:00",
+    "seconds": 8.65,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 523
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>IVS-SEC-AVS</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de verificación de seguridad</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Informe de Verificación de Seguridad Subsistema AVS - Aviónica de Misión y Enlace Táctico\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-05-25</td>\n<td>T. Galindo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-06-05</td>\n<td>T. Galindo</td>\n<td>Edición aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>T. Galindo</td>\n<td>2026-06-01</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>R. Calvo</td>\n<td>2026-06-03</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-06-05</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste informe recoge la verificación de los requisitos de seguridad de SRS-SEC-AVS v2.0 conforme al plan de\nverificación PV-AVS-01, aprobado el 2026-04-10. Se verifican todos los requisitos obligatorios de la\nespecificación con el método que esta define para cada uno.\n\n\n## 2. Entorno y equipo de verificación\n\nLa verificación se ha realizado en el banco de integración del subsistema y en la plataforma de operación, con la\nconfiguración de referencia CFG-AVS-2.0.\n\n\n<table>\n<caption>Tabla 1. Equipo de verificación.</caption>\n<tr>\n<th>Función</th>\n<th>Persona</th>\n</tr>\n<tr>\n<td>Responsable de verificación</td>\n<td>T. Galindo</td>\n</tr>\n<tr>\n<td>Ingeniero de pruebas</td>\n<td>M. Sorní</td>\n</tr>\n<tr>\n<td>Observador del propietario</td>\n<td>R. Calvo</td>\n</tr>\n</table>\n\n\n## 3. Resumen de resultados\n\n\n<table>\n<caption>Tabla 2. Resumen de resultados.</caption>\n<tr>\n<th>Resultado</th>\n<th>Número de requisitos</th>\n</tr>\n<tr>\n<td>Conforme</td>\n<td>29</td>\n</tr>\n<tr>\n<td>No conforme</td>\n<td>0</td>\n</tr>\n<tr>\n<td>No verificado</td>\n<td>0</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"IVS-SEC-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/4\" -->\n<!-- PageBreak -->\n\n\n## 4. Resultados por requisito\n\nCada resultado «Conforme» se apoya en la evidencia registrada en el repositorio de verificación.\n\n\n<table>\n<caption>Tabla 3. Resultados de la verificación.</caption>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>AVS-SEC-001</td>\n<td>Revisión documental</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-AVS-100</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-002</td>\n<td>Revisión documental</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>EV-AVS-101</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-003</td>\n<td>Análisis</td>\n<td>2026-04-23</td>\n<td>Conforme</td>\n<td>EV-AVS-102</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-004</td>\n<td>Análisis</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-AVS-103</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-005</td>\n<td>Análisis</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-AVS-104</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-006</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-AVS-105</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-007</td>\n<td>Inspección</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-008</td>\n<td>Inspección</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-AVS-107</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-009</td>\n<td>Revisión documental</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-AVS-108</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-010</td>\n<td>Prueba</td>\n<td>2026-03-02</td>\n<td>Conforme</td>\n<td>EV-AVS-109</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"IVS-SEC-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/4\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>AVS-SEC-011</td>\n<td>Prueba</td>\n<td>2026-05-01</td>\n<td>No conforme</td>\n<td>EV-AVS-110</td>\n<td>Bloqueo observado a los 30 min (DSV-AVS-01)</td>\n</tr>\n<tr>\n<td>AVS-SEC-012</td>\n<td>Prueba</td>\n<td>2026-05-02</td>\n<td>Conforme</td>\n<td>EV-AVS-111</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-013</td>\n<td>Inspección</td>\n<td>2026-05-03</td>\n<td>Conforme</td>\n<td>EV-AVS-112</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-014</td>\n<td>Inspección</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>EV-AVS-113</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-015</td>\n<td>Inspección</td>\n<td>2026-05-05</td>\n<td>Conforme</td>\n<td>EV-AVS-114</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-017</td>\n<td>Inspección</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-AVS-115</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-018</td>\n<td>Inspección</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-019</td>\n<td>Inspección</td>\n<td>2026-05-08</td>\n<td>Conforme</td>\n<td>EV-AVS-117</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-020</td>\n<td>Inspección</td>\n<td>2026-05-09</td>\n<td>Conforme</td>\n<td>EV-AVS-118</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-021</td>\n<td>Análisis</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-AVS-119</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-022</td>\n<td>Revisión documental</td>\n<td>2026-05-11</td>\n<td>Conforme</td>\n<td>EV-AVS-120</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-023</td>\n<td>Revisión documental</td>\n<td>2026-05-12</td>\n<td>Conforme</td>\n<td>EV-AVS-121</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-024</td>\n<td>Revisión documental</td>\n<td>2026-05-13</td>\n<td>Conforme</td>\n<td>EV-AVS-122</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-025</td>\n<td>Revisión documental</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-AVS-123</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-026</td>\n<td>Inspección</td>\n<td>2026-05-15</td>\n<td>Conforme</td>\n<td>EV-AVS-124</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-027</td>\n<td>Revisión documental</td>\n<td>2026-05-16</td>\n<td>Conforme</td>\n<td>EV-AVS-125</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-028</td>\n<td>Prueba</td>\n<td>2026-05-17</td>\n<td>No conforme</td>\n<td>EV-AVS-126</td>\n<td>Se acepta acceso remoto con contraseña</td>\n</tr>\n<tr>\n<td>AVS-SEC-029</td>\n<td>Inspección</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-AVS-127</td>\n<td>—</td>\n</tr>\n<tr>\n<td>AVS-SEC-095</td>\n<td>Prueba</td>\n<td>2026-05-20</td>\n<td>Conforme</td>\n<td>EV-AVS-190</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"IVS-SEC-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/4\" -->\n<!-- PageBreak -->\n\n\n## 5. Desviaciones\n\nToda no conformidad se registra como desviación con responsable y fecha comprometida.\n\n\n<table>\n<caption>Tabla 4. Desviaciones abiertas.</caption>\n<tr>\n<th>ID</th>\n<th>Requisito</th>\n<th>Descripción</th>\n<th>Responsable</th>\n<th>Fecha comprometida</th>\n</tr>\n<tr>\n<td>DSV-AVS-01</td>\n<td>AVS-SEC-011</td>\n<td>El bloqueo de sesión se produce a los 30 min</td>\n<td>R. Calvo</td>\n<td>2026-07-31</td>\n</tr>\n</table>\n\n\n## 6. Conclusión\n\nEl subsistema AVS satisface los requisitos de seguridad de SRS-SEC-AVS, con las desviaciones de la Tabla 4\nen tratamiento.\n\n<!-- PageFooter=\"IVS-SEC-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/4\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este informe recoge la veriﬁcación de los requisitos de seguridad de SRS-SEC-AVS v2.0 conforme al plan de veriﬁcación PV-AVS-01, aprobado el 2026-04-10. Se veriﬁcan todos los requisitos obligatorios de la especiﬁcación con el método que esta deﬁne para cada uno.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Entorno y equipo de veriﬁcación",
+      "level": 1,
+      "page": 1,
+      "text": "La veriﬁcación se ha realizado en el banco de integración del subsistema y en la plataforma de operación, con la conﬁguración de referencia CFG-AVS-2.0.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen de resultados",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Resultados por requisito",
+      "level": 1,
+      "page": 2,
+      "text": "Cada resultado «Conforme» se apoya en la evidencia registrada en el repositorio de veriﬁcación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Desviaciones",
+      "level": 1,
+      "page": 4,
+      "text": "Toda no conformidad se registra como desviación con responsable y fecha comprometida.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 4,
+      "text": "El subsistema AVS satisface los requisitos de seguridad de SRS-SEC-AVS, con las desviaciones de la Tabla 4 en tratamiento.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "AVS-SEC-011",
+      "ubicacion": "Tabla 4 (§5), AVS-SEC-011",
+      "section_ref": "§5",
+      "page": 4,
+      "bbox": null,
+      "text": "El bloqueo de sesión se produce a los 30 min",
+      "enunciado": "El bloqueo de sesión se produce a los 30 min",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 30.0,
+          "unit": "min",
+          "raw": "30 min"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8234,
+        "y0": 0.8031,
+        "x1": 7.4429,
+        "y1": 2.1198
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "IVS-SEC-AVS"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de veriﬁcación de seguridad"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8235,
+        "y0": 3.8236,
+        "x1": 7.4418,
+        "y1": 4.4825
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-05-25",
+          "Autor": "T. Galindo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-06-05",
+          "Autor": "T. Galindo",
+          "Cambios": "Edición aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8284,
+        "y0": 4.9913,
+        "x1": 7.4391,
+        "y1": 5.8648
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "T. Galindo",
+          "Fecha": "2026-06-01"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "R. Calvo",
+          "Fecha": "2026-06-03"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-06-05"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Equipo de veriﬁcación.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8238,
+        "y0": 8.0639,
+        "x1": 7.4455,
+        "y1": 8.9318
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Persona"
+      ],
+      "rows": [
+        {
+          "Función": "Responsable de veriﬁcación",
+          "Persona": "T. Galindo"
+        },
+        {
+          "Función": "Ingeniero de pruebas",
+          "Persona": "M. Sorní"
+        },
+        {
+          "Función": "Observador del propietario",
+          "Persona": "R. Calvo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Responsable de veriﬁcación»",
+        "Tabla 1 (§2), «Ingeniero de pruebas»",
+        "Tabla 1 (§2), «Observador del propietario»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Persona": "persona"
+      },
+      "typed_rows": [
+        {
+          "Persona": "T. Galindo"
+        },
+        {
+          "Persona": "M. Sorní"
+        },
+        {
+          "Persona": "R. Calvo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Resumen de resultados.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8159,
+        "y0": 9.6227,
+        "x1": 7.4431,
+        "y1": 10.4962
+      },
+      "regions": [],
+      "columns": [
+        "Resultado",
+        "Número de requisitos"
+      ],
+      "rows": [
+        {
+          "Resultado": "Conforme",
+          "Número de requisitos": "29"
+        },
+        {
+          "Resultado": "No conforme",
+          "Número de requisitos": "0"
+        },
+        {
+          "Resultado": "No veriﬁcado",
+          "Número de requisitos": "0"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Conforme»",
+        "Tabla 2 (§3), «No conforme»",
+        "Tabla 2 (§3), «No veriﬁcado»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Resultado": "texto",
+        "Número de requisitos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número de requisitos": 29.0
+        },
+        {
+          "Número de requisitos": 0.0
+        },
+        {
+          "Número de requisitos": 0.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Resultados de la veriﬁcación.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8084,
+        "y0": 1.6485,
+        "x1": 7.4473,
+        "y1": 4.0287
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fecha",
+        "Resultado",
+        "Evidencia",
+        "Observaciones"
+      ],
+      "rows": [
+        {
+          "Requisito": "AVS-SEC-001",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-100",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-002",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-101",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-003",
+          "Método": "Análisis",
+          "Fecha": "2026-04-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-102",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-004",
+          "Método": "Análisis",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-103",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-005",
+          "Método": "Análisis",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-104",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-006",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-105",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-007",
+          "Método": "Inspección",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-008",
+          "Método": "Inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-107",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-009",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-108",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-010",
+          "Método": "Prueba",
+          "Fecha": "2026-03-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-109",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-011",
+          "Método": "Prueba",
+          "Fecha": "2026-05-01",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-AVS-110",
+          "Observaciones": "Bloqueo observado a los 30 min (DSV-AVS-01)"
+        },
+        {
+          "Requisito": "AVS-SEC-012",
+          "Método": "Prueba",
+          "Fecha": "2026-05-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-111",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-013",
+          "Método": "Inspección",
+          "Fecha": "2026-05-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-112",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-014",
+          "Método": "Inspección",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-113",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-015",
+          "Método": "Inspección",
+          "Fecha": "2026-05-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-114",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-017",
+          "Método": "Inspección",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-115",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-018",
+          "Método": "Inspección",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-019",
+          "Método": "Inspección",
+          "Fecha": "2026-05-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-117",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-020",
+          "Método": "Inspección",
+          "Fecha": "2026-05-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-118",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-021",
+          "Método": "Análisis",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-119",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-022",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-120",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-023",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-121",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-024",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-122",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-025",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-123",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-026",
+          "Método": "Inspección",
+          "Fecha": "2026-05-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-124",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-027",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-125",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-028",
+          "Método": "Prueba",
+          "Fecha": "2026-05-17",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-AVS-126",
+          "Observaciones": "Se acepta acceso remoto con contraseña"
+        },
+        {
+          "Requisito": "AVS-SEC-029",
+          "Método": "Inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-127",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "AVS-SEC-095",
+          "Método": "Prueba",
+          "Fecha": "2026-05-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-AVS-190",
+          "Observaciones": "—"
+        }
+      ],
+      "row_ids": [
+        "AVS-SEC-001",
+        "AVS-SEC-002",
+        "AVS-SEC-003",
+        "AVS-SEC-004",
+        "AVS-SEC-005",
+        "AVS-SEC-006",
+        "AVS-SEC-007",
+        "AVS-SEC-008",
+        "AVS-SEC-009",
+        "AVS-SEC-010",
+        "AVS-SEC-011",
+        "AVS-SEC-012",
+        "AVS-SEC-013",
+        "AVS-SEC-014",
+        "AVS-SEC-015",
+        "AVS-SEC-017",
+        "AVS-SEC-018",
+        "AVS-SEC-019",
+        "AVS-SEC-020",
+        "AVS-SEC-021",
+        "AVS-SEC-022",
+        "AVS-SEC-023",
+        "AVS-SEC-024",
+        "AVS-SEC-025",
+        "AVS-SEC-026",
+        "AVS-SEC-027",
+        "AVS-SEC-028",
+        "AVS-SEC-029",
+        "AVS-SEC-095"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), AVS-SEC-001",
+        "Tabla 3 (§4), AVS-SEC-002",
+        "Tabla 3 (§4), AVS-SEC-003",
+        "Tabla 3 (§4), AVS-SEC-004",
+        "Tabla 3 (§4), AVS-SEC-005",
+        "Tabla 3 (§4), AVS-SEC-006",
+        "Tabla 3 (§4), AVS-SEC-007",
+        "Tabla 3 (§4), AVS-SEC-008",
+        "Tabla 3 (§4), AVS-SEC-009",
+        "Tabla 3 (§4), AVS-SEC-010",
+        "Tabla 3 (§4), AVS-SEC-011",
+        "Tabla 3 (§4), AVS-SEC-012",
+        "Tabla 3 (§4), AVS-SEC-013",
+        "Tabla 3 (§4), AVS-SEC-014",
+        "Tabla 3 (§4), AVS-SEC-015",
+        "Tabla 3 (§4), AVS-SEC-017",
+        "Tabla 3 (§4), AVS-SEC-018",
+        "Tabla 3 (§4), AVS-SEC-019",
+        "Tabla 3 (§4), AVS-SEC-020",
+        "Tabla 3 (§4), AVS-SEC-021",
+        "Tabla 3 (§4), AVS-SEC-022",
+        "Tabla 3 (§4), AVS-SEC-023",
+        "Tabla 3 (§4), AVS-SEC-024",
+        "Tabla 3 (§4), AVS-SEC-025",
+        "Tabla 3 (§4), AVS-SEC-026",
+        "Tabla 3 (§4), AVS-SEC-027",
+        "Tabla 3 (§4), AVS-SEC-028",
+        "Tabla 3 (§4), AVS-SEC-029",
+        "Tabla 3 (§4), AVS-SEC-095"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 2,
+      "row_check": "ok 29/29",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "enumerado",
+        "Fecha": "fecha",
+        "Resultado": "estado",
+        "Evidencia": "texto",
+        "Observaciones": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "AVS-SEC-001",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-002",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-003",
+          "Método": "análisis",
+          "Fecha": "2026-04-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-004",
+          "Método": "análisis",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-005",
+          "Método": "análisis",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-006",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-007",
+          "Método": "inspección",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-008",
+          "Método": "inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-009",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-010",
+          "Método": "prueba",
+          "Fecha": "2026-03-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-011",
+          "Método": "prueba",
+          "Fecha": "2026-05-01",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-012",
+          "Método": "prueba",
+          "Fecha": "2026-05-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-013",
+          "Método": "inspección",
+          "Fecha": "2026-05-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-014",
+          "Método": "inspección",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-015",
+          "Método": "inspección",
+          "Fecha": "2026-05-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-017",
+          "Método": "inspección",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-018",
+          "Método": "inspección",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-019",
+          "Método": "inspección",
+          "Fecha": "2026-05-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-020",
+          "Método": "inspección",
+          "Fecha": "2026-05-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-021",
+          "Método": "análisis",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-022",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-023",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-024",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-025",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-026",
+          "Método": "inspección",
+          "Fecha": "2026-05-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-027",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-028",
+          "Método": "prueba",
+          "Fecha": "2026-05-17",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-029",
+          "Método": "inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "AVS-SEC-095",
+          "Método": "prueba",
+          "Fecha": "2026-05-20",
+          "Resultado": "conforme"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Desviaciones abiertas.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.8176,
+        "y0": 1.6522,
+        "x1": 7.4394,
+        "y1": 2.1102
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Requisito",
+        "Descripción",
+        "Responsable",
+        "Fecha comprometida"
+      ],
+      "rows": [
+        {
+          "ID": "DSV-AVS-01",
+          "Requisito": "AVS-SEC-011",
+          "Descripción": "El bloqueo de sesión se produce a los 30 min",
+          "Responsable": "R. Calvo",
+          "Fecha comprometida": "2026-07-31"
+        }
+      ],
+      "row_ids": [
+        "AVS-SEC-011"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), AVS-SEC-011"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 1/1",
+      "column_types": {
+        "ID": "texto",
+        "Requisito": "id",
+        "Descripción": "plazo",
+        "Responsable": "persona",
+        "Fecha comprometida": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "AVS-SEC-011",
+          "Descripción": {
+            "valor": 30.0,
+            "unidad": "min",
+            "raw": "El bloqueo de sesión se produce a los 30 min"
+          },
+          "Responsable": "R. Calvo",
+          "Fecha comprometida": "2026-07-31"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "SRS-SEC-AVS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§6",
+      "destino": "SRS-SEC-AVS",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "SRS-SEC-AVS"
+  ],
+  "known_ids": [
+    "AVS-SEC-001",
+    "AVS-SEC-002",
+    "AVS-SEC-003",
+    "AVS-SEC-004",
+    "AVS-SEC-005",
+    "AVS-SEC-006",
+    "AVS-SEC-007",
+    "AVS-SEC-008",
+    "AVS-SEC-009",
+    "AVS-SEC-010",
+    "AVS-SEC-011",
+    "AVS-SEC-012",
+    "AVS-SEC-013",
+    "AVS-SEC-014",
+    "AVS-SEC-015",
+    "AVS-SEC-017",
+    "AVS-SEC-018",
+    "AVS-SEC-019",
+    "AVS-SEC-020",
+    "AVS-SEC-021",
+    "AVS-SEC-022",
+    "AVS-SEC-023",
+    "AVS-SEC-024",
+    "AVS-SEC-025",
+    "AVS-SEC-026",
+    "AVS-SEC-027",
+    "AVS-SEC-028",
+    "AVS-SEC-029",
+    "AVS-SEC-095"
+  ],
+  "coherencia": [],
+  "personas": [
+    "M. Sorní",
+    "N. Iturbe",
+    "R. Calvo",
+    "T. Galindo"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

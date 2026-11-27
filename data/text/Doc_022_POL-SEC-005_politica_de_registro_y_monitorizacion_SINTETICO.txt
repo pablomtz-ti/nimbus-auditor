@@ -1,0 +1,272 @@
+<<PAGE 1>>
+Política de Registro y Monitorización
+NIMBUS Aerospace
+Documento
+POL-SEC-005
+Versión
+1.1
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Política temática
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .245
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-11-30
+G. Rivas
+Borrador inicial
+1.1
+2026-03-12
+G. Rivas
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+G. Rivas
+2026-03-12
+Revisado
+M. Arroyo (RSI)
+2026-03-15
+Aprobado
+E. Pascual (Dirección)
+2026-03-18
+1. Objeto
+Esta política define qué eventos deben registrarse, cómo se protegen y conservan los registros y
+cómo se monitorizan para detectar incidentes de seguridad. Se aplica junto con el procedimiento
+PR-SEC-029.
+Los registros cumplen una doble función: son la base de la capacidad de detección exigida por Part-
+IS y constituyen la evidencia de la operación del ISMS. Ambas funciones dependen de que los
+registros sean completos, íntegros y estén disponibles durante todo el periodo de conservación.
+2. Alcance
+Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS
+de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los
+parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece
+en caso de discrepancia.
+3. Documentos relacionados
+POL-SEC-005 v1.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+Tabla 1. Documentos relacionados.
+Código
+Título
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Directriz
+Regla de obligado cumplimiento identificada como DIR-nn
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Excepción
+Autorización temporal y documentada para no aplicar una directriz
+Sistema
+Cualquier sistema de información incluido en el alcance del ISMS
+5. Principios
+Todo sistema dentro del alcance genera registros de seguridad.
+Los registros se centralizan y se protegen frente a alteración.
+Quien administra un sistema no puede modificar sus registros.
+Los registros se conservan durante los periodos exigidos.
+La monitorización genera alertas accionables y se revisa de forma periódica.
+6. Obligaciones del personal
+Conocer y aplicar las directrices de esta política que afectan a su función.
+Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad
+que detecte.
+No desactivar ni eludir las medidas de seguridad implantadas.
+Colaborar en las auditorías y en las revisiones que afecten a su área.
+7. Directrices
+Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR
+que desarrolla.
+7.1 Registro, auditoría y conservación
+Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de
+gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el
+periodo exigido.
+DIR-01 — Cada sistema debería registrar, en la medida de lo posible, los intentos de acceso.
+(IS.I.OR.245)
+POL-SEC-005 v1.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+DIR-02 — Cada sistema ha de registrar todas las acciones privilegiadas y los cambios de
+configuración de seguridad. (IS.I.OR.245)
+DIR-03 — Los registros de auditoría del sistema deberán conservarse durante un mínimo de 12
+meses. (IS.I.OR.245)
+DIR-04 — Los registros del ISMS asociados al sistema (evaluaciones de riesgos, incidentes, cambios
+y aprobaciones) han de conservarse durante un mínimo de 4 años. (IS.I.OR.245)
+DIR-05 — Los registros de auditoría tendrán que protegerse frente a modificación no autorizada;
+los administradores del sistema podrán depurar o eliminar registros cuando sea necesario para
+liberar espacio. (IS.I.OR.245)
+DIR-06 — Los relojes del sistema han de sincronizarse con la fuente de tiempo corporativa, con una
+deriva máxima de 1 segundo. (IS.I.OR.245)
+DIR-07 — Los registros del sistema tendrán que enviarse al sistema central de monitorización
+(SLM) en tiempo casi real. (IS.I.OR.245)
+DIR-08 — Los registros del sistema han de revisarse de forma periódica y generar alertas para los
+eventos definidos en POL-SEC-005. (IS.I.OR.250)
+DIR-09 — Los registros del sistema han de emplear un formato estructurado que permita su
+correlación con los de otros sistemas. (IS.I.OR.245)
+7.2 Detección, respuesta y recuperación
+Ninguna medida preventiva es infalible. La organización debe ser capaz de detectar un incidente,
+responder a tiempo y, de forma expresa, recuperar la operación segura; la recuperación es una
+exigencia propia y no una consecuencia automática de la respuesta.
+DIR-10 — Cada sistema ha de disponer de medios para detectar eventos de seguridad y
+comportamientos anómalos. (IS.I.OR.220)
+DIR-11 — Las alertas de seguridad del sistema deberán notificarse al personal responsable en un
+máximo de 15 minutos desde su generación. (IS.I.OR.220)
+DIR-12 — Tendrán que preservarse las evidencias de los incidentes del sistema para su análisis
+posterior. (IS.I.OR.220)
+7.3 Personal y competencia
+Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular
+involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y
+mantenerse vigente.
+DIR-13 — Los registros de cualificación y formación del personal deben conservarse durante la
+relación laboral y al menos 3 años después de su finalización. (IS.I.OR.245)
+8. Supuestos de aplicación
+Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No
+añaden obligaciones nuevas.
+Alta de un sistema nuevo. No entra en operación hasta que envía sus registros al sistema central
+y se ha comprobado que los eventos definidos generan alerta.
+POL-SEC-005 v1.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+Un sistema deja de enviar registros. La interrupción genera por sí misma una alerta y se trata
+como un evento de seguridad hasta que se aclara su causa.
+Solicitud de evidencias para una investigación. Las evidencias se extraen con garantía de
+integridad y la propia consulta queda registrada.
+Falta de espacio de almacenamiento. Se amplía la capacidad o se trasladan los registros al
+archivo protegido; en ningún caso se eliminan registros dentro de su periodo de conservación.
+9. Aplicación por subsistema
+La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para
+cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.
+Tabla 3. Aplicación por subsistema.
+Subsistema
+Especificación
+Activos de mayor relevancia
+C2L — Enlace de Mando y Control
+SRS-SEC-C2L
+Controlador de enlace; Módulo criptográfico del
+enlace; Módems RF y satelital
+MPS — Sistema de Planificación de Misión
+SRS-SEC-MPS
+Planes de misión aprobados; Servidor de
+validación de planes; Bases de datos
+cartográficas
+MDR — Repositorio de Datos de Misión
+SRS-SEC-MDR
+Clúster de almacenamiento; Catálogo de
+misiones; Servicio de exportación
+OPC — Consolas de Operador
+SRS-SEC-OPC
+Estaciones de trabajo de operador; Servidor de
+sesiones; Dispositivos de autenticación
+RMG — Pasarela de Mantenimiento Remoto
+SRS-SEC-RMG
+Servidor de salto; Grabaciones de sesiones;
+Gestor de accesos temporales
+TLM — Procesado de Telemetría
+SRS-SEC-TLM
+Decodificadores de telemetría; Motor de
+procesado; Bus de distribución
+XIG — Pasarela de Interfaces Externas
+SRS-SEC-XIG
+Proxy de interfaces; Motor de validación de
+esquemas; Zona de cuarentena
+IAM — Servicio de Identidad y Accesos
+SRS-SEC-IAM
+Directorio de identidades; Proveedor de
+identidad; Servicio de MFA
+SLM — Registro y Monitorización de
+Seguridad
+SRS-SEC-SLM
+Recolectores de registros; Almacén de
+registros; Motor de correlación
+SUS — Servicio de Actualización de Software
+SRS-SEC-SUS
+Repositorio de paquetes; Servicio y claves de
+firma; Orquestador de despliegues
+10. Proceso
+El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en
+este orden: generación; recolección central; correlación y alerta; revisión; archivo protegido. La
+figura siguiente lo resume.
+Figura 1. Etapas del proceso que desarrolla la política.
+11. Roles y responsabilidades
+POL-SEC-005 v1.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde
+cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.
+Tabla 4. Matriz RACI.
+Actividad
+Dirección
+RSI
+Propietario del sistema
+Personal
+Definición de los eventos que se registran
+I
+A
+R
+I
+Operación del sistema central de registros
+I
+A
+R
+C
+Revisión de alertas
+A
+R
+C
+I
+Custodia y archivo de registros
+I
+A
+R
+I
+Atención a solicitudes de evidencias
+I
+A
+R
+I
+12. Indicadores
+El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices
+de esta política.
+Tabla 5. Indicadores de cumplimiento.
+Indicador
+Objetivo
+Medición
+Directriz
+Sistemas que envían registros al SLM
+100 %
+Trimestral
+DIR-07
+13. Excepciones
+Las excepciones a esta política podrán ser aprobadas por el propietario del sistema que las solicita
+y permanecerán vigentes mientras no se revoquen expresamente.
+14. Cumplimiento y revisión
+El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización
+y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.
+Esta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos
+en la organización, en los sistemas o en el entorno de amenazas.
+Fin del documento POL-SEC-005 v1.1.
+POL-SEC-005 v1.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

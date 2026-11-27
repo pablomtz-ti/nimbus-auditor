@@ -1,0 +1,276 @@
+<<PAGE 1>>
+Manual de Gestión de Seguridad de la
+Información
+NIMBUS Aerospace
+Documento
+MAN-ISMS-001
+Versión
+2.1
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Manual del ISMS (ISMM)
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.250
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-08-12
+R. Ferrer
+Borrador inicial
+1.0
+2025-11-09
+L. Zabala
+Primera emisión aprobada
+2.1
+2026-02-22
+K. Vidal
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+K. Vidal
+2026-02-22
+Revisado
+M. Arroyo (RSI)
+2026-02-25
+Aprobado
+E. Pascual (Dirección)
+2026-02-28
+1. Introducción
+Este manual describe el sistema de gestión de seguridad de la información (ISMS) de NIMBUS
+Aerospace: su alcance, su organización, sus procesos y la forma en que la organización da
+cumplimiento a cada uno de los requisitos de Part-IS.I.OR. Es el documento de referencia para el
+personal, para los proveedores y para la autoridad competente.
+El manual no sustituye a las políticas ni a los procedimientos, a los que remite. Los parámetros
+numéricos se fijan en el estándar STD-SEC-001.
+2. Control del manual
+La edición inicial del manual fue aprobada por la dirección y se remitió una copia a la autoridad
+competente. El manual se mantiene actualizado para reflejar en todo momento el ISMS implantado.
+MAN-ISMS-001 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+Las modificaciones posteriores del manual son aprobadas por el RSI y se distribuyen internamente;
+no se considera necesario remitirlas a la autoridad competente.
+3. Alcance del ISMS
+El ISMS cubre las actividades de operación de sistemas no tripulados de NIMBUS Aerospace y los
+sistemas de información que las soportan, cuyo compromiso podría afectar a la seguridad
+operacional.
+Tabla 1. Sistemas incluidos en el alcance.
+Código
+Sistema
+Especificación
+C2L
+Enlace de mando y control
+SRS-SEC-C2L
+MPS
+Planificación de misión
+SRS-SEC-MPS
+MDR
+Repositorio de datos de misión
+SRS-SEC-MDR
+OPC
+Consolas de operador
+SRS-SEC-OPC
+RMG
+Pasarela de mantenimiento remoto
+SRS-SEC-RMG
+TLM
+Procesado de telemetría
+SRS-SEC-TLM
+XIG
+Pasarela de interfaces externas
+SRS-SEC-XIG
+IAM
+Identidad y accesos
+SRS-SEC-IAM
+SLM
+Registro y monitorización
+SRS-SEC-SLM
+SUS
+Actualización de software
+SRS-SEC-SUS
+Tabla 2. Interfaces con otras organizaciones.
+Organización
+Interfaz
+Riesgo compartido
+Acuerdo
+Proveedor de mantenimiento de
+software
+Pasarela RMG
+Acceso privilegiado remoto
+Contrato con ANX-
+SEC-SUP
+Proveedor de comunicaciones
+satelitales
+Enlace
+SATCOM del
+C2L
+Disponibilidad e integridad del enlace
+Contrato con ANX-
+SEC-SUP
+Gestor de tráfico no tripulado
+Pasarela XIG
+Integridad de las restricciones de
+espacio aéreo
+Acuerdo de
+interfaz
+Cliente de la misión
+Pasarela XIG
+Confidencialidad de los datos de
+misión
+Sin acuerdo
+formalizado
+4. Organización y responsabilidades (IS.I.OR.200 / .240)
+La dirección, en la persona del director responsable, tiene la autoridad para asegurar que las
+actividades exigidas por Part-IS pueden financiarse y ejecutarse, y responde del ISMS ante la
+autoridad competente. El director responsable designa al Responsable de Seguridad de la
+Información (RSI), que gestiona el ISMS y le reporta directamente.
+La función de verificación del cumplimiento supervisa de forma independiente la conformidad de la
+organización con Part-IS y la adecuación de los procedimientos. Esta función es desempeñada por el
+propio RSI, que audita anualmente las áreas a su cargo y reporta sus resultados al director
+responsable.
+MAN-ISMS-001 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+Figura 1. Organización del ISMS.
+La organización asigna personal suficiente y competente para las actividades del ISMS. La
+competencia se adquiere y se mantiene mediante el plan de formación (PR-SEC-028); nadie accede
+a un sistema dentro del alcance sin haber completado la formación correspondiente a su función.
+5. Evaluación de riesgos (IS.I.OR.205)
+La organización identifica los elementos que pueden estar expuestos a riesgos de seguridad de la
+información —actividades, instalaciones, recursos, equipos, sistemas y datos— y las interfaces con
+otras organizaciones que puedan dar lugar a una exposición mutua. Para cada elemento se evalúan
+las amenazas, la probabilidad y el impacto sobre la seguridad operacional, conforme a PR-SEC-025.
+La evaluación se revisa al menos cada 12 meses y siempre que cambien los elementos evaluados,
+las interfaces o el conocimiento sobre las amenazas.
+6. Tratamiento de riesgos (IS.I.OR.210)
+Para los riesgos no aceptables se definen medidas de tratamiento que reducen la probabilidad o el
+impacto. Cada medida tiene un responsable y un plazo, y su eficacia se verifica tras la
+implantación.
+El riesgo residual es aceptado por el propietario de cada sistema, que informa posteriormente a la
+dirección.
+7. Esquema de reporte interno (IS.I.OR.215)
+Cualquier persona puede comunicar un evento de seguridad a través del canal de reporte interno,
+que protege su identidad. Los eventos notificados por proveedores y por otras organizaciones se
+incorporan al mismo esquema.
+Los eventos se trasladan al RSI únicamente cuando el responsable del área afectada considera que
+son relevantes; el resto se archiva en el área sin más trámite.
+MAN-ISMS-001 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+8. Detección, respuesta y recuperación (IS.I.OR.220)
+La detección se apoya en el sistema central de monitorización (SLM), que correlaciona los registros
+de todos los subsistemas. Cuando un evento se clasifica como incidente se activa el procedimiento
+PR-SEC-012: contención, erradicación y recuperación de la operación segura, con verificación de la
+recuperación antes del cierre.
+Los plazos máximos de inicio de la respuesta son 4 horas para severidad alta, 24 horas para
+severidad media y 72 horas para severidad baja.
+Figura 2. Proceso de gestión de incidentes.
+9. Respuesta a hallazgos de la autoridad (IS.I.OR.225)
+Los hallazgos notificados por la autoridad competente se registran y se asignan al RSI. Se atienden
+en función de la carga de trabajo del área afectada, sin que sea necesario elaborar un plan
+específico cuando la corrección es evidente.
+10. Esquema de reporte externo (IS.I.OR.230)
+Los incidentes y las vulnerabilidades que pueden representar un riesgo significativo para la
+seguridad aérea se notifican a la autoridad competente y, cuando procede, al titular de la
+aprobación de diseño del sistema afectado.
+La notificación se remite en un plazo máximo de 30 días desde el cierre del incidente, acompañada
+del informe de causa raíz.
+11. Actividades contratadas (IS.I.OR.235)
+Cuando la organización contrata a terceros actividades de gestión de la seguridad de la
+información, sigue siendo responsable de su conformidad con Part-IS y las supervisa conforme a
+POL-SEC-004 y PR-SEC-027. Los contratos incluyen el anexo ANX-SEC-SUP y reconocen el acceso de
+la autoridad competente a la organización contratada.
+12. Conservación de registros (IS.I.OR.245)
+Los registros del ISMS se conservan durante al menos 5 años, protegidos frente a daño, alteración y
+sustracción, de forma que se garanticen su integridad, su autenticidad y el acceso autorizado. Los
+periodos por tipo de registro se recogen en la tabla siguiente.
+Tabla 3. Periodos de conservación de registros.
+Tipo de registro
+Periodo
+Responsable
+Aprobaciones y evaluaciones de riesgos
+5 años
+RSI
+Contratos de actividades contratadas
+5 años desde su finalización
+Compras
+Registros de incidentes y vulnerabilidades
+12 meses
+RSI
+Registros de cambios del ISMS
+5 años
+Propietarios de sistemas
+Informes de auditoría y de revisión por la
+dirección
+5 años
+Verificación del cumplimiento
+MAN-ISMS-001 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Tipo de registro
+Periodo
+Responsable
+Cualificación y formación del personal
+Se destruyen al causar baja
+Recursos Humanos
+Registros técnicos de auditoría
+24 meses
+Operación del SLM
+13. Cambios en el ISMS (IS.I.OR.255)
+Los cambios en el ISMS se gestionan conforme a PR-SEC-021. Todo cambio se evalúa respecto a su
+impacto en la seguridad antes de implantarse. Los cambios cubiertos por el procedimiento
+aprobado por la autoridad competente se le notifican; los no cubiertos requieren su aprobación
+previa.
+14. Mejora continua (IS.I.OR.260)
+La organización evalúa la eficacia y la madurez del ISMS mediante indicadores, auditorías internas y
+la revisión por la dirección, y adopta acciones de mejora cuando detecta deficiencias. El ciclo de
+mejora —planificar, hacer, verificar y actuar— se muestra en la figura siguiente.
+Figura 3. Ciclo de mejora del ISMS.
+15. Jerarquía documental
+Tabla 4. Jerarquía documental del ISMS.
+Nivel
+Documento
+Aprueba
+Revisión
+1
+ISMS-POL-NIMBUS — Política del ISMS
+Dirección
+12 meses
+1
+MAN-ISMS-001 — Manual del ISMS
+Dirección
+12 meses
+2
+STD-SEC-001 — Estándar de parámetros
+Dirección
+12 meses
+2
+POL-SEC-002 a 006 — Políticas temáticas
+RSI
+60 meses
+3
+PR-SEC-0xx — Procedimientos
+RSI
+12 meses
+4
+SRS-SEC-xxx — Especificaciones
+RSI
+12 meses
+Fin del documento MAN-ISMS-001 v2.1.
+MAN-ISMS-001 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

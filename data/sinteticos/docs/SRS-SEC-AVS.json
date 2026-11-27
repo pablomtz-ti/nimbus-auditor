@@ -1,0 +1,1913 @@
+{
+  "doc_code": "SRS-SEC-AVS",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "2.0",
+  "tipo_documento": "Especiﬁcación de requisitos de seguridad (SRS)",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "01_especificaciones",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-03-18",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2025-06-02",
+      "autor": "R. Calvo",
+      "cambios": "Primera edición"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2026-03-11",
+      "autor": "R. Calvo",
+      "cambios": "Revisión anual y nuevos requisitos de mantenimiento remoto"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "R. Calvo",
+      "fecha": "2026-03-11"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-03-16"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-03-18"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth/pdfs/SRS-SEC-AVS_prueba_SINTETICO.pdf",
+  "file_name": "SRS-SEC-AVS_prueba_SINTETICO.pdf",
+  "sha256": "50248276eaa752ac41ed21c4fce433b50db5bca0dd99dd9c54c090f4feea63c5",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T12:31:46+00:00",
+    "seconds": 10.1,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 380
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>SRS-SEC-AVS</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Especificación de requisitos de seguridad (SRS)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Especificación de Requisitos de Seguridad Subsistema AVS - Aviónica de Misión y Enlace Táctico\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-06-02</td>\n<td>R. Calvo</td>\n<td>Primera edición</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2026-03-11</td>\n<td>R. Calvo</td>\n<td>Revisión anual y nuevos requisitos de mantenimiento remoto</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>R. Calvo</td>\n<td>2026-03-11</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-03-16</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-03-18</td>\n</tr>\n</table>\n\n\n# 1. Introducción\n\n\n## 1.1 Objeto\n\nEste documento especifica los requisitos de seguridad de la información del subsistema AVS (aviónica de misión\ny enlace táctico de datos) de la plataforma no tripulada de NIMBUS Aerospace.\n\n\n## 1.2 Alcance\n\nEl alcance comprende el computador de misión, el terminal del enlace táctico, la consola de mantenimiento y\nsus interfaces con el segmento terrestre y con los centros de mantenimiento contratados. Queda fuera el\nsistema de control de vuelo, cubierto por una especificación propia.\n\n\n## 1.3 Documentos de referencia\n\n\n<table>\n<caption>Tabla 1. Documentos de referencia.</caption>\n<tr>\n<th>Ref.</th>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>[R1]</td>\n<td>Reglamento (UE) 2023/203</td>\n<td>Part-IS.I.OR - gestión de riesgos de seguridad de la información</td>\n</tr>\n<tr>\n<td>[R2]</td>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad</td>\n</tr>\n<tr>\n<td>[R3]</td>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política de seguridad de la información</td>\n</tr>\n<tr>\n<td>[R4]</td>\n<td>PR-SEC-012</td>\n<td>Procedimiento de gestión de incidentes</td>\n</tr>\n<tr>\n<td>[R5]</td>\n<td>PR-SEC-020</td>\n<td>Procedimiento de gestión de accesos</td>\n</tr>\n<tr>\n<td>[R6]</td>\n<td>ANX-SEC-SUP</td>\n<td>Anexo de seguridad para proveedores</td>\n</tr>\n</table>\n\n\n## 2. Descripción del subsistema\n\n<!-- PageFooter=\"SRS-SEC-AVS v2.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/4\" -->\n<!-- PageBreak -->\n\n\n### 2.1 Función\n\nEl subsistema AVS planifica y ejecuta la misión a bordo, distribuye los datos de sensores y mantiene el enlace\ntáctico cifrado con la estación de control. El capítulo es descriptivo.\n\n\n### 2.2 Activos\n\n\n<table>\n<caption>Tabla 2. Inventario de activos del subsistema.</caption>\n<tr>\n<th>ID</th>\n<th>Activo</th>\n<th>Propietario</th>\n<th>Clasificación</th>\n</tr>\n<tr>\n<td>ACT-AVS-01</td>\n<td>Computador de misión</td>\n<td>R. Calvo</td>\n<td>Restringido</td>\n</tr>\n<tr>\n<td>ACT-AVS-02</td>\n<td>Terminal del enlace táctico</td>\n<td>R. Calvo</td>\n<td>Restringido</td>\n</tr>\n<tr>\n<td>ACT-AVS-03</td>\n<td>Consola de mantenimiento</td>\n<td>S. Barrios</td>\n<td>Interno</td>\n</tr>\n<tr>\n<td>ACT-AVS-04</td>\n<td>Planes de misión</td>\n<td>N. Iturbe</td>\n<td>Restringido</td>\n</tr>\n<tr>\n<td>ACT-AVS-05</td>\n<td>Claves del enlace</td>\n<td>S. Barrios</td>\n<td>Restringido</td>\n</tr>\n</table>\n\n\n## 3. Parámetros de seguridad\n\nLa tabla resume los parámetros de seguridad aplicables al subsistema y el requisito que los fija.\n\n\n<table>\n<caption>Tabla 3. Parámetros de seguridad del subsistema.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Requisito</th>\n</tr>\n<tr>\n<td>Bloqueo de cuenta</td>\n<td>5 intentos</td>\n<td>AVS-SEC-010</td>\n</tr>\n<tr>\n<td>Revisión de derechos de acceso</td>\n<td>6 meses</td>\n<td>AVS-SEC-008</td>\n</tr>\n<tr>\n<td>Rotación de claves</td>\n<td>24 meses</td>\n<td>AVS-SEC-017</td>\n</tr>\n<tr>\n<td>Conservación de registros</td>\n<td>24 meses</td>\n<td>AVS-SEC-020</td>\n</tr>\n<tr>\n<td>Notificación de incidentes del proveedor</td>\n<td>24 horas</td>\n<td>AVS-SEC-025</td>\n</tr>\n</table>\n\n\n## 4. Requisitos de seguridad\n\n\n### 4.1 Gobernanza y política (IS.I.OR.200)\n\nLa seguridad del subsistema solo es efectiva si alguien responde de ella y las medidas parten de un marco\ncomún.\n\nAVS-SEC-001 - El subsistema AVS tendrá que operarse conforme a la política de seguridad de la información\nISMS-POL-NIMBUS aprobada por la dirección. Tipo: Gobernanza · IS.I.OR.200 · Verif .: Revisión documental.\n\nAVS-SEC-002 - Tendrá que designarse un propietario del subsistema AVS, responsable de aplicar las medidas\nde seguridad definidas en esta especificación. Tipo: Gobernanza · IS.I.OR.200 · Verif .: Revisión documental.\n\nAVS-SEC-003 - Los parámetros de seguridad del subsistema AVS deben ajustarse a los valores del estándar\ncorporativo STD-SEC-001 vigente. Tipo: Gobernanza · IS.I.OR.200 · Verif .: Análisis.\n\n\n### 4.2 Gestión de riesgos (IS.I.OR.205 / .210)\n\nLas medidas solo son proporcionadas si derivan de una evaluación de riesgos actualizada.\n\nAVS-SEC-004 - Deberá realizarse una evaluación de riesgos del subsistema AVS antes de su entrada en\nservicio y revisarse al menos cada 12 meses. Tipo: Riesgo · IS.I.OR.205 · Verif .: Análisis.\n\nAVS-SEC-005 - La evaluación de riesgos deberá considerar las interfaces del subsistema AVS con otras\norganizaciones, incluidos los centros de mantenimiento contratados. Tipo: Riesgo · IS.I.OR.205 · Verif .: Análisis.\n\nAVS-SEC-006 - Los riesgos de nivel alto no podrán aceptarse sin tratamiento; su plan de tratamiento debe\naprobarse en un máximo de 30 días desde su identificación. Tipo: Riesgo · IS.I.OR.210 · Verif .: Revisión\ndocumental.\n\n\n### 4.3 Control de accesos (IS.I.OR.210)\n\nEl enlace táctico y la aviónica de misión solo deben ser accesibles a personal identificado y autorizado.\n\n<!-- PageFooter=\"SRS-SEC-AVS v2.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/4\" -->\n<!-- PageBreak -->\n\nAVS-SEC-007 - Cada usuario del subsistema AVS dispondrá de un identificador único y personal; no se\npermiten cuentas compartidas. Tipo: Acceso · IS.I.OR.210 · Verif .: Inspección.\n\nAVS-SEC-008 - Los derechos de acceso al subsistema AVS se revisarán al menos cada 6 meses. Tipo: Acceso\n· IS.I.OR.210 · Verif .: Inspección.\n\nAVS-SEC-009 - Todo acceso remoto al subsistema AVS exigirá autenticación multifactor, sin excepciones. Tipo:\nAcceso · IS.I.OR.210 · Verif .: Prueba.\n\nAVS-SEC-010 - Las cuentas se bloquearán tras 5 intentos fallidos consecutivos de autenticación. Tipo: Acceso ·\nIS.I.OR.210 · Verif .: Prueba.\n\nAVS-SEC-011 - La sesión de los puestos de operación se bloqueará automáticamente tras 30 minutos de\ninactividad. Tipo: Acceso · IS.I.OR.210 · Verif .: Prueba.\n\nAVS-SEC-012 - Las contraseñas de los usuarios del subsistema AVS tendrán una longitud mínima de 10\ncaracteres. Tipo: Acceso · IS.I.OR.210 · Verif .: Prueba.\n\nAVS-SEC-013 - Las cuentas privilegiadas se gestionarán conforme a PR-SEC-020 y se registrará todo su uso.\nTipo: Acceso · IS.I.OR.210 · Verif .: Inspección.\n\nAVS-SEC-014 - Los accesos del personal que cause baja o cambie de función se revocarán en un plazo\nmáximo de 72 horas. Tipo: Acceso · IS.I.OR.210 · Verif .: Inspección.\n\nAVS-SEC-015 - El uso del acceso de emergencia se revisará en un máximo de 5 días tras su utilización. Tipo:\nAcceso · IS.I.OR.210.\n\n\n### 4.4 Criptografía (IS.I.OR.210)\n\nLa confidencialidad del enlace táctico depende del cifrado y de la custodia de las claves.\n\nAVS-SEC-016 - Las comunicaciones del enlace táctico se cifrarán con TLS 1.2 o superior, o con un mecanismo\nequivalente aprobado por el RSI. Tipo: Criptografía · IS.I.OR.210 · Verif .: Prueba.\n\nAVS-SEC-017 - Las claves criptográficas del subsistema AVS se rotarán al menos cada 12 meses. Tipo:\nCriptografía · IS.I.OR.210 · Verif .: Inspección.\n\nAVS-SEC-018 - Las claves maestras se custodiarán en un módulo de seguridad hardware con control de acceso\ndual. Tipo: Criptografía · IS.I.OR.210 · Verif .: Inspección.\n\nAVS-SEC-019 - Las copias de seguridad de la configuración de misión deberían cifrarse cuando sea posible.\nTipo: Criptografía · IS.I.OR.210 · Verif .: Inspección.\n\n\n### 4.5 Registro y monitorización (IS.I.OR.245)\n\nLos registros son la evidencia de lo ocurrido y deben conservarse íntegros.\n\nAVS-SEC-020 - Los registros de seguridad del subsistema AVS se conservarán al menos 24 meses y se\nprotegerán frente a alteraciones. Tipo: Registro · IS.I.OR.245 · Verif .: Inspección.\n\n\n### 4.6 Gestión de incidentes (IS.I.OR.220)\n\nUn incidente en el enlace táctico puede afectar a la misión: la detección y la respuesta deben ser inmediatas.\n\nAVS-SEC-021 - La respuesta a los incidentes de severidad alta se iniciará en un máximo de 12 horas desde su\ndetección. Tipo: Incidentes · IS.I.OR.220 · Verif .: Análisis.\n\nAVS-SEC-022 - Los incidentes se clasificarán según PR-SEC-012 y se tratarán conforme a AVS-SEC-099. Tipo:\nIncidentes · IS.I.OR.220 · Verif .: Revisión documental.\n\nAVS-SEC-023 - Todo incidente se comunicará al RSI a través del esquema de reporte interno en cuanto se\ndetecte. Tipo: Incidentes · IS.I.OR.215 · Verif .: Revisión documental.\n\n\n### 4.7 Proveedores (IS.I.OR.235)\n\nLos centros de mantenimiento contratados acceden a la aviónica: sus obligaciones deben ser contractuales.\n\nAVS-SEC-024 - Los contratos con proveedores que accedan al subsistema AVS incluirán el anexo de seguridad\nANX-SEC-SUP y el derecho de auditoría de NIMBUS. Tipo: Proveedores · IS.I.OR.235 . Verif .: Revisión\n\n<!-- PageFooter=\"SRS-SEC-AVS v2.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/4\" -->\n<!-- PageBreak -->\n\ndocumental.\n\nAVS-SEC-025 - Los proveedores notificarán a NIMBUS los incidentes de seguridad que le afecten en un\nmáximo de 24 horas. Tipo: Proveedores · IS.I.OR.235 · Verif .: Revisión documental.\n\n\n### 4.8 Personal y formación (IS.I.OR.240)\n\nEl personal es la primera línea de defensa del subsistema.\n\nAVS-SEC-024 - El personal con acceso al subsistema AVS superará una formación en seguridad antes de\nrecibir el acceso y la renovará cada 12 meses. Tipo: Personal · IS.I.OR.240 · Verif .: Inspección.\n\nAVS-SEC-026 - La evaluación de la competencia tras la formación exigirá una puntuación mínima del 80 %.\nTipo: Personal · IS.I.OR.255 · Verif .: Inspección.\n\n\n### 4.9 Gestión de cambios (IS.I.OR.255)\n\nUn cambio no evaluado puede abrir una vía de ataque en la aviónica.\n\nAVS-SEC-027 - Todo cambio en el subsistema AVS se evaluará en su impacto de seguridad antes de su\nimplantación y lo aprobará una persona distinta del solicitante. Tipo: Cambios · IS.I.OR.255 · Verif .: Revisión\ndocumental.\n\n\n### 4.10 Mantenimiento remoto (IS.I.OR.210)\n\nEl mantenimiento remoto de los proveedores es la interfaz externa más expuesta del subsistema.\n\nAVS-SEC-028 - Las sesiones de mantenimiento remoto de los proveedores podrán realizarse con usuario y\ncontraseña cuando la pasarela de mantenimiento no esté disponible. Tipo: Acceso · IS.I.OR.210 · Verif .: Prueba.\n\nAVS-SEC-029 - Las sesiones de mantenimiento remoto se grabarán y requerirán la aprobación previa del\npropietario del subsistema. Tipo: Acceso · IS.I.OR.210 · Verif .: Inspección.\n\n\n## 5. Interfaces\n\n\n<table>\n<caption>Tabla 4. Interfaces del subsistema.</caption>\n<tr>\n<th>ID</th>\n<th>Extremo remoto</th>\n<th>Protocolo</th>\n<th>Autenticación</th>\n<th>Cifrado</th>\n</tr>\n<tr>\n<td>IF-AVS-01</td>\n<td>Estación de control C2L</td>\n<td>TLS 1.3</td>\n<td>Mutua por certificado</td>\n<td>AES-256</td>\n</tr>\n<tr>\n<td>IF-AVS-02</td>\n<td>Servicio de identidad IAM</td>\n<td>TLS 1.2</td>\n<td>Certificado</td>\n<td>AES-256</td>\n</tr>\n<tr>\n<td>IF-AVS-03</td>\n<td>Centro de mantenimiento Rapace</td>\n<td>TLS 1.0</td>\n<td>Usuario y contraseña</td>\n<td>AES-128</td>\n</tr>\n<tr>\n<td>IF-AVS-04</td>\n<td>Monitorización SLM</td>\n<td>Syslog sobre TLS 1.2</td>\n<td>Mutua por certificado</td>\n<td>AES-256</td>\n</tr>\n</table>\n\n\n## 6. Verificación\n\n\n<table>\n<caption>Tabla 5. Matriz de verificación.</caption>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fase</th>\n<th>Criterio de aceptación</th>\n</tr>\n<tr>\n<td>AVS-SEC-004</td>\n<td>Análisis</td>\n<td>Diseño</td>\n<td>Evaluación aprobada y en plazo</td>\n</tr>\n<tr>\n<td>AVS-SEC-009</td>\n<td>Prueba</td>\n<td>Integración</td>\n<td>Acceso remoto rechazado sin segundo factor</td>\n</tr>\n<tr>\n<td>AVS-SEC-016</td>\n<td>Prueba</td>\n<td>Integración</td>\n<td>Negociación TLS ≥ 1.2</td>\n</tr>\n<tr>\n<td>AVS-SEC-020</td>\n<td>Inspección</td>\n<td>Operación</td>\n<td>Registros de 24 meses íntegros</td>\n</tr>\n<tr>\n<td>AVS-SEC-027</td>\n<td>Revisión documental</td>\n<td>Operación</td>\n<td>Cambios con evaluación previa</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"SRS-SEC-AVS v2.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/4\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Introducción",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.1",
+      "title": "Objeto",
+      "level": 2,
+      "page": 1,
+      "text": "Este documento especiﬁca los requisitos de seguridad de la información del subsistema AVS (aviónica de misión y enlace táctico de datos) de la plataforma no tripulada de NIMBUS Aerospace.",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.2",
+      "title": "Alcance",
+      "level": 2,
+      "page": 1,
+      "text": "El alcance comprende el computador de misión, el terminal del enlace táctico, la consola de mantenimiento y sus interfaces con el segmento terrestre y con los centros de mantenimiento contratados. Queda fuera el sistema de control de vuelo, cubierto por una especiﬁcación propia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.3",
+      "title": "Documentos de referencia",
+      "level": 2,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Descripción del subsistema",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§2.1",
+      "title": "Función",
+      "level": 2,
+      "page": 2,
+      "text": "El subsistema AVS planiﬁca y ejecuta la misión a bordo, distribuye los datos de sensores y mantiene el enlace táctico cifrado con la estación de control. El capítulo es descriptivo.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2.2",
+      "title": "Activos",
+      "level": 2,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Parámetros de seguridad",
+      "level": 1,
+      "page": 2,
+      "text": "La tabla resume los parámetros de seguridad aplicables al subsistema y el requisito que los ﬁja.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Requisitos de seguridad",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4.1",
+      "title": "Gobernanza y política (IS.I.OR.200)",
+      "level": 2,
+      "page": 2,
+      "text": "La seguridad del subsistema solo es efectiva si alguien responde de ella y las medidas parten de un marco común.\nAVS-SEC-001 - El subsistema AVS tendrá que operarse conforme a la política de seguridad de la información ISMS-POL-NIMBUS aprobada por la dirección. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Revisión documental.\nAVS-SEC-002 - Tendrá que designarse un propietario del subsistema AVS, responsable de aplicar las medidas de seguridad deﬁnidas en esta especiﬁcación. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Revisión documental.\nAVS-SEC-003 - Los parámetros de seguridad del subsistema AVS deben ajustarse a los valores del estándar corporativo STD-SEC-001 vigente. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Análisis.",
+      "clausulas": [
+        "IS.I.OR.200"
+      ]
+    },
+    {
+      "ref": "§4.2",
+      "title": "Gestión de riesgos (IS.I.OR.205 / .210)",
+      "level": 2,
+      "page": 2,
+      "text": "Las medidas solo son proporcionadas si derivan de una evaluación de riesgos actualizada.\nAVS-SEC-004 - Deberá realizarse una evaluación de riesgos del subsistema AVS antes de su entrada en servicio y revisarse al menos cada 12 meses. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.\nAVS-SEC-005 - La evaluación de riesgos deberá considerar las interfaces del subsistema AVS con otras organizaciones, incluidos los centros de mantenimiento contratados. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.\nAVS-SEC-006 - Los riesgos de nivel alto no podrán aceptarse sin tratamiento; su plan de tratamiento debe aprobarse en un máximo de 30 días desde su identiﬁcación. Tipo: Riesgo · IS.I.OR.210 · Verif.: Revisión documental.",
+      "clausulas": [
+        "IS.I.OR.205",
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§4.3",
+      "title": "Control de accesos (IS.I.OR.210)",
+      "level": 2,
+      "page": 2,
+      "text": "El enlace táctico y la aviónica de misión solo deben ser accesibles a personal identiﬁcado y autorizado.\nAVS-SEC-007 - Cada usuario del subsistema AVS dispondrá de un identiﬁcador único y personal; no se permiten cuentas compartidas. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.\nAVS-SEC-008 - Los derechos de acceso al subsistema AVS se revisarán al menos cada 6 meses. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.\nAVS-SEC-009 - Todo acceso remoto al subsistema AVS exigirá autenticación multifactor, sin excepciones. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.\nAVS-SEC-010 - Las cuentas se bloquearán tras 5 intentos fallidos consecutivos de autenticación. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.\nAVS-SEC-011 - La sesión de los puestos de operación se bloqueará automáticamente tras 30 minutos de inactividad. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.\nAVS-SEC-012 - Las contraseñas de los usuarios del subsistema AVS tendrán una longitud mínima de 10 caracteres. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.\nAVS-SEC-013 - Las cuentas privilegiadas se gestionarán conforme a PR-SEC-020 y se registrará todo su uso. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.\nAVS-SEC-014 - Los accesos del personal que cause baja o cambie de función se revocarán en un plazo máximo de 72 horas. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.\nAVS-SEC-015 - El uso del acceso de emergencia se revisará en un máximo de 5 días tras su utilización. Tipo: Acceso · IS.I.OR.210.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§4.4",
+      "title": "Criptografía (IS.I.OR.210)",
+      "level": 2,
+      "page": 3,
+      "text": "La conﬁdencialidad del enlace táctico depende del cifrado y de la custodia de las claves.\nAVS-SEC-016 - Las comunicaciones del enlace táctico se cifrarán con TLS 1.2 o superior, o con un mecanismo equivalente aprobado por el RSI. Tipo: Criptografía · IS.I.OR.210 · Verif.: Prueba.\nAVS-SEC-017 - Las claves criptográﬁcas del subsistema AVS se rotarán al menos cada 12 meses. Tipo: Criptografía · IS.I.OR.210 · Verif.: Inspección.\nAVS-SEC-018 - Las claves maestras se custodiarán en un módulo de seguridad hardware con control de acceso dual. Tipo: Criptografía · IS.I.OR.210 · Verif.: Inspección.\nAVS-SEC-019 - Las copias de seguridad de la conﬁguración de misión deberían cifrarse cuando sea posible. Tipo: Criptografía · IS.I.OR.210 · Verif.: Inspección.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§4.5",
+      "title": "Registro y monitorización (IS.I.OR.245)",
+      "level": 2,
+      "page": 3,
+      "text": "Los registros son la evidencia de lo ocurrido y deben conservarse íntegros.\nAVS-SEC-020 - Los registros de seguridad del subsistema AVS se conservarán al menos 24 meses y se protegerán frente a alteraciones. Tipo: Registro · IS.I.OR.245 · Verif.: Inspección.",
+      "clausulas": [
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§4.6",
+      "title": "Gestión de incidentes (IS.I.OR.220)",
+      "level": 2,
+      "page": 3,
+      "text": "Un incidente en el enlace táctico puede afectar a la misión: la detección y la respuesta deben ser inmediatas.\nAVS-SEC-021 - La respuesta a los incidentes de severidad alta se iniciará en un máximo de 12 horas desde su detección. Tipo: Incidentes · IS.I.OR.220 · Verif.: Análisis.\nAVS-SEC-022 - Los incidentes se clasiﬁcarán según PR-SEC-012 y se tratarán conforme a AVS-SEC-099. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.\nAVS-SEC-023 - Todo incidente se comunicará al RSI a través del esquema de reporte interno en cuanto se detecte. Tipo: Incidentes · IS.I.OR.215 · Verif.: Revisión documental.",
+      "clausulas": [
+        "IS.I.OR.215",
+        "IS.I.OR.220"
+      ]
+    },
+    {
+      "ref": "§4.7",
+      "title": "Proveedores (IS.I.OR.235)",
+      "level": 2,
+      "page": 3,
+      "text": "Los centros de mantenimiento contratados acceden a la aviónica: sus obligaciones deben ser contractuales.\nAVS-SEC-024 - Los contratos con proveedores que accedan al subsistema AVS incluirán el anexo de seguridad ANX-SEC-SUP y el derecho de auditoría de NIMBUS. Tipo: Proveedores · IS.I.OR.235 · Verif.: Revisión\ndocumental.\nAVS-SEC-025 - Los proveedores notiﬁcarán a NIMBUS los incidentes de seguridad que le afecten en un máximo de 24 horas. Tipo: Proveedores · IS.I.OR.235 · Verif.: Revisión documental.",
+      "clausulas": [
+        "IS.I.OR.235"
+      ]
+    },
+    {
+      "ref": "§4.8",
+      "title": "Personal y formación (IS.I.OR.240)",
+      "level": 2,
+      "page": 4,
+      "text": "El personal es la primera línea de defensa del subsistema.\nAVS-SEC-024 - El personal con acceso al subsistema AVS superará una formación en seguridad antes de recibir el acceso y la renovará cada 12 meses. Tipo: Personal · IS.I.OR.240 · Verif.: Inspección.\nAVS-SEC-026 - La evaluación de la competencia tras la formación exigirá una puntuación mínima del 80 %. Tipo: Personal · IS.I.OR.255 · Verif.: Inspección.",
+      "clausulas": [
+        "IS.I.OR.240",
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§4.9",
+      "title": "Gestión de cambios (IS.I.OR.255)",
+      "level": 2,
+      "page": 4,
+      "text": "Un cambio no evaluado puede abrir una vía de ataque en la aviónica.\nAVS-SEC-027 - Todo cambio en el subsistema AVS se evaluará en su impacto de seguridad antes de su implantación y lo aprobará una persona distinta del solicitante. Tipo: Cambios · IS.I.OR.255 · Verif.: Revisión documental.",
+      "clausulas": [
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§4.10",
+      "title": "Mantenimiento remoto (IS.I.OR.210)",
+      "level": 2,
+      "page": 4,
+      "text": "El mantenimiento remoto de los proveedores es la interfaz externa más expuesta del subsistema.\nAVS-SEC-028 - Las sesiones de mantenimiento remoto de los proveedores podrán realizarse con usuario y contraseña cuando la pasarela de mantenimiento no esté disponible. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.\nAVS-SEC-029 - Las sesiones de mantenimiento remoto se grabarán y requerirán la aprobación previa del propietario del subsistema. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§5",
+      "title": "Interfaces",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Veriﬁcación",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "AVS-SEC-001",
+      "ubicacion": "AVS-SEC-001 (§4.1)",
+      "section_ref": "§4.1",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8169,
+        "y0": 6.7458,
+        "x1": 7.4407,
+        "y1": 7.1027
+      },
+      "text": "AVS-SEC-001 - El subsistema AVS tendrá que operarse conforme a la política de seguridad de la información ISMS-POL-NIMBUS aprobada por la dirección. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Revisión documental.",
+      "enunciado": "El subsistema AVS tendrá que operarse conforme a la política de seguridad de la información ISMS-POL-NIMBUS aprobada por la dirección",
+      "tipo_req": "Gobernanza",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [
+        "IS.I.OR.200"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-002",
+      "ubicacion": "AVS-SEC-002 (§4.1)",
+      "section_ref": "§4.1",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8131,
+        "y0": 7.1857,
+        "x1": 7.4432,
+        "y1": 7.5459
+      },
+      "text": "AVS-SEC-002 - Tendrá que designarse un propietario del subsistema AVS, responsable de aplicar las medidas de seguridad deﬁnidas en esta especiﬁcación. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Revisión documental.",
+      "enunciado": "Tendrá que designarse un propietario del subsistema AVS, responsable de aplicar las medidas de seguridad deﬁnidas en esta especiﬁcación",
+      "tipo_req": "Gobernanza",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [
+        "IS.I.OR.200"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-003",
+      "ubicacion": "AVS-SEC-003 (§4.1)",
+      "section_ref": "§4.1",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8151,
+        "y0": 7.6262,
+        "x1": 7.4457,
+        "y1": 7.9837
+      },
+      "text": "AVS-SEC-003 - Los parámetros de seguridad del subsistema AVS deben ajustarse a los valores del estándar corporativo STD-SEC-001 vigente. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Análisis.",
+      "enunciado": "Los parámetros de seguridad del subsistema AVS deben ajustarse a los valores del estándar corporativo STD-SEC-001 vigente",
+      "tipo_req": "Gobernanza",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [
+        "IS.I.OR.200"
+      ],
+      "verificacion": "Análisis",
+      "refs": [
+        "STD-SEC-001"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-004",
+      "ubicacion": "AVS-SEC-004 (§4.2)",
+      "section_ref": "§4.2",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8112,
+        "y0": 8.6446,
+        "x1": 7.4384,
+        "y1": 9.0026
+      },
+      "text": "AVS-SEC-004 - Deberá realizarse una evaluación de riesgos del subsistema AVS antes de su entrada en servicio y revisarse al menos cada 12 meses. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.",
+      "enunciado": "Deberá realizarse una evaluación de riesgos del subsistema AVS antes de su entrada en servicio y revisarse al menos cada 12 meses",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.205",
+      "cited_clauses": [
+        "IS.I.OR.205"
+      ],
+      "verificacion": "Análisis",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-005",
+      "ubicacion": "AVS-SEC-005 (§4.2)",
+      "section_ref": "§4.2",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8138,
+        "y0": 9.084,
+        "x1": 7.441,
+        "y1": 9.435
+      },
+      "text": "AVS-SEC-005 - La evaluación de riesgos deberá considerar las interfaces del subsistema AVS con otras organizaciones, incluidos los centros de mantenimiento contratados. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.",
+      "enunciado": "La evaluación de riesgos deberá considerar las interfaces del subsistema AVS con otras organizaciones, incluidos los centros de mantenimiento contratados",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.205",
+      "cited_clauses": [
+        "IS.I.OR.205"
+      ],
+      "verificacion": "Análisis",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-006",
+      "ubicacion": "AVS-SEC-006 (§4.2)",
+      "section_ref": "§4.2",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8126,
+        "y0": 9.5273,
+        "x1": 7.4412,
+        "y1": 10.0429
+      },
+      "text": "AVS-SEC-006 - Los riesgos de nivel alto no podrán aceptarse sin tratamiento; su plan de tratamiento debe aprobarse en un máximo de 30 días desde su identiﬁcación. Tipo: Riesgo · IS.I.OR.210 · Verif.: Revisión documental.",
+      "enunciado": "Los riesgos de nivel alto no podrán aceptarse sin tratamiento; su plan de tratamiento debe aprobarse en un máximo de 30 días desde su identiﬁcación",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 30.0,
+          "unit": "d",
+          "raw": "30 días"
+        }
+      ],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-007",
+      "ubicacion": "AVS-SEC-007 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8107,
+        "y0": 0.6909,
+        "x1": 7.4434,
+        "y1": 1.0489
+      },
+      "text": "AVS-SEC-007 - Cada usuario del subsistema AVS dispondrá de un identiﬁcador único y personal; no se permiten cuentas compartidas. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Cada usuario del subsistema AVS dispondrá de un identiﬁcador único y personal; no se permiten cuentas compartidas",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-008",
+      "ubicacion": "AVS-SEC-008 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8155,
+        "y0": 1.1306,
+        "x1": 7.4402,
+        "y1": 1.4774
+      },
+      "text": "AVS-SEC-008 - Los derechos de acceso al subsistema AVS se revisarán al menos cada 6 meses. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Los derechos de acceso al subsistema AVS se revisarán al menos cada 6 meses",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 6.0,
+          "unit": "mes",
+          "raw": "6 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-009",
+      "ubicacion": "AVS-SEC-009 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8126,
+        "y0": 1.5703,
+        "x1": 7.4442,
+        "y1": 1.9138
+      },
+      "text": "AVS-SEC-009 - Todo acceso remoto al subsistema AVS exigirá autenticación multifactor, sin excepciones. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.",
+      "enunciado": "Todo acceso remoto al subsistema AVS exigirá autenticación multifactor, sin excepciones",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Prueba",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-010",
+      "ubicacion": "AVS-SEC-010 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.814,
+        "y0": 2.0107,
+        "x1": 7.4373,
+        "y1": 2.3502
+      },
+      "text": "AVS-SEC-010 - Las cuentas se bloquearán tras 5 intentos fallidos consecutivos de autenticación. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.",
+      "enunciado": "Las cuentas se bloquearán tras 5 intentos fallidos consecutivos de autenticación",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Prueba",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-011",
+      "ubicacion": "AVS-SEC-011 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8099,
+        "y0": 2.4509,
+        "x1": 7.443,
+        "y1": 2.7978
+      },
+      "text": "AVS-SEC-011 - La sesión de los puestos de operación se bloqueará automáticamente tras 30 minutos de inactividad. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.",
+      "enunciado": "La sesión de los puestos de operación se bloqueará automáticamente tras 30 minutos de inactividad",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Prueba",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 30.0,
+          "unit": "min",
+          "raw": "30 minutos"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-012",
+      "ubicacion": "AVS-SEC-012 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8139,
+        "y0": 2.8868,
+        "x1": 7.4432,
+        "y1": 3.2392
+      },
+      "text": "AVS-SEC-012 - Las contraseñas de los usuarios del subsistema AVS tendrán una longitud mínima de 10 caracteres. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.",
+      "enunciado": "Las contraseñas de los usuarios del subsistema AVS tendrán una longitud mínima de 10 caracteres",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Prueba",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 10.0,
+          "unit": "caracteres",
+          "raw": "10 caracteres"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-013",
+      "ubicacion": "AVS-SEC-013 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8142,
+        "y0": 3.3258,
+        "x1": 7.4366,
+        "y1": 3.681
+      },
+      "text": "AVS-SEC-013 - Las cuentas privilegiadas se gestionarán conforme a PR-SEC-020 y se registrará todo su uso. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Las cuentas privilegiadas se gestionarán conforme a PR-SEC-020 y se registrará todo su uso",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [
+        "PR-SEC-020"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-014",
+      "ubicacion": "AVS-SEC-014 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8123,
+        "y0": 3.7701,
+        "x1": 7.4414,
+        "y1": 4.1192
+      },
+      "text": "AVS-SEC-014 - Los accesos del personal que cause baja o cambie de función se revocarán en un plazo máximo de 72 horas. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Los accesos del personal que cause baja o cambie de función se revocarán en un plazo máximo de 72 horas",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 72.0,
+          "unit": "h",
+          "raw": "72 horas"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-015",
+      "ubicacion": "AVS-SEC-015 (§4.3)",
+      "section_ref": "§4.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8107,
+        "y0": 4.2027,
+        "x1": 7.4432,
+        "y1": 4.5515
+      },
+      "text": "AVS-SEC-015 - El uso del acceso de emergencia se revisará en un máximo de 5 días tras su utilización. Tipo: Acceso · IS.I.OR.210.",
+      "enunciado": "El uso del acceso de emergencia se revisará en un máximo de 5 días tras su utilización",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 5.0,
+          "unit": "d",
+          "raw": "5 días"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-016",
+      "ubicacion": "AVS-SEC-016 (§4.4)",
+      "section_ref": "§4.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8126,
+        "y0": 5.2231,
+        "x1": 7.442,
+        "y1": 5.5956
+      },
+      "text": "AVS-SEC-016 - Las comunicaciones del enlace táctico se cifrarán con TLS 1.2 o superior, o con un mecanismo equivalente aprobado por el RSI. Tipo: Criptografía · IS.I.OR.210 · Verif.: Prueba.",
+      "enunciado": "Las comunicaciones del enlace táctico se cifrarán con TLS 1.2 o superior, o con un mecanismo equivalente aprobado por el RSI",
+      "tipo_req": "Criptografía",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Prueba",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-017",
+      "ubicacion": "AVS-SEC-017 (§4.4)",
+      "section_ref": "§4.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8143,
+        "y0": 5.6613,
+        "x1": 7.4462,
+        "y1": 6.0271
+      },
+      "text": "AVS-SEC-017 - Las claves criptográﬁcas del subsistema AVS se rotarán al menos cada 12 meses. Tipo: Criptografía · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Las claves criptográﬁcas del subsistema AVS se rotarán al menos cada 12 meses",
+      "tipo_req": "Criptografía",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-018",
+      "ubicacion": "AVS-SEC-018 (§4.4)",
+      "section_ref": "§4.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8129,
+        "y0": 6.1036,
+        "x1": 7.4413,
+        "y1": 6.4661
+      },
+      "text": "AVS-SEC-018 - Las claves maestras se custodiarán en un módulo de seguridad hardware con control de acceso dual. Tipo: Criptografía · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Las claves maestras se custodiarán en un módulo de seguridad hardware con control de acceso dual",
+      "tipo_req": "Criptografía",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-019",
+      "ubicacion": "AVS-SEC-019 (§4.4)",
+      "section_ref": "§4.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8128,
+        "y0": 6.5416,
+        "x1": 7.434,
+        "y1": 6.9025
+      },
+      "text": "AVS-SEC-019 - Las copias de seguridad de la conﬁguración de misión deberían cifrarse cuando sea posible. Tipo: Criptografía · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Las copias de seguridad de la conﬁguración de misión deberían cifrarse cuando sea posible",
+      "tipo_req": "Criptografía",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "cuando sea posible"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-020",
+      "ubicacion": "AVS-SEC-020 (§4.5)",
+      "section_ref": "§4.5",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8118,
+        "y0": 7.566,
+        "x1": 7.4439,
+        "y1": 7.9251
+      },
+      "text": "AVS-SEC-020 - Los registros de seguridad del subsistema AVS se conservarán al menos 24 meses y se protegerán frente a alteraciones. Tipo: Registro · IS.I.OR.245 · Verif.: Inspección.",
+      "enunciado": "Los registros de seguridad del subsistema AVS se conservarán al menos 24 meses y se protegerán frente a alteraciones",
+      "tipo_req": "Registro",
+      "clausula_declarada": "IS.I.OR.245",
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 24.0,
+          "unit": "mes",
+          "raw": "24 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-021",
+      "ubicacion": "AVS-SEC-021 (§4.6)",
+      "section_ref": "§4.6",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8121,
+        "y0": 8.583,
+        "x1": 7.4418,
+        "y1": 8.9318
+      },
+      "text": "AVS-SEC-021 - La respuesta a los incidentes de severidad alta se iniciará en un máximo de 12 horas desde su detección. Tipo: Incidentes · IS.I.OR.220 · Verif.: Análisis.",
+      "enunciado": "La respuesta a los incidentes de severidad alta se iniciará en un máximo de 12 horas desde su detección",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.220",
+      "cited_clauses": [
+        "IS.I.OR.220"
+      ],
+      "verificacion": "Análisis",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "h",
+          "raw": "12 horas"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-022",
+      "ubicacion": "AVS-SEC-022 (§4.6)",
+      "section_ref": "§4.6",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8117,
+        "y0": 9.0219,
+        "x1": 7.4434,
+        "y1": 9.3613
+      },
+      "text": "AVS-SEC-022 - Los incidentes se clasiﬁcarán según PR-SEC-012 y se tratarán conforme a AVS-SEC-099. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.",
+      "enunciado": "Los incidentes se clasiﬁcarán según PR-SEC-012 y se tratarán conforme a AVS-SEC-099",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.220",
+      "cited_clauses": [
+        "IS.I.OR.220"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [
+        "AVS-SEC-099",
+        "PR-SEC-012"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-023",
+      "ubicacion": "AVS-SEC-023 (§4.6)",
+      "section_ref": "§4.6",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8121,
+        "y0": 9.4617,
+        "x1": 7.4391,
+        "y1": 9.8128
+      },
+      "text": "AVS-SEC-023 - Todo incidente se comunicará al RSI a través del esquema de reporte interno en cuanto se detecte. Tipo: Incidentes · IS.I.OR.215 · Verif.: Revisión documental.",
+      "enunciado": "Todo incidente se comunicará al RSI a través del esquema de reporte interno en cuanto se detecte",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.215",
+      "cited_clauses": [
+        "IS.I.OR.215"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-024",
+      "ubicacion": "AVS-SEC-024 (§4.7)",
+      "section_ref": "§4.7",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.8128,
+        "y0": 10.4839,
+        "x1": 7.4447,
+        "y1": 10.8251
+      },
+      "text": "AVS-SEC-024 - Los contratos con proveedores que accedan al subsistema AVS incluirán el anexo de seguridad ANX-SEC-SUP y el derecho de auditoría de NIMBUS. Tipo: Proveedores · IS.I.OR.235 · Verif.: Revisión",
+      "enunciado": "Los contratos con proveedores que accedan al subsistema AVS incluirán el anexo de seguridad ANX-SEC-SUP y el derecho de auditoría de NIMBUS",
+      "tipo_req": "Proveedores",
+      "clausula_declarada": "IS.I.OR.235",
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": "Revisión",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": true
+    },
+    {
+      "req_id": "AVS-SEC-025",
+      "ubicacion": "AVS-SEC-025 (§4.7)",
+      "section_ref": "§4.7",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.816,
+        "y0": 0.9599,
+        "x1": 7.4428,
+        "y1": 1.3024
+      },
+      "text": "AVS-SEC-025 - Los proveedores notiﬁcarán a NIMBUS los incidentes de seguridad que le afecten en un máximo de 24 horas. Tipo: Proveedores · IS.I.OR.235 · Verif.: Revisión documental.",
+      "enunciado": "Los proveedores notiﬁcarán a NIMBUS los incidentes de seguridad que le afecten en un máximo de 24 horas",
+      "tipo_req": "Proveedores",
+      "clausula_declarada": "IS.I.OR.235",
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 24.0,
+          "unit": "h",
+          "raw": "24 horas"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-024",
+      "ubicacion": "AVS-SEC-024 (§4.8)",
+      "section_ref": "§4.8",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.8136,
+        "y0": 1.9737,
+        "x1": 7.443,
+        "y1": 2.3196
+      },
+      "text": "AVS-SEC-024 - El personal con acceso al subsistema AVS superará una formación en seguridad antes de recibir el acceso y la renovará cada 12 meses. Tipo: Personal · IS.I.OR.240 · Verif.: Inspección.",
+      "enunciado": "El personal con acceso al subsistema AVS superará una formación en seguridad antes de recibir el acceso y la renovará cada 12 meses",
+      "tipo_req": "Personal",
+      "clausula_declarada": "IS.I.OR.240",
+      "cited_clauses": [
+        "IS.I.OR.240"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": true
+    },
+    {
+      "req_id": "AVS-SEC-026",
+      "ubicacion": "AVS-SEC-026 (§4.8)",
+      "section_ref": "§4.8",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.8137,
+        "y0": 2.4111,
+        "x1": 7.4347,
+        "y1": 2.758
+      },
+      "text": "AVS-SEC-026 - La evaluación de la competencia tras la formación exigirá una puntuación mínima del 80 %. Tipo: Personal · IS.I.OR.255 · Verif.: Inspección.",
+      "enunciado": "La evaluación de la competencia tras la formación exigirá una puntuación mínima del 80 %",
+      "tipo_req": "Personal",
+      "clausula_declarada": "IS.I.OR.255",
+      "cited_clauses": [
+        "IS.I.OR.255"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 80.0,
+          "unit": "%",
+          "raw": "80 %"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-027",
+      "ubicacion": "AVS-SEC-027 (§4.9)",
+      "section_ref": "§4.9",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.8094,
+        "y0": 3.4261,
+        "x1": 7.4427,
+        "y1": 3.9551
+      },
+      "text": "AVS-SEC-027 - Todo cambio en el subsistema AVS se evaluará en su impacto de seguridad antes de su implantación y lo aprobará una persona distinta del solicitante. Tipo: Cambios · IS.I.OR.255 · Verif.: Revisión documental.",
+      "enunciado": "Todo cambio en el subsistema AVS se evaluará en su impacto de seguridad antes de su implantación y lo aprobará una persona distinta del solicitante",
+      "tipo_req": "Cambios",
+      "clausula_declarada": "IS.I.OR.255",
+      "cited_clauses": [
+        "IS.I.OR.255"
+      ],
+      "verificacion": "Revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-028",
+      "ubicacion": "AVS-SEC-028 (§4.10)",
+      "section_ref": "§4.10",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.8157,
+        "y0": 4.6233,
+        "x1": 7.4413,
+        "y1": 4.9876
+      },
+      "text": "AVS-SEC-028 - Las sesiones de mantenimiento remoto de los proveedores podrán realizarse con usuario y contraseña cuando la pasarela de mantenimiento no esté disponible. Tipo: Acceso · IS.I.OR.210 · Verif.: Prueba.",
+      "enunciado": "Las sesiones de mantenimiento remoto de los proveedores podrán realizarse con usuario y contraseña cuando la pasarela de mantenimiento no esté disponible",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Prueba",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "AVS-SEC-029",
+      "ubicacion": "AVS-SEC-029 (§4.10)",
+      "section_ref": "§4.10",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.813,
+        "y0": 5.065,
+        "x1": 7.4447,
+        "y1": 5.4234
+      },
+      "text": "AVS-SEC-029 - Las sesiones de mantenimiento remoto se grabarán y requerirán la aprobación previa del propietario del subsistema. Tipo: Acceso · IS.I.OR.210 · Verif.: Inspección.",
+      "enunciado": "Las sesiones de mantenimiento remoto se grabarán y requerirán la aprobación previa del propietario del subsistema",
+      "tipo_req": "Acceso",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "Inspección",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8222,
+        "y0": 0.8047,
+        "x1": 7.4438,
+        "y1": 2.121
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "SRS-SEC-AVS"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Especiﬁcación de requisitos de seguridad (SRS)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8246,
+        "y0": 3.8248,
+        "x1": 7.4402,
+        "y1": 4.4831
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-06-02",
+          "Autor": "R. Calvo",
+          "Cambios": "Primera edición"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2026-03-11",
+          "Autor": "R. Calvo",
+          "Cambios": "Revisión anual y nuevos requisitos de mantenimiento remoto"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8298,
+        "y0": 4.9922,
+        "x1": 7.4409,
+        "y1": 5.8647
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "R. Calvo",
+          "Fecha": "2026-03-11"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-03-16"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-03-18"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§1.3",
+      "caption": "Tabla 1. Documentos de referencia.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8164,
+        "y0": 8.5987,
+        "x1": 7.4421,
+        "y1": 10.1141
+      },
+      "regions": [],
+      "columns": [
+        "Ref.",
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Ref.": "[R1]",
+          "Código": "Reglamento (UE) 2023/203",
+          "Título": "Part-IS.I.OR — gestión de riesgos de seguridad de la información"
+        },
+        {
+          "Ref.": "[R2]",
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad"
+        },
+        {
+          "Ref.": "[R3]",
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política de seguridad de la información"
+        },
+        {
+          "Ref.": "[R4]",
+          "Código": "PR-SEC-012",
+          "Título": "Procedimiento de gestión de incidentes"
+        },
+        {
+          "Ref.": "[R5]",
+          "Código": "PR-SEC-020",
+          "Título": "Procedimiento de gestión de accesos"
+        },
+        {
+          "Ref.": "[R6]",
+          "Código": "ANX-SEC-SUP",
+          "Título": "Anexo de seguridad para proveedores"
+        }
+      ],
+      "row_ids": [
+        null,
+        "STD-SEC-001",
+        null,
+        "PR-SEC-012",
+        "PR-SEC-020",
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§1.3), «[R1]»",
+        "Tabla 1 (§1.3), STD-SEC-001",
+        "Tabla 1 (§1.3), «[R3]»",
+        "Tabla 1 (§1.3), PR-SEC-012",
+        "Tabla 1 (§1.3), PR-SEC-020",
+        "Tabla 1 (§1.3), «[R6]»"
+      ],
+      "id_column": "Código",
+      "merged_from": 1,
+      "row_check": "ok 3/3",
+      "column_types": {
+        "Ref.": "texto",
+        "Código": "id",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {
+          "Código": "Reglamento (UE) 2023/203"
+        },
+        {
+          "Código": "STD-SEC-001"
+        },
+        {
+          "Código": "ISMS-POL-NIMBUS"
+        },
+        {
+          "Código": "PR-SEC-012"
+        },
+        {
+          "Código": "PR-SEC-020"
+        },
+        {
+          "Código": "ANX-SEC-SUP"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2.2",
+      "caption": "Tabla 2. Inventario de activos del subsistema.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8183,
+        "y0": 1.9102,
+        "x1": 7.444,
+        "y1": 3.2172
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Activo",
+        "Propietario",
+        "Clasiﬁcación"
+      ],
+      "rows": [
+        {
+          "ID": "ACT-AVS-01",
+          "Activo": "Computador de misión",
+          "Propietario": "R. Calvo",
+          "Clasiﬁcación": "Restringido"
+        },
+        {
+          "ID": "ACT-AVS-02",
+          "Activo": "Terminal del enlace táctico",
+          "Propietario": "R. Calvo",
+          "Clasiﬁcación": "Restringido"
+        },
+        {
+          "ID": "ACT-AVS-03",
+          "Activo": "Consola de mantenimiento",
+          "Propietario": "S. Barrios",
+          "Clasiﬁcación": "Interno"
+        },
+        {
+          "ID": "ACT-AVS-04",
+          "Activo": "Planes de misión",
+          "Propietario": "N. Iturbe",
+          "Clasiﬁcación": "Restringido"
+        },
+        {
+          "ID": "ACT-AVS-05",
+          "Activo": "Claves del enlace",
+          "Propietario": "S. Barrios",
+          "Clasiﬁcación": "Restringido"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§2.2), «ACT-AVS-01»",
+        "Tabla 2 (§2.2), «ACT-AVS-02»",
+        "Tabla 2 (§2.2), «ACT-AVS-03»",
+        "Tabla 2 (§2.2), «ACT-AVS-04»",
+        "Tabla 2 (§2.2), «ACT-AVS-05»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "ID": "texto",
+        "Activo": "texto",
+        "Propietario": "persona",
+        "Clasiﬁcación": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Propietario": "R. Calvo",
+          "Clasiﬁcación": "restringido"
+        },
+        {
+          "Propietario": "R. Calvo",
+          "Clasiﬁcación": "restringido"
+        },
+        {
+          "Propietario": "S. Barrios",
+          "Clasiﬁcación": "interno"
+        },
+        {
+          "Propietario": "N. Iturbe",
+          "Clasiﬁcación": "restringido"
+        },
+        {
+          "Propietario": "S. Barrios",
+          "Clasiﬁcación": "restringido"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 3. Parámetros de seguridad del subsistema.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8161,
+        "y0": 4.1656,
+        "x1": 7.4406,
+        "y1": 5.4843
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Requisito"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Bloqueo de cuenta",
+          "Valor": "5 intentos",
+          "Requisito": "AVS-SEC-010"
+        },
+        {
+          "Parámetro": "Revisión de derechos de acceso",
+          "Valor": "6 meses",
+          "Requisito": "AVS-SEC-008"
+        },
+        {
+          "Parámetro": "Rotación de claves",
+          "Valor": "24 meses",
+          "Requisito": "AVS-SEC-017"
+        },
+        {
+          "Parámetro": "Conservación de registros",
+          "Valor": "24 meses",
+          "Requisito": "AVS-SEC-020"
+        },
+        {
+          "Parámetro": "Notiﬁcación de incidentes del proveedor",
+          "Valor": "24 horas",
+          "Requisito": "AVS-SEC-025"
+        }
+      ],
+      "row_ids": [
+        "AVS-SEC-010",
+        "AVS-SEC-008",
+        "AVS-SEC-017",
+        "AVS-SEC-020",
+        "AVS-SEC-025"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§3), AVS-SEC-010",
+        "Tabla 3 (§3), AVS-SEC-008",
+        "Tabla 3 (§3), AVS-SEC-017",
+        "Tabla 3 (§3), AVS-SEC-020",
+        "Tabla 3 (§3), AVS-SEC-025"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "faltan 6: AVS-SEC-001, AVS-SEC-002, AVS-SEC-003, AVS-SEC-004, AVS-SEC-005, AVS-SEC-006",
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "plazo",
+        "Requisito": "id"
+      },
+      "typed_rows": [
+        {
+          "Valor": null,
+          "Requisito": "AVS-SEC-010"
+        },
+        {
+          "Valor": {
+            "valor": 6.0,
+            "unidad": "mes",
+            "raw": "6 meses"
+          },
+          "Requisito": "AVS-SEC-008"
+        },
+        {
+          "Valor": {
+            "valor": 24.0,
+            "unidad": "mes",
+            "raw": "24 meses"
+          },
+          "Requisito": "AVS-SEC-017"
+        },
+        {
+          "Valor": {
+            "valor": 24.0,
+            "unidad": "mes",
+            "raw": "24 meses"
+          },
+          "Requisito": "AVS-SEC-020"
+        },
+        {
+          "Valor": {
+            "valor": 24.0,
+            "unidad": "h",
+            "raw": "24 horas"
+          },
+          "Requisito": "AVS-SEC-025"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Interfaces del subsistema.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.8179,
+        "y0": 6.1238,
+        "x1": 7.4416,
+        "y1": 7.2072
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Extremo remoto",
+        "Protocolo",
+        "Autenticación",
+        "Cifrado"
+      ],
+      "rows": [
+        {
+          "ID": "IF-AVS-01",
+          "Extremo remoto": "Estación de control C2L",
+          "Protocolo": "TLS 1.3",
+          "Autenticación": "Mutua por certiﬁcado",
+          "Cifrado": "AES-256"
+        },
+        {
+          "ID": "IF-AVS-02",
+          "Extremo remoto": "Servicio de identidad IAM",
+          "Protocolo": "TLS 1.2",
+          "Autenticación": "Certiﬁcado",
+          "Cifrado": "AES-256"
+        },
+        {
+          "ID": "IF-AVS-03",
+          "Extremo remoto": "Centro de mantenimiento Rapace",
+          "Protocolo": "TLS 1.0",
+          "Autenticación": "Usuario y contraseña",
+          "Cifrado": "AES-128"
+        },
+        {
+          "ID": "IF-AVS-04",
+          "Extremo remoto": "Monitorización SLM",
+          "Protocolo": "Syslog sobre TLS 1.2",
+          "Autenticación": "Mutua por certiﬁcado",
+          "Cifrado": "AES-256"
+        }
+      ],
+      "row_ids": [
+        "IF-AVS-01",
+        "IF-AVS-02",
+        "IF-AVS-03",
+        "IF-AVS-04"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), IF-AVS-01",
+        "Tabla 4 (§5), IF-AVS-02",
+        "Tabla 4 (§5), IF-AVS-03",
+        "Tabla 4 (§5), IF-AVS-04"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "ok 4/4",
+      "column_types": {
+        "ID": "id",
+        "Extremo remoto": "texto",
+        "Protocolo": "texto",
+        "Autenticación": "texto",
+        "Cifrado": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "ID": "IF-AVS-01",
+          "Cifrado": "aes-256"
+        },
+        {
+          "ID": "IF-AVS-02",
+          "Cifrado": "aes-256"
+        },
+        {
+          "ID": "IF-AVS-03",
+          "Cifrado": "aes-128"
+        },
+        {
+          "ID": "IF-AVS-04",
+          "Cifrado": "aes-256"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 5. Matriz de veriﬁcación.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.8086,
+        "y0": 7.9116,
+        "x1": 7.4373,
+        "y1": 9.2079
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fase",
+        "Criterio de aceptación"
+      ],
+      "rows": [
+        {
+          "Requisito": "AVS-SEC-004",
+          "Método": "Análisis",
+          "Fase": "Diseño",
+          "Criterio de aceptación": "Evaluación aprobada y en plazo"
+        },
+        {
+          "Requisito": "AVS-SEC-009",
+          "Método": "Prueba",
+          "Fase": "Integración",
+          "Criterio de aceptación": "Acceso remoto rechazado sin segundo factor"
+        },
+        {
+          "Requisito": "AVS-SEC-016",
+          "Método": "Prueba",
+          "Fase": "Integración",
+          "Criterio de aceptación": "Negociación TLS ≥ 1.2"
+        },
+        {
+          "Requisito": "AVS-SEC-020",
+          "Método": "Inspección",
+          "Fase": "Operación",
+          "Criterio de aceptación": "Registros de 24 meses íntegros"
+        },
+        {
+          "Requisito": "AVS-SEC-027",
+          "Método": "Revisión documental",
+          "Fase": "Operación",
+          "Criterio de aceptación": "Cambios con evaluación previa"
+        }
+      ],
+      "row_ids": [
+        "AVS-SEC-004",
+        "AVS-SEC-009",
+        "AVS-SEC-016",
+        "AVS-SEC-020",
+        "AVS-SEC-027"
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§6), AVS-SEC-004",
+        "Tabla 5 (§6), AVS-SEC-009",
+        "Tabla 5 (§6), AVS-SEC-016",
+        "Tabla 5 (§6), AVS-SEC-020",
+        "Tabla 5 (§6), AVS-SEC-027"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "faltan 5: AVS-SEC-024, AVS-SEC-025, AVS-SEC-026, AVS-SEC-028, AVS-SEC-029",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "texto",
+        "Fase": "texto",
+        "Criterio de aceptación": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "AVS-SEC-004"
+        },
+        {
+          "Requisito": "AVS-SEC-009"
+        },
+        {
+          "Requisito": "AVS-SEC-016"
+        },
+        {
+          "Requisito": "AVS-SEC-020"
+        },
+        {
+          "Requisito": "AVS-SEC-027"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "AVS-SEC-001",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "AVS-SEC-003",
+      "destino": "STD-SEC-001",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "AVS-SEC-013",
+      "destino": "PR-SEC-020",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "AVS-SEC-022",
+      "destino": "AVS-SEC-099",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "AVS-SEC-022",
+      "destino": "PR-SEC-012",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "AVS-SEC-024",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4.1",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4.1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4.3",
+      "destino": "PR-SEC-020",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4.6",
+      "destino": "PR-SEC-012",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4.7",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ACT-AVS-01",
+    "ACT-AVS-02",
+    "ACT-AVS-03",
+    "ACT-AVS-04",
+    "ACT-AVS-05",
+    "ANX-SEC-SUP",
+    "ISMS-POL-NIMBUS",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "AVS-SEC-001",
+    "AVS-SEC-002",
+    "AVS-SEC-003",
+    "AVS-SEC-004",
+    "AVS-SEC-005",
+    "AVS-SEC-006",
+    "AVS-SEC-007",
+    "AVS-SEC-008",
+    "AVS-SEC-009",
+    "AVS-SEC-010",
+    "AVS-SEC-011",
+    "AVS-SEC-012",
+    "AVS-SEC-013",
+    "AVS-SEC-014",
+    "AVS-SEC-015",
+    "AVS-SEC-016",
+    "AVS-SEC-017",
+    "AVS-SEC-018",
+    "AVS-SEC-019",
+    "AVS-SEC-020",
+    "AVS-SEC-021",
+    "AVS-SEC-022",
+    "AVS-SEC-023",
+    "AVS-SEC-024",
+    "AVS-SEC-025",
+    "AVS-SEC-026",
+    "AVS-SEC-027",
+    "AVS-SEC-028",
+    "AVS-SEC-029",
+    "AVS-SEC-099",
+    "IF-AVS-01",
+    "IF-AVS-02",
+    "IF-AVS-03",
+    "IF-AVS-04",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "N. Iturbe",
+    "R. Calvo",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "IDs de requisito duplicados: AVS-SEC-024",
+    "Tabla 3: faltan 6: AVS-SEC-001, AVS-SEC-002, AVS-SEC-003, AVS-SEC-004, AVS-SEC-005, AVS-SEC-006",
+    "Tabla 5: faltan 5: AVS-SEC-024, AVS-SEC-025, AVS-SEC-026, AVS-SEC-028, AVS-SEC-029",
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

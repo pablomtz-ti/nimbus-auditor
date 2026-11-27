@@ -1,0 +1,157 @@
+{
+ "schema_version": "1.0",
+ "run_id": "1b0c7b98",
+ "started_at": "2026-11-25T18:08:34.724136+00:00",
+ "input_dir": "mock",
+ "total_seconds": 1.7,
+ "corpus_rules": {
+  "std_code": "STD-SEC-001",
+  "std_version": "3.0",
+  "std_params": {
+   "vuln_correccion_critica": {
+    "key": "vuln_correccion_critica",
+    "label": "Corrección de vulnerabilidades críticas",
+    "value": 7.0,
+    "unit": "d",
+    "direction": "max",
+    "scope": "crítica",
+    "source_ref": "STD-SEC-001 v3.0 (MOCK)"
+   },
+   "vuln_correccion_alta": {
+    "key": "vuln_correccion_alta",
+    "label": "Corrección de vulnerabilidades altas",
+    "value": 30.0,
+    "unit": "d",
+    "direction": "max",
+    "scope": "alta",
+    "source_ref": "STD-SEC-001 v3.0 (MOCK)"
+   },
+   "vuln_correccion_media": {
+    "key": "vuln_correccion_media",
+    "label": "Corrección de vulnerabilidades medias",
+    "value": 90.0,
+    "unit": "d",
+    "direction": "max",
+    "scope": "media",
+    "source_ref": "STD-SEC-001 v3.0 (MOCK)"
+   },
+   "revocacion_acceso_baja": {
+    "key": "revocacion_acceso_baja",
+    "label": "Revocación de accesos tras baja",
+    "value": 24.0,
+    "unit": "h",
+    "direction": "max",
+    "scope": null,
+    "source_ref": "STD-SEC-001 v3.0 (MOCK)"
+   },
+   "bloqueo_sesion_inactividad": {
+    "key": "bloqueo_sesion_inactividad",
+    "label": "Bloqueo de sesión por inactividad",
+    "value": 15.0,
+    "unit": "min",
+    "direction": "max",
+    "scope": null,
+    "source_ref": "STD-SEC-001 v3.0 (MOCK)"
+   }
+  },
+  "master_list": {
+   "STD-SEC-001": {
+    "doc_code": "STD-SEC-001",
+    "version": "3.0",
+    "status": "En vigor",
+    "in_force": true
+   },
+   "REG-VUL-2026": {
+    "doc_code": "REG-VUL-2026",
+    "version": "1.0",
+    "status": "En vigor",
+    "in_force": true
+   },
+   "SRS-SEC-C2L": {
+    "doc_code": "SRS-SEC-C2L",
+    "version": "2.0",
+    "status": "En vigor",
+    "in_force": true
+   }
+  },
+  "warnings": [
+   "MOCK"
+  ]
+ },
+ "docs": [
+  {
+   "doc_code": "REG-VUL-2026",
+   "family": "05_registros_operativos",
+   "seconds": 0.02,
+   "n_defecto": 2,
+   "n_revisar": 0,
+   "error": null
+  },
+  {
+   "doc_code": "SRS-SEC-C2L",
+   "family": "01_especificaciones",
+   "seconds": 0.01,
+   "n_defecto": 0,
+   "n_revisar": 0,
+   "error": null
+  }
+ ],
+ "findings": [
+  {
+   "documento": "REG-VUL-2026",
+   "ubicacion": "Tabla 1, VUL-2026-071",
+   "tipo": "No cumple",
+   "clausula": "IS.I.OR.210",
+   "justificacion": "Vulnerabilidad crítica corregida a los 61 días; el máximo es de 7 días (STD-SEC-001 v3.0 (MOCK)).",
+   "finding_id": "226ef56ba755",
+   "canal": "tabla",
+   "source": "rule",
+   "source_rule": "vulnerabilidades.plazo_correccion",
+   "evidence_quote": "VUL-2026-071 | Crítica | 2026-02-01 → 2026-04-03",
+   "evidence_page": 1,
+   "norm_refs": [
+    "STD-SEC-001 v3.0 (MOCK)"
+   ],
+   "related_docs": [],
+   "figure_png": null,
+   "confidence": 0.95,
+   "auditor_model": null,
+   "verifier_model": null,
+   "verifier_verdict": "no_verificado",
+   "status": "defecto",
+   "match_keys": [
+    "VUL-2026-071",
+    "Tabla 1"
+   ],
+   "notes": []
+  },
+  {
+   "documento": "REG-VUL-2026",
+   "ubicacion": "Tabla 1, VUL-2026-211",
+   "tipo": "No cumple",
+   "clausula": "IS.I.OR.210",
+   "justificacion": "Vulnerabilidad alta corregida a los 65 días; el máximo es de 30 días (STD-SEC-001 v3.0 (MOCK)).",
+   "finding_id": "aafa93984426",
+   "canal": "tabla",
+   "source": "rule",
+   "source_rule": "vulnerabilidades.plazo_correccion",
+   "evidence_quote": "VUL-2026-211 | Alta | 2026-05-02 → 2026-07-06",
+   "evidence_page": 1,
+   "norm_refs": [
+    "STD-SEC-001 v3.0 (MOCK)"
+   ],
+   "related_docs": [],
+   "figure_png": null,
+   "confidence": 0.95,
+   "auditor_model": null,
+   "verifier_model": null,
+   "verifier_verdict": "no_verificado",
+   "status": "defecto",
+   "match_keys": [
+    "VUL-2026-211",
+    "Tabla 1"
+   ],
+   "notes": []
+  }
+ ]
+}

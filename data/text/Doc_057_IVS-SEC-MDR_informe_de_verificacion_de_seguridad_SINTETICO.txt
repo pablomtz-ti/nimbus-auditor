@@ -1,0 +1,737 @@
+<<PAGE 1>>
+Informe de Verificación de Seguridad
+Subsistema MDR — Repositorio de Datos de Misión
+Documento
+IVS-SEC-MDR
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de verificación
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-03-06
+G. Rivas
+Borrador inicial
+1.0
+2026-06-19
+T. Herrero
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+T. Herrero
+2026-06-19
+Revisado
+M. Arroyo (RSI)
+2026-06-22
+Aprobado
+E. Pascual (Dirección)
+2026-06-25
+1. Objeto
+Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema MDR definidos en SRS-SEC-MDR. Cada requisito se ha verificado
+con el método que le asigna la especificación.
+IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+El plan de verificación se aprobó el 2026-04-10 y la campaña finalizó el 2026-06-09. Todas las actividades de verificación se realizaron entre ambas fechas.
+2. Entorno y equipo de verificación
+Tabla 1. Equipo de verificación.
+Función
+Persona
+Responsable de verificación
+V. Jurado
+Ingeniero de pruebas
+X. Montiel
+Representante de seguridad
+M. Arroyo
+Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros
+se realizaron con personal de operación.
+3. Resumen de resultados
+Tabla 2. Resumen de resultados.
+Resultado
+Número de requisitos
+Conforme
+99
+No conforme
+0
+Total verificados
+99
+4. Resultados por requisito
+Tabla 3. Resultados de la verificación.
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+MDR-SEC-001
+Revisión documental
+2026-05-23
+Conforme
+EV-MDR-834
+—
+MDR-SEC-002
+Revisión documental
+2026-05-07
+Conforme
+EV-MDR-486
+—
+MDR-SEC-003
+Revisión documental
+2026-05-24
+Conforme
+EV-MDR-509
+—
+MDR-SEC-004
+Revisión documental
+2026-05-04
+Conforme
+—
+—
+MDR-SEC-005
+Revisión documental
+2026-04-23
+Conforme
+EV-MDR-596
+—
+IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+MDR-SEC-006
+Análisis
+2026-05-06
+Conforme
+EV-MDR-184
+—
+MDR-SEC-007
+Análisis
+2026-05-23
+Conforme
+EV-MDR-736
+—
+MDR-SEC-008
+Revisión documental
+2026-04-16
+Conforme
+EV-MDR-283
+—
+MDR-SEC-009
+Inspección
+2026-06-04
+Conforme
+EV-MDR-868
+—
+MDR-SEC-010
+Revisión documental
+2026-05-02
+Conforme
+EV-MDR-978
+—
+MDR-SEC-011
+Revisión documental
+2026-05-14
+Conforme
+EV-MDR-618
+—
+MDR-SEC-012
+Revisión documental
+2026-05-24
+Conforme
+EV-MDR-696
+—
+MDR-SEC-013
+Prueba técnica
+2026-04-21
+No conforme
+EV-MDR-393
+Véase la tabla de desviaciones
+MDR-SEC-014
+Prueba técnica
+2026-05-06
+Conforme
+EV-MDR-442
+—
+MDR-SEC-015
+Inspección
+2026-05-18
+Conforme
+EV-MDR-707
+—
+MDR-SEC-016
+Revisión documental
+2026-04-22
+Conforme
+EV-MDR-369
+—
+MDR-SEC-017
+Inspección
+2026-05-20
+Conforme
+EV-MDR-411
+—
+MDR-SEC-019
+Prueba técnica
+2026-05-27
+Conforme
+EV-MDR-798
+—
+MDR-SEC-020
+Inspección
+2026-04-20
+Conforme
+EV-MDR-427
+—
+MDR-SEC-021
+Prueba técnica
+2026-05-25
+Conforme
+EV-MDR-907
+—
+MDR-SEC-022
+Inspección
+2026-01-21
+Conforme
+EV-MDR-384
+—
+MDR-SEC-023
+Prueba técnica
+2026-05-15
+Conforme
+EV-MDR-138
+—
+MDR-SEC-024
+Inspección
+2026-05-18
+Conforme
+EV-MDR-334
+—
+MDR-SEC-025
+Revisión documental
+2026-05-24
+Conforme
+EV-MDR-924
+—
+MDR-SEC-026
+Revisión documental
+2026-05-06
+Conforme
+EV-MDR-356
+—
+MDR-SEC-027
+Prueba técnica
+2026-04-30
+Conforme
+EV-MDR-306
+—
+MDR-SEC-028
+Prueba técnica
+2026-04-15
+Conforme
+EV-MDR-934
+—
+MDR-SEC-029
+Revisión documental
+2026-05-20
+Conforme
+EV-MDR-606
+—
+MDR-SEC-030
+Inspección
+2026-04-19
+Conforme
+EV-MDR-836
+—
+MDR-SEC-031
+Revisión documental
+2026-05-10
+Conforme
+EV-MDR-260
+—
+MDR-SEC-032
+Revisión documental
+2026-05-27
+Conforme
+EV-MDR-408
+—
+MDR-SEC-033
+Revisión documental
+2026-05-18
+Conforme
+EV-MDR-460
+—
+MDR-SEC-034
+Prueba técnica
+2026-05-18
+Conforme
+EV-MDR-244
+—
+MDR-SEC-035
+Prueba técnica
+2026-04-29
+Conforme
+EV-MDR-119
+—
+MDR-SEC-036
+Inspección
+2026-04-25
+Conforme
+EV-MDR-540
+—
+IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+MDR-SEC-037
+Revisión documental
+2026-06-04
+Conforme
+EV-MDR-981
+—
+MDR-SEC-038
+Prueba técnica
+2026-05-29
+Conforme
+EV-MDR-652
+—
+MDR-SEC-039
+Prueba técnica
+2026-04-16
+Conforme
+EV-MDR-305
+—
+MDR-SEC-040
+Prueba técnica
+2026-05-18
+Conforme
+EV-MDR-870
+—
+MDR-SEC-041
+Revisión documental
+2026-05-05
+Conforme
+EV-MDR-862
+—
+MDR-SEC-042
+Inspección
+2026-06-04
+Conforme
+EV-MDR-536
+—
+MDR-SEC-983
+Prueba técnica
+2026-04-30
+Conforme
+EV-MDR-234
+—
+MDR-SEC-043
+Prueba técnica
+2026-05-01
+Conforme
+EV-MDR-756
+—
+MDR-SEC-044
+Revisión documental
+2026-05-27
+No conforme
+EV-MDR-539
+Véase la tabla de desviaciones
+MDR-SEC-045
+Simulacro
+2026-05-05
+Conforme
+EV-MDR-915
+—
+MDR-SEC-047
+Simulacro
+2026-04-24
+Conforme
+EV-MDR-398
+—
+MDR-SEC-048
+Prueba técnica
+2026-06-04
+Conforme
+EV-MDR-452
+—
+MDR-SEC-049
+Revisión documental
+2026-05-04
+Conforme
+EV-MDR-710
+—
+MDR-SEC-050
+Revisión documental
+2026-05-27
+Conforme
+EV-MDR-921
+—
+MDR-SEC-051
+Simulacro
+2026-05-20
+Conforme
+EV-MDR-223
+—
+MDR-SEC-053
+Revisión documental
+2026-05-11
+Conforme
+EV-MDR-579
+—
+MDR-SEC-054
+Revisión documental
+2026-05-20
+Conforme
+EV-MDR-911
+—
+MDR-SEC-055
+Revisión documental
+2026-04-27
+Conforme
+EV-MDR-399
+—
+MDR-SEC-056
+Revisión documental
+2026-06-01
+Conforme
+EV-MDR-451
+—
+MDR-SEC-057
+Revisión documental
+2026-04-24
+Conforme
+EV-MDR-467
+—
+MDR-SEC-058
+Revisión documental
+2026-05-14
+Conforme
+EV-MDR-343
+—
+MDR-SEC-059
+Revisión documental
+2026-04-18
+Conforme
+EV-MDR-881
+—
+MDR-SEC-060
+Revisión documental
+2026-05-14
+Conforme
+EV-MDR-201
+—
+MDR-SEC-061
+Revisión documental
+2026-05-22
+Conforme
+EV-MDR-529
+—
+MDR-SEC-062
+Análisis
+2026-05-12
+Conforme
+EV-MDR-760
+—
+MDR-SEC-063
+Revisión documental
+2026-05-14
+Conforme
+EV-MDR-601
+—
+MDR-SEC-064
+Revisión documental
+2026-04-14
+Conforme
+EV-MDR-695
+—
+MDR-SEC-065
+Revisión documental
+2026-06-01
+Conforme
+EV-MDR-219
+—
+MDR-SEC-066
+Inspección
+2026-04-27
+Conforme
+EV-MDR-571
+—
+MDR-SEC-067
+Revisión documental
+2026-04-15
+Conforme
+EV-MDR-728
+—
+IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+MDR-SEC-068
+Revisión documental
+2026-05-17
+Conforme
+EV-MDR-576
+—
+MDR-SEC-069
+Prueba técnica
+2026-05-28
+Conforme
+EV-MDR-597
+—
+MDR-SEC-070
+Inspección
+2026-04-28
+Conforme
+EV-MDR-679
+—
+MDR-SEC-071
+Inspección
+2026-05-26
+Conforme
+EV-MDR-850
+—
+MDR-SEC-072
+Prueba técnica
+2026-04-16
+Conforme
+EV-MDR-840
+—
+MDR-SEC-073
+Inspección
+2026-05-04
+No conforme
+EV-MDR-406
+Véase la tabla de desviaciones
+MDR-SEC-074
+Prueba técnica
+2026-05-27
+Conforme
+EV-MDR-805
+—
+MDR-SEC-075
+Prueba técnica
+2026-05-30
+Conforme
+EV-MDR-135
+—
+MDR-SEC-076
+Prueba técnica
+2026-05-14
+Conforme
+EV-MDR-377
+—
+MDR-SEC-077
+Revisión documental
+2026-05-13
+Conforme
+EV-MDR-204
+—
+MDR-SEC-078
+Prueba técnica
+2026-04-13
+Conforme
+EV-MDR-666
+—
+MDR-SEC-079
+Revisión documental
+2026-04-16
+Conforme
+EV-MDR-477
+—
+MDR-SEC-080
+Prueba técnica
+2026-04-29
+Conforme
+EV-MDR-168
+—
+MDR-SEC-081
+Inspección
+2026-05-30
+Conforme
+EV-MDR-421
+—
+MDR-SEC-082
+Revisión documental
+2026-04-26
+Conforme
+EV-MDR-140
+—
+MDR-SEC-083
+Inspección
+2026-05-17
+Conforme
+EV-MDR-595
+—
+MDR-SEC-084
+Prueba técnica
+2026-04-25
+Conforme
+EV-MDR-821
+—
+MDR-SEC-085
+Inspección
+2026-05-25
+Conforme
+EV-MDR-854
+—
+MDR-SEC-086
+Revisión documental
+2026-04-30
+Conforme
+EV-MDR-913
+—
+MDR-SEC-087
+Simulacro
+2026-04-16
+Conforme
+EV-MDR-928
+—
+MDR-SEC-088
+Revisión documental
+2026-04-25
+Conforme
+EV-MDR-843
+—
+MDR-SEC-089
+Inspección
+2026-04-13
+Conforme
+EV-MDR-178
+—
+MDR-SEC-090
+Prueba técnica
+2026-05-13
+Conforme
+EV-MDR-708
+—
+MDR-SEC-091
+Revisión documental
+2026-04-20
+Conforme
+EV-MDR-256
+—
+MDR-SEC-092
+Inspección
+2026-04-15
+Conforme
+EV-MDR-925
+—
+MDR-SEC-093
+Prueba técnica
+2026-04-18
+Conforme
+EV-MDR-977
+—
+MDR-SEC-095
+Revisión documental
+2026-05-02
+Conforme
+EV-MDR-333
+—
+MDR-SEC-096
+Revisión documental
+2026-05-11
+Conforme
+—
+—
+MDR-SEC-097
+Prueba técnica
+2026-05-15
+Conforme
+EV-MDR-338
+—
+MDR-SEC-098
+Prueba técnica
+2026-05-17
+Conforme
+EV-MDR-591
+—
+IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+MDR-SEC-099
+Prueba técnica
+2026-05-28
+Conforme
+EV-MDR-209
+—
+MDR-SEC-100
+Revisión documental
+2026-04-24
+Conforme
+EV-MDR-762
+—
+MDR-SEC-101
+Prueba técnica
+2026-04-27
+Conforme
+EV-MDR-179
+—
+MDR-SEC-102
+Revisión documental
+2026-05-09
+Conforme
+EV-MDR-336
+—
+5. Desviaciones
+Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.
+Tabla 4. Desviaciones abiertas.
+ID
+Requisito
+Descripción
+Responsable
+Fecha comprometida
+DSV-MDR-02
+MDR-SEC-073
+El comportamiento observado no satisface el criterio de aceptación
+G. Rivas
+2026-07-16
+DSV-MDR-03
+MDR-SEC-013
+El comportamiento observado no satisface el criterio de aceptación
+H. Salcedo
+2026-08-28
+6. Conclusión
+Todos los requisitos de seguridad del subsistema MDR han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.
+Fin del documento IVS-SEC-MDR v1.0.
+IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

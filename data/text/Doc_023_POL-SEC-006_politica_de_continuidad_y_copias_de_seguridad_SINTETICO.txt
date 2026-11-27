@@ -1,0 +1,273 @@
+<<PAGE 1>>
+Política de Continuidad y Copias de
+Seguridad
+NIMBUS Aerospace
+Documento
+POL-SEC-006
+Versión
+2.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Política temática
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210 / .220
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-08-28
+H. Salcedo
+Borrador inicial
+1.0
+2025-12-03
+K. Vidal
+Primera emisión aprobada
+2.0
+2026-03-10
+R. Ferrer
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+R. Ferrer
+2026-03-10
+Revisado
+M. Arroyo (RSI)
+2026-03-13
+Aprobado
+E. Pascual (Dirección)
+2026-03-16
+1. Objeto
+Esta política establece las directrices para garantizar la recuperación de los sistemas y de la
+información tras un incidente de seguridad. Se aplica junto con el procedimiento PR-SEC-023.
+Part-IS exige que la organización sea capaz no solo de detectar y responder a los incidentes, sino
+también de recuperarse de ellos. La recuperación depende de disponer de copias de seguridad
+válidas, probadas y protegidas frente al mismo incidente que afecta a los datos originales.
+2. Alcance
+Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS
+de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los
+parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece
+en caso de discrepancia.
+POL-SEC-006 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+3. Documentos relacionados
+Tabla 1. Documentos relacionados.
+Código
+Título
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Directriz
+Regla de obligado cumplimiento identificada como DIR-nn
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Excepción
+Autorización temporal y documentada para no aplicar una directriz
+Sistema
+Cualquier sistema de información incluido en el alcance del ISMS
+5. Principios
+Todo sistema dentro del alcance dispone de copias de seguridad.
+Al menos una copia se conserva fuera de línea o inmutable.
+Una copia que no se ha probado no se considera válida.
+Los objetivos de recuperación se definen y se aprueban.
+La continuidad se ensaya de forma periódica.
+6. Obligaciones del personal
+Conocer y aplicar las directrices de esta política que afectan a su función.
+Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad
+que detecte.
+No desactivar ni eludir las medidas de seguridad implantadas.
+Colaborar en las auditorías y en las revisiones que afecten a su área.
+7. Directrices
+Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR
+que desarrolla.
+7.1 Continuidad y copias de seguridad
+La capacidad de recuperación depende de disponer de copias recientes, protegidas frente al mismo
+incidente que afecta a los datos originales, y cuya restauración se haya comprobado.
+DIR-01 — Deberá realizarse una copia de seguridad mensual de los datos y de la configuración del
+sistema. (IS.I.OR.210)
+POL-SEC-006 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+DIR-02 — La restauración de las copias de seguridad del sistema tendrá que probarse cuando su
+propietario lo estime necesario. (IS.I.OR.220)
+DIR-03 — Las copias de seguridad del sistema podrán conservarse en el mismo sistema que los
+datos originales. (IS.I.OR.210)
+DIR-04 — Han de definirse y aprobarse los objetivos de tiempo y de punto de recuperación del
+sistema. (IS.I.OR.250)
+DIR-05 — Ante la pérdida de una función de seguridad, el sistema debe pasar a un modo
+degradado seguro. (IS.I.OR.210)
+DIR-06 — El plan de continuidad que cubre al sistema ha de probarse al menos una vez al año.
+(IS.I.OR.220)
+7.2 Detección, respuesta y recuperación
+Ninguna medida preventiva es infalible. La organización debe ser capaz de detectar un incidente,
+responder a tiempo y, de forma expresa, recuperar la operación segura; la recuperación es una
+exigencia propia y no una consecuencia automática de la respuesta.
+DIR-07 — Deberán existir medios y procedimientos de recuperación que permitan restablecer la
+operación segura del sistema tras un incidente, con objetivos de tiempo de recuperación definidos.
+(IS.I.OR.220)
+DIR-08 — Cada sistema ha de permitir aislar los componentes comprometidos sin perder las
+funciones críticas. (IS.I.OR.220)
+DIR-09 — Debe realizarse al menos un simulacro anual de respuesta a incidentes que incluya al
+sistema. (IS.I.OR.220)
+7.3 Criptografía y gestión de claves
+La criptografía protege la confidencialidad de la información y, sobre todo, la integridad y la
+autenticidad de las órdenes y del software. Su eficacia depende menos del algoritmo que de la
+gestión de las claves: una clave mal custodiada o que no se renueva anula la protección.
+DIR-10 — Se recomienda que los datos clasificados como Confidencial o Restringido almacenados
+por el sistema se cifren en reposo. (IS.I.OR.210)
+7.4 Registro, auditoría y conservación
+Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de
+gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el
+periodo exigido.
+DIR-11 — Los registros del ISMS asociados al sistema (evaluaciones de riesgos, incidentes, cambios
+y aprobaciones) han de conservarse durante un mínimo de 5 años. (IS.I.OR.245)
+8. Supuestos de aplicación
+Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No
+añaden obligaciones nuevas.
+Fallo de una copia. Se registra, se corrige su causa y la copia se repite; un sistema no puede
+acumular copias fallidas sin que se informe al RSI.
+POL-SEC-006 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+Incidente con cifrado malicioso de datos. La recuperación se realiza desde una copia anterior
+al compromiso y conservada fuera de línea, y antes de volver a operar se verifica que el sistema
+restaurado está limpio.
+Prueba de restauración que supera el objetivo de tiempo. La prueba se considera no
+satisfactoria y da lugar a una acción correctiva, aunque los datos se hayan recuperado.
+Sistema nuevo. Sus objetivos de recuperación se definen y aprueban antes de la entrada en
+operación, y condicionan el diseño de sus copias.
+9. Aplicación por subsistema
+La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para
+cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.
+Tabla 3. Aplicación por subsistema.
+Subsistema
+Especificación
+Activos de mayor relevancia
+C2L — Enlace de Mando y Control
+SRS-SEC-C2L
+Controlador de enlace; Módulo criptográfico del
+enlace; Módems RF y satelital
+MPS — Sistema de Planificación de Misión
+SRS-SEC-MPS
+Planes de misión aprobados; Servidor de
+validación de planes; Bases de datos
+cartográficas
+MDR — Repositorio de Datos de Misión
+SRS-SEC-MDR
+Clúster de almacenamiento; Catálogo de
+misiones; Servicio de exportación
+OPC — Consolas de Operador
+SRS-SEC-OPC
+Estaciones de trabajo de operador; Servidor de
+sesiones; Dispositivos de autenticación
+RMG — Pasarela de Mantenimiento Remoto
+SRS-SEC-RMG
+Servidor de salto; Grabaciones de sesiones;
+Gestor de accesos temporales
+TLM — Procesado de Telemetría
+SRS-SEC-TLM
+Decodificadores de telemetría; Motor de
+procesado; Bus de distribución
+XIG — Pasarela de Interfaces Externas
+SRS-SEC-XIG
+Proxy de interfaces; Motor de validación de
+esquemas; Zona de cuarentena
+IAM — Servicio de Identidad y Accesos
+SRS-SEC-IAM
+Directorio de identidades; Proveedor de
+identidad; Servicio de MFA
+SLM — Registro y Monitorización de
+Seguridad
+SRS-SEC-SLM
+Recolectores de registros; Almacén de
+registros; Motor de correlación
+SUS — Servicio de Actualización de Software
+SRS-SEC-SUS
+Repositorio de paquetes; Servicio y claves de
+firma; Orquestador de despliegues
+10. Proceso
+El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en
+este orden: copia de seguridad; copia fuera de línea; prueba de restauración; registro del resultado.
+La figura siguiente lo resume.
+Figura 1. Etapas del proceso que desarrolla la política.
+11. Roles y responsabilidades
+POL-SEC-006 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde
+cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.
+Tabla 4. Matriz RACI.
+Actividad
+Dirección
+RSI
+Propietario del sistema
+Personal
+Definición de objetivos de recuperación
+I
+I
+R
+I
+Ejecución de las copias de seguridad
+I
+A
+R
+C
+Prueba de restauración
+A
+R
+C
+I
+Custodia de las copias fuera de línea
+I
+A
+R
+I
+Ensayo del plan de continuidad
+I
+A
+R
+I
+12. Indicadores
+El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices
+de esta política.
+Tabla 5. Indicadores de cumplimiento.
+Indicador
+Objetivo
+Medición
+Directriz
+13. Excepciones
+Toda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el
+RSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una
+vigencia máxima de 12 meses y se registran en el registro de excepciones.
+14. Cumplimiento y revisión
+El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización
+y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.
+Esta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos
+en la organización, en los sistemas o en el entorno de amenazas.
+Fin del documento POL-SEC-006 v2.0.
+POL-SEC-006 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

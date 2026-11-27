@@ -1,0 +1,811 @@
+{
+  "doc_code": "ISMS-POL-NIMBUS",
+  "doc_code_source": "portada",
+  "title": "Política del Sistema de Gestión de Seguridad de la Información (ISMS)",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "4.0",
+  "tipo_documento": "",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "00_nucleo",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-07-08",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "2.0",
+      "fecha": "2025-09-10",
+      "autor": "Responsable de Seguridad de la Información",
+      "cambios": "Aprobado"
+    },
+    {
+      "version": "3.0",
+      "fecha": "2026-02-18",
+      "autor": "Responsable de Seguridad de la Información",
+      "cambios": "Aprobado"
+    },
+    {
+      "version": "3.1",
+      "fecha": "2026-05-12",
+      "autor": "Responsable de Seguridad de la Información",
+      "cambios": "Aprobado"
+    },
+    {
+      "version": "4.0",
+      "fecha": "2026-07-08",
+      "autor": "Responsable de Seguridad de la Información",
+      "cambios": "Aprobado"
+    }
+  ],
+  "aprobaciones": [],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "4.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/00_nucleo/Doc_2_Politica_ISMS_NIMBUS_SINTETICO.pdf",
+  "file_name": "Doc_2_Politica_ISMS_NIMBUS_SINTETICO.pdf",
+  "sha256": "40e2013f490b9bd8e753aec644cc82c4711ddd09721c4d4b2de10cfbe33b7e5d",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:23+00:00",
+    "seconds": 7.72,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 277,
+      "sin_palabras": 8
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "# Política del Sistema de Gestión de Seguridad de la Información (ISMS)\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>ISMS-POL-NIMBUS</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>4.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesIAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part- IS.I.OR)</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. Organización y contenido ficticios. No\ncontiene información real ni clasificada.\n\n\n<table>\n<tr>\n<th>Control del Versión</th>\n<th>documento Fecha</th>\n<th>Responsable</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2025-09-10</td>\n<td>Responsable de Seguridad de la Información</td>\n<td>Aprobado</td>\n</tr>\n<tr>\n<td>3.0</td>\n<td>2026-02-18</td>\n<td>Responsable de Seguridad de la Información</td>\n<td>Aprobado</td>\n</tr>\n<tr>\n<td>3.1</td>\n<td>2026-05-12</td>\n<td>Responsable de Seguridad de la Información</td>\n<td>Aprobado</td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>2026-07-08</td>\n<td>Responsable de Seguridad de la Información</td>\n<td>Aprobado</td>\n</tr>\n</table>\n\n\n### 1. Alcance y objeto\n\nEsta política establece el marco de gestión de la seguridad de la información de NIMBUS\nAerospace, con el fin de proteger los sistemas de información y datos cuyo compromiso pudiera\nafectar a la seguridad operacional. Aplica a todas las áreas, sistemas y personal de la\norganización, así como a los proveedores que traten información de la organización. La política\nse revisa de forma periódica y tras cambios significativos en la organización o en su entorno de\namenazas.\n\n<!-- PageBreak -->\n\n\n### 2. Definiciones y acrónimos\n\nA efectos de esta política se aplican las definiciones del Reglamento (UE) 2023/203. Se entiende\npor incidente de seguridad de la información todo evento con impacto potencial, real o\nsospechado, sobre la seguridad operacional. ISMS designa el sistema de gestión de seguridad de\nla información; autoridad competente, la autoridad de supervisión designada; RSI, el\nResponsable de Seguridad de la Información.\n\n\n### 3. Roles y responsabilidades\n\nLas responsabilidades se asignan según la matriz RACI de la Tabla 1 (R = responsable de\nejecutar, A = aprueba y rinde cuentas, C = consultado, I = informado).\n\n\n<table>\n<caption>Tabla 1. Matriz RACI del ISMS.</caption>\n<tr>\n<th>Actividad</th>\n<th>Dirección</th>\n<th>RSI</th>\n<th>Propietarios de sistemas</th>\n<th>Personal</th>\n</tr>\n<tr>\n<td>Aprobación de la política de seguridad</td>\n<td>—</td>\n<td>R</td>\n<td>I</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Evaluación de riesgos</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Tratamiento de riesgos</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Gestión de</td>\n<td rowspan=\"2\">I</td>\n<td rowspan=\"2\">A</td>\n<td rowspan=\"2\">R</td>\n<td rowspan=\"2\">C</td>\n</tr>\n<tr>\n<td>incidentes</td>\n</tr>\n<tr>\n<td>Reporte</td>\n<td rowspan=\"2\">I</td>\n<td rowspan=\"2\">A</td>\n<td rowspan=\"2\">C</td>\n<td rowspan=\"2\">R</td>\n</tr>\n<tr>\n<td>interno</td>\n</tr>\n<tr>\n<td>Formación del personal</td>\n<td>I</td>\n<td>A</td>\n<td>I</td>\n<td>R</td>\n</tr>\n<tr>\n<td>Supervisión de</td>\n<td rowspan=\"2\">I</td>\n<td>A</td>\n<td rowspan=\"2\">R</td>\n<td rowspan=\"2\">I</td>\n</tr>\n<tr>\n<td>proveedores</td>\n<td></td>\n</tr>\n</table>\n\n\n#### 4. Política y gobernanza (IS.I.OR.200)\n\nLa dirección respalda el establecimiento, implementación, operación, revisión y mantenimiento\nde un ISMS proporcionado a la naturaleza y los riesgos de las actividades de la organización, y\naprueba la presente política. La dirección designa a un responsable de seguridad de la\ninformación con autoridad para gestionar el ISMS, y asigna los recursos necesarios para su\nfuncionamiento. La seguridad de la información se integra en los procesos de la organización.\n\n\n#### 5. Evaluación de riesgos (IS.I.OR.205)\n\nNIMBUS Aerospace identifica y evalúa los riesgos de seguridad de la información con impacto\npotencial en la seguridad operacional, considerando amenazas, vulnerabilidades y\n\n<!-- PageBreak -->\n\nconsecuencias. La evaluación emplea los criterios de la Tabla 2. La evaluación de riesgos se\nrevisará cada 3 años.\n\n\n<table>\n<caption>Tabla 2. Criterios de nivel de riesgo.</caption>\n<tr>\n<th>Nivel</th>\n<th>Criterio</th>\n<th>Acción requerida</th>\n</tr>\n<tr>\n<td>Alto</td>\n<td>Impacto severo en la seguridad operacional</td>\n<td>Tratamiento obligatorio e inmediato</td>\n</tr>\n<tr>\n<td>Medio</td>\n<td>Impacto moderado</td>\n<td>Tratamiento planificado</td>\n</tr>\n<tr>\n<td>Bajo</td>\n<td>Impacto limitado</td>\n<td>Seguimiento</td>\n</tr>\n</table>\n\n\n#### 6. Tratamiento de riesgos (IS.I.OR.210)\n\nPara cada riesgo identificado se definen y aplican medidas de tratamiento proporcionadas al\nnivel de riesgo. El plan de tratamiento de riesgos se revisa con periodicidad anual y tras\ncambios significativos en los sistemas. El riesgo residual se somete a aceptación de la dirección\nantes de la entrada en operación.\n\n\n##### 7. Esquema de reporte interno (IS.I.OR.215)\n\nLa organización mantiene un esquema de reporte interno que permite recoger y evaluar\neventos de seguridad, identificar incidentes y vulnerabilidades con posible impacto en la\nseguridad operacional, y distribuir la información resultante a las partes internas pertinentes.\nEl esquema protege la confidencialidad de quien reporta y fomenta una cultura justa de\nnotificación.\n\n\n##### 8. Incidentes: detección, respuesta y recuperación (IS.I.OR.220)\n\nLa organización dispone de medios para detectar eventos de seguridad e identificar aquellos\nque constituyen incidentes. Ante un incidente, se activan los procesos de respuesta,\ncontención y recuperación, con el objetivo de restablecer la operación en un nivel\nproporcional al impacto en la seguridad operacional. La clasificación de severidad y los plazos\nasociados se recogen en la Tabla 3. El flujo de tratamiento de incidentes se muestra en la Figura\n1.\n\n\n<table>\n<caption>Tabla 3. Clasificación de severidad de incidentes.</caption>\n<tr>\n<th>Severidad</th>\n<th>Descripción</th>\n<th>Plazo de respuesta</th>\n<th>Plazo de notificación externa</th>\n</tr>\n<tr>\n<td>Alta</td>\n<td>Impacto en la seguridad operacional</td>\n<td>4 h</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Media</td>\n<td>Degradación de funciones</td>\n<td>24 h</td>\n<td>72 h</td>\n</tr>\n<tr>\n<td>Baja</td>\n<td>Sin impacto operacional</td>\n<td>72 h</td>\n<td>No aplica</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n\n<figure>\n<figcaption>Figura 1. Flujo de respuesta a incidentes de seguridad.</figcaption>\n\nDetección\n\nClasificación\npor impacto\n\nRespuesta /\nContención\n\nCierre y\nregistro\n\n</figure>\n\n\n## 9. Subcontratación (IS.I.OR.235)\n\nLas actividades de seguridad de la información podrán externalizarse por completo,\ntransfiriendo la responsabilidad de su cumplimiento al proveedor que las ejecute. Los acuerdos\ncon proveedores recogen los niveles de servicio aplicables y las obligaciones de seguridad.\n\n\n## 10. Personal (IS.I.OR.240)\n\nLa organización asigna personal suficiente para operar y mantener el ISMS. Las funciones de\nseguridad de la información se asignan a personal de las áreas correspondientes.\n\n\n# 11. Conservación de registros (IS.I.OR.245)\n\nLos registros derivados de la operación del ISMS se conservan durante 24 meses y se protegen\nfrente a accesos no autorizados, pérdida o alteración. Los periodos de retención por tipo de\nregistro se recogen en la Tabla 4.\n\n\n<table>\n<caption>Tabla 4. Periodos de retención de registros.</caption>\n<tr>\n<th>Tipo de registro</th>\n<th>Periodo de retención</th>\n<th>Responsable</th>\n</tr>\n<tr>\n<td>Evaluación de riesgos</td>\n<td>24 meses</td>\n<td>RSI</td>\n</tr>\n<tr>\n<td>Registros de incidentes</td>\n<td>6 meses</td>\n<td>RSI</td>\n</tr>\n<tr>\n<td>Registros de formación</td>\n<td>24 meses</td>\n<td>Recursos Humanos</td>\n</tr>\n<tr>\n<td>Registros de cambios</td>\n<td>24 meses</td>\n<td>Propietarios de sistemas</td>\n</tr>\n</table>\n\n\n## 12. Manual del ISMS (IS.I.OR.250)\n\nLa organización dispone de un manual de gestión de seguridad de la información que describe\nel ISMS, su alcance y sus procedimientos.\n\n\n### 13. Gestión de cambios (IS.I.OR.255)\n\nLos cambios en el ISMS se implementan de forma controlada y, posteriormente, se evalúa su\nimpacto en la seguridad de la información. Los cambios se documentan y se comunican a las\npartes afectadas.\n\n\n#### 14. Mejora continua (IS.I.OR.260)\n\nLa organización mejora de forma continua la idoneidad, adecuación y eficacia del ISMS, a partir\nde los resultados de las revisiones, las auditorías internas, los incidentes y las lecciones\naprendidas. El ciclo de mejora del ISMS se muestra en la Figura 2.\n\n<!-- PageBreak -->\n\n\n<figure>\n<figcaption>Figura 2. Ciclo de mejora del ISMS. Fin del extracto ISMS-POL-NIMBUS v4.0.</figcaption>\n\nHacer\n(Do)\n\nPlanificar\n(Plan)\n\nsiguiente ciclo\n\nVerificar\n(Check)\n\n</figure>\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Alcance y objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política establece el marco de gestión de la seguridad de la información de NIMBUS Aerospace, con el fin de proteger los sistemas de información y datos cuyo compromiso pudiera afectar a la seguridad operacional. Aplica a todas las áreas, sistemas y personal de la organización, así como a los proveedores que traten información de la organización. La política se revisa de forma periódica y tras cambios significativos en la organización o en su entorno de amenazas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Definiciones y acrónimos",
+      "level": 1,
+      "page": 2,
+      "text": "A efectos de esta política se aplican las definiciones del Reglamento (UE) 2023/203. Se entiende por incidente de seguridad de la información todo evento con impacto potencial, real o sospechado, sobre la seguridad operacional. ISMS designa el sistema de gestión de seguridad de la información; autoridad competente, la autoridad de supervisión designada; RSI, el Responsable de Seguridad de la Información.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Roles y responsabilidades",
+      "level": 1,
+      "page": 2,
+      "text": "Las responsabilidades se asignan según la matriz RACI de la Tabla 1 (R = responsable de ejecutar, A = aprueba y rinde cuentas, C = consultado, I = informado).",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Política y gobernanza (IS.I.OR.200)",
+      "level": 1,
+      "page": 2,
+      "text": "La dirección respalda el establecimiento, implementación, operación, revisión y mantenimiento de un ISMS proporcionado a la naturaleza y los riesgos de las actividades de la organización, y aprueba la presente política. La dirección designa a un responsable de seguridad de la información con autoridad para gestionar el ISMS, y asigna los recursos necesarios para su funcionamiento. La seguridad de la información se integra en los procesos de la organización.",
+      "clausulas": [
+        "IS.I.OR.200"
+      ]
+    },
+    {
+      "ref": "§5",
+      "title": "Evaluación de riesgos (IS.I.OR.205)",
+      "level": 1,
+      "page": 2,
+      "text": "NIMBUS Aerospace identifica y evalúa los riesgos de seguridad de la información con impacto potencial en la seguridad operacional, considerando amenazas, vulnerabilidades y\nconsecuencias. La evaluación emplea los criterios de la Tabla 2. La evaluación de riesgos se revisará cada 3 años.",
+      "clausulas": [
+        "IS.I.OR.205"
+      ]
+    },
+    {
+      "ref": "§6",
+      "title": "Tratamiento de riesgos (IS.I.OR.210)",
+      "level": 1,
+      "page": 3,
+      "text": "Para cada riesgo identificado se definen y aplican medidas de tratamiento proporcionadas al nivel de riesgo. El plan de tratamiento de riesgos se revisa con periodicidad anual y tras cambios significativos en los sistemas. El riesgo residual se somete a aceptación de la dirección antes de la entrada en operación.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7",
+      "title": "Esquema de reporte interno (IS.I.OR.215)",
+      "level": 1,
+      "page": 3,
+      "text": "La organización mantiene un esquema de reporte interno que permite recoger y evaluar eventos de seguridad, identificar incidentes y vulnerabilidades con posible impacto en la seguridad operacional, y distribuir la información resultante a las partes internas pertinentes. El esquema protege la confidencialidad de quien reporta y fomenta una cultura justa de notificación.",
+      "clausulas": [
+        "IS.I.OR.215"
+      ]
+    },
+    {
+      "ref": "§8",
+      "title": "Incidentes: detección, respuesta y recuperación (IS.I.OR.220)",
+      "level": 1,
+      "page": 3,
+      "text": "La organización dispone de medios para detectar eventos de seguridad e identificar aquellos que constituyen incidentes. Ante un incidente, se activan los procesos de respuesta, contención y recuperación, con el objetivo de restablecer la operación en un nivel proporcional al impacto en la seguridad operacional. La clasificación de severidad y los plazos asociados se recogen en la Tabla 3. El flujo de tratamiento de incidentes se muestra en la Figura 1.",
+      "clausulas": [
+        "IS.I.OR.220"
+      ]
+    },
+    {
+      "ref": "§9",
+      "title": "Subcontratación (IS.I.OR.235)",
+      "level": 1,
+      "page": 4,
+      "text": "Las actividades de seguridad de la información podrán externalizarse por completo, transfiriendo la responsabilidad de su cumplimiento al proveedor que las ejecute. Los acuerdos con proveedores recogen los niveles de servicio aplicables y las obligaciones de seguridad.",
+      "clausulas": [
+        "IS.I.OR.235"
+      ]
+    },
+    {
+      "ref": "§10",
+      "title": "Personal (IS.I.OR.240)",
+      "level": 1,
+      "page": 4,
+      "text": "La organización asigna personal suficiente para operar y mantener el ISMS. Las funciones de seguridad de la información se asignan a personal de las áreas correspondientes.",
+      "clausulas": [
+        "IS.I.OR.240"
+      ]
+    },
+    {
+      "ref": "§11",
+      "title": "Conservación de registros (IS.I.OR.245)",
+      "level": 1,
+      "page": 4,
+      "text": "Los registros derivados de la operación del ISMS se conservan durante 24 meses y se protegen frente a accesos no autorizados, pérdida o alteración. Los periodos de retención por tipo de registro se recogen en la Tabla 4.",
+      "clausulas": [
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§12",
+      "title": "Manual del ISMS (IS.I.OR.250)",
+      "level": 1,
+      "page": 4,
+      "text": "La organización dispone de un manual de gestión de seguridad de la información que describe el ISMS, su alcance y sus procedimientos.",
+      "clausulas": [
+        "IS.I.OR.250"
+      ]
+    },
+    {
+      "ref": "§13",
+      "title": "Gestión de cambios (IS.I.OR.255)",
+      "level": 1,
+      "page": 4,
+      "text": "Los cambios en el ISMS se implementan de forma controlada y, posteriormente, se evalúa su impacto en la seguridad de la información. Los cambios se documentan y se comunican a las partes afectadas.",
+      "clausulas": [
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§14",
+      "title": "Mejora continua (IS.I.OR.260)",
+      "level": 1,
+      "page": 4,
+      "text": "La organización mejora de forma continua la idoneidad, adecuación y eficacia del ISMS, a partir de los resultados de las revisiones, las auditorías internas, los incidentes y las lecciones aprendidas. El ciclo de mejora del ISMS se muestra en la Figura 2.",
+      "clausulas": [
+        "IS.I.OR.260"
+      ]
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 1.0062,
+        "y0": 1.9828,
+        "x1": 7.3845,
+        "y1": 3.7557
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "ISMS-POL-NIMBUS"
+        },
+        {
+          "col1": "Versión",
+          "col2": "4.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.9573,
+        "y0": 4.4221,
+        "x1": 7.5429,
+        "y1": 7.3834
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Responsable",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "Versión": "2.0",
+          "Fecha": "2025-09-10",
+          "Responsable": "Responsable de Seguridad de la Información",
+          "Estado": "Aprobado"
+        },
+        {
+          "Versión": "3.0",
+          "Fecha": "2026-02-18",
+          "Responsable": "Responsable de Seguridad de la Información",
+          "Estado": "Aprobado"
+        },
+        {
+          "Versión": "3.1",
+          "Fecha": "2026-05-12",
+          "Responsable": "Responsable de Seguridad de la Información",
+          "Estado": "Aprobado"
+        },
+        {
+          "Versión": "4.0",
+          "Fecha": "2026-07-08",
+          "Responsable": "Responsable de Seguridad de la Información",
+          "Estado": "Aprobado"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Matriz RACI del ISMS.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 1.0037,
+        "y0": 3.6522,
+        "x1": 6.5153,
+        "y1": 7.4907
+      },
+      "regions": [],
+      "columns": [
+        "Actividad",
+        "Dirección",
+        "RSI",
+        "Propietarios de sistemas",
+        "Personal"
+      ],
+      "rows": [
+        {
+          "Actividad": "Aprobación de la política de seguridad",
+          "Dirección": "—",
+          "RSI": "R",
+          "Propietarios de sistemas": "I",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Evaluación de riesgos",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Tratamiento de riesgos",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Gestión de",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "R",
+          "Personal": "C"
+        },
+        {
+          "Actividad": "incidentes",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "R",
+          "Personal": "C"
+        },
+        {
+          "Actividad": "Reporte",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "C",
+          "Personal": "R"
+        },
+        {
+          "Actividad": "interno",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "C",
+          "Personal": "R"
+        },
+        {
+          "Actividad": "Formación del personal",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "I",
+          "Personal": "R"
+        },
+        {
+          "Actividad": "Supervisión de",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietarios de sistemas": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "proveedores",
+          "Dirección": "I",
+          "RSI": "",
+          "Propietarios de sistemas": "R",
+          "Personal": "I"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «Aprobación de la política de seguridad»",
+        "Tabla 1 (§3), «Evaluación de riesgos»",
+        "Tabla 1 (§3), «Tratamiento de riesgos»",
+        "Tabla 1 (§3), «Gestión de»",
+        "Tabla 1 (§3), «incidentes»",
+        "Tabla 1 (§3), «Reporte»",
+        "Tabla 1 (§3), «interno»",
+        "Tabla 1 (§3), «Formación del personal»",
+        "Tabla 1 (§3), «Supervisión de»",
+        "Tabla 1 (§3), «proveedores»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Actividad": "texto",
+        "Dirección": "enumerado",
+        "RSI": "enumerado",
+        "Propietarios de sistemas": "enumerado",
+        "Personal": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Dirección": null,
+          "RSI": "r",
+          "Propietarios de sistemas": "i",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "r",
+          "Personal": "c"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "r",
+          "Personal": "c"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "c",
+          "Personal": "r"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "c",
+          "Personal": "r"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "i",
+          "Personal": "r"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietarios de sistemas": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": null,
+          "Propietarios de sistemas": "r",
+          "Personal": "i"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 2. Criterios de nivel de riesgo.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 1.0078,
+        "y0": 1.8138,
+        "x1": 7.5054,
+        "y1": 3.0028
+      },
+      "regions": [],
+      "columns": [
+        "Nivel",
+        "Criterio",
+        "Acción requerida"
+      ],
+      "rows": [
+        {
+          "Nivel": "Alto",
+          "Criterio": "Impacto severo en la seguridad operacional",
+          "Acción requerida": "Tratamiento obligatorio e inmediato"
+        },
+        {
+          "Nivel": "Medio",
+          "Criterio": "Impacto moderado",
+          "Acción requerida": "Tratamiento planificado"
+        },
+        {
+          "Nivel": "Bajo",
+          "Criterio": "Impacto limitado",
+          "Acción requerida": "Seguimiento"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§5), «Alto»",
+        "Tabla 2 (§5), «Medio»",
+        "Tabla 2 (§5), «Bajo»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Nivel": "texto",
+        "Criterio": "texto",
+        "Acción requerida": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§8",
+      "caption": "Tabla 3. Clasificación de severidad de incidentes.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.9911,
+        "y0": 7.8264,
+        "x1": 7.517,
+        "y1": 9.727
+      },
+      "regions": [],
+      "columns": [
+        "Severidad",
+        "Descripción",
+        "Plazo de respuesta",
+        "Plazo de notificación externa"
+      ],
+      "rows": [
+        {
+          "Severidad": "Alta",
+          "Descripción": "Impacto en la seguridad operacional",
+          "Plazo de respuesta": "4 h",
+          "Plazo de notificación externa": "—"
+        },
+        {
+          "Severidad": "Media",
+          "Descripción": "Degradación de funciones",
+          "Plazo de respuesta": "24 h",
+          "Plazo de notificación externa": "72 h"
+        },
+        {
+          "Severidad": "Baja",
+          "Descripción": "Sin impacto operacional",
+          "Plazo de respuesta": "72 h",
+          "Plazo de notificación externa": "No aplica"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§8), «Alta»",
+        "Tabla 3 (§8), «Media»",
+        "Tabla 3 (§8), «Baja»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Severidad": "texto",
+        "Descripción": "texto",
+        "Plazo de respuesta": "plazo",
+        "Plazo de notificación externa": "texto"
+      },
+      "typed_rows": [
+        {
+          "Plazo de respuesta": {
+            "valor": 4.0,
+            "unidad": "h",
+            "raw": "4 h"
+          }
+        },
+        {
+          "Plazo de respuesta": {
+            "valor": 24.0,
+            "unidad": "h",
+            "raw": "24 h"
+          }
+        },
+        {
+          "Plazo de respuesta": {
+            "valor": 72.0,
+            "unidad": "h",
+            "raw": "72 h"
+          }
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 4. Periodos de retención de registros.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 1.006,
+        "y0": 5.4047,
+        "x1": 6.4926,
+        "y1": 6.6282
+      },
+      "regions": [],
+      "columns": [
+        "Tipo de registro",
+        "Periodo de retención",
+        "Responsable"
+      ],
+      "rows": [
+        {
+          "Tipo de registro": "Evaluación de riesgos",
+          "Periodo de retención": "24 meses",
+          "Responsable": "RSI"
+        },
+        {
+          "Tipo de registro": "Registros de incidentes",
+          "Periodo de retención": "6 meses",
+          "Responsable": "RSI"
+        },
+        {
+          "Tipo de registro": "Registros de formación",
+          "Periodo de retención": "24 meses",
+          "Responsable": "Recursos Humanos"
+        },
+        {
+          "Tipo de registro": "Registros de cambios",
+          "Periodo de retención": "24 meses",
+          "Responsable": "Propietarios de sistemas"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§11), «Evaluación de riesgos»",
+        "Tabla 4 (§11), «Registros de incidentes»",
+        "Tabla 4 (§11), «Registros de formación»",
+        "Tabla 4 (§11), «Registros de cambios»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Tipo de registro": "texto",
+        "Periodo de retención": "plazo",
+        "Responsable": "texto"
+      },
+      "typed_rows": [
+        {
+          "Periodo de retención": {
+            "valor": 24.0,
+            "unidad": "mes",
+            "raw": "24 meses"
+          }
+        },
+        {
+          "Periodo de retención": {
+            "valor": 6.0,
+            "unidad": "mes",
+            "raw": "6 meses"
+          }
+        },
+        {
+          "Periodo de retención": {
+            "valor": 24.0,
+            "unidad": "mes",
+            "raw": "24 meses"
+          }
+        },
+        {
+          "Periodo de retención": {
+            "valor": 24.0,
+            "unidad": "mes",
+            "raw": "24 meses"
+          }
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§8)",
+      "section_ref": "§8",
+      "caption": "Figura 1. Flujo de respuesta a incidentes de seguridad.",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 1.1526,
+        "y0": 1.037,
+        "x1": 6.914,
+        "y1": 1.574
+      },
+      "png_path": "figuras/ISMS-POL-NIMBUS/Figura_1.png",
+      "ocr_labels": [
+        "Detección",
+        "Clasificación por impacto",
+        "Respuesta / Contención",
+        "Cierre y registro"
+      ],
+      "nearby_text": "La organización dispone de medios para detectar eventos de seguridad e identificar aquellos que constituyen incidentes. Ante un incidente, se activan los procesos de respuesta, contención y recuperación, con el objetivo de restablecer la operación en un nivel proporcional al impacto en la seguridad operacional. La clasificación de severidad y los plazos asociados se recogen en la Tabla 3. El flujo de tratamiento de incidentes se muestra en la Figura 1.",
+      "graph": null
+    },
+    {
+      "figure_ref": "Figura 2",
+      "ubicacion": "Figura 2 (§14)",
+      "section_ref": "§14",
+      "caption": "Figura 2. Ciclo de mejora del ISMS. Fin del extracto ISMS-POL-NIMBUS v4.0.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.181,
+        "y0": 1.0585,
+        "x1": 6.8894,
+        "y1": 2.5573
+      },
+      "png_path": "figuras/ISMS-POL-NIMBUS/Figura_2.png",
+      "ocr_labels": [
+        "Hacer (Do)",
+        "Planificar (Plan)",
+        "siguiente ciclo",
+        "Verificar (Check)"
+      ],
+      "nearby_text": "La organización mejora de forma continua la idoneidad, adecuación y eficacia del ISMS, a partir de los resultados de las revisiones, las auditorías internas, los incidentes y las lecciones aprendidas. El ciclo de mejora del ISMS se muestra en la Figura 2.",
+      "graph": null
+    }
+  ],
+  "references": [],
+  "docs_referenciados": [],
+  "known_ids": [],
+  "coherencia": [],
+  "personas": [],
+  "cell_reviews": [],
+  "warnings": []
+}

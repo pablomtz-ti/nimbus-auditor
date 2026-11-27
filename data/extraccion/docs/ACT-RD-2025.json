@@ -1,0 +1,1132 @@
+{
+  "doc_code": "ACT-RD-2025",
+  "doc_code_source": "portada",
+  "title": "Acta de Revisión del ISMS por la Dirección Revisión del ejercicio 2025",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Acta de revisión por la dirección",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+  "clausulas_declaradas": [
+    "IS.I.OR.200",
+    "IS.I.OR.260"
+  ],
+  "family": "09_auditorias_y_revision",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2025-12-03",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-08-12",
+      "autor": "H. Salcedo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-11-27",
+      "autor": "C. Medrano",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "C. Medrano",
+      "fecha": "2025-11-27"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2025-11-30"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2025-12-03"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/09_auditorias_y_revision/Doc_072_ACT-RD-2025_acta_de_revision_del_isms_por_la_direccion_SINTETICO.pdf",
+  "file_name": "Doc_072_ACT-RD-2025_acta_de_revision_del_isms_por_la_direccion_SINTETICO.pdf",
+  "sha256": "12861176f1f96ca0a0dd45cb144af6c8f052578794ac592d3ba44474c9baefff",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": true,
+  "scanned_pages": [
+    1,
+    2,
+    3
+  ],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:45+00:00",
+    "seconds": 2.58,
+    "ocr_confidence": 0.9185,
+    "vision_model": null,
+    "text_layer": {},
+    "scan_readers": {
+      "di": "azure-di prebuilt-layout 2024-11-30",
+      "claude": "az-opus",
+      "gpt": "az-gpt-sol"
+    },
+    "consensus": {
+      "unanime": 142,
+      "menor": 11,
+      "mayoria": 4
+    }
+  },
+  "markdown": "<!-- PageHeader=\"ACT RD-2025 v10 -- DOCUMENTO SINTETICO 0-GEMABack\" -->\n\n\n# Acta de Revisión del ISMS por la Dirección Revisión del ejercicio 2025\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>ACT-RD-2025</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesiAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Acta de revisión por la dirección</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203,.Part-IS.I.OR.200 / .260</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios, No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-08-12</td>\n<td>H: Salcedo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-11-27</td>\n<td>C. Medrano</td>\n<td></td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\nNIMBUS AEROSPACE\nREGISTRO DE ENTRADA\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre 4497/2026</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>N.º C. Medrano</td>\n<td>2025-11-27</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2025-11-30</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2025-12-03</td>\n</tr>\n</table>\n\n\n## 1. Datos de la reunión\n\nFecha de la reunión: 2025-11-20. Fecha de la revisión anterior: 2024-06-10. La revisión por la\ndirección se celebra al menos cada 12 meses.\n\n\n## 2. Asistentes\n\n\n<table>\n<caption>Tabla 1. Asistentes.</caption>\n<tr>\n<th>Función</th>\n<th>Asistencia</th>\n</tr>\n<tr>\n<td>Director responsable (E. Pascual)</td>\n<td>Ausente, sin delegación</td>\n</tr>\n<tr>\n<td>RSI (M. Arroyo)</td>\n<td>Presente</td>\n</tr>\n<tr>\n<td>Verificación del cumplimiento</td>\n<td>Presente</td>\n</tr>\n<tr>\n<td>Propietarios de sistemas</td>\n<td>Presentes (7 de 10)</td>\n</tr>\n<tr>\n<td>Recursos Humanos</td>\n<td>Presente</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ACT KD-2015 v10 - ĐỌCUMAINTO SINTETICO (Ne Ahacio)\" -->\n\n\n## 3. Información de entrada\n\nLa revisión debe considerar todas las entradas de la tabla siguiente.\n\n\n<table>\n<caption>Tabla 2. Información de entrada.</caption>\n<tr>\n<th>Entrada</th>\n<th>Estado</th>\n<th>Valoración</th>\n</tr>\n<tr>\n<td>Estado de las acciones de la revisión anterior</td>\n<td>Presentada</td>\n<td>Tendencia estable</td>\n</tr>\n<tr>\n<td>Resultados de las auditorias internas</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Hallazgos de la autoridad competente</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Incidentes y vulnerabilidades del periodo</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Resultado de la evaluación de riesgos</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Indicadores de eficacia del ISMS</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Cambios en el entorno de amenazas</td>\n<td>Presentada</td>\n<td>Tendencia estable</td>\n</tr>\n<tr>\n<td>Desempeño de los proveedores</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Recursos y competencia del personal</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Oportunidades de mejora</td>\n<td>Presentadà</td>\n<td>Requiere seguimiento</td>\n</tr>\n</table>\n\n\n## 4. Decisiones\n\n1\\. Se aprueba el programa de auditoria interna del ejercicio siguiente.\n\n2\\. Se asignan recursos para reforzar la monitorización fuera de horario.\n\n3\\. Se mantiene la política ISMS-POL-NIMBUS sin cambios.\n\n\n## 5. Acciones\n\n\n<table>\n<caption>Tabla 3. Acciones acordadas.</caption>\n<tr>\n<th>ID</th>\n<th>Acción</th>\n<th>Responsable</th>\n<th>Fecha limite</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ARD-2025- 01</td>\n<td>Actualizar el manual del ISMS</td>\n<td>S. Gallardo</td>\n<td>2026-05-16</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2025- 02</td>\n<td>Actualizar la evaluación de riesgos</td>\n<td>Q. Echeverría</td>\n<td>2026-03-23</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2025-</td>\n<td rowspan=\"2\">Completar la reevaluación de proveedores</td>\n<td>J. Uriarte</td>\n<td>2026-02-01</td>\n<td>En</td>\n</tr>\n<tr>\n<td>03</td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2025-</td>\n<td>Renovar la formación caducada</td>\n<td></td>\n<td>2026-04-10</td>\n<td>En</td>\n</tr>\n<tr>\n<td>04</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2025- 05</td>\n<td>Cerrar tas no conformidades abiertas</td>\n<td>Q. Echeverría</td>\n<td>2025-12-31</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2025- 06</td>\n<td>Revisar las reglas de cortafuegos</td>\n<td>X. Montiel</td>\n<td>2026-05-09</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2025- 07</td>\n<td>Revisar el inventario de claves.</td>\n<td>S. Gallardo</td>\n<td>Sin fecha</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2025-</td>\n<td>Ensayar el plan de continuidad</td>\n<td>Q. Echeverría</td>\n<td>2026/04-13</td>\n<td>En</td>\n</tr>\n<tr>\n<td>08</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2025-</td>\n<td rowspan=\"2\">Probar la restauración de dos sistemas</td>\n<td>V. Jurado.</td>\n<td>2026-05-05</td>\n<td>En</td>\n</tr>\n<tr>\n<td>09.</td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ACT-AD-2025v10-DOCUMENTO SINTÉTICO (deilkh **\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Acción</th>\n<th>Responsable</th>\n<th>Fecha límite</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ARD-2025-</td>\n<td>Revisar los indicadores del ISMS</td>\n<td>A. Ibarra</td>\n<td>2026-04-03</td>\n<td>En</td>\n</tr>\n<tr>\n<td>10</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n</table>\n\n\n## 6. Acciones de la revisión anterior\n\n\n<table>\n<caption>Tabla 4. Acciones de la revisión anterior.</caption>\n<tr>\n<th>ID</th>\n<th>Fecha límite</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ARD-2024-01</td>\n<td>2024-11-30</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2024-02</td>\n<td>2024-07-27</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2024-03</td>\n<td>2024-10-15</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2024-04</td>\n<td>2024-09-10</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2024:05</td>\n<td>2024-10-03</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2024-06</td>\n<td>2024-12-25</td>\n<td>Cerrada</td>\n</tr>\n</table>\n\n\n## 7. Conclusión\n\nLa dirección concluye que el ISMS es adecuado y eficaz, y aprueba las acciones de mejora\nacordadas.\n\nFin del documento ACT-RD-2025 v1.0.\n\n<!-- PageFooter=\"Página Jen a\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Datos de la reunión",
+      "level": 1,
+      "page": 1,
+      "text": "Fecha de la reunión: 2025-11-20. Fecha de la revisión anterior: 2024-06-10. La revisión por la dirección se celebra al menos cada 12 meses.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Asistentes",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Información de entrada",
+      "level": 1,
+      "page": 2,
+      "text": "La revisión debe considerar todas las entradas de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Decisiones",
+      "level": 1,
+      "page": 2,
+      "text": "1. Se aprueba el programa de auditoria interna del ejercicio siguiente.\n2. Se asignan recursos para reforzar la monitorización fuera de horario.\n3. Se mantiene la política ISMS-POL-NIMBUS sin cambios.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Acciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Acciones de la revisión anterior",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 3,
+      "text": "La dirección concluye que el ISMS es adecuado y eficaz, y aprueba las acciones de mejora acordadas.\nFin del documento ACT-RD-2025 v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.7191,
+        "y0": 1.4202,
+        "x1": 7.7948,
+        "y1": 3.1388
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "ACT-RD-2025"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Acta de revisión por la dirección"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6418,
+        "y0": 4.3541,
+        "x1": 7.7009,
+        "y1": 5.2721
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-08-12",
+          "Autor": "H. Salcedo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-11-27",
+          "Autor": "C. Medrano",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.5936,
+        "y0": 5.633,
+        "x1": 7.666,
+        "y1": 6.9592
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "C. Medrano",
+          "Fecha": "2025-11-27"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2025-11-30"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2025-12-03"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla s/n-1, «Elaborado»",
+        "Tabla s/n-1, «Revisado»",
+        "Tabla s/n-1, «Aprobado»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Asistentes.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.4866,
+        "y0": 8.9271,
+        "x1": 7.5372,
+        "y1": 10.6552
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Asistencia"
+      ],
+      "rows": [
+        {
+          "Función": "Director responsable (E. Pascual)",
+          "Asistencia": "Ausente, sin delegación"
+        },
+        {
+          "Función": "RSI (M. Arroyo)",
+          "Asistencia": "Presente"
+        },
+        {
+          "Función": "Verificación del cumplimiento",
+          "Asistencia": "Presente"
+        },
+        {
+          "Función": "Propietarios de sistemas",
+          "Asistencia": "Presentes (7 de 10)"
+        },
+        {
+          "Función": "Recursos Humanos",
+          "Asistencia": "Presente"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Director responsable (E. Pascual)»",
+        "Tabla 1 (§2), «RSI (M. Arroyo)»",
+        "Tabla 1 (§2), «Verificación del cumplimiento»",
+        "Tabla 1 (§2), «Propietarios de sistemas»",
+        "Tabla 1 (§2), «Recursos Humanos»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Asistencia": "estado"
+      },
+      "typed_rows": [
+        {
+          "Asistencia": "ausente"
+        },
+        {
+          "Asistencia": "presente"
+        },
+        {
+          "Asistencia": "presente"
+        },
+        {
+          "Asistencia": "presentes"
+        },
+        {
+          "Asistencia": "presente"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Información de entrada.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.4871,
+        "y0": 1.6126,
+        "x1": 7.6204,
+        "y1": 4.5563
+      },
+      "regions": [],
+      "columns": [
+        "Entrada",
+        "Estado",
+        "Valoración"
+      ],
+      "rows": [
+        {
+          "Entrada": "Estado de las acciones de la revisión anterior",
+          "Estado": "Presentada",
+          "Valoración": "Tendencia estable"
+        },
+        {
+          "Entrada": "Resultados de las auditorías internas",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Hallazgos de la autoridad competente",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Incidentes y vulnerabilidades del periodo",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Resultado de la evaluación de riesgos",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Indicadores de eficacia del ISMS",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Cambios en el entorno de amenazas",
+          "Estado": "Presentada",
+          "Valoración": "Tendencia estable"
+        },
+        {
+          "Entrada": "Desempeño de los proveedores",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Recursos y competencia del personal",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Oportunidades de mejora",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Estado de las acciones de la revisión anterior»",
+        "Tabla 2 (§3), «Resultados de las auditorías internas»",
+        "Tabla 2 (§3), «Hallazgos de la autoridad competente»",
+        "Tabla 2 (§3), «Incidentes y vulnerabilidades del periodo»",
+        "Tabla 2 (§3), «Resultado de la evaluación de riesgos»",
+        "Tabla 2 (§3), «Indicadores de eficacia del ISMS»",
+        "Tabla 2 (§3), «Cambios en el entorno de amenazas»",
+        "Tabla 2 (§3), «Desempeño de los proveedores»",
+        "Tabla 2 (§3), «Recursos y competencia del personal»",
+        "Tabla 2 (§3), «Oportunidades de mejora»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Entrada": "texto",
+        "Estado": "estado",
+        "Valoración": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Estado": "presentada",
+          "Valoración": "tendencia estable"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "tendencia estable"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 3. Acciones acordadas.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6293,
+        "y0": 6.6265,
+        "x1": 7.8044,
+        "y1": 10.8034
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Acción",
+        "Responsable",
+        "Fecha límite",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "ARD-2025-01",
+          "Acción": "Actualizar el manual del ISMS",
+          "Responsable": "S. Gallardo",
+          "Fecha límite": "2026-05-16",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-02",
+          "Acción": "Actualizar la evaluación de riesgos",
+          "Responsable": "Q. Echeverría",
+          "Fecha límite": "2026-03-23",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-03",
+          "Acción": "Completar la reevaluación de proveedores",
+          "Responsable": "J. Uriarte",
+          "Fecha límite": "2026-02-01",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-04",
+          "Acción": "Renovar la formación caducada",
+          "Responsable": "—",
+          "Fecha límite": "2026-04-10",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-05",
+          "Acción": "Cerrar las no conformidades abiertas",
+          "Responsable": "Q. Echeverría",
+          "Fecha límite": "2025-12-31",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-06",
+          "Acción": "Revisar las reglas de cortafuegos",
+          "Responsable": "X. Montiel",
+          "Fecha límite": "2026-05-09",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-07",
+          "Acción": "Revisar el inventario de claves",
+          "Responsable": "S. Gallardo",
+          "Fecha límite": "Sin fecha",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-08",
+          "Acción": "Ensayar el plan de continuidad",
+          "Responsable": "Q. Echeverría",
+          "Fecha límite": "2026-04-13",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-09",
+          "Acción": "Probar la restauración de dos sistemas",
+          "Responsable": "V. Jurado",
+          "Fecha límite": "2026-05-05",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2025-10",
+          "Acción": "Revisar los indicadores del ISMS",
+          "Responsable": "A. Ibarra",
+          "Fecha límite": "2026-04-03",
+          "Estado": "En plazo"
+        }
+      ],
+      "row_ids": [
+        "ARD-2025-01",
+        "ARD-2025-02",
+        "ARD-2025-03",
+        "ARD-2025-04",
+        "ARD-2025-05",
+        "ARD-2025-06",
+        "ARD-2025-07",
+        "ARD-2025-08",
+        "ARD-2025-09",
+        "ARD-2025-10"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§5), ARD-2025-01",
+        "Tabla 3 (§5), ARD-2025-02",
+        "Tabla 3 (§5), ARD-2025-03",
+        "Tabla 3 (§5), ARD-2025-04",
+        "Tabla 3 (§5), ARD-2025-05",
+        "Tabla 3 (§5), ARD-2025-06",
+        "Tabla 3 (§5), ARD-2025-07",
+        "Tabla 3 (§5), ARD-2025-08",
+        "Tabla 3 (§5), ARD-2025-09",
+        "Tabla 3 (§5), ARD-2025-10"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Acción": "texto",
+        "Responsable": "persona",
+        "Fecha límite": "fecha",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "ID": "ARD-2025-01",
+          "Responsable": "S. Gallardo",
+          "Fecha límite": "2026-05-16",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-02",
+          "Responsable": "Q. Echeverría",
+          "Fecha límite": "2026-03-23",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-03",
+          "Responsable": "J. Uriarte",
+          "Fecha límite": "2026-02-01",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-04",
+          "Responsable": null,
+          "Fecha límite": "2026-04-10",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-05",
+          "Responsable": "Q. Echeverría",
+          "Fecha límite": "2025-12-31",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-06",
+          "Responsable": "X. Montiel",
+          "Fecha límite": "2026-05-09",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-07",
+          "Responsable": "S. Gallardo",
+          "Fecha límite": "sin fecha",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-08",
+          "Responsable": "Q. Echeverría",
+          "Fecha límite": "2026-04-13",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-09",
+          "Responsable": "V. Jurado",
+          "Fecha límite": "2026-05-05",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2025-10",
+          "Responsable": "A. Ibarra",
+          "Fecha límite": "2026-04-03",
+          "Estado": "en plazo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 4. Acciones de la revisión anterior.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6645,
+        "y0": 2.2014,
+        "x1": 7.7431,
+        "y1": 4.1649
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Fecha límite",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "ARD-2024-01",
+          "Fecha límite": "2024-11-30",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2024-02",
+          "Fecha límite": "2024-07-27",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2024-03",
+          "Fecha límite": "2024-10-15",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2024-04",
+          "Fecha límite": "2024-09-10",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2024-05",
+          "Fecha límite": "2024-10-03",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2024-06",
+          "Fecha límite": "2024-12-25",
+          "Estado": "Cerrada"
+        }
+      ],
+      "row_ids": [
+        "ARD-2024-01",
+        "ARD-2024-02",
+        "ARD-2024-03",
+        "ARD-2024-04",
+        "ARD-2024-05",
+        "ARD-2024-06"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§6), ARD-2024-01",
+        "Tabla 4 (§6), ARD-2024-02",
+        "Tabla 4 (§6), ARD-2024-03",
+        "Tabla 4 (§6), ARD-2024-04",
+        "Tabla 4 (§6), ARD-2024-05",
+        "Tabla 4 (§6), ARD-2024-06"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Fecha límite": "fecha",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "ID": "ARD-2024-01",
+          "Fecha límite": "2024-11-30",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2024-02",
+          "Fecha límite": "2024-07-27",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2024-03",
+          "Fecha límite": "2024-10-15",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2024-04",
+          "Fecha límite": "2024-09-10",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2024-05",
+          "Fecha límite": "2024-10-03",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2024-06",
+          "Fecha límite": "2024-12-25",
+          "Estado": "cerrada"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§4",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7",
+      "destino": "ACT-RD-2025",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS"
+  ],
+  "known_ids": [
+    "ARD-2024-01",
+    "ARD-2024-02",
+    "ARD-2024-03",
+    "ARD-2024-04",
+    "ARD-2024-05",
+    "ARD-2024-06",
+    "ARD-2025-01",
+    "ARD-2025-02",
+    "ARD-2025-03",
+    "ARD-2025-04",
+    "ARD-2025-05",
+    "ARD-2025-06",
+    "ARD-2025-07",
+    "ARD-2025-08",
+    "ARD-2025-09",
+    "ARD-2025-10"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Ibarra",
+    "C. Medrano",
+    "E. Pascual",
+    "H. Salcedo",
+    "J. Uriarte",
+    "M. Arroyo",
+    "Q. Echeverría",
+    "S. Gallardo",
+    "V. Jurado",
+    "X. Montiel"
+  ],
+  "cell_reviews": [
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesiAhack)",
+        "claude": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+        "gpt": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+      },
+      "valor": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "Reglamento (UE) 2023/203,.Part-IS.I.OR.200 / .260",
+        "claude": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+        "gpt": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260"
+      },
+      "valor": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Historial",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Autor",
+      "lecturas": {
+        "di": "H: Salcedo",
+        "claude": "H. Salcedo",
+        "gpt": "H. Salcedo"
+      },
+      "valor": "H. Salcedo",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Historial",
+      "page": 1,
+      "row": 1,
+      "row_id": null,
+      "column": "Cambios",
+      "lecturas": {
+        "di": "",
+        "claude": "Primera emisión aprobada",
+        "gpt": "Primera emisión aprobada"
+      },
+      "valor": "Primera emisión aprobada",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": null,
+      "row_id": null,
+      "column": "Nombre 4497/2026",
+      "lecturas": {
+        "di": "Nombre 4497/2026",
+        "claude": "Nombre",
+        "gpt": "Nombre"
+      },
+      "valor": "Nombre",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Nombre",
+      "lecturas": {
+        "di": "C. Medrano N.º",
+        "claude": "C. Medrano",
+        "gpt": "C. Medrano"
+      },
+      "valor": "C. Medrano",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 2,
+      "row": 1,
+      "row_id": null,
+      "column": "Entrada",
+      "lecturas": {
+        "di": "Resultados de las auditorias internas",
+        "claude": "Resultados de las auditorías internas",
+        "gpt": "Resultados de las auditorías internas"
+      },
+      "valor": "Resultados de las auditorías internas",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 2,
+      "row": 9,
+      "row_id": null,
+      "column": "Estado",
+      "lecturas": {
+        "di": "Presentadà",
+        "claude": "Presentada",
+        "gpt": "Presentada"
+      },
+      "valor": "Presentada",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "Fecha limite",
+      "lecturas": {
+        "di": "Fecha limite",
+        "claude": "Fecha límite",
+        "gpt": "Fecha límite"
+      },
+      "valor": "Fecha límite",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 4,
+      "row_id": "ARD-2025-05",
+      "column": "Acción",
+      "lecturas": {
+        "di": "Cerrar tas no conformidades abiertas",
+        "claude": "Cerrar las no conformidades abiertas",
+        "gpt": "Cerrar las no conformidades abiertas"
+      },
+      "valor": "Cerrar las no conformidades abiertas",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 6,
+      "row_id": "ARD-2025-07",
+      "column": "Acción",
+      "lecturas": {
+        "di": "Revisar el inventario de claves.",
+        "claude": "Revisar el inventario de claves",
+        "gpt": "Revisar el inventario de claves"
+      },
+      "valor": "Revisar el inventario de claves",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 7,
+      "row_id": "ARD-2025-08",
+      "column": "Fecha límite",
+      "lecturas": {
+        "di": "2026/04-13",
+        "claude": "2026-04-13",
+        "gpt": "2026-04-13"
+      },
+      "valor": "2026-04-13",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 8,
+      "row_id": "ARD-2025-09",
+      "column": "ID",
+      "lecturas": {
+        "di": "ARD-2025-09.",
+        "claude": "ARD-2025-09",
+        "gpt": "ARD-2025-09"
+      },
+      "valor": "ARD-2025-09",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 8,
+      "row_id": "ARD-2025-09",
+      "column": "Responsable",
+      "lecturas": {
+        "di": "V. Jurado.",
+        "claude": "V. Jurado",
+        "gpt": "V. Jurado"
+      },
+      "valor": "V. Jurado",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 4",
+      "page": 3,
+      "row": 4,
+      "row_id": "ARD-2024-05",
+      "column": "ID",
+      "lecturas": {
+        "di": "ARD-2024:05",
+        "claude": "ARD-2024-05",
+        "gpt": "ARD-2024-05"
+      },
+      "valor": "ARD-2024-05",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    }
+  ],
+  "warnings": [
+    "Tabla 3: continuación en pág. 3 unida (consenso)"
+  ]
+}

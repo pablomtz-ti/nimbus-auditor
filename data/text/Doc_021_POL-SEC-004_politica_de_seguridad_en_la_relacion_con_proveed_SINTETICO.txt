@@ -1,0 +1,310 @@
+<<PAGE 1>>
+Política de Seguridad en la Relación con
+Proveedores
+NIMBUS Aerospace
+Documento
+POL-SEC-004
+Versión
+3.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Política temática
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.235
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-07-04
+F. Quiroga
+Borrador inicial
+1.0
+2025-10-10
+X. Montiel
+Primera emisión aprobada
+2.0
+2026-01-08
+U. Iglesias
+Revisión tras auditoría interna
+3.0
+2026-04-21
+L. Zabala
+Actualización por cambios en el sistema
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+L. Zabala
+2026-04-21
+Revisado
+M. Arroyo (RSI)
+2026-04-24
+Aprobado
+E. Pascual (Dirección)
+2026-04-27
+1. Objeto
+Esta política establece los requisitos de seguridad de la información aplicables a la contratación de
+actividades y servicios a terceros. Se aplica junto con el anexo contractual ANX-SEC-SUP y el
+procedimiento PR-SEC-027.
+Cuando una actividad de gestión de la seguridad de la información se contrata a otra organización,
+NIMBUS Aerospace sigue siendo responsable de su conformidad. Esta política garantiza que los
+riesgos asociados a los proveedores se identifican antes de contratar, se trasladan al contrato y se
+supervisan durante toda la relación.
+2. Alcance
+POL-SEC-004 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS
+de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los
+parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece
+en caso de discrepancia.
+3. Documentos relacionados
+Tabla 1. Documentos relacionados.
+Código
+Título
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Directriz
+Regla de obligado cumplimiento identificada como DIR-nn
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Excepción
+Autorización temporal y documentada para no aplicar una directriz
+Sistema
+Cualquier sistema de información incluido en el alcance del ISMS
+5. Principios
+La responsabilidad sobre las actividades contratadas no se delega.
+Ningún proveedor accede a información o sistemas sin contrato con anexo de seguridad.
+La seguridad del proveedor se evalúa antes de contratar y de forma periódica.
+El proveedor notifica los incidentes sin demora.
+NIMBUS Aerospace y la autoridad competente conservan el derecho de auditoría.
+6. Obligaciones del personal
+Conocer y aplicar las directrices de esta política que afectan a su función.
+Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad
+que detecte.
+No desactivar ni eludir las medidas de seguridad implantadas.
+Colaborar en las auditorías y en las revisiones que afecten a su área.
+7. Directrices
+Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR
+que desarrolla.
+7.1 Actividades contratadas a terceros
+POL-SEC-004 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Contratar una actividad no traslada la responsabilidad sobre ella. Los riesgos del proveedor pasan a
+ser riesgos propios, de modo que deben quedar recogidos en el contrato y supervisarse durante
+toda la relación.
+DIR-01 — Cuando actividades de seguridad del sistema se contraten a terceros, NIMBUS Aerospace
+debe mantener la responsabilidad sobre ellas y supervisar su ejecución. (IS.I.OR.235)
+DIR-02 — Los contratos con proveedores que traten información del sistema tendrán que incluir los
+requisitos del anexo de seguridad ANX-SEC-SUP. (IS.I.OR.235)
+DIR-03 — Los proveedores deberán notificar a NIMBUS Aerospace los incidentes que afecten al
+sistema en un máximo de 5 días. (IS.I.OR.235)
+DIR-04 — Los contratos deben reconocer el derecho de NIMBUS Aerospace y de la autoridad
+competente a auditar las actividades contratadas. (IS.I.OR.235)
+DIR-05 — La subcontratación en cadena de actividades de seguridad no requerirá autorización de
+NIMBUS Aerospace cuando el proveedor la considere necesaria. (IS.I.OR.235)
+DIR-06 — La seguridad de cada proveedor deberá evaluarse antes de la contratación y al menos
+cada 48 meses. (IS.I.OR.235)
+7.2 Identidad y control de accesos
+La mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales,
+autenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del
+acceso como su alcance, y permiten atribuir cada acción a una persona.
+DIR-07 — Los accesos de terceros al sistema tendrán que estar limitados en el tiempo, ser
+aprobados por el propietario y estar supervisados. (IS.I.OR.210)
+7.3 Reporte interno y externo
+La información sobre incidentes y vulnerabilidades solo es útil si llega a quien puede actuar. El
+reporte interno alimenta la gestión de riesgos; el externo permite a la autoridad valorar el impacto
+sobre la seguridad aérea, y por eso está sujeto a un plazo máximo.
+DIR-08 — Los eventos notificados por proveedores u otras organizaciones que afecten al sistema
+han de incorporarse al esquema de reporte interno. (IS.I.OR.215)
+7.4 Arquitectura de red y bastionado
+La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.
+Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.
+DIR-09 — El mantenimiento remoto del sistema ha de realizarse exclusivamente a través de la
+pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)
+7.5 Gestión de riesgos
+Las medidas de seguridad solo son proporcionadas si derivan de una evaluación de riesgos
+actualizada. Una evaluación que no se revisa deja de reflejar el sistema real y sus amenazas, y un
+riesgo sin tratamiento ni aceptación formal es un riesgo que nadie ha decidido asumir.
+DIR-10 — La evaluación de riesgos deberá considerar las interfaces del sistema con otras
+organizaciones y los riesgos derivados de ellas. (IS.I.OR.205)
+POL-SEC-004 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+7.6 Protección de la información
+No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más
+exigentes donde el daño sería mayor y controlar su salida del sistema.
+DIR-11 — Las exportaciones de datos desde el sistema deberán estar autorizadas y quedar
+registradas. (IS.I.OR.250)
+7.7 Personal y competencia
+Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular
+involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y
+mantenerse vigente.
+DIR-12 — El personal debe recibir formación en seguridad de la información antes de que se le
+conceda acceso al sistema, y renovarla al menos cada 12 meses. (IS.I.OR.240)
+DIR-13 — El fabricante podrá acceder al sistema para mantenimiento mediante conexión directa
+por escritorio remoto. (IS.I.OR.210)
+8. Supuestos de aplicación
+Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No
+añaden obligaciones nuevas.
+Selección de un proveedor nuevo. La evaluación de seguridad forma parte de la decisión de
+contratación y se realiza antes de la firma, a partir del cuestionario de seguridad y de sus
+evidencias.
+Incidente en las instalaciones del proveedor. El proveedor lo notifica dentro del plazo
+contractual, aunque todavía no conozca su alcance; la organización lo incorpora a su esquema de
+reporte interno y valora si es notificable a la autoridad.
+El proveedor quiere subcontratar parte del servicio. Solicita autorización previa por escrito; si
+se concede, el subcontratista queda obligado por los mismos requisitos del anexo de seguridad.
+Fin del contrato. Se retiran los accesos, se recuperan o destruyen los activos y la información, y el
+proveedor entrega un certificado que lo acredita.
+9. Aplicación por subsistema
+La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para
+cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.
+Tabla 3. Aplicación por subsistema.
+Subsistema
+Especificación
+Activos de mayor relevancia
+C2L — Enlace de Mando y Control
+SRS-SEC-C2L
+Controlador de enlace; Módulo criptográfico del
+enlace; Módems RF y satelital
+MPS — Sistema de Planificación de Misión
+SRS-SEC-MPS
+Planes de misión aprobados; Servidor de
+validación de planes; Bases de datos
+cartográficas
+MDR — Repositorio de Datos de Misión
+SRS-SEC-MDR
+Clúster de almacenamiento; Catálogo de
+misiones; Servicio de exportación
+POL-SEC-004 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Subsistema
+Especificación
+Activos de mayor relevancia
+OPC — Consolas de Operador
+SRS-SEC-OPC
+Estaciones de trabajo de operador; Servidor de
+sesiones; Dispositivos de autenticación
+RMG — Pasarela de Mantenimiento Remoto
+SRS-SEC-RMG
+Servidor de salto; Grabaciones de sesiones;
+Gestor de accesos temporales
+TLM — Procesado de Telemetría
+SRS-SEC-TLM
+Decodificadores de telemetría; Motor de
+procesado; Bus de distribución
+XIG — Pasarela de Interfaces Externas
+SRS-SEC-XIG
+Proxy de interfaces; Motor de validación de
+esquemas; Zona de cuarentena
+IAM — Servicio de Identidad y Accesos
+SRS-SEC-IAM
+Directorio de identidades; Proveedor de
+identidad; Servicio de MFA
+SLM — Registro y Monitorización de
+Seguridad
+SRS-SEC-SLM
+Recolectores de registros; Almacén de
+registros; Motor de correlación
+SUS — Servicio de Actualización de Software
+SRS-SEC-SUS
+Repositorio de paquetes; Servicio y claves de
+firma; Orquestador de despliegues
+10. Proceso
+El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en
+este orden: evaluación previa; contrato con anexo de seguridad; supervisión continua; auditoría;
+finalización y devolución. La figura siguiente lo resume.
+Figura 1. Etapas del proceso que desarrolla la política.
+11. Roles y responsabilidades
+Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde
+cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.
+Tabla 4. Matriz RACI.
+Actividad
+Dirección
+RSI
+Propietario del
+sistema
+Personal
+Evaluación de seguridad previa a la contratación
+I
+A
+R
+I
+Inclusión del anexo de seguridad en el contrato
+I
+A
+R
+C
+Supervisión del proveedor
+A
+R
+C
+I
+Gestión de incidentes de proveedor
+I
+I
+R
+I
+Auditoría de proveedores
+I
+A
+R
+I
+Finalización de la relación y devolución de activos
+C
+A
+R
+I
+12. Indicadores
+El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices
+de esta política.
+Tabla 5. Indicadores de cumplimiento.
+POL-SEC-004 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+Indicador
+Objetivo
+Medición
+Directriz
+Contratos con anexo de seguridad ANX-SEC-SUP
+100 %
+Mensual
+DIR-02
+13. Excepciones
+Toda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el
+RSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una
+vigencia máxima de 12 meses y se registran en el registro de excepciones.
+14. Cumplimiento y revisión
+El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización
+y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.
+Esta política se revisará cuando la dirección lo estime oportuno.
+Fin del documento POL-SEC-004 v3.0.
+POL-SEC-004 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

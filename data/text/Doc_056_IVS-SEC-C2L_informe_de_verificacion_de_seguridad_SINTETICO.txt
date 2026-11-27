@@ -1,0 +1,713 @@
+<<PAGE 1>>
+Informe de Verificación de Seguridad
+Subsistema C2L — Enlace de Mando y Control
+Documento
+IVS-SEC-C2L
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de verificación
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-02-11
+H. Salcedo
+Borrador inicial
+1.0
+2026-05-25
+F. Quiroga
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+F. Quiroga
+2026-05-25
+Revisado
+M. Arroyo (RSI)
+2026-05-28
+Aprobado
+E. Pascual (Dirección)
+2026-05-31
+1. Objeto
+Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema C2L definidos en SRS-SEC-C2L. Cada requisito se ha verificado con
+el método que le asigna la especificación.
+IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+El plan de verificación se aprobó el 2026-03-16 y la campaña finalizó el 2026-05-15. Todas las actividades de verificación se realizaron entre ambas fechas.
+2. Entorno y equipo de verificación
+Tabla 1. Equipo de verificación.
+Función
+Persona
+Responsable de verificación
+F. Quiroga
+Ingeniero de pruebas
+T. Herrero
+Representante de seguridad
+M. Arroyo
+Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros
+se realizaron con personal de operación.
+3. Resumen de resultados
+Tabla 2. Resumen de resultados.
+Resultado
+Número de requisitos
+Conforme
+95
+No conforme
+0
+Total verificados
+95
+4. Resultados por requisito
+Tabla 3. Resultados de la verificación.
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+C2L-SEC-001
+Revisión documental
+2026-03-19
+Conforme
+—
+—
+C2L-SEC-002
+Revisión documental
+2026-04-22
+Conforme
+EV-C2L-566
+—
+C2L-SEC-003
+Revisión documental
+2026-03-19
+Conforme
+EV-C2L-142
+—
+C2L-SEC-004
+Revisión documental
+2026-04-12
+Conforme
+EV-C2L-731
+—
+C2L-SEC-005
+Revisión documental
+2026-04-19
+Conforme
+EV-C2L-479
+—
+IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+C2L-SEC-006
+Análisis
+2026-04-19
+Conforme
+EV-C2L-670
+—
+C2L-SEC-007
+Análisis
+2026-04-24
+Conforme
+EV-C2L-641
+—
+C2L-SEC-008
+Revisión documental
+2026-03-27
+Conforme
+EV-C2L-319
+—
+C2L-SEC-009
+Inspección
+2026-03-29
+Conforme
+EV-C2L-220
+—
+C2L-SEC-010
+Análisis
+2026-04-15
+Conforme
+EV-C2L-528
+—
+C2L-SEC-011
+Revisión documental
+2026-04-28
+Conforme
+EV-C2L-757
+—
+C2L-SEC-012
+Análisis
+2026-05-03
+Conforme
+EV-C2L-606
+—
+C2L-SEC-013
+Prueba técnica
+2026-04-11
+Conforme
+EV-C2L-596
+—
+C2L-SEC-014
+Prueba técnica
+2026-04-29
+Conforme
+EV-C2L-655
+—
+C2L-SEC-015
+Inspección
+2026-05-09
+Conforme
+EV-C2L-403
+—
+C2L-SEC-016
+Inspección
+2026-04-18
+Conforme
+EV-C2L-688
+—
+C2L-SEC-017
+Revisión documental
+2026-05-09
+Conforme
+EV-C2L-487
+—
+C2L-SEC-018
+Prueba técnica
+2026-04-05
+Conforme
+EV-C2L-645
+—
+C2L-SEC-019
+Inspección
+2026-04-25
+Conforme
+EV-C2L-589
+—
+C2L-SEC-020
+Prueba técnica
+2026-04-13
+Conforme
+EV-C2L-211
+—
+C2L-SEC-021
+Inspección
+2026-04-25
+Conforme
+EV-C2L-687
+—
+C2L-SEC-023
+Inspección
+2026-03-27
+Conforme
+EV-C2L-712
+—
+C2L-SEC-024
+Revisión documental
+2026-05-07
+Conforme
+EV-C2L-746
+—
+C2L-SEC-025
+Revisión documental
+2026-05-02
+Conforme
+EV-C2L-580
+—
+C2L-SEC-026
+Prueba técnica
+2026-04-07
+Conforme
+EV-C2L-368
+—
+C2L-SEC-027
+Revisión documental
+2026-04-28
+Conforme
+EV-C2L-252
+—
+C2L-SEC-028
+Inspección
+2026-03-27
+Conforme
+EV-C2L-694
+—
+C2L-SEC-029
+Revisión documental
+2026-05-10
+Conforme
+EV-C2L-979
+—
+C2L-SEC-030
+Revisión documental
+2026-05-10
+Conforme
+EV-C2L-511
+—
+C2L-SEC-031
+Prueba técnica
+2026-03-26
+Conforme
+EV-C2L-295
+—
+C2L-SEC-032
+Inspección
+2026-04-06
+Conforme
+EV-C2L-170
+—
+C2L-SEC-033
+Revisión documental
+2026-03-19
+Conforme
+EV-C2L-461
+—
+C2L-SEC-034
+Prueba técnica
+2026-04-30
+Conforme
+EV-C2L-717
+—
+C2L-SEC-035
+Revisión documental
+2026-04-07
+Conforme
+EV-C2L-172
+—
+C2L-SEC-036
+Inspección
+2026-05-07
+Conforme
+EV-C2L-634
+—
+IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+C2L-SEC-037
+Prueba técnica
+2026-03-28
+Conforme
+EV-C2L-454
+—
+C2L-SEC-038
+Revisión documental
+2026-04-08
+Conforme
+EV-C2L-500
+—
+C2L-SEC-039
+Simulacro
+2026-03-28
+Conforme
+EV-C2L-418
+—
+C2L-SEC-040
+Simulacro
+2026-04-25
+Conforme
+EV-C2L-284
+—
+C2L-SEC-041
+Revisión documental
+2026-04-25
+Conforme
+EV-C2L-648
+—
+C2L-SEC-042
+Revisión documental
+2026-03-21
+Conforme
+EV-C2L-805
+—
+C2L-SEC-043
+Simulacro
+2026-04-06
+Conforme
+EV-C2L-359
+—
+C2L-SEC-044
+Prueba técnica
+2026-04-28
+Conforme
+EV-C2L-102
+—
+C2L-SEC-046
+Revisión documental
+2026-05-10
+Conforme
+EV-C2L-594
+—
+C2L-SEC-047
+Revisión documental
+2026-04-26
+Conforme
+EV-C2L-658
+—
+C2L-SEC-048
+Revisión documental
+2026-04-19
+Conforme
+EV-C2L-384
+—
+C2L-SEC-049
+Revisión documental
+2026-05-09
+Conforme
+EV-C2L-178
+—
+C2L-SEC-050
+Revisión documental
+2026-03-29
+Conforme
+EV-C2L-410
+—
+C2L-SEC-051
+Revisión documental
+2026-04-08
+Conforme
+EV-C2L-818
+—
+C2L-SEC-052
+Revisión documental
+2026-05-10
+Conforme
+EV-C2L-374
+—
+C2L-SEC-053
+Revisión documental
+2026-04-24
+Conforme
+EV-C2L-527
+—
+C2L-SEC-054
+Revisión documental
+2026-04-30
+Conforme
+EV-C2L-600
+—
+C2L-SEC-055
+Revisión documental
+2026-04-23
+Conforme
+EV-C2L-879
+—
+C2L-SEC-056
+Revisión documental
+2026-04-06
+Conforme
+EV-C2L-474
+—
+C2L-SEC-057
+Revisión documental
+2026-03-20
+No conforme
+EV-C2L-986
+Véase la tabla de desviaciones
+C2L-SEC-058
+Revisión documental
+2026-03-20
+Conforme
+EV-C2L-782
+—
+C2L-SEC-059
+Análisis
+2026-05-03
+Conforme
+EV-C2L-988
+—
+C2L-SEC-060
+Revisión documental
+2026-04-05
+Conforme
+EV-C2L-735
+—
+C2L-SEC-062
+Revisión documental
+2026-04-12
+Conforme
+EV-C2L-608
+—
+C2L-SEC-063
+Revisión documental
+2026-04-06
+Conforme
+EV-C2L-163
+—
+C2L-SEC-064
+Inspección
+2026-05-06
+Conforme
+EV-C2L-935
+—
+C2L-SEC-065
+Revisión documental
+2026-03-21
+Conforme
+EV-C2L-815
+—
+C2L-SEC-066
+Prueba técnica
+2026-04-25
+Conforme
+EV-C2L-961
+—
+C2L-SEC-067
+Inspección
+2026-03-25
+Conforme
+EV-C2L-759
+—
+C2L-SEC-068
+Inspección
+2026-04-02
+Conforme
+EV-C2L-441
+—
+IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+C2L-SEC-935
+Prueba técnica
+2026-04-05
+Conforme
+EV-C2L-484
+—
+C2L-SEC-069
+Prueba técnica
+2026-04-15
+Conforme
+EV-C2L-943
+—
+C2L-SEC-070
+Inspección
+2026-03-31
+Conforme
+EV-C2L-482
+—
+C2L-SEC-071
+Inspección
+2026-04-26
+Conforme
+EV-C2L-891
+—
+C2L-SEC-072
+Prueba técnica
+2026-04-29
+Conforme
+EV-C2L-467
+—
+C2L-SEC-073
+Prueba técnica
+2026-03-25
+Conforme
+EV-C2L-144
+—
+C2L-SEC-074
+Prueba técnica
+2026-05-10
+Conforme
+EV-C2L-753
+—
+C2L-SEC-075
+Revisión documental
+2026-04-22
+Conforme
+—
+—
+C2L-SEC-077
+Prueba técnica
+2026-04-25
+Conforme
+EV-C2L-173
+—
+C2L-SEC-078
+Inspección
+2026-04-20
+Conforme
+EV-C2L-506
+—
+C2L-SEC-079
+Revisión documental
+2026-04-21
+Conforme
+EV-C2L-593
+—
+C2L-SEC-080
+Inspección
+2026-04-10
+Conforme
+EV-C2L-905
+—
+C2L-SEC-081
+Prueba técnica
+2026-05-06
+No conforme
+EV-C2L-161
+Véase la tabla de desviaciones
+C2L-SEC-082
+Prueba técnica
+2026-04-21
+Conforme
+EV-C2L-139
+—
+C2L-SEC-083
+Simulacro
+2026-03-23
+Conforme
+EV-C2L-632
+—
+C2L-SEC-085
+Revisión documental
+2026-04-12
+Conforme
+EV-C2L-152
+—
+C2L-SEC-086
+Inspección
+2026-04-07
+Conforme
+EV-C2L-478
+—
+C2L-SEC-087
+Inspección
+2026-04-11
+Conforme
+EV-C2L-874
+—
+C2L-SEC-088
+Prueba técnica
+2026-03-22
+Conforme
+EV-C2L-647
+—
+C2L-SEC-089
+Revisión documental
+2026-01-05
+Conforme
+EV-C2L-878
+—
+C2L-SEC-090
+Inspección
+2026-04-03
+Conforme
+EV-C2L-286
+—
+C2L-SEC-091
+Prueba técnica
+2026-05-07
+Conforme
+EV-C2L-526
+—
+C2L-SEC-092
+Revisión documental
+2026-04-10
+Conforme
+EV-C2L-485
+—
+C2L-SEC-093
+Revisión documental
+2026-05-02
+No conforme
+EV-C2L-107
+Véase la tabla de desviaciones
+C2L-SEC-094
+Prueba técnica
+2026-03-23
+Conforme
+EV-C2L-571
+—
+C2L-SEC-095
+Revisión documental
+2026-04-10
+Conforme
+EV-C2L-488
+—
+C2L-SEC-096
+Prueba técnica
+2026-05-06
+Conforme
+EV-C2L-611
+—
+C2L-SEC-097
+Prueba técnica
+2026-04-13
+Conforme
+EV-C2L-443
+—
+C2L-SEC-098
+Simulacro
+2026-04-21
+Conforme
+EV-C2L-519
+—
+C2L-SEC-099
+Revisión documental
+2026-04-03
+Conforme
+EV-C2L-396
+—
+IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+5. Desviaciones
+Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.
+Tabla 4. Desviaciones abiertas.
+ID
+Requisito
+Descripción
+Responsable
+Fecha comprometida
+DSV-C2L-01
+C2L-SEC-081
+El comportamiento observado no satisface el criterio de aceptación
+Y. Navarro
+2026-06-21
+DSV-C2L-02
+C2L-SEC-057
+El comportamiento observado no satisface el criterio de aceptación
+F. Quiroga
+2026-06-20
+DSV-C2L-03
+C2L-SEC-093
+El comportamiento observado no satisface el criterio de aceptación
+W. Lara
+2026-07-14
+6. Conclusión
+La verificación del subsistema C2L es conforme con desviaciones. La entrada en servicio queda condicionada al cierre de las desviaciones abiertas y a la aceptación
+del riesgo residual por la dirección.
+Fin del documento IVS-SEC-C2L v1.0.
+IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

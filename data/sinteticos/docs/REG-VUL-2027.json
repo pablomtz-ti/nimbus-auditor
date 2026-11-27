@@ -1,0 +1,1281 @@
+{
+  "doc_code": "REG-VUL-2027",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro del ISMS",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-09",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-07-01",
+      "autor": "M. Sorní",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-05",
+      "autor": "M. Sorní",
+      "cambios": "Cierre a fecha de corte"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "M. Sorní",
+      "fecha": "2026-10-05"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-10-07"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-10-09"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth/pdfs/REG-VUL-2027_prueba_SINTETICO.pdf",
+  "file_name": "REG-VUL-2027_prueba_SINTETICO.pdf",
+  "sha256": "5a8fbfc5b2f8e151e1c8ccabe0cd0624e5945651585b15d08e0da4d5961bf8dc",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T12:31:47+00:00",
+    "seconds": 10.92,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 859,
+      "cambiados": 2
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>REG-VUL-2027</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Registro de Vulnerabilidades y Parches Aviónica AVS - ejercicio 2026\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-07-01</td>\n<td>M. Sorní</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-05</td>\n<td>M. Sorní</td>\n<td>Cierre a fecha de corte</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>M. Sorní</td>\n<td>2026-10-05</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-10-07</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-10-09</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-VUL-2027 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/4\" -->\n<!-- PageBreak -->\n\n\n## 1. Objeto\n\nEste documento es el registro de vulnerabilidades del subsistema AVS. Los plazos de corrección son los del\nestándar STD-SEC-001 vigente. Fecha de corte del registro: 2026-09-30.\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Registro de vulnerabilidades.</caption>\n<tr>\n<th>Identificador</th>\n<th>Sistema</th>\n<th>Elemento afectado</th>\n<th>Criticidad</th>\n<th>Detectada</th>\n<th>Plazo máximo</th>\n<th>Resuelta</th>\n<th>Comprobada</th>\n<th>Excepción</th>\n</tr>\n<tr>\n<td>VUL-2026-601</td>\n<td>AVS</td>\n<td>Computador de misión</td>\n<td>Crítica</td>\n<td>2026-01-07</td>\n<td>2026-01-14</td>\n<td>2026-01-12</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-602</td>\n<td>AVS</td>\n<td>Terminal del enlace</td>\n<td>Media</td>\n<td>2026-01-13</td>\n<td>2026-04-13</td>\n<td>2026-04-08</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-603</td>\n<td>AVS</td>\n<td>Consola de mantenimiento</td>\n<td>Crítica</td>\n<td>2026-01-17</td>\n<td>2026-01-24</td>\n<td>2026-01-18</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-604</td>\n<td>AVS</td>\n<td>Servidor de planes</td>\n<td>Media</td>\n<td>2026-01-23</td>\n<td>2026-04-23</td>\n<td>2026-01-29</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-605</td>\n<td>AVS</td>\n<td>Pasarela de datos</td>\n<td>Media</td>\n<td>2026-01-25</td>\n<td>2026-04-25</td>\n<td>2026-03-02</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-606</td>\n<td>AVS</td>\n<td>Gestor de claves</td>\n<td>Media</td>\n<td>2026-01-30</td>\n<td>2026-04-30</td>\n<td>2026-04-17</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-607</td>\n<td>AVS</td>\n<td>Firmware del módem</td>\n<td>Crítica</td>\n<td>2026-02-06</td>\n<td>2026-02-13</td>\n<td>2026-02-21</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-608</td>\n<td>AVS</td>\n<td>Servicio de registros</td>\n<td>Media</td>\n<td>2026-02-11</td>\n<td>2026-05-12</td>\n<td>2026-05-06</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-609</td>\n<td>AVS</td>\n<td>Computador de misión</td>\n<td>Media</td>\n<td>2026-02-17</td>\n<td>2026-05-18</td>\n<td>2026-03-20</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-610</td>\n<td>AVS</td>\n<td>Terminal del enlace</td>\n<td>Media</td>\n<td>2026-02-22</td>\n<td>2026-05-23</td>\n<td>2026-04-11</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-VUL-2027 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/4\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Identificador</th>\n<th>Sistema</th>\n<th>Elemento afectado</th>\n<th>Criticidad</th>\n<th>Detectada</th>\n<th>Plazo máximo</th>\n<th>Resuelta</th>\n<th>Comprobada</th>\n<th>Excepción</th>\n</tr>\n<tr>\n<td>VUL-2026-611</td>\n<td>AVS</td>\n<td>Consola de mantenimiento</td>\n<td>Media</td>\n<td>2026-02-26</td>\n<td>2026-05-27</td>\n<td>2026-05-01</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-612</td>\n<td>AVS</td>\n<td>Servidor de planes</td>\n<td>Media</td>\n<td>2026-03-01</td>\n<td>2026-05-30</td>\n<td>2026-04-23</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-613</td>\n<td>AVS</td>\n<td>Pasarela de datos</td>\n<td>Alta</td>\n<td>2026-03-09</td>\n<td>2026-04-08</td>\n<td>2026-04-28</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-614</td>\n<td>AVS</td>\n<td>Gestor de claves</td>\n<td>Media</td>\n<td>2026-03-14</td>\n<td>2026-06-12</td>\n<td>2026-05-03</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-615</td>\n<td>AVS</td>\n<td>Firmware del módem</td>\n<td>Media</td>\n<td>2026-03-17</td>\n<td>2026-06-15</td>\n<td>2026-03-19</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-616</td>\n<td>AVS</td>\n<td>Servicio de registros</td>\n<td>Media</td>\n<td>2026-03-23</td>\n<td>2026-06-21</td>\n<td>2026-05-01</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-617</td>\n<td>AVS</td>\n<td>Computador de misión</td>\n<td>Media</td>\n<td>2026-03-28</td>\n<td>2026-06-26</td>\n<td>2026-03-29</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-618</td>\n<td>AVS</td>\n<td>Terminal del enlace</td>\n<td>Alta</td>\n<td>2026-04-02</td>\n<td>2026-05-02</td>\n<td>2026-04-17</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-619</td>\n<td>AVS</td>\n<td>Consola de mantenimiento</td>\n<td>Media</td>\n<td>2026-04-05</td>\n<td>2026-07-04</td>\n<td>2026-03-30</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-620</td>\n<td>AVS</td>\n<td>Servidor de planes</td>\n<td>Alta</td>\n<td>2026-04-11</td>\n<td>2026-05-11</td>\n<td>2026-04-17</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-621</td>\n<td>AVS</td>\n<td>Pasarela de datos</td>\n<td>Alta</td>\n<td>2026-04-16</td>\n<td>2026-05-16</td>\n<td>2026-05-04</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-622</td>\n<td>AVS</td>\n<td>Gestor de claves</td>\n<td>Alta</td>\n<td>2026-04-23</td>\n<td>2026-05-23</td>\n<td>2026-05-08</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-623</td>\n<td>AVS</td>\n<td>Firmware del módem</td>\n<td>Media</td>\n<td>2026-04-25</td>\n<td>2026-07-24</td>\n<td>2026-07-11</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-624</td>\n<td>AVS</td>\n<td>Servicio de registros</td>\n<td>Media</td>\n<td>2026-04-30</td>\n<td>2026-09-27</td>\n<td>2026-06-09</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-625</td>\n<td>AVS</td>\n<td>Computador de misión</td>\n<td>Media</td>\n<td>2026-05-07</td>\n<td>2026-08-05</td>\n<td>2026-05-12</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-626</td>\n<td>AVS</td>\n<td>Terminal del enlace</td>\n<td>Media</td>\n<td>2026-05-11</td>\n<td>2026-08-09</td>\n<td>2026-08-05</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-627</td>\n<td>AVS</td>\n<td>Consola de mantenimiento</td>\n<td>Crítica</td>\n<td>2026-05-17</td>\n<td>2026-05-24</td>\n<td>2026-05-22</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-628</td>\n<td>AVS</td>\n<td>Servidor de planes</td>\n<td>Crítica</td>\n<td>2026-05-22</td>\n<td>2026-05-29</td>\n<td>2026-05-25</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-629</td>\n<td>AVS</td>\n<td>Pasarela de datos</td>\n<td>Alta</td>\n<td>2026-05-26</td>\n<td>2026-06-25</td>\n<td>2026-06-07</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-630</td>\n<td>AVS</td>\n<td>Gestor de claves</td>\n<td>Alta</td>\n<td>2026-06-01</td>\n<td>2026-07-01</td>\n<td>2026-06-13</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-631</td>\n<td>AVS</td>\n<td>Firmware del módem</td>\n<td>Crítica</td>\n<td>2026-08-01</td>\n<td>2026-08-08</td>\n<td>—</td>\n<td>No</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-632</td>\n<td>AVS</td>\n<td>Servicio de registros</td>\n<td>Alta</td>\n<td>2026-06-09</td>\n<td>2026-07-09</td>\n<td>2026-06-19</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-VUL-2027 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/4\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Identificador</th>\n<th>Sistema</th>\n<th>Elemento afectado</th>\n<th>Criticidad</th>\n<th>Detectada</th>\n<th>Plazo máximo</th>\n<th>Resuelta</th>\n<th>Comprobada</th>\n<th>Excepción</th>\n</tr>\n<tr>\n<td>VUL-2026-633</td>\n<td>AVS</td>\n<td>Computador de misión</td>\n<td>Alta</td>\n<td>2026-06-16</td>\n<td>2026-07-16</td>\n<td>2026-07-06</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-634</td>\n<td>AVS</td>\n<td>Terminal del enlace</td>\n<td>Crítica</td>\n<td>2026-06-21</td>\n<td>2026-06-28</td>\n<td>2026-06-22</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-635</td>\n<td>AVS</td>\n<td>Consola de mantenimiento</td>\n<td>Crítica</td>\n<td>2026-06-24</td>\n<td>2026-07-01</td>\n<td>2026-06-29</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-636</td>\n<td>AVS</td>\n<td>Servidor de planes</td>\n<td>Alta</td>\n<td>2026-06-29</td>\n<td>2026-07-29</td>\n<td>2026-07-09</td>\n<td>No</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-637</td>\n<td>AVS</td>\n<td>Pasarela de datos</td>\n<td>Media</td>\n<td>2026-07-04</td>\n<td>2026-10-02</td>\n<td>2026-07-23</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-638</td>\n<td>AVS</td>\n<td>Gestor de claves</td>\n<td>Alta</td>\n<td>2026-07-12</td>\n<td>2026-08-11</td>\n<td>2026-07-13</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-639</td>\n<td>AVS</td>\n<td>Firmware del modem</td>\n<td>Media</td>\n<td>2026-07-16</td>\n<td>2026-10-14</td>\n<td>2026-08-23</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n<tr>\n<td>VUL-2026-640</td>\n<td>AVS</td>\n<td>Servicio de registros</td>\n<td>Crítica</td>\n<td>2026-07-21</td>\n<td>2026-07-28</td>\n<td>2026-07-22</td>\n<td>Sí</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-VUL-2027 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/4\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Este documento es el registro de vulnerabilidades del subsistema AVS. Los plazos de corrección son los del estándar STD-SEC-001 vigente. Fecha de corte del registro: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8199,
+        "y0": 0.8039,
+        "x1": 7.4421,
+        "y1": 2.1176
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-VUL-2027"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8189,
+        "y0": 3.8229,
+        "x1": 7.4417,
+        "y1": 4.4825
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-07-01",
+          "Autor": "M. Sorní",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-05",
+          "Autor": "M. Sorní",
+          "Cambios": "Cierre a fecha de corte"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8205,
+        "y0": 4.9905,
+        "x1": 7.4415,
+        "y1": 5.8653
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "M. Sorní",
+          "Fecha": "2026-10-05"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-10-07"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-10-09"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Registro de vulnerabilidades.",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8065,
+        "y0": 2.2676,
+        "x1": 7.4462,
+        "y1": 5.2441
+      },
+      "regions": [],
+      "columns": [
+        "Identiﬁcador",
+        "Sistema",
+        "Elemento afectado",
+        "Criticidad",
+        "Detectada",
+        "Plazo máximo",
+        "Resuelta",
+        "Comprobada",
+        "Excepción"
+      ],
+      "rows": [
+        {
+          "Identiﬁcador": "VUL-2026-601",
+          "Sistema": "AVS",
+          "Elemento afectado": "Computador de misión",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-01-07",
+          "Plazo máximo": "2026-01-14",
+          "Resuelta": "2026-01-12",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-602",
+          "Sistema": "AVS",
+          "Elemento afectado": "Terminal del enlace",
+          "Criticidad": "Media",
+          "Detectada": "2026-01-13",
+          "Plazo máximo": "2026-04-13",
+          "Resuelta": "2026-04-08",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-603",
+          "Sistema": "AVS",
+          "Elemento afectado": "Consola de mantenimiento",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-01-17",
+          "Plazo máximo": "2026-01-24",
+          "Resuelta": "2026-01-18",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-604",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servidor de planes",
+          "Criticidad": "Media",
+          "Detectada": "2026-01-23",
+          "Plazo máximo": "2026-04-23",
+          "Resuelta": "2026-01-29",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-605",
+          "Sistema": "AVS",
+          "Elemento afectado": "Pasarela de datos",
+          "Criticidad": "Media",
+          "Detectada": "2026-01-25",
+          "Plazo máximo": "2026-04-25",
+          "Resuelta": "2026-03-02",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-606",
+          "Sistema": "AVS",
+          "Elemento afectado": "Gestor de claves",
+          "Criticidad": "Media",
+          "Detectada": "2026-01-30",
+          "Plazo máximo": "2026-04-30",
+          "Resuelta": "2026-04-17",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-607",
+          "Sistema": "AVS",
+          "Elemento afectado": "Firmware del módem",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-02-06",
+          "Plazo máximo": "2026-02-13",
+          "Resuelta": "2026-02-21",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-608",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servicio de registros",
+          "Criticidad": "Media",
+          "Detectada": "2026-02-11",
+          "Plazo máximo": "2026-05-12",
+          "Resuelta": "2026-05-06",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-609",
+          "Sistema": "AVS",
+          "Elemento afectado": "Computador de misión",
+          "Criticidad": "Media",
+          "Detectada": "2026-02-17",
+          "Plazo máximo": "2026-05-18",
+          "Resuelta": "2026-03-20",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-610",
+          "Sistema": "AVS",
+          "Elemento afectado": "Terminal del enlace",
+          "Criticidad": "Media",
+          "Detectada": "2026-02-22",
+          "Plazo máximo": "2026-05-23",
+          "Resuelta": "2026-04-11",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-611",
+          "Sistema": "AVS",
+          "Elemento afectado": "Consola de mantenimiento",
+          "Criticidad": "Media",
+          "Detectada": "2026-02-26",
+          "Plazo máximo": "2026-05-27",
+          "Resuelta": "2026-05-01",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-612",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servidor de planes",
+          "Criticidad": "Media",
+          "Detectada": "2026-03-01",
+          "Plazo máximo": "2026-05-30",
+          "Resuelta": "2026-04-23",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-613",
+          "Sistema": "AVS",
+          "Elemento afectado": "Pasarela de datos",
+          "Criticidad": "Alta",
+          "Detectada": "2026-03-09",
+          "Plazo máximo": "2026-04-08",
+          "Resuelta": "2026-04-28",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-614",
+          "Sistema": "AVS",
+          "Elemento afectado": "Gestor de claves",
+          "Criticidad": "Media",
+          "Detectada": "2026-03-14",
+          "Plazo máximo": "2026-06-12",
+          "Resuelta": "2026-05-03",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-615",
+          "Sistema": "AVS",
+          "Elemento afectado": "Firmware del módem",
+          "Criticidad": "Media",
+          "Detectada": "2026-03-17",
+          "Plazo máximo": "2026-06-15",
+          "Resuelta": "2026-03-19",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-616",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servicio de registros",
+          "Criticidad": "Media",
+          "Detectada": "2026-03-23",
+          "Plazo máximo": "2026-06-21",
+          "Resuelta": "2026-05-01",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-617",
+          "Sistema": "AVS",
+          "Elemento afectado": "Computador de misión",
+          "Criticidad": "Media",
+          "Detectada": "2026-03-28",
+          "Plazo máximo": "2026-06-26",
+          "Resuelta": "2026-03-29",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-618",
+          "Sistema": "AVS",
+          "Elemento afectado": "Terminal del enlace",
+          "Criticidad": "Alta",
+          "Detectada": "2026-04-02",
+          "Plazo máximo": "2026-05-02",
+          "Resuelta": "2026-04-17",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-619",
+          "Sistema": "AVS",
+          "Elemento afectado": "Consola de mantenimiento",
+          "Criticidad": "Media",
+          "Detectada": "2026-04-05",
+          "Plazo máximo": "2026-07-04",
+          "Resuelta": "2026-03-30",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-620",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servidor de planes",
+          "Criticidad": "Alta",
+          "Detectada": "2026-04-11",
+          "Plazo máximo": "2026-05-11",
+          "Resuelta": "2026-04-17",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-621",
+          "Sistema": "AVS",
+          "Elemento afectado": "Pasarela de datos",
+          "Criticidad": "Alta",
+          "Detectada": "2026-04-16",
+          "Plazo máximo": "2026-05-16",
+          "Resuelta": "2026-05-04",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-622",
+          "Sistema": "AVS",
+          "Elemento afectado": "Gestor de claves",
+          "Criticidad": "Alta",
+          "Detectada": "2026-04-23",
+          "Plazo máximo": "2026-05-23",
+          "Resuelta": "2026-05-08",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-623",
+          "Sistema": "AVS",
+          "Elemento afectado": "Firmware del módem",
+          "Criticidad": "Media",
+          "Detectada": "2026-04-25",
+          "Plazo máximo": "2026-07-24",
+          "Resuelta": "2026-07-11",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-624",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servicio de registros",
+          "Criticidad": "Media",
+          "Detectada": "2026-04-30",
+          "Plazo máximo": "2026-09-27",
+          "Resuelta": "2026-06-09",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-625",
+          "Sistema": "AVS",
+          "Elemento afectado": "Computador de misión",
+          "Criticidad": "Media",
+          "Detectada": "2026-05-07",
+          "Plazo máximo": "2026-08-05",
+          "Resuelta": "2026-05-12",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-626",
+          "Sistema": "AVS",
+          "Elemento afectado": "Terminal del enlace",
+          "Criticidad": "Media",
+          "Detectada": "2026-05-11",
+          "Plazo máximo": "2026-08-09",
+          "Resuelta": "2026-08-05",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-627",
+          "Sistema": "AVS",
+          "Elemento afectado": "Consola de mantenimiento",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-05-17",
+          "Plazo máximo": "2026-05-24",
+          "Resuelta": "2026-05-22",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-628",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servidor de planes",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-05-22",
+          "Plazo máximo": "2026-05-29",
+          "Resuelta": "2026-05-25",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-629",
+          "Sistema": "AVS",
+          "Elemento afectado": "Pasarela de datos",
+          "Criticidad": "Alta",
+          "Detectada": "2026-05-26",
+          "Plazo máximo": "2026-06-25",
+          "Resuelta": "2026-06-07",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-630",
+          "Sistema": "AVS",
+          "Elemento afectado": "Gestor de claves",
+          "Criticidad": "Alta",
+          "Detectada": "2026-06-01",
+          "Plazo máximo": "2026-07-01",
+          "Resuelta": "2026-06-13",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-631",
+          "Sistema": "AVS",
+          "Elemento afectado": "Firmware del módem",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-08-01",
+          "Plazo máximo": "2026-08-08",
+          "Resuelta": "—",
+          "Comprobada": "No",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-632",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servicio de registros",
+          "Criticidad": "Alta",
+          "Detectada": "2026-06-09",
+          "Plazo máximo": "2026-07-09",
+          "Resuelta": "2026-06-19",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-633",
+          "Sistema": "AVS",
+          "Elemento afectado": "Computador de misión",
+          "Criticidad": "Alta",
+          "Detectada": "2026-06-16",
+          "Plazo máximo": "2026-07-16",
+          "Resuelta": "2026-07-06",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-634",
+          "Sistema": "AVS",
+          "Elemento afectado": "Terminal del enlace",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-06-21",
+          "Plazo máximo": "2026-06-28",
+          "Resuelta": "2026-06-22",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-635",
+          "Sistema": "AVS",
+          "Elemento afectado": "Consola de mantenimiento",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-06-24",
+          "Plazo máximo": "2026-07-01",
+          "Resuelta": "2026-06-29",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-636",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servidor de planes",
+          "Criticidad": "Alta",
+          "Detectada": "2026-06-29",
+          "Plazo máximo": "2026-07-29",
+          "Resuelta": "2026-07-09",
+          "Comprobada": "No",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-637",
+          "Sistema": "AVS",
+          "Elemento afectado": "Pasarela de datos",
+          "Criticidad": "Media",
+          "Detectada": "2026-07-04",
+          "Plazo máximo": "2026-10-02",
+          "Resuelta": "2026-07-23",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-638",
+          "Sistema": "AVS",
+          "Elemento afectado": "Gestor de claves",
+          "Criticidad": "Alta",
+          "Detectada": "2026-07-12",
+          "Plazo máximo": "2026-08-11",
+          "Resuelta": "2026-07-13",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-639",
+          "Sistema": "AVS",
+          "Elemento afectado": "Firmware del módem",
+          "Criticidad": "Media",
+          "Detectada": "2026-07-16",
+          "Plazo máximo": "2026-10-14",
+          "Resuelta": "2026-08-23",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        },
+        {
+          "Identiﬁcador": "VUL-2026-640",
+          "Sistema": "AVS",
+          "Elemento afectado": "Servicio de registros",
+          "Criticidad": "Crítica",
+          "Detectada": "2026-07-21",
+          "Plazo máximo": "2026-07-28",
+          "Resuelta": "2026-07-22",
+          "Comprobada": "Sí",
+          "Excepción": "—"
+        }
+      ],
+      "row_ids": [
+        "VUL-2026-601",
+        "VUL-2026-602",
+        "VUL-2026-603",
+        "VUL-2026-604",
+        "VUL-2026-605",
+        "VUL-2026-606",
+        "VUL-2026-607",
+        "VUL-2026-608",
+        "VUL-2026-609",
+        "VUL-2026-610",
+        "VUL-2026-611",
+        "VUL-2026-612",
+        "VUL-2026-613",
+        "VUL-2026-614",
+        "VUL-2026-615",
+        "VUL-2026-616",
+        "VUL-2026-617",
+        "VUL-2026-618",
+        "VUL-2026-619",
+        "VUL-2026-620",
+        "VUL-2026-621",
+        "VUL-2026-622",
+        "VUL-2026-623",
+        "VUL-2026-624",
+        "VUL-2026-625",
+        "VUL-2026-626",
+        "VUL-2026-627",
+        "VUL-2026-628",
+        "VUL-2026-629",
+        "VUL-2026-630",
+        "VUL-2026-631",
+        "VUL-2026-632",
+        "VUL-2026-633",
+        "VUL-2026-634",
+        "VUL-2026-635",
+        "VUL-2026-636",
+        "VUL-2026-637",
+        "VUL-2026-638",
+        "VUL-2026-639",
+        "VUL-2026-640"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), VUL-2026-601",
+        "Tabla 1 (§2), VUL-2026-602",
+        "Tabla 1 (§2), VUL-2026-603",
+        "Tabla 1 (§2), VUL-2026-604",
+        "Tabla 1 (§2), VUL-2026-605",
+        "Tabla 1 (§2), VUL-2026-606",
+        "Tabla 1 (§2), VUL-2026-607",
+        "Tabla 1 (§2), VUL-2026-608",
+        "Tabla 1 (§2), VUL-2026-609",
+        "Tabla 1 (§2), VUL-2026-610",
+        "Tabla 1 (§2), VUL-2026-611",
+        "Tabla 1 (§2), VUL-2026-612",
+        "Tabla 1 (§2), VUL-2026-613",
+        "Tabla 1 (§2), VUL-2026-614",
+        "Tabla 1 (§2), VUL-2026-615",
+        "Tabla 1 (§2), VUL-2026-616",
+        "Tabla 1 (§2), VUL-2026-617",
+        "Tabla 1 (§2), VUL-2026-618",
+        "Tabla 1 (§2), VUL-2026-619",
+        "Tabla 1 (§2), VUL-2026-620",
+        "Tabla 1 (§2), VUL-2026-621",
+        "Tabla 1 (§2), VUL-2026-622",
+        "Tabla 1 (§2), VUL-2026-623",
+        "Tabla 1 (§2), VUL-2026-624",
+        "Tabla 1 (§2), VUL-2026-625",
+        "Tabla 1 (§2), VUL-2026-626",
+        "Tabla 1 (§2), VUL-2026-627",
+        "Tabla 1 (§2), VUL-2026-628",
+        "Tabla 1 (§2), VUL-2026-629",
+        "Tabla 1 (§2), VUL-2026-630",
+        "Tabla 1 (§2), VUL-2026-631",
+        "Tabla 1 (§2), VUL-2026-632",
+        "Tabla 1 (§2), VUL-2026-633",
+        "Tabla 1 (§2), VUL-2026-634",
+        "Tabla 1 (§2), VUL-2026-635",
+        "Tabla 1 (§2), VUL-2026-636",
+        "Tabla 1 (§2), VUL-2026-637",
+        "Tabla 1 (§2), VUL-2026-638",
+        "Tabla 1 (§2), VUL-2026-639",
+        "Tabla 1 (§2), VUL-2026-640"
+      ],
+      "id_column": "Identiﬁcador",
+      "merged_from": 3,
+      "row_check": "ok 40/40",
+      "column_types": {
+        "Identiﬁcador": "id",
+        "Sistema": "enumerado",
+        "Elemento afectado": "enumerado",
+        "Criticidad": "enumerado",
+        "Detectada": "fecha",
+        "Plazo máximo": "fecha",
+        "Resuelta": "fecha",
+        "Comprobada": "booleano",
+        "Excepción": "texto"
+      },
+      "typed_rows": [
+        {
+          "Identiﬁcador": "VUL-2026-601",
+          "Sistema": "avs",
+          "Elemento afectado": "computador de misión",
+          "Criticidad": "crítica",
+          "Detectada": "2026-01-07",
+          "Plazo máximo": "2026-01-14",
+          "Resuelta": "2026-01-12",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-602",
+          "Sistema": "avs",
+          "Elemento afectado": "terminal del enlace",
+          "Criticidad": "media",
+          "Detectada": "2026-01-13",
+          "Plazo máximo": "2026-04-13",
+          "Resuelta": "2026-04-08",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-603",
+          "Sistema": "avs",
+          "Elemento afectado": "consola de mantenimiento",
+          "Criticidad": "crítica",
+          "Detectada": "2026-01-17",
+          "Plazo máximo": "2026-01-24",
+          "Resuelta": "2026-01-18",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-604",
+          "Sistema": "avs",
+          "Elemento afectado": "servidor de planes",
+          "Criticidad": "media",
+          "Detectada": "2026-01-23",
+          "Plazo máximo": "2026-04-23",
+          "Resuelta": "2026-01-29",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-605",
+          "Sistema": "avs",
+          "Elemento afectado": "pasarela de datos",
+          "Criticidad": "media",
+          "Detectada": "2026-01-25",
+          "Plazo máximo": "2026-04-25",
+          "Resuelta": "2026-03-02",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-606",
+          "Sistema": "avs",
+          "Elemento afectado": "gestor de claves",
+          "Criticidad": "media",
+          "Detectada": "2026-01-30",
+          "Plazo máximo": "2026-04-30",
+          "Resuelta": "2026-04-17",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-607",
+          "Sistema": "avs",
+          "Elemento afectado": "firmware del módem",
+          "Criticidad": "crítica",
+          "Detectada": "2026-02-06",
+          "Plazo máximo": "2026-02-13",
+          "Resuelta": "2026-02-21",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-608",
+          "Sistema": "avs",
+          "Elemento afectado": "servicio de registros",
+          "Criticidad": "media",
+          "Detectada": "2026-02-11",
+          "Plazo máximo": "2026-05-12",
+          "Resuelta": "2026-05-06",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-609",
+          "Sistema": "avs",
+          "Elemento afectado": "computador de misión",
+          "Criticidad": "media",
+          "Detectada": "2026-02-17",
+          "Plazo máximo": "2026-05-18",
+          "Resuelta": "2026-03-20",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-610",
+          "Sistema": "avs",
+          "Elemento afectado": "terminal del enlace",
+          "Criticidad": "media",
+          "Detectada": "2026-02-22",
+          "Plazo máximo": "2026-05-23",
+          "Resuelta": "2026-04-11",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-611",
+          "Sistema": "avs",
+          "Elemento afectado": "consola de mantenimiento",
+          "Criticidad": "media",
+          "Detectada": "2026-02-26",
+          "Plazo máximo": "2026-05-27",
+          "Resuelta": "2026-05-01",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-612",
+          "Sistema": "avs",
+          "Elemento afectado": "servidor de planes",
+          "Criticidad": "media",
+          "Detectada": "2026-03-01",
+          "Plazo máximo": "2026-05-30",
+          "Resuelta": "2026-04-23",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-613",
+          "Sistema": "avs",
+          "Elemento afectado": "pasarela de datos",
+          "Criticidad": "alta",
+          "Detectada": "2026-03-09",
+          "Plazo máximo": "2026-04-08",
+          "Resuelta": "2026-04-28",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-614",
+          "Sistema": "avs",
+          "Elemento afectado": "gestor de claves",
+          "Criticidad": "media",
+          "Detectada": "2026-03-14",
+          "Plazo máximo": "2026-06-12",
+          "Resuelta": "2026-05-03",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-615",
+          "Sistema": "avs",
+          "Elemento afectado": "firmware del módem",
+          "Criticidad": "media",
+          "Detectada": "2026-03-17",
+          "Plazo máximo": "2026-06-15",
+          "Resuelta": "2026-03-19",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-616",
+          "Sistema": "avs",
+          "Elemento afectado": "servicio de registros",
+          "Criticidad": "media",
+          "Detectada": "2026-03-23",
+          "Plazo máximo": "2026-06-21",
+          "Resuelta": "2026-05-01",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-617",
+          "Sistema": "avs",
+          "Elemento afectado": "computador de misión",
+          "Criticidad": "media",
+          "Detectada": "2026-03-28",
+          "Plazo máximo": "2026-06-26",
+          "Resuelta": "2026-03-29",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-618",
+          "Sistema": "avs",
+          "Elemento afectado": "terminal del enlace",
+          "Criticidad": "alta",
+          "Detectada": "2026-04-02",
+          "Plazo máximo": "2026-05-02",
+          "Resuelta": "2026-04-17",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-619",
+          "Sistema": "avs",
+          "Elemento afectado": "consola de mantenimiento",
+          "Criticidad": "media",
+          "Detectada": "2026-04-05",
+          "Plazo máximo": "2026-07-04",
+          "Resuelta": "2026-03-30",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-620",
+          "Sistema": "avs",
+          "Elemento afectado": "servidor de planes",
+          "Criticidad": "alta",
+          "Detectada": "2026-04-11",
+          "Plazo máximo": "2026-05-11",
+          "Resuelta": "2026-04-17",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-621",
+          "Sistema": "avs",
+          "Elemento afectado": "pasarela de datos",
+          "Criticidad": "alta",
+          "Detectada": "2026-04-16",
+          "Plazo máximo": "2026-05-16",
+          "Resuelta": "2026-05-04",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-622",
+          "Sistema": "avs",
+          "Elemento afectado": "gestor de claves",
+          "Criticidad": "alta",
+          "Detectada": "2026-04-23",
+          "Plazo máximo": "2026-05-23",
+          "Resuelta": "2026-05-08",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-623",
+          "Sistema": "avs",
+          "Elemento afectado": "firmware del módem",
+          "Criticidad": "media",
+          "Detectada": "2026-04-25",
+          "Plazo máximo": "2026-07-24",
+          "Resuelta": "2026-07-11",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-624",
+          "Sistema": "avs",
+          "Elemento afectado": "servicio de registros",
+          "Criticidad": "media",
+          "Detectada": "2026-04-30",
+          "Plazo máximo": "2026-09-27",
+          "Resuelta": "2026-06-09",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-625",
+          "Sistema": "avs",
+          "Elemento afectado": "computador de misión",
+          "Criticidad": "media",
+          "Detectada": "2026-05-07",
+          "Plazo máximo": "2026-08-05",
+          "Resuelta": "2026-05-12",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-626",
+          "Sistema": "avs",
+          "Elemento afectado": "terminal del enlace",
+          "Criticidad": "media",
+          "Detectada": "2026-05-11",
+          "Plazo máximo": "2026-08-09",
+          "Resuelta": "2026-08-05",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-627",
+          "Sistema": "avs",
+          "Elemento afectado": "consola de mantenimiento",
+          "Criticidad": "crítica",
+          "Detectada": "2026-05-17",
+          "Plazo máximo": "2026-05-24",
+          "Resuelta": "2026-05-22",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-628",
+          "Sistema": "avs",
+          "Elemento afectado": "servidor de planes",
+          "Criticidad": "crítica",
+          "Detectada": "2026-05-22",
+          "Plazo máximo": "2026-05-29",
+          "Resuelta": "2026-05-25",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-629",
+          "Sistema": "avs",
+          "Elemento afectado": "pasarela de datos",
+          "Criticidad": "alta",
+          "Detectada": "2026-05-26",
+          "Plazo máximo": "2026-06-25",
+          "Resuelta": "2026-06-07",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-630",
+          "Sistema": "avs",
+          "Elemento afectado": "gestor de claves",
+          "Criticidad": "alta",
+          "Detectada": "2026-06-01",
+          "Plazo máximo": "2026-07-01",
+          "Resuelta": "2026-06-13",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-631",
+          "Sistema": "avs",
+          "Elemento afectado": "firmware del módem",
+          "Criticidad": "crítica",
+          "Detectada": "2026-08-01",
+          "Plazo máximo": "2026-08-08",
+          "Resuelta": null,
+          "Comprobada": false
+        },
+        {
+          "Identiﬁcador": "VUL-2026-632",
+          "Sistema": "avs",
+          "Elemento afectado": "servicio de registros",
+          "Criticidad": "alta",
+          "Detectada": "2026-06-09",
+          "Plazo máximo": "2026-07-09",
+          "Resuelta": "2026-06-19",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-633",
+          "Sistema": "avs",
+          "Elemento afectado": "computador de misión",
+          "Criticidad": "alta",
+          "Detectada": "2026-06-16",
+          "Plazo máximo": "2026-07-16",
+          "Resuelta": "2026-07-06",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-634",
+          "Sistema": "avs",
+          "Elemento afectado": "terminal del enlace",
+          "Criticidad": "crítica",
+          "Detectada": "2026-06-21",
+          "Plazo máximo": "2026-06-28",
+          "Resuelta": "2026-06-22",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-635",
+          "Sistema": "avs",
+          "Elemento afectado": "consola de mantenimiento",
+          "Criticidad": "crítica",
+          "Detectada": "2026-06-24",
+          "Plazo máximo": "2026-07-01",
+          "Resuelta": "2026-06-29",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-636",
+          "Sistema": "avs",
+          "Elemento afectado": "servidor de planes",
+          "Criticidad": "alta",
+          "Detectada": "2026-06-29",
+          "Plazo máximo": "2026-07-29",
+          "Resuelta": "2026-07-09",
+          "Comprobada": false
+        },
+        {
+          "Identiﬁcador": "VUL-2026-637",
+          "Sistema": "avs",
+          "Elemento afectado": "pasarela de datos",
+          "Criticidad": "media",
+          "Detectada": "2026-07-04",
+          "Plazo máximo": "2026-10-02",
+          "Resuelta": "2026-07-23",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-638",
+          "Sistema": "avs",
+          "Elemento afectado": "gestor de claves",
+          "Criticidad": "alta",
+          "Detectada": "2026-07-12",
+          "Plazo máximo": "2026-08-11",
+          "Resuelta": "2026-07-13",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-639",
+          "Sistema": "avs",
+          "Elemento afectado": "firmware del módem",
+          "Criticidad": "media",
+          "Detectada": "2026-07-16",
+          "Plazo máximo": "2026-10-14",
+          "Resuelta": "2026-08-23",
+          "Comprobada": true
+        },
+        {
+          "Identiﬁcador": "VUL-2026-640",
+          "Sistema": "avs",
+          "Elemento afectado": "servicio de registros",
+          "Criticidad": "crítica",
+          "Detectada": "2026-07-21",
+          "Plazo máximo": "2026-07-28",
+          "Resuelta": "2026-07-22",
+          "Comprobada": true
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "STD-SEC-001",
+    "VUL-2026-601",
+    "VUL-2026-602",
+    "VUL-2026-603",
+    "VUL-2026-604",
+    "VUL-2026-605",
+    "VUL-2026-606",
+    "VUL-2026-607",
+    "VUL-2026-608",
+    "VUL-2026-609",
+    "VUL-2026-610",
+    "VUL-2026-611",
+    "VUL-2026-612",
+    "VUL-2026-613",
+    "VUL-2026-614",
+    "VUL-2026-615",
+    "VUL-2026-616",
+    "VUL-2026-617",
+    "VUL-2026-618",
+    "VUL-2026-619",
+    "VUL-2026-620",
+    "VUL-2026-621",
+    "VUL-2026-622",
+    "VUL-2026-623",
+    "VUL-2026-624",
+    "VUL-2026-625",
+    "VUL-2026-626",
+    "VUL-2026-627",
+    "VUL-2026-628",
+    "VUL-2026-629",
+    "VUL-2026-630",
+    "VUL-2026-631",
+    "VUL-2026-632",
+    "VUL-2026-633",
+    "VUL-2026-634",
+    "VUL-2026-635",
+    "VUL-2026-636",
+    "VUL-2026-637",
+    "VUL-2026-638",
+    "VUL-2026-639",
+    "VUL-2026-640"
+  ],
+  "coherencia": [],
+  "personas": [
+    "M. Sorní",
+    "N. Iturbe",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

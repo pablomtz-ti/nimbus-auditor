@@ -1,0 +1,3931 @@
+<<PAGE 1>>
+Registro de Cambios
+Segmento terrestre NIMBUS-GCS — ejercicio 2026
+Documento
+REG-CAM-2026
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.255
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-07-06
+U. Iglesias
+Borrador inicial
+1.0
+2026-10-12
+V. Jurado
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+V. Jurado
+2026-10-12
+Revisado
+M. Arroyo (RSI)
+2026-10-15
+Aprobado
+E. Pascual (Dirección)
+2026-10-18
+1. Objeto
+Este documento es el registro de cambios del segmento terrestre de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029. Fecha de corte
+del registro: 2026-09-30.
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 21
+
+<<PAGE 2>>
+2. Registro
+Tabla 1. Registro de cambios.
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+001
+MDR
+Normal
+Parcheo de seguridad
+V. Campos
+2026-01-
+03
+2026-01-04
+P. Nieto
+2026-01-06
+2026-01-07
+Sí
+No aplica
+RFC-
+2026-
+002
+TLM
+Normal
+Parcheo de seguridad
+H. Campos
+2026-01-
+06
+2026-01-09
+P. Delgado
+2026-01-10
+2026-01-11
+Sí
+No aplica
+RFC-
+2026-
+003
+MPS
+Normal
+Parcheo de seguridad
+E. Hidalgo
+2026-01-
+07
+2026-01-10
+F. Delgado
+2026-01-12
+2026-01-13
+Sí
+No aplica
+RFC-
+2026-
+004
+C2L
+Normal
+Parcheo de seguridad
+E. Marín
+2026-01-
+08
+2026-01-10
+D. Campos
+2026-01-11
+2026-01-12
+Sí
+No aplica
+RFC-
+2026-
+005
+XIG
+Normal
+Parcheo de seguridad
+H. Arias
+2026-01-
+09
+2026-01-11
+G. Gil
+2026-01-12
+2026-01-13
+Sí
+No aplica
+RFC-
+2026-
+006
+IAM
+Normal
+Parcheo de seguridad
+H. Aguirre
+2026-01-
+10
+2026-01-11
+S. Campos
+2026-01-12
+2026-01-14
+Sí
+No aplica
+RFC-
+2026-
+007
+OPC
+Normal
+Parcheo de seguridad
+P. Delgado
+2026-01-
+10
+2026-01-12
+D. Sanz
+2026-01-14
+2026-01-15
+Sí
+No aplica
+RFC-
+2026-
+008
+IAM
+Normal
+Sustitución de equipo
+G. Díez
+2026-01-
+13
+2026-01-16
+H. Arias
+2026-01-21
+2026-01-31
+Sí
+No aplica
+RFC-
+2026-
+009
+TLM
+Normal
+Nueva versión de
+aplicación
+J. Ortega
+2026-01-
+13
+2026-01-15
+P. Fuentes
+2026-01-17
+2026-01-25
+Sí
+No aplica
+RFC-
+2026-
+010
+IAM
+Normal
+Parcheo de seguridad
+G. Gil
+2026-01-
+16
+2026-01-17
+G. Urbano
+2026-01-19
+2026-01-21
+Sí
+No aplica
+RFC-
+2026-
+011
+SLM
+Normal
+Parcheo de seguridad
+B. Duran
+2026-01-
+16
+2026-01-19
+H. Arias
+2026-01-21
+2026-01-22
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 21
+
+<<PAGE 3>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+012
+MDR
+Normal
+Parcheo de seguridad
+G. Mora
+2026-01-
+17
+2026-01-19
+O.
+Izquierdo
+2026-01-20
+2026-01-21
+Sí
+No aplica
+RFC-
+2026-
+013
+OPC
+Normal
+Parcheo de seguridad
+C. Ramos
+2026-01-
+18
+2026-01-19
+V. Ibáñez
+2026-01-21
+2026-01-22
+Sí
+No aplica
+RFC-
+2026-
+014
+RMG
+Normal
+Parcheo de seguridad
+A. Trujillo
+2026-01-
+19
+2026-01-20
+I. Izquierdo
+2026-01-22
+2026-01-23
+Sí
+No aplica
+RFC-
+2026-
+015
+C2L
+Normal
+Parcheo de seguridad
+H. Espinosa
+2026-01-
+22
+2026-01-23
+C. Jaén
+2026-01-25
+2026-01-26
+Sí
+No aplica
+RFC-
+2026-
+016
+RMG
+Mayor
+Actualización de
+configuración
+J. Tapia
+2026-01-
+23
+2026-01-27
+M. Ibáñez
+2026-01-28
+2026-01-29
+Sí
+No aplica
+RFC-
+2026-
+017
+XIG
+Normal
+Parcheo de seguridad
+P. Pardo
+2026-01-
+23
+2026-01-24
+N. Bermejo
+2026-01-25
+2026-01-27
+Sí
+No aplica
+RFC-
+2026-
+018
+MPS
+Normal
+Actualización de
+configuración
+S. Blanco
+2026-01-
+26
+2026-01-30
+A. Hidalgo
+2026-02-02
+2026-02-11
+Sí
+No aplica
+RFC-
+2026-
+019
+MPS
+Emergencia
+Cambio de parámetros
+del enlace
+A. Ibáñez
+2026-01-
+26
+2026-01-26
+D. Luna
+2026-01-26
+2026-01-27
+Sí
+2026-01-30
+RFC-
+2026-
+020
+RMG
+Normal
+Alta de interfaz
+P. Yáñez
+2026-01-
+26
+2026-01-28
+M. Prieto
+2026-01-30
+2026-02-09
+Sí
+No aplica
+RFC-
+2026-
+021
+TLM
+Normal
+Parcheo de seguridad
+A. Rubio
+2026-01-
+27
+2026-01-30
+F. Duran
+2026-01-31
+2026-02-02
+Sí
+No aplica
+RFC-
+2026-
+022
+MPS
+Normal
+Cambio de reglas de
+cortafuegos
+G. Esteban
+2026-01-
+28
+2026-01-30
+H. Sanz
+2026-02-01
+2026-02-03
+Sí
+No aplica
+RFC-
+2026-
+023
+RMG
+Normal
+Actualización de
+configuración
+H. Sanz
+2026-01-
+28
+2026-01-29
+M. Esteban
+2026-02-01
+2026-02-04
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 21
+
+<<PAGE 4>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+024
+SUS
+Emergencia
+Cambio de parámetros
+del enlace
+O. Bravo
+2026-01-
+28
+2026-01-28
+D. Franco
+2026-01-28
+2026-01-29
+Sí
+—
+RFC-
+2026-
+025
+C2L
+Normal
+Parcheo de seguridad
+N. Trujillo
+2026-01-
+29
+2026-01-30
+B. Valle
+2026-02-01
+2026-02-02
+Sí
+No aplica
+RFC-
+2026-
+026
+OPC
+Normal
+Parcheo de seguridad
+T. Díez
+2026-01-
+29
+2026-02-01
+G. Gil
+2026-02-03
+2026-02-05
+Sí
+No aplica
+RFC-
+2026-
+027
+IAM
+Normal
+Parcheo de seguridad
+D. Bermejo
+2026-01-
+30
+2026-02-02
+D. Herrera
+2026-02-03
+2026-02-04
+Sí
+No aplica
+RFC-
+2026-
+028
+SUS
+Normal
+Parcheo de seguridad
+H. Nieto
+2026-01-
+30
+2026-02-02
+A. Trujillo
+2026-02-04
+2026-02-06
+Sí
+No aplica
+RFC-
+2026-
+029
+SLM
+Normal
+Parcheo de seguridad
+F. Zamora
+2026-01-
+31
+2026-02-01
+D. Franco
+2026-02-03
+2026-02-05
+Sí
+No aplica
+RFC-
+2026-
+030
+RMG
+Normal
+Sustitución de equipo
+I. Flores
+2026-02-
+01
+—
+H. Pardo
+2026-02-09
+2026-02-17
+Sí
+No aplica
+RFC-
+2026-
+031
+MPS
+Normal
+Sustitución de equipo
+D. Cano
+2026-02-
+03
+2026-02-04
+T. Quintana
+2026-02-10
+2026-02-11
+Sí
+No aplica
+RFC-
+2026-
+032
+C2L
+Normal
+Parcheo de seguridad
+F. Jaén
+2026-02-
+04
+2026-02-06
+L. Soler
+2026-02-08
+2026-02-09
+Sí
+No aplica
+RFC-
+2026-
+033
+IAM
+Normal
+Parcheo de seguridad
+P. Delgado
+2026-02-
+04
+2026-02-07
+O.
+Izquierdo
+2026-02-09
+2026-02-11
+Sí
+No aplica
+RFC-
+2026-
+034
+RMG
+Mayor
+Cambio de parámetros
+del enlace
+C. Ramos
+2026-02-
+06
+2026-02-07
+D. Ortega
+2026-02-10
+2026-02-11
+Sí
+No aplica
+RFC-
+2026-
+035
+SUS
+Normal
+Parcheo de seguridad
+N. Bravo
+2026-02-
+06
+2026-02-09
+R. Calvo
+2026-02-11
+2026-02-13
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 21
+
+<<PAGE 5>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+036
+MDR
+Normal
+Parcheo de seguridad
+H. Quintana
+2026-02-
+07
+2026-02-09
+P. Lorenzo
+2026-02-10
+2026-02-11
+Sí
+No aplica
+RFC-
+2026-
+037
+MPS
+Normal
+Parcheo de seguridad
+I. Abad
+2026-02-
+07
+2026-02-08
+S. Franco
+2026-02-09
+2026-02-10
+Sí
+No aplica
+RFC-
+2026-
+038
+XIG
+Normal
+Parcheo de seguridad
+J. Tapia
+2026-02-
+07
+2026-02-08
+P. Marín
+2026-02-09
+2026-02-10
+Sí
+No aplica
+RFC-
+2026-
+039
+RMG
+Normal
+Alta de interfaz
+B. Duran
+2026-02-
+09
+2026-02-12
+L. Luna
+2026-02-16
+2026-02-20
+Sí
+No aplica
+RFC-
+2026-
+040
+RMG
+Mayor
+Cambio de parámetros
+del enlace
+R. Fuentes
+2026-02-
+09
+2026-02-11
+L. Zamora
+2026-02-17
+2026-02-26
+Sí
+No aplica
+RFC-
+2026-
+041
+IAM
+Normal
+Alta de interfaz
+C. Duran
+2026-02-
+11
+2026-02-14
+B. Guerrero
+2026-02-20
+2026-02-28
+Sí
+No aplica
+RFC-
+2026-
+042
+OPC
+Normal
+Cambio de parámetros
+del enlace
+C. Zamora
+2026-02-
+11
+2026-03-05
+D. Otero
+2026-02-20
+2026-02-23
+Sí
+No aplica
+RFC-
+2026-
+043
+C2L
+Normal
+Parcheo de seguridad
+P. Gallego
+2026-02-
+12
+2026-02-13
+T. Gallego
+2026-02-14
+2026-02-16
+Sí
+No aplica
+RFC-
+2026-
+044
+C2L
+Normal
+Alta de interfaz
+J. Otero
+2026-02-
+12
+2026-02-15
+O. Vega
+2026-02-17
+2026-02-20
+Sí
+No aplica
+RFC-
+2026-
+045
+MPS
+Normal
+Parcheo de seguridad
+M. Lozano
+2026-02-
+12
+2026-02-14
+V. Esteban
+2026-02-15
+2026-02-17
+Sí
+No aplica
+RFC-
+2026-
+046
+OPC
+Normal
+Parcheo de seguridad
+M. Esteban
+2026-02-
+12
+2026-02-13
+R. Otero
+2026-02-15
+2026-02-17
+Sí
+No aplica
+RFC-
+2026-
+047
+OPC
+Normal
+Parcheo de seguridad
+F. Zamora
+2026-02-
+13
+2026-02-16
+B. Guerrero
+2026-02-17
+2026-02-19
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 21
+
+<<PAGE 6>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+048
+XIG
+Normal
+Parcheo de seguridad
+V. Guerrero
+2026-02-
+13
+2026-02-15
+V. Cano
+2026-02-16
+2026-02-17
+Sí
+No aplica
+RFC-
+2026-
+049
+MDR
+Normal
+Parcheo de seguridad
+V. Lozano
+2026-02-
+14
+2026-02-15
+R. Trujillo
+2026-02-17
+2026-02-18
+Sí
+No aplica
+RFC-
+2026-
+050
+RMG
+Normal
+Parcheo de seguridad
+B. Calvo
+2026-02-
+14
+2026-02-17
+H. Pardo
+2026-02-18
+2026-02-20
+Sí
+No aplica
+RFC-
+2026-
+051
+SUS
+Normal
+Nueva versión de
+aplicación
+V. Fuentes
+2026-02-
+15
+2026-02-19
+T. Nieto
+2026-02-22
+2026-02-25
+Sí
+No aplica
+RFC-
+2026-
+052
+TLM
+Normal
+Parcheo de seguridad
+D. Bermejo
+2026-02-
+17
+2026-02-19
+D. Otero
+2026-02-21
+2026-02-23
+Sí
+No aplica
+RFC-
+2026-
+053
+MPS
+Normal
+Parcheo de seguridad
+V. Vega
+2026-02-
+18
+2026-02-21
+N. Valle
+2026-02-22
+2026-02-24
+Sí
+No aplica
+RFC-
+2026-
+054
+RMG
+Normal
+Parcheo de seguridad
+J. Franco
+2026-02-
+20
+2026-02-23
+F. Duran
+2026-02-25
+2026-02-27
+Sí
+No aplica
+RFC-
+2026-
+055
+IAM
+Normal
+Parcheo de seguridad
+D. Ibáñez
+2026-02-
+21
+2026-02-22
+D. Arias
+2026-02-24
+2026-02-25
+Sí
+No aplica
+RFC-
+2026-
+056
+SLM
+Normal
+Parcheo de seguridad
+T. Tapia
+2026-02-
+21
+2026-02-22
+I. Jaén
+2026-02-23
+2026-02-25
+Sí
+No aplica
+RFC-
+2026-
+057
+SLM
+Normal
+Parcheo de seguridad
+R. Cano
+2026-02-
+21
+2026-02-22
+R. Pardo
+2026-02-24
+2026-02-26
+Sí
+No aplica
+RFC-
+2026-
+058
+C2L
+Normal
+Parcheo de seguridad
+O. Sanz
+2026-02-
+23
+2026-02-26
+I. Herrera
+2026-02-28
+2026-03-02
+Sí
+No aplica
+RFC-
+2026-
+059
+MPS
+Normal
+Parcheo de seguridad
+G. Díez
+2026-02-
+24
+2026-02-27
+D. Gil
+2026-03-01
+2026-03-03
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 21
+
+<<PAGE 7>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+060
+XIG
+Normal
+Actualización de
+configuración
+D. Herrera
+2026-02-
+24
+2026-03-13
+H. Esteban
+2026-03-04
+2026-03-09
+Sí
+No aplica
+RFC-
+2026-
+061
+MDR
+Normal
+Parcheo de seguridad
+V. Abad
+2026-02-
+27
+2026-03-01
+V. Cano
+2026-03-02
+2026-03-04
+Sí
+No aplica
+RFC-
+2026-
+062
+MDR
+Normal
+Alta de interfaz
+R. Calvo
+2026-02-
+27
+2026-03-03
+R. Campos
+2026-03-06
+2026-03-10
+Sí
+No aplica
+RFC-
+2026-
+063
+IAM
+Normal
+Parcheo de seguridad
+I. Herrera
+2026-02-
+28
+2026-03-01
+B. Aguirre
+2026-03-03
+2026-03-04
+Sí
+No aplica
+RFC-
+2026-
+064
+OPC
+Normal
+Parcheo de seguridad
+P. Campos
+2026-02-
+28
+2026-03-02
+R. Arias
+2026-03-04
+2026-03-05
+Sí
+No aplica
+RFC-
+2026-
+065
+MDR
+Normal
+Cambio de parámetros
+del enlace
+H. Sanz
+2026-03-
+02
+—
+R. Cano
+2026-03-13
+2026-03-16
+Sí
+No aplica
+RFC-
+2026-
+066
+TLM
+Normal
+Parcheo de seguridad
+C. Quintana
+2026-03-
+03
+2026-03-06
+L. Soler
+2026-03-08
+2026-03-09
+Sí
+No aplica
+RFC-
+2026-
+067
+C2L
+Normal
+Parcheo de seguridad
+M. Esteban
+2026-03-
+04
+2026-03-06
+D. Ortega
+2026-03-07
+2026-03-09
+Sí
+No aplica
+RFC-
+2026-
+068
+C2L
+Normal
+Nueva versión de
+aplicación
+B. Quintana
+2026-03-
+04
+2026-03-08
+R. Urbano
+2026-03-13
+2026-03-19
+Sí
+No aplica
+RFC-
+2026-
+069
+OPC
+Mayor
+Cambio de reglas de
+cortafuegos
+J. Ortega
+2026-03-
+05
+2026-03-08
+M. Esteban
+2026-03-23
+2026-03-19
+Sí
+No aplica
+RFC-
+2026-
+070
+XIG
+Normal
+Parcheo de seguridad
+L. Cano
+2026-03-
+05
+2026-03-06
+C. Cano
+2026-03-08
+2026-03-10
+Sí
+No aplica
+RFC-
+2026-
+071
+MDR
+Normal
+Parcheo de seguridad
+N. Bermejo
+2026-03-
+06
+2026-03-08
+N. Zamora
+2026-03-09
+2026-03-11
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 21
+
+<<PAGE 8>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+072
+MDR
+Mayor
+Cambio de parámetros
+del enlace
+E. Urbano
+2026-03-
+06
+2026-03-08
+V. Blanco
+2026-03-12
+2026-03-13
+Sí
+No aplica
+RFC-
+2026-
+073
+MPS
+Normal
+Parcheo de seguridad
+B. Abad
+2026-03-
+07
+2026-03-08
+F. Delgado
+2026-03-09
+2026-03-10
+Sí
+No aplica
+RFC-
+2026-
+074
+SLM
+Normal
+Parcheo de seguridad
+A. Hidalgo
+2026-03-
+08
+2026-03-10
+V. Valle
+2026-03-11
+2026-03-12
+Sí
+No aplica
+RFC-
+2026-
+075
+SUS
+Normal
+Parcheo de seguridad
+M. Arias
+2026-03-
+08
+2026-03-09
+H. Arias
+2026-03-11
+2026-03-13
+Sí
+No aplica
+RFC-
+2026-
+076
+SUS
+Mayor
+Cambio de reglas de
+cortafuegos
+L. Soler
+2026-03-
+08
+2026-03-09
+N. Flores
+2026-03-10
+2026-03-13
+Sí
+No aplica
+RFC-
+2026-
+077
+XIG
+Normal
+Parcheo de seguridad
+C. Gil
+2026-03-
+12
+2026-03-14
+N. Vega
+2026-03-15
+2026-03-17
+Sí
+No aplica
+RFC-
+2026-
+078
+TLM
+Normal
+Parcheo de seguridad
+M. Bravo
+2026-03-
+13
+2026-03-14
+C. Gil
+2026-03-15
+2026-03-16
+Sí
+No aplica
+RFC-
+2026-
+079
+IAM
+Normal
+Parcheo de seguridad
+O. Hidalgo
+2026-03-
+14
+2026-03-15
+R. Prieto
+2026-03-17
+2026-03-18
+Sí
+No aplica
+RFC-
+2026-
+080
+OPC
+Normal
+Parcheo de seguridad
+R. Trujillo
+2026-03-
+14
+2026-03-17
+A. Navas
+2026-03-18
+2026-03-19
+Sí
+No aplica
+RFC-
+2026-
+081
+MDR
+Normal
+Cambio de parámetros
+del enlace
+N. Flores
+2026-03-
+16
+2026-03-18
+E. Delgado
+2026-03-19
+2026-03-26
+Sí
+No aplica
+RFC-
+2026-
+082
+RMG
+Normal
+Parcheo de seguridad
+D. Arias
+2026-03-
+16
+2026-03-17
+D. Gil
+2026-03-19
+2026-03-20
+Sí
+No aplica
+RFC-
+2026-
+083
+XIG
+Normal
+Parcheo de seguridad
+P. Pardo
+2026-03-
+17
+2026-03-20
+G. Mora
+2026-03-22
+2026-03-23
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 21
+
+<<PAGE 9>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+084
+C2L
+Normal
+Parcheo de seguridad
+A. Esteban
+2026-03-
+18
+2026-03-20
+R. Otero
+2026-03-21
+2026-03-23
+Sí
+No aplica
+RFC-
+2026-
+085
+TLM
+Normal
+Parcheo de seguridad
+O. Jaén
+2026-03-
+19
+2026-03-20
+L. Zamora
+2026-03-21
+2026-03-23
+Sí
+No aplica
+RFC-
+2026-
+086
+XIG
+Normal
+Parcheo de seguridad
+O. Vega
+2026-03-
+20
+2026-03-21
+A. Herrera
+2026-03-22
+2026-03-24
+Sí
+No aplica
+RFC-
+2026-
+087
+OPC
+Normal
+Parcheo de seguridad
+E. Hidalgo
+2026-03-
+22
+2026-03-24
+L. Soler
+2026-03-25
+2026-03-26
+Sí
+No aplica
+RFC-
+2026-
+088
+SUS
+Emergencia
+Cambio de parámetros
+del enlace
+G. Mora
+2026-03-
+23
+2026-03-23
+S. Rubio
+2026-03-23
+2026-03-24
+Sí
+2026-04-28
+RFC-
+2026-
+089
+XIG
+Normal
+Parcheo de seguridad
+D. Herrera
+2026-03-
+24
+2026-03-26
+M. Esteban
+2026-03-27
+2026-03-28
+Sí
+No aplica
+RFC-
+2026-
+090
+MPS
+Mayor
+Sustitución de equipo
+V. Guerrero
+2026-03-
+25
+2026-03-30
+P. Herrera
+2026-04-04
+2026-04-13
+Sí
+No aplica
+RFC-
+2026-
+091
+SLM
+Emergencia
+Cambio de reglas de
+cortafuegos
+C. Ramos
+2026-03-
+25
+2026-03-25
+E. Lozano
+2026-03-25
+2026-03-26
+Sí
+—
+RFC-
+2026-
+092
+TLM
+Normal
+Parcheo de seguridad
+T. Esteban
+2026-03-
+25
+2026-03-27
+M. Sanz
+2026-03-29
+2026-03-30
+Sí
+No aplica
+RFC-
+2026-
+093
+MDR
+Normal
+Parcheo de seguridad
+I. Abad
+2026-03-
+27
+2026-03-30
+F. Jaén
+2026-03-31
+2026-04-01
+Sí
+No aplica
+RFC-
+2026-
+094
+MPS
+Normal
+Parcheo de seguridad
+F. Lozano
+2026-03-
+27
+2026-03-28
+S. Blanco
+2026-03-29
+2026-03-31
+Sí
+No aplica
+RFC-
+2026-
+095
+XIG
+Normal
+Parcheo de seguridad
+A. Trujillo
+2026-03-
+27
+2026-03-29
+E. Espinosa
+2026-03-30
+2026-03-31
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 21
+
+<<PAGE 10>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+096
+SUS
+Normal
+Parcheo de seguridad
+D. Arias
+2026-03-
+28
+2026-03-31
+E. Rubio
+2026-04-01
+2026-04-03
+Sí
+No aplica
+RFC-
+2026-
+097
+OPC
+Emergencia
+Cambio de parámetros
+del enlace
+G. Gil
+2026-03-
+29
+2026-03-29
+E. Hidalgo
+2026-03-29
+2026-03-30
+Sí
+2026-03-31
+RFC-
+2026-
+098
+SLM
+Normal
+Parcheo de seguridad
+D. Luna
+2026-03-
+29
+2026-03-31
+P. Quintana
+2026-04-01
+2026-04-02
+Sí
+No aplica
+RFC-
+2026-
+099
+RMG
+Normal
+Parcheo de seguridad
+H. Quintana
+2026-03-
+30
+2026-04-01
+V. Ibáñez
+2026-04-02
+2026-04-03
+Sí
+No aplica
+RFC-
+2026-
+100
+TLM
+Normal
+Parcheo de seguridad
+E. Arias
+2026-04-
+02
+2026-04-03
+N.
+Izquierdo
+2026-04-04
+2026-04-06
+Sí
+No aplica
+RFC-
+2026-
+101
+C2L
+Normal
+Parcheo de seguridad
+A. Navas
+2026-04-
+03
+2026-04-04
+D. Campos
+2026-04-05
+2026-04-06
+Sí
+No aplica
+RFC-
+2026-
+102
+IAM
+Normal
+Parcheo de seguridad
+B. Quintana
+2026-04-
+03
+2026-04-06
+L. Zamora
+2026-04-07
+2026-04-08
+Sí
+No aplica
+RFC-
+2026-
+103
+MDR
+Normal
+Parcheo de seguridad
+G. Bermejo
+2026-04-
+03
+2026-04-05
+T. Esteban
+2026-04-07
+2026-04-08
+Sí
+No aplica
+RFC-
+2026-
+104
+RMG
+Normal
+Parcheo de seguridad
+H. Nieto
+2026-04-
+04
+2026-04-07
+F. Duran
+2026-04-08
+2026-04-10
+Sí
+No aplica
+RFC-
+2026-
+105
+SUS
+Normal
+Parcheo de seguridad
+T. Jaén
+2026-04-
+04
+2026-04-07
+O.
+Quintana
+2026-04-09
+2026-04-10
+Sí
+No aplica
+RFC-
+2026-
+106
+SLM
+Normal
+Parcheo de seguridad
+T. Urbano
+2026-04-
+05
+2026-04-06
+V. Vega
+2026-04-08
+2026-04-09
+Sí
+No aplica
+RFC-
+2026-
+107
+C2L
+Normal
+Alta de interfaz
+T. Díez
+2026-04-
+06
+2026-04-07
+O. Sanz
+2026-04-09
+2026-04-13
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 10 de 21
+
+<<PAGE 11>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+108
+MDR
+Normal
+Sustitución de equipo
+D. Fuentes
+2026-04-
+06
+2026-04-11
+G. Díez
+2026-04-17
+2026-04-25
+Sí
+No aplica
+RFC-
+2026-
+109
+OPC
+Normal
+Parcheo de seguridad
+M.
+Quintana
+2026-04-
+06
+2026-04-07
+V. Navas
+2026-04-08
+2026-04-09
+Sí
+No aplica
+RFC-
+2026-
+110
+C2L
+Normal
+Parcheo de seguridad
+L. Bravo
+2026-04-
+08
+2026-04-10
+B. Cano
+2026-04-12
+2026-04-13
+Sí
+No aplica
+RFC-
+2026-
+111
+IAM
+Normal
+Parcheo de seguridad
+A. Prieto
+2026-04-
+08
+2026-04-11
+N. Flores
+2026-04-13
+2026-04-15
+Sí
+No aplica
+RFC-
+2026-
+112
+MPS
+Normal
+Parcheo de seguridad
+L. Soler
+2026-04-
+08
+2026-04-11
+E. Delgado
+2026-04-12
+2026-04-14
+Sí
+No aplica
+RFC-
+2026-
+113
+OPC
+Normal
+Parcheo de seguridad
+B. Mora
+2026-04-
+09
+2026-04-12
+H. Soler
+2026-04-14
+2026-04-16
+Sí
+No aplica
+RFC-
+2026-
+114
+XIG
+Normal
+Parcheo de seguridad
+N. Flores
+2026-04-
+09
+2026-04-11
+N. Franco
+2026-04-13
+2026-04-14
+Sí
+No aplica
+RFC-
+2026-
+115
+SLM
+Normal
+Actualización de
+configuración
+V. Abad
+2026-04-
+10
+2026-04-15
+N.
+Izquierdo
+2026-04-17
+2026-04-22
+Sí
+No aplica
+RFC-
+2026-
+116
+RMG
+Normal
+Parcheo de seguridad
+G. Franco
+2026-04-
+11
+2026-04-13
+D. Sanz
+2026-04-15
+2026-04-17
+Sí
+No aplica
+RFC-
+2026-
+117
+C2L
+Normal
+Parcheo de seguridad
+D. Bermejo
+2026-04-
+12
+2026-04-13
+P. Nieto
+2026-04-14
+2026-04-16
+Sí
+No aplica
+RFC-
+2026-
+118
+MPS
+Normal
+Cambio de reglas de
+cortafuegos
+A. Esteban
+2026-04-
+13
+2026-04-14
+J. Franco
+2026-04-20
+2026-04-21
+Sí
+No aplica
+RFC-
+2026-
+119
+C2L
+Normal
+Parcheo de seguridad
+B. Valle
+2026-04-
+14
+2026-04-15
+V. Guerrero
+2026-04-17
+2026-04-19
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 11 de 21
+
+<<PAGE 12>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+120
+MDR
+Normal
+Parcheo de seguridad
+I. Soler
+2026-04-
+16
+2026-04-19
+E. Bravo
+2026-04-20
+2026-04-22
+Sí
+No aplica
+RFC-
+2026-
+121
+TLM
+Normal
+Parcheo de seguridad
+N. Valle
+2026-04-
+16
+2026-04-18
+H. Quintana
+2026-04-19
+2026-04-20
+Sí
+No aplica
+RFC-
+2026-
+122
+MDR
+Normal
+Cambio de reglas de
+cortafuegos
+A. Prieto
+2026-04-
+18
+2026-04-19
+P. Yáñez
+2026-04-22
+2026-05-02
+Sí
+No aplica
+RFC-
+2026-
+123
+XIG
+Normal
+Parcheo de seguridad
+H. Pardo
+2026-04-
+18
+2026-04-19
+A. Espinosa
+2026-04-20
+2026-04-21
+Sí
+No aplica
+RFC-
+2026-
+124
+OPC
+Normal
+Parcheo de seguridad
+E. Díez
+2026-04-
+19
+2026-04-21
+G. Luna
+2026-04-22
+2026-04-23
+Sí
+No aplica
+RFC-
+2026-
+125
+RMG
+Normal
+Parcheo de seguridad
+D. Ortega
+2026-04-
+20
+2026-04-21
+G. Ortega
+2026-04-23
+2026-04-24
+Sí
+No aplica
+RFC-
+2026-
+126
+SLM
+Normal
+Nueva versión de
+aplicación
+L. Mora
+2026-04-
+20
+2026-04-23
+R. Cano
+2026-04-27
+2026-05-01
+Sí
+No aplica
+RFC-
+2026-
+127
+MPS
+Mayor
+Sustitución de equipo
+I. Lozano
+2026-04-
+21
+2026-04-22
+I. Lozano
+2026-04-26
+2026-04-28
+Sí
+No aplica
+RFC-
+2026-
+128
+MDR
+Mayor
+Nueva versión de
+aplicación
+R. Campos
+2026-04-
+22
+2026-04-25
+R. Otero
+2026-04-26
+2026-05-02
+Sí
+No aplica
+RFC-
+2026-
+129
+MDR
+Normal
+Parcheo de seguridad
+P. Yáñez
+2026-04-
+23
+2026-04-26
+P. Quintana
+2026-04-28
+2026-04-29
+Sí
+No aplica
+RFC-
+2026-
+130
+TLM
+Normal
+Parcheo de seguridad
+O. Quintana
+2026-04-
+24
+2026-04-25
+B. Guerrero
+2026-04-26
+2026-04-27
+Sí
+No aplica
+RFC-
+2026-
+131
+MPS
+Mayor
+Sustitución de equipo
+E. Marín
+2026-04-
+25
+2026-04-30
+C. Ramos
+2026-05-05
+2026-05-07
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 12 de 21
+
+<<PAGE 13>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+132
+OPC
+Normal
+Parcheo de seguridad
+N. Vega
+2026-04-
+25
+2026-04-28
+G. Bermejo
+2026-04-29
+2026-04-30
+Sí
+No aplica
+RFC-
+2026-
+133
+SLM
+Normal
+Parcheo de seguridad
+V. Delgado
+2026-04-
+25
+2026-04-27
+N. Flores
+2026-04-29
+2026-04-30
+Sí
+No aplica
+RFC-
+2026-
+134
+C2L
+Normal
+Sustitución de equipo
+H. Arias
+2026-04-
+26
+2026-04-27
+P. Fuentes
+2026-05-01
+2026-05-07
+Sí
+No aplica
+RFC-
+2026-
+135
+RMG
+Normal
+Parcheo de seguridad
+F. Arias
+2026-04-
+26
+2026-04-27
+R. Trujillo
+2026-04-29
+2026-05-01
+Sí
+No aplica
+RFC-
+2026-
+136
+SUS
+Normal
+Parcheo de seguridad
+O. Jaén
+2026-04-
+27
+2026-04-28
+O. Vega
+2026-04-30
+2026-05-01
+Sí
+No aplica
+RFC-
+2026-
+137
+SUS
+Normal
+Cambio de parámetros
+del enlace
+F. Lozano
+2026-04-
+27
+2026-05-02
+V. Vega
+2026-05-03
+2026-05-04
+Sí
+No aplica
+RFC-
+2026-
+138
+C2L
+Normal
+Parcheo de seguridad
+A. Hidalgo
+2026-04-
+30
+2026-05-02
+F. Jaén
+2026-05-03
+2026-05-04
+Sí
+No aplica
+RFC-
+2026-
+139
+XIG
+Normal
+Parcheo de seguridad
+T. Nieto
+2026-04-
+30
+2026-05-02
+G. Ortega
+2026-05-04
+2026-05-05
+Sí
+No aplica
+RFC-
+2026-
+140
+IAM
+Normal
+Parcheo de seguridad
+F. Arias
+2026-05-
+03
+2026-05-04
+C. Cano
+2026-05-05
+2026-05-06
+Sí
+No aplica
+RFC-
+2026-
+141
+OPC
+Normal
+Parcheo de seguridad
+N. Izquierdo
+2026-05-
+03
+2026-05-04
+D. Trujillo
+2026-05-05
+2026-05-07
+Sí
+No aplica
+RFC-
+2026-
+142
+SUS
+Mayor
+Sustitución de equipo
+I. Lozano
+2026-05-
+03
+2026-05-06
+N. Valle
+2026-05-08
+2026-05-17
+Sí
+No aplica
+RFC-
+2026-
+143
+RMG
+Normal
+Parcheo de seguridad
+D. Campos
+2026-05-
+04
+2026-05-05
+R. Trujillo
+2026-05-06
+2026-05-08
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 13 de 21
+
+<<PAGE 14>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+144
+SUS
+Normal
+Parcheo de seguridad
+T. Jaén
+2026-05-
+05
+2026-05-06
+L. Mora
+2026-05-07
+2026-05-08
+Sí
+No aplica
+RFC-
+2026-
+145
+C2L
+Normal
+Parcheo de seguridad
+H. Campos
+2026-05-
+06
+2026-05-09
+A. Urbano
+2026-05-10
+2026-05-11
+Sí
+No aplica
+RFC-
+2026-
+146
+OPC
+Normal
+Alta de interfaz
+I. Abad
+2026-05-
+06
+2026-05-10
+I. Blanco
+2026-05-14
+2026-05-16
+Sí
+No aplica
+RFC-
+2026-
+147
+TLM
+Normal
+Parcheo de seguridad
+G. Luna
+2026-05-
+06
+2026-05-08
+J. Cano
+2026-05-09
+2026-05-11
+Sí
+No aplica
+RFC-
+2026-
+148
+RMG
+Normal
+Parcheo de seguridad
+S. Bermejo
+2026-05-
+08
+2026-05-11
+T. Valle
+2026-05-13
+2026-05-15
+Sí
+No aplica
+RFC-
+2026-
+149
+IAM
+Normal
+Parcheo de seguridad
+N. Valle
+2026-05-
+09
+2026-05-10
+J. Tapia
+2026-05-11
+2026-05-13
+Sí
+No aplica
+RFC-
+2026-
+150
+MDR
+Normal
+Parcheo de seguridad
+N. Valle
+2026-05-
+09
+2026-05-11
+D. Soler
+2026-05-12
+2026-05-13
+Sí
+No aplica
+RFC-
+2026-
+151
+MPS
+Normal
+Parcheo de seguridad
+M. Rubio
+2026-05-
+09
+2026-05-10
+T. Gallego
+2026-05-11
+2026-05-12
+Sí
+No aplica
+RFC-
+2026-
+152
+OPC
+Normal
+Parcheo de seguridad
+J. Franco
+2026-05-
+09
+2026-05-11
+I. Blanco
+2026-05-13
+2026-05-14
+Sí
+No aplica
+RFC-
+2026-
+153
+SUS
+Normal
+Parcheo de seguridad
+O. Pardo
+2026-05-
+09
+2026-05-12
+T. Quintana
+2026-05-13
+2026-05-15
+Sí
+No aplica
+RFC-
+2026-
+154
+SLM
+Normal
+Parcheo de seguridad
+D. Vega
+2026-05-
+10
+2026-05-11
+R. Urbano
+2026-05-12
+2026-05-14
+Sí
+No aplica
+RFC-
+2026-
+155
+C2L
+Normal
+Parcheo de seguridad
+O. Soler
+2026-05-
+13
+2026-05-15
+N. Flores
+2026-05-16
+2026-05-18
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 14 de 21
+
+<<PAGE 15>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+156
+IAM
+Emergencia
+Cambio de reglas de
+cortafuegos
+F. Duran
+2026-05-
+13
+2026-05-13
+O.
+Quintana
+2026-05-13
+2026-05-14
+Sí
+2026-07-18
+RFC-
+2026-
+157
+SUS
+Normal
+Alta de interfaz
+O. Esteban
+2026-05-
+14
+2026-05-16
+D. Arias
+2026-05-22
+2026-05-28
+Sí
+No aplica
+RFC-
+2026-
+158
+XIG
+Normal
+Alta de interfaz
+P. Delgado
+2026-05-
+14
+2026-05-15
+T. Quintana
+2026-05-18
+2026-05-28
+Sí
+No aplica
+RFC-
+2026-
+159
+IAM
+Normal
+Parcheo de seguridad
+P. Quintana
+2026-05-
+15
+2026-05-18
+T. Díez
+2026-05-19
+2026-05-20
+Sí
+No aplica
+RFC-
+2026-
+160
+MPS
+Normal
+Parcheo de seguridad
+C. Cano
+2026-05-
+15
+2026-05-16
+C. Quintana
+2026-05-18
+2026-05-19
+Sí
+No aplica
+RFC-
+2026-
+161
+C2L
+Normal
+Cambio de parámetros
+del enlace
+A. Urbano
+2026-05-
+16
+2026-05-21
+F. Delgado
+2026-05-24
+2026-06-02
+Sí
+No aplica
+RFC-
+2026-
+162
+C2L
+Normal
+Parcheo de seguridad
+H. Nieto
+2026-05-
+19
+2026-05-21
+A. Prieto
+2026-05-23
+2026-05-25
+Sí
+No aplica
+RFC-
+2026-
+163
+MPS
+Mayor
+Nueva versión de
+aplicación
+L. Luna
+2026-05-
+19
+2026-05-20
+O. Pardo
+2026-05-21
+2026-05-29
+Sí
+No aplica
+RFC-
+2026-
+164
+XIG
+Normal
+Nueva versión de
+aplicación
+T. Trujillo
+2026-05-
+19
+2026-05-22
+D. Soler
+2026-05-23
+2026-05-24
+Sí
+No aplica
+RFC-
+2026-
+165
+TLM
+Normal
+Parcheo de seguridad
+O. Izquierdo
+2026-05-
+20
+2026-05-22
+E. Gallego
+2026-05-23
+2026-05-25
+Sí
+No aplica
+RFC-
+2026-
+166
+IAM
+Normal
+Parcheo de seguridad
+O. Hidalgo
+2026-05-
+21
+2026-05-24
+A. Espinosa
+2026-05-26
+2026-05-27
+Sí
+No aplica
+RFC-
+2026-
+167
+XIG
+Normal
+Sustitución de equipo
+E. Rubio
+2026-05-
+21
+2026-05-23
+E. Rubio
+2026-05-26
+2026-05-30
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 15 de 21
+
+<<PAGE 16>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+168
+MPS
+Normal
+Parcheo de seguridad
+M. Rubio
+2026-05-
+22
+2026-05-24
+H. Esteban
+2026-05-25
+2026-05-26
+Sí
+No aplica
+RFC-
+2026-
+169
+SUS
+Normal
+Parcheo de seguridad
+E. Otero
+2026-05-
+22
+2026-05-25
+J. Cano
+2026-05-27
+2026-05-29
+Sí
+No aplica
+RFC-
+2026-
+170
+XIG
+Normal
+Parcheo de seguridad
+R. Trujillo
+2026-05-
+23
+2026-05-24
+E. Otero
+2026-05-25
+2026-05-26
+Sí
+No aplica
+RFC-
+2026-
+171
+XIG
+Normal
+Nueva versión de
+aplicación
+S. Blanco
+2026-05-
+23
+2026-05-25
+S. Ibáñez
+2026-05-31
+2026-06-09
+Sí
+No aplica
+RFC-
+2026-
+172
+OPC
+Normal
+Parcheo de seguridad
+A. Urbano
+2026-05-
+24
+2026-05-25
+H. Campos
+2026-05-26
+2026-05-28
+Sí
+No aplica
+RFC-
+2026-
+173
+SLM
+Normal
+Parcheo de seguridad
+F. Lozano
+2026-05-
+24
+2026-05-25
+G. Díez
+2026-05-27
+2026-05-28
+Sí
+No aplica
+RFC-
+2026-
+174
+SLM
+Mayor
+Alta de interfaz
+A. Herrera
+2026-05-
+25
+2026-05-29
+O. Flores
+2026-06-01
+2026-06-04
+Sí
+No aplica
+RFC-
+2026-
+175
+C2L
+Normal
+Parcheo de seguridad
+L. Luna
+2026-05-
+27
+2026-05-29
+B. Duran
+2026-05-31
+2026-06-01
+Sí
+No aplica
+RFC-
+2026-
+176
+IAM
+Normal
+Parcheo de seguridad
+M. Bravo
+2026-05-
+27
+2026-05-30
+J. Trujillo
+2026-06-01
+2026-06-03
+Sí
+No aplica
+RFC-
+2026-
+177
+XIG
+Normal
+Parcheo de seguridad
+N. Vega
+2026-05-
+28
+2026-05-30
+V. Campos
+2026-06-01
+2026-06-02
+Sí
+No aplica
+RFC-
+2026-
+178
+SLM
+Normal
+Cambio de reglas de
+cortafuegos
+M.
+Quintana
+2026-05-
+30
+2026-06-01
+G. Díez
+2026-06-02
+2026-06-11
+Sí
+No aplica
+RFC-
+2026-
+179
+OPC
+Normal
+Parcheo de seguridad
+E. Delgado
+2026-05-
+31
+2026-06-01
+V. Cano
+2026-06-03
+2026-06-04
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 16 de 21
+
+<<PAGE 17>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+180
+SUS
+Normal
+Parcheo de seguridad
+E. Hidalgo
+2026-06-
+01
+2026-06-02
+P. Guerrero
+2026-06-03
+2026-06-05
+Sí
+No aplica
+RFC-
+2026-
+181
+RMG
+Normal
+Parcheo de seguridad
+M. Bravo
+2026-06-
+02
+2026-06-03
+O. Hidalgo
+2026-06-04
+2026-06-05
+Sí
+No aplica
+RFC-
+2026-
+182
+IAM
+Normal
+Parcheo de seguridad
+N. Franco
+2026-06-
+05
+2026-06-08
+B. Mora
+2026-06-09
+2026-06-10
+Sí
+No aplica
+RFC-
+2026-
+183
+SLM
+Mayor
+Sustitución de equipo
+C. Ibáñez
+2026-06-
+05
+2026-06-07
+B. Sanz
+2026-06-08
+2026-06-12
+Sí
+No aplica
+RFC-
+2026-
+184
+SLM
+Normal
+Parcheo de seguridad
+H. Aguirre
+2026-06-
+06
+2026-06-08
+B. Guerrero
+2026-06-10
+2026-06-11
+Sí
+No aplica
+RFC-
+2026-
+185
+MDR
+Normal
+Parcheo de seguridad
+D. Trujillo
+2026-06-
+07
+2026-06-08
+H. Aguirre
+2026-06-09
+2026-06-10
+Sí
+No aplica
+RFC-
+2026-
+186
+TLM
+Normal
+Parcheo de seguridad
+M. Blanco
+2026-06-
+10
+2026-06-13
+M. Prieto
+2026-06-14
+2026-06-15
+Sí
+No aplica
+RFC-
+2026-
+187
+XIG
+Normal
+Parcheo de seguridad
+M.
+Quintana
+2026-06-
+10
+2026-06-13
+P. Gallego
+2026-06-15
+2026-06-16
+Sí
+No aplica
+RFC-
+2026-
+188
+IAM
+Normal
+Parcheo de seguridad
+G. Bermejo
+2026-06-
+11
+2026-06-13
+O. Sanz
+2026-06-15
+2026-06-17
+Sí
+No aplica
+RFC-
+2026-
+189
+MPS
+Normal
+Parcheo de seguridad
+M. Lozano
+2026-06-
+11
+2026-06-12
+D. Ibáñez
+2026-06-14
+2026-06-16
+Sí
+No aplica
+RFC-
+2026-
+190
+RMG
+Normal
+Parcheo de seguridad
+C. Jaén
+2026-06-
+12
+2026-06-15
+S. Blanco
+2026-06-17
+2026-06-19
+Sí
+No aplica
+RFC-
+2026-
+191
+SLM
+Normal
+Parcheo de seguridad
+S. Blanco
+2026-06-
+13
+2026-06-15
+M. Blanco
+2026-06-17
+2026-06-18
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 17 de 21
+
+<<PAGE 18>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+192
+MDR
+Normal
+Parcheo de seguridad
+J. Ibáñez
+2026-06-
+14
+2026-06-15
+E. Díez
+2026-06-16
+2026-06-17
+Sí
+No aplica
+RFC-
+2026-
+193
+IAM
+Normal
+Parcheo de seguridad
+H. Aguirre
+2026-06-
+17
+2026-06-20
+T. Esteban
+2026-06-22
+2026-06-24
+Sí
+No aplica
+RFC-
+2026-
+194
+TLM
+Normal
+Cambio de reglas de
+cortafuegos
+G. Urbano
+2026-06-
+17
+2026-06-19
+P. Campos
+2026-06-20
+2026-06-22
+Sí
+No aplica
+RFC-
+2026-
+195
+MPS
+Normal
+Parcheo de seguridad
+A. Ibáñez
+2026-06-
+18
+2026-06-20
+S. Blanco
+2026-06-21
+2026-06-23
+Sí
+No aplica
+RFC-
+2026-
+196
+TLM
+Normal
+Parcheo de seguridad
+P. Fuentes
+2026-06-
+18
+2026-06-19
+F. Delgado
+2026-06-21
+2026-06-22
+Sí
+No aplica
+RFC-
+2026-
+197
+C2L
+Mayor
+Alta de interfaz
+T. Urbano
+2026-06-
+21
+2026-06-26
+S. Trujillo
+2026-07-01
+2026-07-02
+Sí
+No aplica
+RFC-
+2026-
+198
+MDR
+Normal
+Sustitución de equipo
+V. Luna
+2026-06-
+22
+2026-06-23
+T. Gallego
+2026-06-24
+2026-07-02
+Sí
+No aplica
+RFC-
+2026-
+199
+XIG
+Normal
+Cambio de parámetros
+del enlace
+I. Flores
+2026-06-
+23
+2026-06-25
+H. Rubio
+2026-07-17
+2026-07-08
+Sí
+No aplica
+RFC-
+2026-
+200
+IAM
+Normal
+Cambio de parámetros
+del enlace
+V. Campos
+2026-06-
+24
+2026-06-29
+R. Campos
+2026-06-30
+2026-07-08
+Sí
+No aplica
+RFC-
+2026-
+201
+C2L
+Normal
+Alta de interfaz
+P. Fuentes
+2026-06-
+25
+2026-06-28
+J. Cano
+2026-06-29
+2026-07-04
+Sí
+No aplica
+RFC-
+2026-
+202
+C2L
+Normal
+Sustitución de equipo
+M. Ibáñez
+2026-06-
+27
+2026-07-01
+V. Fuentes
+2026-07-05
+2026-07-14
+Sí
+No aplica
+RFC-
+2026-
+203
+C2L
+Normal
+Parcheo de seguridad
+N. Bermejo
+2026-06-
+30
+2026-07-03
+L. Bravo
+2026-07-04
+2026-07-06
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 18 de 21
+
+<<PAGE 19>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+204
+IAM
+Emergencia
+Cambio de reglas de
+cortafuegos
+N. Vega
+2026-06-
+30
+2026-06-30
+F. Lozano
+2026-06-30
+2026-07-01
+Sí
+2026-07-04
+RFC-
+2026-
+205
+XIG
+Normal
+Parcheo de seguridad
+J. Ibáñez
+2026-07-
+03
+2026-07-05
+D. Franco
+2026-07-06
+2026-07-07
+Sí
+No aplica
+RFC-
+2026-
+206
+IAM
+Normal
+Parcheo de seguridad
+V. Mora
+2026-07-
+04
+2026-07-06
+A. Herrera
+2026-07-07
+2026-07-08
+Sí
+No aplica
+RFC-
+2026-
+207
+SLM
+Normal
+Actualización de
+configuración
+D. Campos
+2026-07-
+05
+2026-07-07
+P. Yáñez
+2026-07-08
+2026-07-15
+Sí
+No aplica
+RFC-
+2026-
+208
+XIG
+Normal
+Sustitución de equipo
+E. Ortega
+2026-07-
+07
+2026-07-11
+C. Duran
+2026-07-17
+2026-07-25
+No
+No aplica
+RFC-
+2026-
+209
+MDR
+Normal
+Parcheo de seguridad
+B. Cano
+2026-07-
+09
+2026-07-12
+E. Rubio
+2026-07-14
+2026-07-15
+Sí
+No aplica
+RFC-
+2026-
+210
+MPS
+Normal
+Parcheo de seguridad
+A. Urbano
+2026-07-
+10
+2026-07-11
+V. Delgado
+2026-07-13
+2026-07-14
+Sí
+No aplica
+RFC-
+2026-
+211
+TLM
+Normal
+Cambio de reglas de
+cortafuegos
+E. Espinosa
+2026-07-
+11
+2026-07-15
+V. Lozano
+2026-07-16
+2026-07-26
+Sí
+No aplica
+RFC-
+2026-
+212
+IAM
+Normal
+Sustitución de equipo
+L. Soler
+2026-07-
+12
+2026-07-14
+D. Sanz
+2026-07-18
+2026-07-22
+Sí
+No aplica
+RFC-
+2026-
+213
+TLM
+Mayor
+Sustitución de equipo
+E. Bravo
+2026-07-
+15
+2026-07-20
+S. Bermejo
+2026-07-25
+2026-08-02
+Sí
+No aplica
+RFC-
+2026-
+214
+XIG
+Normal
+Parcheo de seguridad
+B. Quintana
+2026-07-
+15
+2026-07-17
+I. Soler
+2026-07-19
+2026-07-21
+Sí
+No aplica
+RFC-
+2026-
+215
+SLM
+Normal
+Sustitución de equipo
+E. Otero
+2026-07-
+16
+2026-07-21
+E. Delgado
+2026-07-22
+2026-07-29
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 19 de 21
+
+<<PAGE 20>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+216
+C2L
+Normal
+Actualización de
+configuración
+S. Franco
+2026-07-
+17
+2026-07-21
+E. Gallego
+2026-07-22
+2026-07-29
+No
+No aplica
+RFC-
+2026-
+217
+SUS
+Normal
+Parcheo de seguridad
+T. Díez
+2026-07-
+18
+2026-07-21
+D. Sanz
+2026-07-22
+2026-07-24
+Sí
+No aplica
+RFC-
+2026-
+218
+C2L
+Normal
+Parcheo de seguridad
+A. Ibáñez
+2026-07-
+22
+2026-07-24
+V. Campos
+2026-07-25
+2026-07-27
+Sí
+No aplica
+RFC-
+2026-
+219
+MPS
+Normal
+Parcheo de seguridad
+C. Valle
+2026-07-
+22
+2026-07-25
+R. Arias
+2026-07-26
+2026-07-28
+Sí
+No aplica
+RFC-
+2026-
+220
+SLM
+Normal
+Parcheo de seguridad
+C. Guerrero
+2026-07-
+22
+2026-07-25
+D. Campos
+2026-07-27
+2026-07-28
+Sí
+No aplica
+RFC-
+2026-
+221
+C2L
+Mayor
+Nueva versión de
+aplicación
+T. Nieto
+2026-07-
+29
+2026-07-30
+D. Soler
+2026-08-04
+2026-08-06
+Sí
+No aplica
+RFC-
+2026-
+222
+SLM
+Emergencia
+Sustitución de equipo
+D. Díez
+2026-08-
+01
+2026-08-01
+C. Zamora
+2026-08-01
+2026-08-02
+Sí
+2026-08-05
+RFC-
+2026-
+223
+SLM
+Normal
+Parcheo de seguridad
+H. Pardo
+2026-08-
+02
+2026-08-03
+H. Gil
+2026-08-05
+2026-08-06
+Sí
+No aplica
+RFC-
+2026-
+224
+RMG
+Normal
+Cambio de reglas de
+cortafuegos
+M. Prieto
+2026-08-
+05
+2026-08-09
+P. Yáñez
+2026-08-11
+2026-08-14
+Sí
+No aplica
+RFC-
+2026-
+225
+OPC
+Emergencia
+Cambio de parámetros
+del enlace
+E. Franco
+2026-08-
+20
+2026-08-20
+S. Pardo
+2026-08-20
+2026-08-21
+Sí
+2026-08-24
+RFC-
+2026-
+226
+MPS
+Normal
+Alta de interfaz
+J. Ibáñez
+2026-08-
+22
+2026-08-23
+P. Nieto
+2026-08-26
+2026-08-28
+Sí
+No aplica
+RFC-
+2026-
+227
+TLM
+Normal
+Sustitución de equipo
+R. Campos
+2026-08-
+22
+2026-08-25
+O.
+Izquierdo
+2026-08-29
+2026-08-30
+Sí
+No aplica
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 20 de 21
+
+<<PAGE 21>>
+ID
+Sistema
+Tipo
+Descripción
+Solicitante
+Solicitud
+Evaluación de
+impacto
+Aprobador
+Aprobación
+Implantación
+Pruebas
+Revisión
+retrospectiva
+RFC-
+2026-
+228
+OPC
+Normal
+Parcheo de seguridad
+V. Cano
+2026-08-
+23
+2026-08-24
+I. Flores
+2026-08-26
+2026-08-27
+Sí
+No aplica
+RFC-
+2026-
+229
+RMG
+Normal
+Actualización de
+configuración
+A. Ibáñez
+2026-08-
+23
+2026-08-27
+F. Arias
+2026-09-01
+2026-09-08
+Sí
+No aplica
+RFC-
+2026-
+230
+SUS
+Normal
+Cambio de reglas de
+cortafuegos
+C. Izquierdo
+2026-08-
+23
+2026-08-24
+S. Luna
+2026-08-29
+2026-09-03
+Sí
+No aplica
+RFC-
+2026-
+231
+OPC
+Normal
+Cambio de parámetros
+del enlace
+D. Bermejo
+2026-08-
+27
+2026-08-29
+N. Bravo
+2026-09-01
+2026-09-02
+Sí
+No aplica
+Fin del documento REG-CAM-2026 v1.0.
+REG-CAM-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 21 de 21

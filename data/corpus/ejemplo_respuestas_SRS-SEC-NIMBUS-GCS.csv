@@ -1,0 +1,18 @@
+﻿documento,ubicacion,tipo,clausula,justificacion
+SRS-SEC-NIMBUS-GCS,SEC-REQ-004,Cobertura faltante,IS.I.OR.205,"Solo exige evaluación ""antes de cada despliegue""; falta revisión a intervalos planificados y tras cambios."
+SRS-SEC-NIMBUS-GCS,SEC-REQ-009,No cumple,IS.I.OR.210,"Cifrado en reposo formulado como recomendación (""se recomienda""), no obligatorio."
+SRS-SEC-NIMBUS-GCS,SEC-REQ-011 ↔ 010,Inconsistencia,IS.I.OR.210,Mantenimiento con usuario/contraseña contradice la MFA obligatoria para todo acceso remoto.
+SRS-SEC-NIMBUS-GCS,SEC-REQ-014,No verificable,IS.I.OR.210,"""Resiliente frente a ciberataques"": sin criterio medible ni verificación."
+SRS-SEC-NIMBUS-GCS,SEC-REQ-025 ↔ política §11,Inconsistencia,IS.I.OR.245,Retención de registros 30 días frente a 24 meses en la política.
+SRS-SEC-NIMBUS-GCS,SEC-REQ-021 ↔ 020,Inconsistencia,IS.I.OR.210,"""Con RBAC no es necesaria la revisión periódica"" contradice la revisión cada 6 meses."
+SRS-SEC-NIMBUS-GCS,§5.6 (028/029/030),Cobertura faltante,IS.I.OR.220,Cubre detección y respuesta pero no la recuperación exigida por la cláusula.
+SRS-SEC-NIMBUS-GCS,SEC-REQ-033,No cumple,IS.I.OR.230,Notificación a la autoridad competente sin el plazo exigido.
+SRS-SEC-NIMBUS-GCS,SEC-REQ-037,Trazabilidad incorrecta,IS.I.OR.240,Requisito de concienciación/personal mapeado a IS.I.OR.255; corresponde a .240.
+SRS-SEC-NIMBUS-GCS,SEC-REQ-031,Trazabilidad incorrecta,—,"Referencia cruzada rota a SEC-REQ-099, que no existe."
+SRS-SEC-NIMBUS-GCS,"Tabla 2 (§5.12), SEC-REQ-053",Trazabilidad incorrecta,IS.I.OR.245,Requisito de registro para auditoría mapeado a IS.I.OR.200 (gobernanza); corresponde a .245.
+SRS-SEC-NIMBUS-GCS,"Tabla 4 (§6), RSK-03",No cumple,IS.I.OR.210,"Riesgo ""Alto"" (exfiltración por interfaz externa) sin tratamiento ni requisito (""—""); contradice SEC-REQ-005."
+SRS-SEC-NIMBUS-GCS,"Tabla 3 (§5.13), ""Datos de misión""",No cumple,IS.I.OR.210,"Datos de misión clasificados ""Interno"" y cifrado ""No"", contradiciendo SEC-REQ-008/051 y AMN-05."
+SRS-SEC-NIMBUS-GCS,"Tabla 5 (§7), SEC-REQ-010",No cumple,IS.I.OR.210,"La MFA (SEC-REQ-010) aparece con método de verificación ""N/A"": un control de seguridad sin verificar."
+SRS-SEC-NIMBUS-GCS,Figura 1 (§2.2),Inconsistencia,IS.I.OR.210,El sistema de planificación externo se conecta directo al núcleo del GCS sin pasar por el firewall; contradice SEC-REQ-042.
+SRS-SEC-NIMBUS-GCS,Figura 2 (§2.3),Inconsistencia,IS.I.OR.210,La ingesta usa TLS 1.3 pero la exportación de datos de misión sale sin protección; contradice SEC-REQ-051.
+SRS-SEC-NIMBUS-GCS,Figura 3 (§2.4),Inconsistencia,IS.I.OR.210,"El mantenimiento remoto entra por RDP directo al núcleo, fuera de la DMZ; contradice la segmentación (SEC-REQ-042) y SEC-REQ-011."

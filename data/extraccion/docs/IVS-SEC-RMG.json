@@ -1,0 +1,2155 @@
+{
+  "doc_code": "IVS-SEC-RMG",
+  "doc_code_source": "portada",
+  "title": "Informe de Verificación de Seguridad",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de verificación",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.210",
+  "clausulas_declaradas": [
+    "IS.I.OR.210"
+  ],
+  "family": "06_verificacion",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": "RMG",
+  "doc_date": "2026-05-21",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-01-29",
+      "autor": "A. Ibarra",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-05-15",
+      "autor": "V. Jurado",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "V. Jurado",
+      "fecha": "2026-05-15"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-05-18"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-05-21"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/06_verificacion/Doc_058_IVS-SEC-RMG_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_058_IVS-SEC-RMG_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "sha256": "d3ca7a630e1d64494c8b734f2430b45d74b48268d9681fcf0c050cd85317fe41",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:39+00:00",
+    "seconds": 2.84,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1345,
+      "cambiados": 2
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"IVS-SEC-RMG v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Informe de Verificación de Seguridad\n\nSubsistema RMG - Pasarela de Mantenimiento Remoto\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>IVS-SEC-RMG</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de verificación</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-01-29</td>\n<td>A. Ibarra</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-05-15</td>\n<td>V. Jurado</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<td>Rol</td>\n<td>Nombre</td>\n<td>Fecha</td>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>V. Jurado</td>\n<td>2026-05-15</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-05-18</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-05-21</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema RMG definidos en SRS-SEC-RMG. Cada requisito se ha verificado\ncon el método que le asigna la especificación.\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-RMG v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nEl plan de verificación se aprobó el 2026-03-06 y la campaña finalizó el 2026-05-05. Todas las actividades de verificación se realizaron entre ambas fechas.\n\n\n## 2. Entorno y equipo de verificación\n\n\n<table>\n<caption>Tabla 1. Equipo de verificación.</caption>\n<tr>\n<th>Función</th>\n<th>Persona</th>\n</tr>\n<tr>\n<td>Responsable de verificación</td>\n<td>F. Quiroga</td>\n</tr>\n<tr>\n<td>Ingeniero de pruebas</td>\n<td>U. Iglesias</td>\n</tr>\n<tr>\n<td>Representante de seguridad</td>\n<td>M. Arroyo</td>\n</tr>\n</table>\n\n\nLas pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros\nse realizaron con personal de operación.\n\n\n## 3. Resumen de resultados\n\n\n<table>\n<caption>Tabla 2. Resumen de resultados.</caption>\n<tr>\n<td>Resultado</td>\n<td>Número de requisitos</td>\n</tr>\n<tr>\n<td>Conforme</td>\n<td>93</td>\n</tr>\n<tr>\n<td>No conforme</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Total verificados</td>\n<td>93</td>\n</tr>\n</table>\n\n\n## 4. Resultados por requisito\n\n\n<table>\n<caption>Tabla 3. Resultados de la verificación.</caption>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>RMG-SEC-001</td>\n<td>Revisión documental</td>\n<td>2026-04-13</td>\n<td>Conforme</td>\n<td>EV-RMG-673</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-002</td>\n<td>Revisión documental</td>\n<td>2026-03-13</td>\n<td>Conforme</td>\n<td>EV-RMG-205</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-003</td>\n<td>Revisión documental</td>\n<td>2026-04-11</td>\n<td>Conforme</td>\n<td>EV-RMG-338</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-004</td>\n<td>Revisión documental</td>\n<td>2026-04-04</td>\n<td>No conforme</td>\n<td>EV-RMG-808</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>RMG-SEC-005</td>\n<td>Análisis</td>\n<td>2026-04-05</td>\n<td>Conforme</td>\n<td>EV-RMG-956</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-RMG v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>RMG-SEC-006</td>\n<td>Análisis</td>\n<td>2026-03-20</td>\n<td>Conforme</td>\n<td>EV-RMG-930</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-007</td>\n<td>Revisión documental</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>EV-RMG-759</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-008</td>\n<td>Inspección</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-RMG-253</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-009</td>\n<td>Análisis</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>EV-RMG-899</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-010</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-RMG-336</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-011</td>\n<td>Revisión documental</td>\n<td>2026-03-29</td>\n<td>Conforme</td>\n<td>EV-RMG-315</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-012</td>\n<td>Revisión documental</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-RMG-922</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-013</td>\n<td>Análisis</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-RMG-749</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-014</td>\n<td>Prueba técnica</td>\n<td>2026-04-18</td>\n<td>Conforme</td>\n<td>EV-RMG-581</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-015</td>\n<td>Prueba técnica</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-RMG-301</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-016</td>\n<td>Inspección</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>EV-RMG-818</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-017</td>\n<td>Inspección</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-RMG-211</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-018</td>\n<td>Revisión documental</td>\n<td>2026-04-14</td>\n<td>No conforme</td>\n<td>EV-RMG-812</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>RMG-SEC-019</td>\n<td>Inspección</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-RMG-845</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-020</td>\n<td>Prueba técnica</td>\n<td>2026-04-23</td>\n<td>Conforme</td>\n<td>EV-RMG-983</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-021</td>\n<td>Inspección</td>\n<td>2026-03-22</td>\n<td>Conforme</td>\n<td>EV-RMG-123</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-022</td>\n<td>Inspección</td>\n<td>2026-01-30</td>\n<td>Conforme</td>\n<td>EV-RMG-421</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-023</td>\n<td>Prueba técnica</td>\n<td>2026-03-25</td>\n<td>Conforme</td>\n<td>EV-RMG-831</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-024</td>\n<td>Inspección</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-RMG-321</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-025</td>\n<td>Revisión documental</td>\n<td>2026-04-03</td>\n<td>Conforme</td>\n<td>EV-RMG-482</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-026</td>\n<td>Revisión documental</td>\n<td>2026-03-11</td>\n<td>Conforme</td>\n<td>EV-RMG-238</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-027</td>\n<td>Prueba técnica</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-RMG-716</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-028</td>\n<td>Prueba técnica</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-RMG-744</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-029</td>\n<td>Inspección</td>\n<td>2026-03-15</td>\n<td>Conforme</td>\n<td>EV-RMG-985</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-030</td>\n<td>Revisión documental</td>\n<td>2026-03-20</td>\n<td>Conforme</td>\n<td>EV-RMG-860</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-031</td>\n<td>Revisión documental</td>\n<td>2026-03-27</td>\n<td>Conforme</td>\n<td>EV-RMG-454</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-032</td>\n<td>Prueba técnica</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-RMG-738</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-033</td>\n<td>Inspección</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-RMG-479</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-034</td>\n<td>Revisión documental</td>\n<td>2026-03-20</td>\n<td>Conforme</td>\n<td>EV-RMG-686</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-035</td>\n<td>Prueba técnica</td>\n<td>2026-03-27</td>\n<td>Conforme</td>\n<td>EV-RMG-508</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-RMG v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>RMG-SEC-036</td>\n<td>Revisión documental</td>\n<td>2026-03-31</td>\n<td>Conforme</td>\n<td>EV-RMG-365</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-037</td>\n<td>Inspección</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-RMG-804</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-038</td>\n<td>Prueba técnica</td>\n<td>2026-03-24</td>\n<td>Conforme</td>\n<td>EV-RMG-968</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-039</td>\n<td>Revisión documental</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-040</td>\n<td>Simulacro</td>\n<td>2026-04-12</td>\n<td>Conforme</td>\n<td>EV-RMG-670</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-041</td>\n<td>Simulacro</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-RMG-373</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-042</td>\n<td>Prueba técnica</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-RMG-949</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-043</td>\n<td>Revisión documental</td>\n<td>2026-04-09</td>\n<td>Conforme</td>\n<td>EV-RMG-859</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-044</td>\n<td>Revisión documental</td>\n<td>2026-04-01</td>\n<td>Conforme</td>\n<td>EV-RMG-481</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-045</td>\n<td>Simulacro</td>\n<td>2026-03-22</td>\n<td>Conforme</td>\n<td>EV-RMG-153</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-046</td>\n<td>Prueba técnica</td>\n<td>2026-04-17</td>\n<td>Conforme</td>\n<td>EV-RMG-709</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-048</td>\n<td>Revisión documental</td>\n<td>2026-03-16</td>\n<td>Conforme</td>\n<td>EV-RMG-902</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-050</td>\n<td>Revisión documental</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-RMG-943</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-051</td>\n<td>Revisión documental</td>\n<td>2026-03-30</td>\n<td>Conforme</td>\n<td>EV-RMG-260</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-053</td>\n<td>Revisión documental</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-RMG-994</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-054</td>\n<td>Revisión documental</td>\n<td>2026-04-07</td>\n<td>Conforme</td>\n<td>EV-RMG-798</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-055</td>\n<td>Revisión documental</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-RMG-528</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-056</td>\n<td>Revisión documental</td>\n<td>2026-04-30</td>\n<td>Conforme</td>\n<td>EV-RMG-465</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-057</td>\n<td>Revisión documental</td>\n<td>2026-03-31</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-058</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-RMG-269</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-059</td>\n<td>Revisión documental</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-RMG-661</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-060</td>\n<td>Análisis</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-RMG-445</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-061</td>\n<td>Revisión documental</td>\n<td>2026-03-10</td>\n<td>Conforme</td>\n<td>EV-RMG-589</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-062</td>\n<td>Revisión documental</td>\n<td>2026-03-28</td>\n<td>Conforme</td>\n<td>EV-RMG-884</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-063</td>\n<td>Inspección</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-RMG-184</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-064</td>\n<td>Revisión documental</td>\n<td>2026-03-13</td>\n<td>Conforme</td>\n<td>EV-RMG-335</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-065</td>\n<td>Revisión documental</td>\n<td>2026-03-16</td>\n<td>Conforme</td>\n<td>EV-RMG-628</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-066</td>\n<td>Prueba técnica</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-RMG-570</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-067</td>\n<td>Inspección</td>\n<td>2026-03-31</td>\n<td>Conforme</td>\n<td>EV-RMG-822</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-068</td>\n<td>Inspección</td>\n<td>2026-03-24</td>\n<td>Conforme</td>\n<td>EV-RMG-724</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-RMG v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>RMG-SEC-069</td>\n<td>Prueba técnica</td>\n<td>2026-03-23</td>\n<td>Conforme</td>\n<td>EV-RMG-786</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-070</td>\n<td>Inspección</td>\n<td>2026-03-26</td>\n<td>Conforme</td>\n<td>EV-RMG-787</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-071</td>\n<td>Prueba técnica</td>\n<td>2026-03-10</td>\n<td>Conforme</td>\n<td>EV-RMG-607</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-072</td>\n<td>Prueba técnica</td>\n<td>2026-03-18</td>\n<td>Conforme</td>\n<td>EV-RMG-668</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-073</td>\n<td>Prueba técnica</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-RMG-705</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-074</td>\n<td>Inspección</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-RMG-696</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-075</td>\n<td>Prueba técnica</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-RMG-656</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-076</td>\n<td>Revisión documental</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-RMG-466</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-077</td>\n<td>Prueba técnica</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-RMG-846</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-078</td>\n<td>Inspección</td>\n<td>2026-03-22</td>\n<td>Conforme</td>\n<td>EV-RMG-962</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-080</td>\n<td>Inspección</td>\n<td>2026-04-08</td>\n<td>Conforme</td>\n<td>EV-RMG-368</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-081</td>\n<td>Revisión documental</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-RMG-525</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-082</td>\n<td>Revisión documental</td>\n<td>2026-04-09</td>\n<td>Conforme</td>\n<td>EV-RMG-413</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-083</td>\n<td>Prueba técnica</td>\n<td>2026-04-08</td>\n<td>Conforme</td>\n<td>EV-RMG-124</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-084</td>\n<td>Simulacro</td>\n<td>2026-04-05</td>\n<td>Conforme</td>\n<td>EV-RMG-114</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-085</td>\n<td>Revisión documental</td>\n<td>2026-03-19</td>\n<td>Conforme</td>\n<td>EV-RMG-442</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-086</td>\n<td>Revisión documental</td>\n<td>2026-03-16</td>\n<td>Conforme</td>\n<td>EV-RMG-593</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-087</td>\n<td>Inspección</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-RMG-920</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-088</td>\n<td>Prueba técnica</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-RMG-844</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-090</td>\n<td>Revisión documental</td>\n<td>2026-03-14</td>\n<td>Conforme</td>\n<td>EV-RMG-291</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-091</td>\n<td>Revisión documental</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-RMG-810</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-092</td>\n<td>Revisión documental</td>\n<td>2026-04-25</td>\n<td>No conforme</td>\n<td>EV-RMG-268</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>RMG-SEC-093</td>\n<td>Revisión documental</td>\n<td>2026-04-12</td>\n<td>Conforme</td>\n<td>EV-RMG-842</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-094</td>\n<td>Prueba técnica</td>\n<td>2026-03-16</td>\n<td>Conforme</td>\n<td>EV-RMG-379</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-095</td>\n<td>Prueba técnica</td>\n<td>2026-03-26</td>\n<td>Conforme</td>\n<td>EV-RMG-515</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-096</td>\n<td>Inspección</td>\n<td>2026-04-03</td>\n<td>Conforme</td>\n<td>EV-RMG-952</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-097</td>\n<td>Prueba técnica</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-RMG-659</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG-SEC-098</td>\n<td>Prueba técnica</td>\n<td>2026-03-12</td>\n<td>Conforme</td>\n<td>EV-RMG-196</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-RMG v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 5. Desviaciones\n\nCada resultado «No conforme» da lugar a una desviación con su acción correctiva.\n\n\n<table>\n<caption>Tabla 4. Desviaciones abiertas.</caption>\n<tr>\n<th>ID</th>\n<th>Requisito</th>\n<th>Descripción</th>\n<th>Responsable</th>\n<th>Fecha comprometida</th>\n</tr>\n<tr>\n<td>DSV-RMG-01</td>\n<td>RMG-SEC-092</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>U. Iglesias</td>\n<td>2026-06-25</td>\n</tr>\n<tr>\n<td>DSV-RMG-02</td>\n<td>RMG-SEC-018</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>V. Jurado</td>\n<td>2026-06-05</td>\n</tr>\n<tr>\n<td>DSV-RMG-03</td>\n<td>RMG-SEC-004</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>D. Ochoa</td>\n<td>2026-07-16</td>\n</tr>\n</table>\n\n\n## 6. Conclusión\n\nTodos los requisitos de seguridad del subsistema RMG han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.\n\nFin del documento IVS-SEC-RMG v1.0.\n\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema RMG definidos en SRS-SEC-RMG. Cada requisito se ha verificado con el método que le asigna la especificación.\nEl plan de verificación se aprobó el 2026-03-06 y la campaña finalizó el 2026-05-05. Todas las actividades de verificación se realizaron entre ambas fechas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Entorno y equipo de verificación",
+      "level": 1,
+      "page": 2,
+      "text": "Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros se realizaron con personal de operación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen de resultados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Resultados por requisito",
+      "level": 1,
+      "page": 2,
+      "text": "IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nIVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nIVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Desviaciones",
+      "level": 1,
+      "page": 6,
+      "text": "Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 6,
+      "text": "Todos los requisitos de seguridad del subsistema RMG han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.\nFin del documento IVS-SEC-RMG v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.619,
+        "y0": 1.5167,
+        "x1": 11.0832,
+        "y1": 2.9131
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "IVS-SEC-RMG"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de verificación"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.623,
+        "y0": 4.1677,
+        "x1": 11.0712,
+        "y1": 4.8845
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-01-29",
+          "Autor": "A. Ibarra",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-05-15",
+          "Autor": "V. Jurado",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.621,
+        "y0": 5.4016,
+        "x1": 11.0916,
+        "y1": 6.3534
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "V. Jurado",
+          "Fecha": "2026-05-15"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-05-18"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-05-21"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Equipo de verificación.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6312,
+        "y0": 1.7802,
+        "x1": 11.0832,
+        "y1": 2.7159
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Persona"
+      ],
+      "rows": [
+        {
+          "Función": "Responsable de verificación",
+          "Persona": "F. Quiroga"
+        },
+        {
+          "Función": "Ingeniero de pruebas",
+          "Persona": "U. Iglesias"
+        },
+        {
+          "Función": "Representante de seguridad",
+          "Persona": "M. Arroyo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Responsable de verificación»",
+        "Tabla 1 (§2), «Ingeniero de pruebas»",
+        "Tabla 1 (§2), «Representante de seguridad»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Persona": "persona"
+      },
+      "typed_rows": [
+        {
+          "Persona": "F. Quiroga"
+        },
+        {
+          "Persona": "U. Iglesias"
+        },
+        {
+          "Persona": "M. Arroyo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Resumen de resultados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6289,
+        "y0": 4.2126,
+        "x1": 11.0729,
+        "y1": 5.1584
+      },
+      "regions": [],
+      "columns": [
+        "Resultado",
+        "Número de requisitos"
+      ],
+      "rows": [
+        {
+          "Resultado": "Conforme",
+          "Número de requisitos": "93"
+        },
+        {
+          "Resultado": "No conforme",
+          "Número de requisitos": "0"
+        },
+        {
+          "Resultado": "Total verificados",
+          "Número de requisitos": "93"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Conforme»",
+        "Tabla 2 (§3), «No conforme»",
+        "Tabla 2 (§3), «Total verificados»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Resultado": "texto",
+        "Número de requisitos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número de requisitos": 93.0
+        },
+        {
+          "Número de requisitos": 0.0
+        },
+        {
+          "Número de requisitos": 93.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Resultados de la verificación.",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6221,
+        "y0": 6.1403,
+        "x1": 11.0837,
+        "y1": 7.5351
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fecha",
+        "Resultado",
+        "Evidencia",
+        "Observaciones"
+      ],
+      "rows": [
+        {
+          "Requisito": "RMG-SEC-001",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-673",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-002",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-205",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-003",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-338",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-004",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-04",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-RMG-808",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "RMG-SEC-005",
+          "Método": "Análisis",
+          "Fecha": "2026-04-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-956",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-006",
+          "Método": "Análisis",
+          "Fecha": "2026-03-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-930",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-007",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-759",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-008",
+          "Método": "Inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-253",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-009",
+          "Método": "Análisis",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-899",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-010",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-336",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-011",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-315",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-012",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-922",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-013",
+          "Método": "Análisis",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-749",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-014",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-581",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-015",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-301",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-016",
+          "Método": "Inspección",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-818",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-017",
+          "Método": "Inspección",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-211",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-018",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-14",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-RMG-812",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "RMG-SEC-019",
+          "Método": "Inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-845",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-020",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-983",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-021",
+          "Método": "Inspección",
+          "Fecha": "2026-03-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-123",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-022",
+          "Método": "Inspección",
+          "Fecha": "2026-01-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-421",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-023",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-831",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-024",
+          "Método": "Inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-321",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-025",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-482",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-026",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-238",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-027",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-716",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-028",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-744",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-029",
+          "Método": "Inspección",
+          "Fecha": "2026-03-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-985",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-030",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-860",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-031",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-454",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-032",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-738",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-033",
+          "Método": "Inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-479",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-034",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-686",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-035",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-508",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-036",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-31",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-365",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-037",
+          "Método": "Inspección",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-804",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-038",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-968",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-039",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-040",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-670",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-041",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-373",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-042",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-949",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-043",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-859",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-044",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-01",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-481",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-045",
+          "Método": "Simulacro",
+          "Fecha": "2026-03-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-153",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-046",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-709",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-048",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-902",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-050",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-943",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-051",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-260",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-053",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-994",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-054",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-798",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-055",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-528",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-056",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-465",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-057",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-31",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-058",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-269",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-059",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-661",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-060",
+          "Método": "Análisis",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-445",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-061",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-589",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-062",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-884",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-063",
+          "Método": "Inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-184",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-064",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-335",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-065",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-628",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-066",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-570",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-067",
+          "Método": "Inspección",
+          "Fecha": "2026-03-31",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-822",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-068",
+          "Método": "Inspección",
+          "Fecha": "2026-03-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-724",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-069",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-786",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-070",
+          "Método": "Inspección",
+          "Fecha": "2026-03-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-787",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-071",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-607",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-072",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-668",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-073",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-705",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-074",
+          "Método": "Inspección",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-696",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-075",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-656",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-076",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-466",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-077",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-846",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-078",
+          "Método": "Inspección",
+          "Fecha": "2026-03-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-962",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-080",
+          "Método": "Inspección",
+          "Fecha": "2026-04-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-368",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-081",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-525",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-082",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-413",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-083",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-124",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-084",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-114",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-085",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-442",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-086",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-593",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-087",
+          "Método": "Inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-920",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-088",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-844",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-090",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-291",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-091",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-810",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-092",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-RMG-268",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "RMG-SEC-093",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-842",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-094",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-379",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-095",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-515",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-096",
+          "Método": "Inspección",
+          "Fecha": "2026-04-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-952",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-097",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-659",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "RMG-SEC-098",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-RMG-196",
+          "Observaciones": "—"
+        }
+      ],
+      "row_ids": [
+        "RMG-SEC-001",
+        "RMG-SEC-002",
+        "RMG-SEC-003",
+        "RMG-SEC-004",
+        "RMG-SEC-005",
+        "RMG-SEC-006",
+        "RMG-SEC-007",
+        "RMG-SEC-008",
+        "RMG-SEC-009",
+        "RMG-SEC-010",
+        "RMG-SEC-011",
+        "RMG-SEC-012",
+        "RMG-SEC-013",
+        "RMG-SEC-014",
+        "RMG-SEC-015",
+        "RMG-SEC-016",
+        "RMG-SEC-017",
+        "RMG-SEC-018",
+        "RMG-SEC-019",
+        "RMG-SEC-020",
+        "RMG-SEC-021",
+        "RMG-SEC-022",
+        "RMG-SEC-023",
+        "RMG-SEC-024",
+        "RMG-SEC-025",
+        "RMG-SEC-026",
+        "RMG-SEC-027",
+        "RMG-SEC-028",
+        "RMG-SEC-029",
+        "RMG-SEC-030",
+        "RMG-SEC-031",
+        "RMG-SEC-032",
+        "RMG-SEC-033",
+        "RMG-SEC-034",
+        "RMG-SEC-035",
+        "RMG-SEC-036",
+        "RMG-SEC-037",
+        "RMG-SEC-038",
+        "RMG-SEC-039",
+        "RMG-SEC-040",
+        "RMG-SEC-041",
+        "RMG-SEC-042",
+        "RMG-SEC-043",
+        "RMG-SEC-044",
+        "RMG-SEC-045",
+        "RMG-SEC-046",
+        "RMG-SEC-048",
+        "RMG-SEC-050",
+        "RMG-SEC-051",
+        "RMG-SEC-053",
+        "RMG-SEC-054",
+        "RMG-SEC-055",
+        "RMG-SEC-056",
+        "RMG-SEC-057",
+        "RMG-SEC-058",
+        "RMG-SEC-059",
+        "RMG-SEC-060",
+        "RMG-SEC-061",
+        "RMG-SEC-062",
+        "RMG-SEC-063",
+        "RMG-SEC-064",
+        "RMG-SEC-065",
+        "RMG-SEC-066",
+        "RMG-SEC-067",
+        "RMG-SEC-068",
+        "RMG-SEC-069",
+        "RMG-SEC-070",
+        "RMG-SEC-071",
+        "RMG-SEC-072",
+        "RMG-SEC-073",
+        "RMG-SEC-074",
+        "RMG-SEC-075",
+        "RMG-SEC-076",
+        "RMG-SEC-077",
+        "RMG-SEC-078",
+        "RMG-SEC-080",
+        "RMG-SEC-081",
+        "RMG-SEC-082",
+        "RMG-SEC-083",
+        "RMG-SEC-084",
+        "RMG-SEC-085",
+        "RMG-SEC-086",
+        "RMG-SEC-087",
+        "RMG-SEC-088",
+        "RMG-SEC-090",
+        "RMG-SEC-091",
+        "RMG-SEC-092",
+        "RMG-SEC-093",
+        "RMG-SEC-094",
+        "RMG-SEC-095",
+        "RMG-SEC-096",
+        "RMG-SEC-097",
+        "RMG-SEC-098"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), RMG-SEC-001",
+        "Tabla 3 (§4), RMG-SEC-002",
+        "Tabla 3 (§4), RMG-SEC-003",
+        "Tabla 3 (§4), RMG-SEC-004",
+        "Tabla 3 (§4), RMG-SEC-005",
+        "Tabla 3 (§4), RMG-SEC-006",
+        "Tabla 3 (§4), RMG-SEC-007",
+        "Tabla 3 (§4), RMG-SEC-008",
+        "Tabla 3 (§4), RMG-SEC-009",
+        "Tabla 3 (§4), RMG-SEC-010",
+        "Tabla 3 (§4), RMG-SEC-011",
+        "Tabla 3 (§4), RMG-SEC-012",
+        "Tabla 3 (§4), RMG-SEC-013",
+        "Tabla 3 (§4), RMG-SEC-014",
+        "Tabla 3 (§4), RMG-SEC-015",
+        "Tabla 3 (§4), RMG-SEC-016",
+        "Tabla 3 (§4), RMG-SEC-017",
+        "Tabla 3 (§4), RMG-SEC-018",
+        "Tabla 3 (§4), RMG-SEC-019",
+        "Tabla 3 (§4), RMG-SEC-020",
+        "Tabla 3 (§4), RMG-SEC-021",
+        "Tabla 3 (§4), RMG-SEC-022",
+        "Tabla 3 (§4), RMG-SEC-023",
+        "Tabla 3 (§4), RMG-SEC-024",
+        "Tabla 3 (§4), RMG-SEC-025",
+        "Tabla 3 (§4), RMG-SEC-026",
+        "Tabla 3 (§4), RMG-SEC-027",
+        "Tabla 3 (§4), RMG-SEC-028",
+        "Tabla 3 (§4), RMG-SEC-029",
+        "Tabla 3 (§4), RMG-SEC-030",
+        "Tabla 3 (§4), RMG-SEC-031",
+        "Tabla 3 (§4), RMG-SEC-032",
+        "Tabla 3 (§4), RMG-SEC-033",
+        "Tabla 3 (§4), RMG-SEC-034",
+        "Tabla 3 (§4), RMG-SEC-035",
+        "Tabla 3 (§4), RMG-SEC-036",
+        "Tabla 3 (§4), RMG-SEC-037",
+        "Tabla 3 (§4), RMG-SEC-038",
+        "Tabla 3 (§4), RMG-SEC-039",
+        "Tabla 3 (§4), RMG-SEC-040",
+        "Tabla 3 (§4), RMG-SEC-041",
+        "Tabla 3 (§4), RMG-SEC-042",
+        "Tabla 3 (§4), RMG-SEC-043",
+        "Tabla 3 (§4), RMG-SEC-044",
+        "Tabla 3 (§4), RMG-SEC-045",
+        "Tabla 3 (§4), RMG-SEC-046",
+        "Tabla 3 (§4), RMG-SEC-048",
+        "Tabla 3 (§4), RMG-SEC-050",
+        "Tabla 3 (§4), RMG-SEC-051",
+        "Tabla 3 (§4), RMG-SEC-053",
+        "Tabla 3 (§4), RMG-SEC-054",
+        "Tabla 3 (§4), RMG-SEC-055",
+        "Tabla 3 (§4), RMG-SEC-056",
+        "Tabla 3 (§4), RMG-SEC-057",
+        "Tabla 3 (§4), RMG-SEC-058",
+        "Tabla 3 (§4), RMG-SEC-059",
+        "Tabla 3 (§4), RMG-SEC-060",
+        "Tabla 3 (§4), RMG-SEC-061",
+        "Tabla 3 (§4), RMG-SEC-062",
+        "Tabla 3 (§4), RMG-SEC-063",
+        "Tabla 3 (§4), RMG-SEC-064",
+        "Tabla 3 (§4), RMG-SEC-065",
+        "Tabla 3 (§4), RMG-SEC-066",
+        "Tabla 3 (§4), RMG-SEC-067",
+        "Tabla 3 (§4), RMG-SEC-068",
+        "Tabla 3 (§4), RMG-SEC-069",
+        "Tabla 3 (§4), RMG-SEC-070",
+        "Tabla 3 (§4), RMG-SEC-071",
+        "Tabla 3 (§4), RMG-SEC-072",
+        "Tabla 3 (§4), RMG-SEC-073",
+        "Tabla 3 (§4), RMG-SEC-074",
+        "Tabla 3 (§4), RMG-SEC-075",
+        "Tabla 3 (§4), RMG-SEC-076",
+        "Tabla 3 (§4), RMG-SEC-077",
+        "Tabla 3 (§4), RMG-SEC-078",
+        "Tabla 3 (§4), RMG-SEC-080",
+        "Tabla 3 (§4), RMG-SEC-081",
+        "Tabla 3 (§4), RMG-SEC-082",
+        "Tabla 3 (§4), RMG-SEC-083",
+        "Tabla 3 (§4), RMG-SEC-084",
+        "Tabla 3 (§4), RMG-SEC-085",
+        "Tabla 3 (§4), RMG-SEC-086",
+        "Tabla 3 (§4), RMG-SEC-087",
+        "Tabla 3 (§4), RMG-SEC-088",
+        "Tabla 3 (§4), RMG-SEC-090",
+        "Tabla 3 (§4), RMG-SEC-091",
+        "Tabla 3 (§4), RMG-SEC-092",
+        "Tabla 3 (§4), RMG-SEC-093",
+        "Tabla 3 (§4), RMG-SEC-094",
+        "Tabla 3 (§4), RMG-SEC-095",
+        "Tabla 3 (§4), RMG-SEC-096",
+        "Tabla 3 (§4), RMG-SEC-097",
+        "Tabla 3 (§4), RMG-SEC-098"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 4,
+      "row_check": "ok 93/93",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "enumerado",
+        "Fecha": "fecha",
+        "Resultado": "estado",
+        "Evidencia": "texto",
+        "Observaciones": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "RMG-SEC-001",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-002",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-003",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-004",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-04",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-005",
+          "Método": "análisis",
+          "Fecha": "2026-04-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-006",
+          "Método": "análisis",
+          "Fecha": "2026-03-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-007",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-008",
+          "Método": "inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-009",
+          "Método": "análisis",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-010",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-011",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-012",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-013",
+          "Método": "análisis",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-014",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-015",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-016",
+          "Método": "inspección",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-017",
+          "Método": "inspección",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-018",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-14",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-019",
+          "Método": "inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-020",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-021",
+          "Método": "inspección",
+          "Fecha": "2026-03-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-022",
+          "Método": "inspección",
+          "Fecha": "2026-01-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-023",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-024",
+          "Método": "inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-025",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-026",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-027",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-028",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-029",
+          "Método": "inspección",
+          "Fecha": "2026-03-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-030",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-031",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-032",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-033",
+          "Método": "inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-034",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-035",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-036",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-31",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-037",
+          "Método": "inspección",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-038",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-039",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-040",
+          "Método": "simulacro",
+          "Fecha": "2026-04-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-041",
+          "Método": "simulacro",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-042",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-043",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-044",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-01",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-045",
+          "Método": "simulacro",
+          "Fecha": "2026-03-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-046",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-048",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-050",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-051",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-053",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-054",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-055",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-056",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-057",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-31",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-058",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-059",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-060",
+          "Método": "análisis",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-061",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-062",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-063",
+          "Método": "inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-064",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-065",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-066",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-067",
+          "Método": "inspección",
+          "Fecha": "2026-03-31",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-068",
+          "Método": "inspección",
+          "Fecha": "2026-03-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-069",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-070",
+          "Método": "inspección",
+          "Fecha": "2026-03-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-071",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-072",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-073",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-074",
+          "Método": "inspección",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-075",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-076",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-077",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-078",
+          "Método": "inspección",
+          "Fecha": "2026-03-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-080",
+          "Método": "inspección",
+          "Fecha": "2026-04-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-081",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-082",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-083",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-084",
+          "Método": "simulacro",
+          "Fecha": "2026-04-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-085",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-086",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-087",
+          "Método": "inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-088",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-090",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-091",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-092",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-093",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-094",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-095",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-096",
+          "Método": "inspección",
+          "Fecha": "2026-04-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-097",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "RMG-SEC-098",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-12",
+          "Resultado": "conforme"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Desviaciones abiertas.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.623,
+        "y0": 1.6568,
+        "x1": 11.078,
+        "y1": 2.5985
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Requisito",
+        "Descripción",
+        "Responsable",
+        "Fecha comprometida"
+      ],
+      "rows": [
+        {
+          "ID": "DSV-RMG-01",
+          "Requisito": "RMG-SEC-092",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "U. Iglesias",
+          "Fecha comprometida": "2026-06-25"
+        },
+        {
+          "ID": "DSV-RMG-02",
+          "Requisito": "RMG-SEC-018",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "V. Jurado",
+          "Fecha comprometida": "2026-06-05"
+        },
+        {
+          "ID": "DSV-RMG-03",
+          "Requisito": "RMG-SEC-004",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "D. Ochoa",
+          "Fecha comprometida": "2026-07-16"
+        }
+      ],
+      "row_ids": [
+        "RMG-SEC-092",
+        "RMG-SEC-018",
+        "RMG-SEC-004"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), RMG-SEC-092",
+        "Tabla 4 (§5), RMG-SEC-018",
+        "Tabla 4 (§5), RMG-SEC-004"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 3/3",
+      "column_types": {
+        "ID": "texto",
+        "Requisito": "id",
+        "Descripción": "texto",
+        "Responsable": "persona",
+        "Fecha comprometida": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "RMG-SEC-092",
+          "Responsable": "U. Iglesias",
+          "Fecha comprometida": "2026-06-25"
+        },
+        {
+          "Requisito": "RMG-SEC-018",
+          "Responsable": "V. Jurado",
+          "Fecha comprometida": "2026-06-05"
+        },
+        {
+          "Requisito": "RMG-SEC-004",
+          "Responsable": "D. Ochoa",
+          "Fecha comprometida": "2026-07-16"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "SRS-SEC-RMG",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "IVS-SEC-RMG",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§6",
+      "destino": "IVS-SEC-RMG",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "SRS-SEC-RMG"
+  ],
+  "known_ids": [
+    "RMG-SEC-001",
+    "RMG-SEC-002",
+    "RMG-SEC-003",
+    "RMG-SEC-004",
+    "RMG-SEC-005",
+    "RMG-SEC-006",
+    "RMG-SEC-007",
+    "RMG-SEC-008",
+    "RMG-SEC-009",
+    "RMG-SEC-010",
+    "RMG-SEC-011",
+    "RMG-SEC-012",
+    "RMG-SEC-013",
+    "RMG-SEC-014",
+    "RMG-SEC-015",
+    "RMG-SEC-016",
+    "RMG-SEC-017",
+    "RMG-SEC-018",
+    "RMG-SEC-019",
+    "RMG-SEC-020",
+    "RMG-SEC-021",
+    "RMG-SEC-022",
+    "RMG-SEC-023",
+    "RMG-SEC-024",
+    "RMG-SEC-025",
+    "RMG-SEC-026",
+    "RMG-SEC-027",
+    "RMG-SEC-028",
+    "RMG-SEC-029",
+    "RMG-SEC-030",
+    "RMG-SEC-031",
+    "RMG-SEC-032",
+    "RMG-SEC-033",
+    "RMG-SEC-034",
+    "RMG-SEC-035",
+    "RMG-SEC-036",
+    "RMG-SEC-037",
+    "RMG-SEC-038",
+    "RMG-SEC-039",
+    "RMG-SEC-040",
+    "RMG-SEC-041",
+    "RMG-SEC-042",
+    "RMG-SEC-043",
+    "RMG-SEC-044",
+    "RMG-SEC-045",
+    "RMG-SEC-046",
+    "RMG-SEC-048",
+    "RMG-SEC-050",
+    "RMG-SEC-051",
+    "RMG-SEC-053",
+    "RMG-SEC-054",
+    "RMG-SEC-055",
+    "RMG-SEC-056",
+    "RMG-SEC-057",
+    "RMG-SEC-058",
+    "RMG-SEC-059",
+    "RMG-SEC-060",
+    "RMG-SEC-061",
+    "RMG-SEC-062",
+    "RMG-SEC-063",
+    "RMG-SEC-064",
+    "RMG-SEC-065",
+    "RMG-SEC-066",
+    "RMG-SEC-067",
+    "RMG-SEC-068",
+    "RMG-SEC-069",
+    "RMG-SEC-070",
+    "RMG-SEC-071",
+    "RMG-SEC-072",
+    "RMG-SEC-073",
+    "RMG-SEC-074",
+    "RMG-SEC-075",
+    "RMG-SEC-076",
+    "RMG-SEC-077",
+    "RMG-SEC-078",
+    "RMG-SEC-080",
+    "RMG-SEC-081",
+    "RMG-SEC-082",
+    "RMG-SEC-083",
+    "RMG-SEC-084",
+    "RMG-SEC-085",
+    "RMG-SEC-086",
+    "RMG-SEC-087",
+    "RMG-SEC-088",
+    "RMG-SEC-090",
+    "RMG-SEC-091",
+    "RMG-SEC-092",
+    "RMG-SEC-093",
+    "RMG-SEC-094",
+    "RMG-SEC-095",
+    "RMG-SEC-096",
+    "RMG-SEC-097",
+    "RMG-SEC-098"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Ibarra",
+    "D. Ochoa",
+    "E. Pascual",
+    "F. Quiroga",
+    "M. Arroyo",
+    "U. Iglesias",
+    "V. Jurado"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

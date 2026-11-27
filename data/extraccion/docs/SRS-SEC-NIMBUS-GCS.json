@@ -1,0 +1,2878 @@
+{
+  "doc_code": "SRS-SEC-NIMBUS-GCS",
+  "doc_code_source": "portada",
+  "title": "Especificación de Requisitos de Seguridad de la Información",
+  "subtitle": "Plataforma de Control Terrestre NIMBUS-GCS",
+  "version": "3.0",
+  "tipo_documento": "",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "00_nucleo",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": "GCS",
+  "doc_date": "2026-07-08",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-01-15",
+      "autor": "Ingeniería de Seguridad",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-03-02",
+      "autor": "Ingeniería de Seguridad",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2026-05-20",
+      "autor": "Ingeniería de Seguridad",
+      "cambios": "Ampliación tras análisis de riesgos del GCS v3"
+    },
+    {
+      "version": "3.0",
+      "fecha": "2026-07-08",
+      "autor": "Ingeniería de Seguridad",
+      "cambios": "Modelo de amenazas, registro de riesgos y matriz de verificación"
+    }
+  ],
+  "aprobaciones": [],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "3.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/00_nucleo/Doc_1_Especificacion_Requisitos_Seguridad_NIMBUS_SINTETICO.pdf",
+  "file_name": "Doc_1_Especificacion_Requisitos_Seguridad_NIMBUS_SINTETICO.pdf",
+  "sha256": "e608199ec8c7ce46e28abed1e1da0c73ddbaa51446d7d49eb7f373e8533865b7",
+  "url_visor": null,
+  "n_pages": 11,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:23+00:00",
+    "seconds": 7.67,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 591,
+      "sin_palabras": 34
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "# Especificación de Requisitos de Seguridad de la Información\n\n\n## Plataforma de Control Terrestre NIMBUS-GCS\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>SRS-SEC-NIMBUS-GCS</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>3.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesIAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part- IS.I.OR)</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, el sistema y los datos\nson ficticios. No contiene información real ni clasificada.\n\nHistorial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-01-15</td>\n<td>Ingeniería de Seguridad</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-03-02</td>\n<td>Ingeniería de Seguridad</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2026-05-20</td>\n<td>Ingeniería de Seguridad</td>\n<td>Ampliación tras análisis de riesgos del GCS v3</td>\n</tr>\n<tr>\n<td>3.0</td>\n<td>2026-07-08</td>\n<td>Ingeniería de Seguridad</td>\n<td>Modelo de amenazas, registro de riesgos y matriz de verificación</td>\n</tr>\n</table>\n\n\n## 1. Introducción\n\n\n### 1.1 Propósito\n\nEste documento define los requisitos de seguridad de la información aplicables a la plataforma\nde control terrestre (GCS) de NIMBUS-GCS. Los requisitos se derivan de la política del sistema\nde gestión de seguridad de la información (ISMS) de la organización y del marco Part-IS, y\nconstituyen la base para el diseño, la implementación y la verificación de los controles de\nseguridad del sistema. El documento se dirige a los equipos de diseño, integración, verificación\ny seguridad, así como a la autoridad competente en el marco de las actividades de supervisión.\n\n<!-- PageBreak -->\n\n\n### 1.2 Alcance\n\nEl alcance abarca el segmento terrestre: las estaciones de control de operadores, el enlace de\nmando y control (C2) con la aeronave, el almacenamiento y tratamiento de datos de misión, las\ninterfaces con sistemas externos y los accesos de personal de operación y mantenimiento.\nQueda fuera del alcance el segmento aéreo (aviónica embarcada), cubierto por una\nespecificación independiente, así como las redes corporativas de propósito general, salvo en sus\npuntos de interconexión con el GCS.\n\n\n### 1.3 Definiciones y acrónimos\n\n\n<table>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>GCS</td>\n<td>Ground Control Station - estación de control terrestre</td>\n</tr>\n<tr>\n<td>C2</td>\n<td>Command and Control - enlace de mando y control</td>\n</tr>\n<tr>\n<td>ISMS</td>\n<td>Information Security Management System</td>\n</tr>\n<tr>\n<td>MFA</td>\n<td>Autenticación multifactor</td>\n</tr>\n<tr>\n<td>RBAC</td>\n<td>Control de acceso basado en roles</td>\n</tr>\n<tr>\n<td>DMZ</td>\n<td>Zona desmilitarizada de red</td>\n</tr>\n<tr>\n<td>Incidente</td>\n<td>Evento de seguridad con impacto potencial en la seguridad operacional</td>\n</tr>\n<tr>\n<td>Activo</td>\n<td>Elemento de información o sistema con valor para la organización</td>\n</tr>\n<tr>\n<td>Riesgo residual</td>\n<td>Riesgo remanente tras aplicar las medidas de tratamiento</td>\n</tr>\n</table>\n\n\n#### 1.4 Referencias\n\n· [R1] Reglamento (UE) 2023/203 - Part-IS.I.OR.\n\n· [R2] ISMS-POL-NIMBUS - Política del Sistema de Gestión de Seguridad de la\nInformación.\n\n· [R3] Easy Access Rules for Information Security (EASA).\n\n· [R4] Procedimiento de respuesta a incidentes PR-SEC-012.\n\n\n### 1.5 Objetivos de seguridad\n\nLos objetivos de seguridad del GCS son preservar la confidencialidad de los datos de misión y\nde operador, la integridad de las órdenes de mando y del software del sistema, y la\ndisponibilidad de las funciones de control durante la misión. Estos objetivos se concretan en\nlos requisitos del capítulo 5 y se trazan a las cláusulas Part-IS aplicables.\n\n\n### 1.6 Supuestos y restricciones\n\nSe asume que el GCS opera en instalaciones con control de acceso físico, que el personal ha\nsuperado los controles de habilitación aplicables y que las redes corporativas disponen de sus\n\n<!-- PageBreak -->\n\npropias medidas de seguridad. El sistema debe operar con enlaces de ancho de banda limitado y\nlatencia variable, lo que condiciona las medidas criptográficas aplicables al enlace C2.\n\n\n## 2. Descripción general del sistema\n\n\n### 2.1 Contexto operativo\n\nEl GCS de NIMBUS-GCS permite la planificación, ejecución y supervisión de misiones de\nsistemas no tripulados. Los operadores interactúan con el sistema a través de consolas\ndedicadas; el enlace C2 transmite órdenes a la aeronave y recibe telemetría. Los datos de misión\nse almacenan en un repositorio interno y pueden intercambiarse con sistemas de planificación\nexternos. El presente capítulo es descriptivo y no establece requisitos verificables.\n\n\n### 2.2 Arquitectura y zonas de confianza\n\nLa arquitectura lógica y las zonas de confianza se muestran en la Figura 1. Los accesos de\noperador y de mantenimiento se canalizan a través de una pasarela de autenticación; el enlace\nC2 se protege mediante un firewall y un dominio de segmentación.\n\n\n<figure>\n<figcaption>Figura 1. Arquitectura y zonas de confianza del segmento terrestre NIMBUS-GCS.</figcaption>\n\nOperadores\n\nlogin (MFA)\n\nMFA\n\nPasarela MFA\n\nAcceso\nmantenimiento remoto\n\nacceso\n\nSistema de\nplanificación externo\n\ndatos de misión\n\nGCS (núcleo)\n\nFirewall /\nSegmentación\n\ncifrado AES-256\n\nEnlace C2\n\nAeronave (UAS)\n\n</figure>\n\n\n#### 2.3 Flujo de datos\n\nEl flujo de datos de misión entre los sistemas externos y el GCS se muestra en la Figura 2. Los\ndatos se ingieren desde los sistemas de planificación, se procesan en el núcleo, se almacenan en\nel repositorio y pueden exportarse a sistemas consumidores.\n\n\n<figure>\n<figcaption>Figura 2. Flujo de datos de misión del GCS.</figcaption>\n\nSistema de\nplanificación externo\n\nTLS 1.3\n\nIngesta\n\nGCS (núcleo)\n\nalmacenamiento\n\nRepositorio\nde misión (cifrado)\n\ndatos de misión\n\nExportación\n\ndatos de misión\n\nSistema externo\n(consumidor)\n\n</figure>\n\n\n##### 2.4 Topología de red\n\nLa topología de red y la segmentación entre zonas se muestran en la Figura 3. El GCS se\ndespliega en una red segmentada, separada de la red corporativa mediante una DMZ y un\nfirewall perimetral.\n\n<!-- PageBreak -->\n\n\n<figure>\n<figcaption>Figura 3. Topología de red del segmento terrestre.</figcaption>\n\nDMZ\n\nInternet\n\nHTTPS\n\nPasarela web\n\nfirewall\n\nRed GCS (segmentada)\n\nConsolas de\noperador\n\nGCS (núcleo)\n\nControlador C2\n\nRDP directo\n\nMantenimiento\nremoto\n\n</figure>\n\n\n## 3. Modelo de amenazas\n\nEl modelo de amenazas identifica las amenazas consideradas en el análisis de riesgos del GCS y\nel control principal asociado a cada una. Se recoge en la Tabla 1.\n\n\n<table>\n<caption>Tabla 1. Modelo de amenazas (extracto).</caption>\n<tr>\n<th>ID</th>\n<th>Amenaza</th>\n<th>Vector</th>\n<th>Activo afectado</th>\n<th>Control principal</th>\n</tr>\n<tr>\n<td>AMN-01</td>\n<td>Suplantación del enlace C2</td>\n<td>Radiofrecuencia</td>\n<td>Enlace C2</td>\n<td>Cifrado y autenticación del enlace</td>\n</tr>\n<tr>\n<td>AMN-02</td>\n<td>Acceso no autorizado al GCS</td>\n<td>Credenciales / acceso remoto</td>\n<td>Núcleo del GCS</td>\n<td>MFA y RBAC</td>\n</tr>\n<tr>\n<td>AMN-03</td>\n<td>Interferencia (jamming)</td>\n<td>Radiofrecuencia</td>\n<td>Enlace C2</td>\n<td>Detección de interferencias y modo seguro</td>\n</tr>\n<tr>\n<td>AMN-04</td>\n<td>Manipulación del software</td>\n<td>Cadena de suministro</td>\n<td>Software del GCS</td>\n<td>Verificación de integridad de actualizaciones</td>\n</tr>\n<tr>\n<td>AMN-05</td>\n<td>Fuga de datos de misión</td>\n<td>Interfaces externas</td>\n<td>Datos de misión</td>\n<td>Cifrado en tránsito y control de interfaces</td>\n</tr>\n<tr>\n<td>AMN-06</td>\n<td>Alteración de registros</td>\n<td>Acceso privilegiado</td>\n<td>Registros de auditoría</td>\n<td>Protección e integridad de logs</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n\n## 4. Convenciones\n\nCada requisito incluye: identificador (SEC-REQ-nnn), enunciado (\"deberá\"), tipo, cláusula Part-\nIS aplicable y método de verificación. Los requisitos emplean \"deberá\" para obligaciones y\n\"debería\" para recomendaciones.\n\n\n## 5. Requisitos de seguridad\n\n\n### 5.1 Gobernanza y política (IS.I.OR.200)\n\nSEC-REQ-001 - El GCS deberá operarse conforme a la política de seguridad de la información\naprobada por la dirección de NIMBUS Aerospace. Tipo: Gobernanza · IS.I.OR.200 · Verif .: revisión\ndocumental.\n\nSEC-REQ-002 - Deberán estar definidas y asignadas las funciones y responsabilidades de\nseguridad de la información del personal con acceso al GCS. Tipo: Gobernanza · IS.I.OR.200 · Verif .:\nrevisión documental.\n\nSEC-REQ-003 - El alcance del ISMS aplicable al GCS deberá estar documentado y mantenido\nactualizado. Tipo: Gobernanza ·IS.I.OR.200 · Verif .: revisión documental.\n\n\n### 5.2 Gestión de riesgos (IS.I.OR.205 / .210)\n\nSEC-REQ-004 - Antes de cada despliegue operativo del GCS deberá realizarse una evaluación\nde riesgos de seguridad de la información que identifique amenazas, vulnerabilidades e impacto\npotencial sobre la seguridad operacional. Tipo: Riesgo ·IS.I.OR.205 · Verif .: análisis del informe de\nriesgos.\n\nSEC-REQ-005 - Para cada riesgo identificado deberá definirse una medida de tratamiento con\nun responsable y un plazo asignados. Tipo: Riesgo · IS.I.OR.210 · Verif .: revisión del plan de\ntratamiento.\n\nSEC-REQ-006 - El riesgo residual tras el tratamiento deberá ser aceptado formalmente por la\ndirección. Tipo: Riesgo · IS.I.OR.210 · Verif .: revisión de registros de aceptación.\n\nSEC-REQ-007 - La metodología de evaluación de riesgos deberá estar documentada y ser\nrepetible. Tipo: Riesgo · IS.I.OR.205 · Verif .: revisión documental.\n\n5.3 Medidas técnicas de tratamiento (IS.I.OR.210)\n\nSEC-REQ-008 - El enlace C2 entre el GCS y la aeronave deberá cifrarse en tránsito con un\nalgoritmo estándar de la industria no inferior a AES-256. Tipo: Tratamiento · IS.I.OR.210 · Verif .:\nprueba técnica.\n\nSEC-REQ-009 - Se recomienda cifrar los datos de misión almacenados en reposo en el\nrepositorio del GCS. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\nSEC-REQ-010 - Todo acceso remoto al GCS deberá requerir autenticación multifactor (MFA).\nTipo: Tratamiento · IS.I.OR.210 · Verif .: prueba técnica.\n\n<!-- PageBreak -->\n\nSEC-REQ-011 - Para tareas de mantenimiento remoto, se permitirá el acceso al GCS mediante\nusuario y contraseña. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\nSEC-REQ-012 - Las sesiones de operador deberán cerrarse automáticamente tras un periodo\nde inactividad configurable. Tipo: Tratamiento · IS.I.OR.210 · Verif .: prueba técnica.\n\nSEC-REQ-013 - El acceso a las funciones del GCS deberá concederse según el principio de\nmínimo privilegio. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de permisos.\n\nSEC-REQ-014 - El sistema deberá ser resiliente frente a ciberataques. Tipo: Tratamiento ·\nIS.I.OR.210 · Verif .: -.\n\nSEC-REQ-015 - El GCS deberá verificar la integridad de las actualizaciones de software antes\nde su instalación. Tipo: Tratamiento · IS.I.OR.210 · Verif .: prueba técnica.\n\nSEC-REQ-016 - El GCS deberá detectar interferencias o intentos de suplantación en el enlace\nC2 y alertar al operador. Tipo: Tratamiento · IS.I.OR.210 · Verif .: prueba técnica.\n\n5.4 Control de accesos (IS.I.OR.210)\n\nSEC-REQ-017 - Cada usuario del GCS deberá disponer de un identificador único y personal.\nTipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\nSEC-REQ-018 - El acceso a funciones críticas deberá protegerse mediante control de acceso\nbasado en roles (RBAC). Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\nSEC-REQ-019 - Las cuentas administrativas deberán requerir MFA en todos los casos. Tipo:\nTratamiento · IS.I.OR.210 · Verif .: prueba técnica.\n\nSEC-REQ-020 - Los derechos de acceso deberán revisarse al menos cada 6 meses. Tipo:\nTratamiento · IS.I.OR.210 · Verif .: revisión de registros.\n\nSEC-REQ-021 - Cuando se aplique RBAC, no será necesaria la revisión periódica de los\nderechos de acceso. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\nSEC-REQ-022 - Los accesos deberán revocarse de forma inmediata ante la baja o el cambio de\nfunción del personal. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de procedimiento.\n\nSEC-REQ-023 - La política de contraseñas deberá exigir una complejidad mínima y una\ncaducidad definida. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\n5.5 Registro y auditoría (IS.I.OR.245)\n\nSEC-REQ-024 - El GCS deberá registrar todos los intentos de acceso, con identificación de\nusuario, fecha y resultado. Tipo: Registros · IS.I.OR.245 · Verif .: revisión de logs.\n\nSEC-REQ-025 - Los registros de auditoría del GCS deberán conservarse durante un periodo\nmínimo de 30 días. Tipo: Registros · IS.I.OR.245 · Verif .: revisión de configuración.\n\nSEC-REQ-026 - Los registros de auditoría deberán protegerse frente a modificación o borrado\nno autorizados. Tipo: Registros · IS.I.OR.245 · Verif .: prueba técnica.\n\n<!-- PageBreak -->\n\nSEC-REQ-027 - Los relojes de los componentes del GCS deberán sincronizarse con una fuente\nde tiempo fiable para garantizar la correlación de registros. Tipo: Registros · IS.I.OR.245 . Verif .:\nrevisión de configuración.\n\n5.6 Incidentes (IS.I.OR.220)\n\nSEC-REQ-028 - El GCS deberá disponer de medios para detectar eventos de seguridad. Tipo:\nIncidentes · IS.I.OR.220 · Verif .: prueba de simulacro.\n\nSEC-REQ-029 - Ante un incidente de seguridad, deberá activarse el procedimiento de\nrespuesta dentro de los plazos definidos por la organización. Tipo: Incidentes · IS.I.OR.220 · Verif .:\nprueba de simulacro.\n\nSEC-REQ-030 - Los incidentes deberán clasificarse según su impacto en la seguridad\noperacional. Tipo: Incidentes · IS.I.OR.220 · Verif .: revisión de procedimiento.\n\nSEC-REQ-031 - El GCS deberá cumplir los requisitos de detección definidos en SEC-REQ-099.\nTipo: Incidentes · IS.I.OR.220 · Verif .: revisión documental.\n\n5.7 Reporte (IS.I.OR.215 / .230)\n\nSEC-REQ-032 - Todo evento de seguridad detectado en el GCS deberá comunicarse al\nresponsable de seguridad de la información mediante el esquema de reporte interno. Tipo:\nReporte · IS.I.OR.215 · Verif .: revisión de procedimiento.\n\nSEC-REQ-033 - Los incidentes con impacto en la seguridad operacional deberán notificarse a\nla autoridad competente. Tipo: Reporte · IS.I.OR.230 · Verif .: revisión de procedimiento.\n\n5.8 Subcontratación (IS.I.OR.235)\n\nSEC-REQ-034 - Cuando actividades de seguridad del GCS se contraten a terceros, NIMBUS\nAerospace deberá mantener la responsabilidad sobre dichas actividades y supervisar su\nejecución. Tipo: Subcontratación · IS.I.OR.235 · Verif .: revisión de contratos.\n\nSEC-REQ-035 - Los contratos con proveedores que traten información del GCS deberán incluir\nrequisitos de seguridad de la información. Tipo: Subcontratación · IS.I.OR.235 · Verif .: revisión de\ncontratos.\n\n5.9 Personal (IS.I.OR.240)\n\nSEC-REQ-036 - El personal con acceso al GCS deberá disponer de la competencia y la\nformación en seguridad de la información adecuadas a su función. Tipo: Personal . IS.I.OR.240 .\nVerif .: revisión de registros de formación.\n\nSEC-REQ-037 - El personal deberá recibir concienciación en seguridad de la información con\nperiodicidad definida. Tipo: Personal · IS.I.OR.255 · Verif .: revisión de registros de formación.\n\n<!-- PageBreak -->\n\n\n#### 5.10 Gestión de cambios (IS.I.OR.255)\n\nSEC-REQ-038 - Todo cambio en la configuración de seguridad del GCS deberá evaluarse\nrespecto a su impacto en la seguridad de la información antes de su implantación. Tipo:\nCambios · IS.I.OR.255 · Verif .: revisión del registro de cambios.\n\nSEC-REQ-039 - Los cambios deberán registrarse con su justificación, aprobación y fecha. Tipo:\nCambios · IS.I.OR.255 · Verif .: revisión del registro de cambios.\n\n\n#### 5.11 Continuidad y medidas adicionales (IS.I.OR.210)\n\nSEC-REQ-040 - Ante la pérdida del enlace C2, el GCS deberá activar el modo seguro definido en\nel procedimiento de contingencia. Tipo: Tratamiento · IS.I.OR.210 · Verif .: prueba de simulacro.\n\nSEC-REQ-041 - Los datos de misión deberán respaldarse con una periodicidad que permita su\nrecuperación ante un incidente. Tipo: Tratamiento · IS.I.OR.210 · Verif .: prueba de recuperación.\n\nSEC-REQ-042 - El GCS deberá segmentarse a nivel de red respecto a las redes corporativas\ngenerales. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de arquitectura.\n\nSEC-REQ-043 - Las claves criptográficas del enlace C2 deberán gestionarse y renovarse de\nforma segura. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de procedimiento.\n\nSEC-REQ-044 - El GCS deberá disponer de una configuración de seguridad de referencia\n(baseline) documentada. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de configuración.\n\nSEC-REQ-045 - Las vulnerabilidades conocidas deberán gestionarse mediante un proceso de\nparcheo con plazos acordes a su severidad. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de\nprocedimiento.\n\nSEC-REQ-046 - Los eventos de seguridad deberán monitorizarse y generar alertas al personal\nresponsable. Tipo: Tratamiento · IS.I.OR.210 · Verif .: prueba técnica.\n\nSEC-REQ-047 - La información tratada por el GCS deberá clasificarse según su sensibilidad.\nTipo: Tratamiento · IS.I.OR.210 · Verif .: revisión documental.\n\nSEC-REQ-048 - Los soportes que contengan información del GCS deberán eliminarse de forma\nsegura al final de su vida útil. Tipo: Tratamiento · IS.I.OR.210 · Verif .: revisión de procedimiento.\n\nSEC-REQ-049 - Los registros de incidentes deberán conservarse para su análisis posterior.\nTipo: Registros · IS.I.OR.245 · Verif .: revisión de registros.\n\nSEC-REQ-050 - Deberá realizarse una prueba de seguridad del GCS antes de cada entrada en\nservicio. Tipo: Tratamiento · IS.I.OR.210 · Verif .: informe de pruebas.\n\n5.12 Requisitos de interfaces y datos externos (IS.I.OR.210)\n\nLos requisitos relativos a las interfaces con sistemas externos se recogen en la Tabla 2.\n\nTabla 2. Requisitos de interfaces y datos externos.\n\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Requisito</th>\n<th>Tipo</th>\n<th>Cláusula</th>\n<th>Verificación</th>\n</tr>\n<tr>\n<td>SEC-REQ-051</td>\n<td>El intercambio de datos con sistemas externos deberá cifrarse en tránsito.</td>\n<td>Tratamiento</td>\n<td>IS.I.OR.210</td>\n<td>Prueba técnica</td>\n</tr>\n<tr>\n<td>SEC-REQ-052</td>\n<td>Las interfaces externas deberán autenticar mutuamente a ambos extremos.</td>\n<td>Tratamiento</td>\n<td>IS.I.OR.210</td>\n<td>Prueba técnica</td>\n</tr>\n<tr>\n<td>SEC-REQ-053</td>\n<td>Los datos de misión exportados deberán registrarse para auditoría.</td>\n<td>Registros</td>\n<td>IS.I.OR.200</td>\n<td>Revisión de logs</td>\n</tr>\n<tr>\n<td>SEC-REQ-054</td>\n<td>El acceso de sistemas externos deberá limitarse a las interfaces autorizadas.</td>\n<td>Tratamiento</td>\n<td>IS.I.OR.210</td>\n<td>Revisión de arquitectura</td>\n</tr>\n<tr>\n<td>SEC-REQ-055</td>\n<td>Los certificados de las interfaces externas deberán renovarse antes de su caducidad.</td>\n<td>Tratamiento</td>\n<td>IS.I.OR.210</td>\n<td>Revisión de procedimiento</td>\n</tr>\n<tr>\n<td>SEC-REQ-056</td>\n<td>Las transferencias de datos deberán validarse frente a esquema antes de su procesamiento.</td>\n<td>Tratamiento</td>\n<td>IS.I.OR.210</td>\n<td>Prueba técnica</td>\n</tr>\n</table>\n\n\n### 5.13 Clasificación de datos (IS.I.OR.210)\n\nLa clasificación de los tipos de datos tratados por el GCS y las medidas asociadas se recogen en la\nTabla 3.\n\n<!-- PageBreak -->\n\n\n<table>\n<caption>Tabla 3. Clasificación de datos y medidas asociadas.</caption>\n<tr>\n<th>Tipo de dato</th>\n<th>Clasificación</th>\n<th>Cifrado requerido</th>\n<th>Retención</th>\n</tr>\n<tr>\n<td>Datos de misión</td>\n<td>Interno</td>\n<td>No</td>\n<td>12 meses</td>\n</tr>\n<tr>\n<td>Credenciales de operador</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Según política</td>\n</tr>\n<tr>\n<td>Registros de auditoría</td>\n<td>Interno</td>\n<td>Sí</td>\n<td>30 días (ver SEC- REQ-025)</td>\n</tr>\n<tr>\n<td>Telemetría de la</td>\n<td rowspan=\"2\">Restringido</td>\n<td rowspan=\"2\">Sí</td>\n<td rowspan=\"2\">6 meses</td>\n</tr>\n<tr>\n<td>aeronave</td>\n</tr>\n<tr>\n<td>Datos de</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Vida del sistema</td>\n</tr>\n</table>\n\nconfiguración del\n\n\nC2\n\n\n## 6. Registro de riesgos\n\nEl registro de riesgos resultante de la última evaluación se recoge en la Tabla 4. Cada riesgo se\nasocia a una medida de tratamiento y al requisito que la implementa.\n\n\n<table>\n<caption>Tabla 4. Registro de riesgos (extracto).</caption>\n<tr>\n<th>ID</th>\n<th>Riesgo</th>\n<th>Nivel</th>\n<th>Tratamiento</th>\n<th>Requisito</th>\n</tr>\n<tr>\n<td>RSK-01</td>\n<td>Compromiso del enlace C2</td>\n<td>Alto</td>\n<td>Cifrado y autenticación del enlace</td>\n<td>SEC-REQ-008</td>\n</tr>\n<tr>\n<td>RSK-02</td>\n<td>Acceso remoto no autorizado</td>\n<td>Alto</td>\n<td>MFA en accesos remotos</td>\n<td>SEC-REQ-010</td>\n</tr>\n<tr>\n<td>RSK-03</td>\n<td>Exfiltración por interfaz externa</td>\n<td>Alto</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RSK-04</td>\n<td>Pérdida de datos de misión</td>\n<td>Medio</td>\n<td>Copias de seguridad</td>\n<td>SEC-REQ-041</td>\n</tr>\n<tr>\n<td>RSK-05</td>\n<td>Manipulación de software</td>\n<td>Medio</td>\n<td>Verificación de integridad</td>\n<td>SEC-REQ-015</td>\n</tr>\n<tr>\n<td>RSK-06</td>\n<td>Interferencia del enlace</td>\n<td>Medio</td>\n<td>Detección y modo seguro</td>\n<td>SEC-REQ-016, 040</td>\n</tr>\n</table>\n\n\n## 7. Matriz de verificación (extracto)\n\nLa Tabla 5 resume el método de verificación y la fase de un subconjunto de requisitos.\n\nTabla 5. Matriz de verificación (extracto).\n\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fase</th>\n<th>Criterio de aceptación</th>\n</tr>\n<tr>\n<td>SEC-REQ-008</td>\n<td>Prueba</td>\n<td>Integración</td>\n<td>Enlace cifrado AES- 256 verificado</td>\n</tr>\n<tr>\n<td>SEC-REQ-010</td>\n<td>N/A</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>SEC-REQ-015</td>\n<td>Prueba</td>\n<td>Integración</td>\n<td>Firma de actualización validada</td>\n</tr>\n<tr>\n<td>SEC-REQ-024</td>\n<td>Inspección</td>\n<td>Aceptación</td>\n<td>Registro de accesos presente</td>\n</tr>\n<tr>\n<td>SEC-REQ-040</td>\n<td>Prueba</td>\n<td>Aceptación</td>\n<td>Modo seguro activado ante pérdida de C2</td>\n</tr>\n</table>\n\n\n## 8. Matriz de trazabilidad (extracto)\n\n\n<table>\n<tr>\n<th>Área</th>\n<th>Cláusula Part-IS</th>\n<th>Requisitos</th>\n</tr>\n<tr>\n<td>Gobernanza</td>\n<td>IS.I.OR.200</td>\n<td>SEC-REQ-001 .. 003</td>\n</tr>\n<tr>\n<td>Riesgos</td>\n<td>IS.I.OR.205/.210</td>\n<td>SEC-REQ-004 .. 007</td>\n</tr>\n<tr>\n<td>Medidas técnicas</td>\n<td>IS.I.OR.210</td>\n<td>SEC-REQ-008 .. 023, 040 .. 048, 050 .. 056</td>\n</tr>\n<tr>\n<td>Registros</td>\n<td>IS.I.OR.245</td>\n<td>SEC-REQ-024 .. 027, 049</td>\n</tr>\n<tr>\n<td>Incidentes</td>\n<td>IS.I.OR.220</td>\n<td>SEC-REQ-028 .. 031</td>\n</tr>\n<tr>\n<td>Reporte</td>\n<td>IS.I.OR.215/.230</td>\n<td>SEC-REQ-032 .. 033</td>\n</tr>\n<tr>\n<td>Subcontratación</td>\n<td>IS.I.OR.235</td>\n<td>SEC-REQ-034 .. 035</td>\n</tr>\n<tr>\n<td>Personal</td>\n<td>IS.I.OR.240</td>\n<td>SEC-REQ-036 .. 037</td>\n</tr>\n<tr>\n<td>Cambios</td>\n<td>IS.I.OR.255</td>\n<td>SEC-REQ-038 .. 039</td>\n</tr>\n</table>\n\nFin del documento SRS-SEC-NIMBUS-GCS v3.0.\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Introducción",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.1",
+      "title": "Propósito",
+      "level": 2,
+      "page": 1,
+      "text": "Este documento define los requisitos de seguridad de la información aplicables a la plataforma de control terrestre (GCS) de NIMBUS-GCS. Los requisitos se derivan de la política del sistema de gestión de seguridad de la información (ISMS) de la organización y del marco Part-IS, y constituyen la base para el diseño, la implementación y la verificación de los controles de seguridad del sistema. El documento se dirige a los equipos de diseño, integración, verificación y seguridad, así como a la autoridad competente en el marco de las actividades de supervisión.",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.2",
+      "title": "Alcance",
+      "level": 2,
+      "page": 2,
+      "text": "El alcance abarca el segmento terrestre: las estaciones de control de operadores, el enlace de mando y control (C2) con la aeronave, el almacenamiento y tratamiento de datos de misión, las interfaces con sistemas externos y los accesos de personal de operación y mantenimiento. Queda fuera del alcance el segmento aéreo (aviónica embarcada), cubierto por una especificación independiente, así como las redes corporativas de propósito general, salvo en sus puntos de interconexión con el GCS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.3",
+      "title": "Definiciones y acrónimos",
+      "level": 2,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.4",
+      "title": "Referencias",
+      "level": 2,
+      "page": 2,
+      "text": "• [R1] Reglamento (UE) 2023/203 — Part-IS.I.OR.\n• [R2] ISMS-POL-NIMBUS — Política del Sistema de Gestión de Seguridad de la Información.\n• [R3] Easy Access Rules for Information Security (EASA).\n• [R4] Procedimiento de respuesta a incidentes PR-SEC-012.",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.5",
+      "title": "Objetivos de seguridad",
+      "level": 2,
+      "page": 2,
+      "text": "Los objetivos de seguridad del GCS son preservar la confidencialidad de los datos de misión y de operador, la integridad de las órdenes de mando y del software del sistema, y la disponibilidad de las funciones de control durante la misión. Estos objetivos se concretan en los requisitos del capítulo 5 y se trazan a las cláusulas Part-IS aplicables.",
+      "clausulas": []
+    },
+    {
+      "ref": "§1.6",
+      "title": "Supuestos y restricciones",
+      "level": 2,
+      "page": 2,
+      "text": "Se asume que el GCS opera en instalaciones con control de acceso físico, que el personal ha superado los controles de habilitación aplicables y que las redes corporativas disponen de sus\npropias medidas de seguridad. El sistema debe operar con enlaces de ancho de banda limitado y latencia variable, lo que condiciona las medidas criptográficas aplicables al enlace C2.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Descripción general del sistema",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§2.1",
+      "title": "Contexto operativo",
+      "level": 2,
+      "page": 3,
+      "text": "El GCS de NIMBUS-GCS permite la planificación, ejecución y supervisión de misiones de sistemas no tripulados. Los operadores interactúan con el sistema a través de consolas dedicadas; el enlace C2 transmite órdenes a la aeronave y recibe telemetría. Los datos de misión se almacenan en un repositorio interno y pueden intercambiarse con sistemas de planificación externos. El presente capítulo es descriptivo y no establece requisitos verificables.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2.2",
+      "title": "Arquitectura y zonas de confianza",
+      "level": 2,
+      "page": 3,
+      "text": "La arquitectura lógica y las zonas de confianza se muestran en la Figura 1. Los accesos de operador y de mantenimiento se canalizan a través de una pasarela de autenticación; el enlace C2 se protege mediante un firewall y un dominio de segmentación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2.3",
+      "title": "Flujo de datos",
+      "level": 2,
+      "page": 3,
+      "text": "El flujo de datos de misión entre los sistemas externos y el GCS se muestra en la Figura 2. Los datos se ingieren desde los sistemas de planificación, se procesan en el núcleo, se almacenan en el repositorio y pueden exportarse a sistemas consumidores.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2.4",
+      "title": "Topología de red",
+      "level": 2,
+      "page": 3,
+      "text": "La topología de red y la segmentación entre zonas se muestran en la Figura 3. El GCS se despliega en una red segmentada, separada de la red corporativa mediante una DMZ y un firewall perimetral.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Modelo de amenazas",
+      "level": 1,
+      "page": 4,
+      "text": "El modelo de amenazas identifica las amenazas consideradas en el análisis de riesgos del GCS y el control principal asociado a cada una. Se recoge en la Tabla 1.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Convenciones",
+      "level": 1,
+      "page": 5,
+      "text": "Cada requisito incluye: identificador (SEC-REQ-nnn), enunciado (“deberá”), tipo, cláusula Part-IS aplicable y método de verificación. Los requisitos emplean “deberá” para obligaciones y “debería” para recomendaciones.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Requisitos de seguridad",
+      "level": 1,
+      "page": 5,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5.1",
+      "title": "Gobernanza y política (IS.I.OR.200)",
+      "level": 2,
+      "page": 5,
+      "text": "SEC-REQ-001 — El GCS deberá operarse conforme a la política de seguridad de la información aprobada por la dirección de NIMBUS Aerospace. Tipo: Gobernanza · IS.I.OR.200 · Verif.: revisión documental.\nSEC-REQ-002 — Deberán estar definidas y asignadas las funciones y responsabilidades de seguridad de la información del personal con acceso al GCS. Tipo: Gobernanza · IS.I.OR.200 · Verif.: revisión documental.\nSEC-REQ-003 — El alcance del ISMS aplicable al GCS deberá estar documentado y mantenido actualizado. Tipo: Gobernanza · IS.I.OR.200 · Verif.: revisión documental.",
+      "clausulas": [
+        "IS.I.OR.200"
+      ]
+    },
+    {
+      "ref": "§5.2",
+      "title": "Gestión de riesgos (IS.I.OR.205 / .210)",
+      "level": 2,
+      "page": 5,
+      "text": "SEC-REQ-004 — Antes de cada despliegue operativo del GCS deberá realizarse una evaluación de riesgos de seguridad de la información que identifique amenazas, vulnerabilidades e impacto potencial sobre la seguridad operacional. Tipo: Riesgo · IS.I.OR.205 · Verif.: análisis del informe de riesgos.\nSEC-REQ-005 — Para cada riesgo identificado deberá definirse una medida de tratamiento con un responsable y un plazo asignados. Tipo: Riesgo · IS.I.OR.210 · Verif.: revisión del plan de tratamiento.\nSEC-REQ-006 — El riesgo residual tras el tratamiento deberá ser aceptado formalmente por la dirección. Tipo: Riesgo · IS.I.OR.210 · Verif.: revisión de registros de aceptación.\nSEC-REQ-007 — La metodología de evaluación de riesgos deberá estar documentada y ser repetible. Tipo: Riesgo · IS.I.OR.205 · Verif.: revisión documental.",
+      "clausulas": [
+        "IS.I.OR.205",
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§5.3",
+      "title": "Medidas técnicas de tratamiento (IS.I.OR.210)",
+      "level": 2,
+      "page": 5,
+      "text": "SEC-REQ-008 — El enlace C2 entre el GCS y la aeronave deberá cifrarse en tránsito con un algoritmo estándar de la industria no inferior a AES-256. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.\nSEC-REQ-009 — Se recomienda cifrar los datos de misión almacenados en reposo en el repositorio del GCS. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.\nSEC-REQ-010 — Todo acceso remoto al GCS deberá requerir autenticación multifactor (MFA). Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.\nSEC-REQ-011 — Para tareas de mantenimiento remoto, se permitirá el acceso al GCS mediante usuario y contraseña. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.\nSEC-REQ-012 — Las sesiones de operador deberán cerrarse automáticamente tras un periodo de inactividad configurable. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.\nSEC-REQ-013 — El acceso a las funciones del GCS deberá concederse según el principio de mínimo privilegio. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de permisos.\nSEC-REQ-014 — El sistema deberá ser resiliente frente a ciberataques. Tipo: Tratamiento · IS.I.OR.210 · Verif.: —.\nSEC-REQ-015 — El GCS deberá verificar la integridad de las actualizaciones de software antes de su instalación. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.\nSEC-REQ-016 — El GCS deberá detectar interferencias o intentos de suplantación en el enlace C2 y alertar al operador. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§5.4",
+      "title": "Control de accesos (IS.I.OR.210)",
+      "level": 2,
+      "page": 6,
+      "text": "SEC-REQ-017 — Cada usuario del GCS deberá disponer de un identificador único y personal. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.\nSEC-REQ-018 — El acceso a funciones críticas deberá protegerse mediante control de acceso basado en roles (RBAC). Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.\nSEC-REQ-019 — Las cuentas administrativas deberán requerir MFA en todos los casos. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.\nSEC-REQ-020 — Los derechos de acceso deberán revisarse al menos cada 6 meses. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de registros.\nSEC-REQ-021 — Cuando se aplique RBAC, no será necesaria la revisión periódica de los derechos de acceso. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.\nSEC-REQ-022 — Los accesos deberán revocarse de forma inmediata ante la baja o el cambio de función del personal. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.\nSEC-REQ-023 — La política de contraseñas deberá exigir una complejidad mínima y una caducidad definida. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§5.5",
+      "title": "Registro y auditoría (IS.I.OR.245)",
+      "level": 2,
+      "page": 6,
+      "text": "SEC-REQ-024 — El GCS deberá registrar todos los intentos de acceso, con identificación de usuario, fecha y resultado. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de logs.\nSEC-REQ-025 — Los registros de auditoría del GCS deberán conservarse durante un periodo mínimo de 30 días. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de configuración.\nSEC-REQ-026 — Los registros de auditoría deberán protegerse frente a modificación o borrado no autorizados. Tipo: Registros · IS.I.OR.245 · Verif.: prueba técnica.\nSEC-REQ-027 — Los relojes de los componentes del GCS deberán sincronizarse con una fuente de tiempo fiable para garantizar la correlación de registros. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de configuración.",
+      "clausulas": [
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§5.6",
+      "title": "Incidentes (IS.I.OR.220)",
+      "level": 2,
+      "page": 7,
+      "text": "SEC-REQ-028 — El GCS deberá disponer de medios para detectar eventos de seguridad. Tipo: Incidentes · IS.I.OR.220 · Verif.: prueba de simulacro.\nSEC-REQ-029 — Ante un incidente de seguridad, deberá activarse el procedimiento de respuesta dentro de los plazos definidos por la organización. Tipo: Incidentes · IS.I.OR.220 · Verif.: prueba de simulacro.\nSEC-REQ-030 — Los incidentes deberán clasificarse según su impacto en la seguridad operacional. Tipo: Incidentes · IS.I.OR.220 · Verif.: revisión de procedimiento.\nSEC-REQ-031 — El GCS deberá cumplir los requisitos de detección definidos en SEC-REQ-099. Tipo: Incidentes · IS.I.OR.220 · Verif.: revisión documental.",
+      "clausulas": [
+        "IS.I.OR.220"
+      ]
+    },
+    {
+      "ref": "§5.7",
+      "title": "Reporte (IS.I.OR.215 / .230)",
+      "level": 2,
+      "page": 7,
+      "text": "SEC-REQ-032 — Todo evento de seguridad detectado en el GCS deberá comunicarse al responsable de seguridad de la información mediante el esquema de reporte interno. Tipo: Reporte · IS.I.OR.215 · Verif.: revisión de procedimiento.\nSEC-REQ-033 — Los incidentes con impacto en la seguridad operacional deberán notificarse a la autoridad competente. Tipo: Reporte · IS.I.OR.230 · Verif.: revisión de procedimiento.",
+      "clausulas": [
+        "IS.I.OR.215",
+        "IS.I.OR.230"
+      ]
+    },
+    {
+      "ref": "§5.8",
+      "title": "Subcontratación (IS.I.OR.235)",
+      "level": 2,
+      "page": 7,
+      "text": "SEC-REQ-034 — Cuando actividades de seguridad del GCS se contraten a terceros, NIMBUS Aerospace deberá mantener la responsabilidad sobre dichas actividades y supervisar su ejecución. Tipo: Subcontratación · IS.I.OR.235 · Verif.: revisión de contratos.\nSEC-REQ-035 — Los contratos con proveedores que traten información del GCS deberán incluir requisitos de seguridad de la información. Tipo: Subcontratación · IS.I.OR.235 · Verif.: revisión de contratos.",
+      "clausulas": [
+        "IS.I.OR.235"
+      ]
+    },
+    {
+      "ref": "§5.9",
+      "title": "Personal (IS.I.OR.240)",
+      "level": 2,
+      "page": 7,
+      "text": "SEC-REQ-036 — El personal con acceso al GCS deberá disponer de la competencia y la formación en seguridad de la información adecuadas a su función. Tipo: Personal · IS.I.OR.240 · Verif.: revisión de registros de formación.\nSEC-REQ-037 — El personal deberá recibir concienciación en seguridad de la información con periodicidad definida. Tipo: Personal · IS.I.OR.255 · Verif.: revisión de registros de formación.",
+      "clausulas": [
+        "IS.I.OR.240",
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§5.10",
+      "title": "Gestión de cambios (IS.I.OR.255)",
+      "level": 2,
+      "page": 8,
+      "text": "SEC-REQ-038 — Todo cambio en la configuración de seguridad del GCS deberá evaluarse respecto a su impacto en la seguridad de la información antes de su implantación. Tipo: Cambios · IS.I.OR.255 · Verif.: revisión del registro de cambios.\nSEC-REQ-039 — Los cambios deberán registrarse con su justificación, aprobación y fecha. Tipo: Cambios · IS.I.OR.255 · Verif.: revisión del registro de cambios.",
+      "clausulas": [
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§5.11",
+      "title": "Continuidad y medidas adicionales (IS.I.OR.210)",
+      "level": 2,
+      "page": 8,
+      "text": "SEC-REQ-040 — Ante la pérdida del enlace C2, el GCS deberá activar el modo seguro definido en el procedimiento de contingencia. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba de simulacro.\nSEC-REQ-041 — Los datos de misión deberán respaldarse con una periodicidad que permita su recuperación ante un incidente. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba de recuperación.\nSEC-REQ-042 — El GCS deberá segmentarse a nivel de red respecto a las redes corporativas generales. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de arquitectura.\nSEC-REQ-043 — Las claves criptográficas del enlace C2 deberán gestionarse y renovarse de forma segura. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.\nSEC-REQ-044 — El GCS deberá disponer de una configuración de seguridad de referencia (baseline) documentada. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.\nSEC-REQ-045 — Las vulnerabilidades conocidas deberán gestionarse mediante un proceso de parcheo con plazos acordes a su severidad. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.\nSEC-REQ-046 — Los eventos de seguridad deberán monitorizarse y generar alertas al personal responsable. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.\nSEC-REQ-047 — La información tratada por el GCS deberá clasificarse según su sensibilidad. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión documental.\nSEC-REQ-048 — Los soportes que contengan información del GCS deberán eliminarse de forma segura al final de su vida útil. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.\nSEC-REQ-049 — Los registros de incidentes deberán conservarse para su análisis posterior. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de registros.\nSEC-REQ-050 — Deberá realizarse una prueba de seguridad del GCS antes de cada entrada en servicio. Tipo: Tratamiento · IS.I.OR.210 · Verif.: informe de pruebas.",
+      "clausulas": [
+        "IS.I.OR.210",
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§5.12",
+      "title": "Requisitos de interfaces y datos externos (IS.I.OR.210)",
+      "level": 2,
+      "page": 8,
+      "text": "Los requisitos relativos a las interfaces con sistemas externos se recogen en la Tabla 2.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§5.13",
+      "title": "Clasificación de datos (IS.I.OR.210)",
+      "level": 2,
+      "page": 9,
+      "text": "La clasificación de los tipos de datos tratados por el GCS y las medidas asociadas se recogen en la Tabla 3.\nC2",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§6",
+      "title": "Registro de riesgos",
+      "level": 1,
+      "page": 10,
+      "text": "El registro de riesgos resultante de la última evaluación se recoge en la Tabla 4. Cada riesgo se asocia a una medida de tratamiento y al requisito que la implementa.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Matriz de verificación (extracto)",
+      "level": 1,
+      "page": 10,
+      "text": "La Tabla 5 resume el método de verificación y la fase de un subconjunto de requisitos.",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Matriz de trazabilidad (extracto)",
+      "level": 1,
+      "page": 11,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "SEC-REQ-001",
+      "ubicacion": "SEC-REQ-001 (§5.1)",
+      "section_ref": "§5.1",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9818,
+        "y0": 3.0957,
+        "x1": 7.3664,
+        "y1": 3.6659
+      },
+      "text": "SEC-REQ-001 — El GCS deberá operarse conforme a la política de seguridad de la información aprobada por la dirección de NIMBUS Aerospace. Tipo: Gobernanza · IS.I.OR.200 · Verif.: revisión documental.",
+      "enunciado": "El GCS deberá operarse conforme a la política de seguridad de la información aprobada por la dirección de NIMBUS Aerospace",
+      "tipo_req": "Gobernanza",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [
+        "IS.I.OR.200"
+      ],
+      "verificacion": "revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-002",
+      "ubicacion": "SEC-REQ-002 (§5.1)",
+      "section_ref": "§5.1",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9817,
+        "y0": 3.7888,
+        "x1": 7.4406,
+        "y1": 4.3585
+      },
+      "text": "SEC-REQ-002 — Deberán estar definidas y asignadas las funciones y responsabilidades de seguridad de la información del personal con acceso al GCS. Tipo: Gobernanza · IS.I.OR.200 · Verif.: revisión documental.",
+      "enunciado": "Deberán estar definidas y asignadas las funciones y responsabilidades de seguridad de la información del personal con acceso al GCS",
+      "tipo_req": "Gobernanza",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [
+        "IS.I.OR.200"
+      ],
+      "verificacion": "revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-003",
+      "ubicacion": "SEC-REQ-003 (§5.1)",
+      "section_ref": "§5.1",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9812,
+        "y0": 4.4945,
+        "x1": 7.3296,
+        "y1": 4.8903
+      },
+      "text": "SEC-REQ-003 — El alcance del ISMS aplicable al GCS deberá estar documentado y mantenido actualizado. Tipo: Gobernanza · IS.I.OR.200 · Verif.: revisión documental.",
+      "enunciado": "El alcance del ISMS aplicable al GCS deberá estar documentado y mantenido actualizado",
+      "tipo_req": "Gobernanza",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [
+        "IS.I.OR.200"
+      ],
+      "verificacion": "revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-004",
+      "ubicacion": "SEC-REQ-004 (§5.2)",
+      "section_ref": "§5.2",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9825,
+        "y0": 5.3454,
+        "x1": 7.4988,
+        "y1": 6.124
+      },
+      "text": "SEC-REQ-004 — Antes de cada despliegue operativo del GCS deberá realizarse una evaluación de riesgos de seguridad de la información que identifique amenazas, vulnerabilidades e impacto potencial sobre la seguridad operacional. Tipo: Riesgo · IS.I.OR.205 · Verif.: análisis del informe de riesgos.",
+      "enunciado": "Antes de cada despliegue operativo del GCS deberá realizarse una evaluación de riesgos de seguridad de la información que identifique amenazas, vulnerabilidades e impacto potencial sobre la seguridad operacional",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.205",
+      "cited_clauses": [
+        "IS.I.OR.205"
+      ],
+      "verificacion": "análisis del informe de riesgos",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-005",
+      "ubicacion": "SEC-REQ-005 (§5.2)",
+      "section_ref": "§5.2",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9815,
+        "y0": 6.2353,
+        "x1": 7.4515,
+        "y1": 6.8106
+      },
+      "text": "SEC-REQ-005 — Para cada riesgo identificado deberá definirse una medida de tratamiento con un responsable y un plazo asignados. Tipo: Riesgo · IS.I.OR.210 · Verif.: revisión del plan de tratamiento.",
+      "enunciado": "Para cada riesgo identificado deberá definirse una medida de tratamiento con un responsable y un plazo asignados",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión del plan de tratamiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-006",
+      "ubicacion": "SEC-REQ-006 (§5.2)",
+      "section_ref": "§5.2",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9828,
+        "y0": 6.9382,
+        "x1": 7.4031,
+        "y1": 7.3313
+      },
+      "text": "SEC-REQ-006 — El riesgo residual tras el tratamiento deberá ser aceptado formalmente por la dirección. Tipo: Riesgo · IS.I.OR.210 · Verif.: revisión de registros de aceptación.",
+      "enunciado": "El riesgo residual tras el tratamiento deberá ser aceptado formalmente por la dirección",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de registros de aceptación",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-007",
+      "ubicacion": "SEC-REQ-007 (§5.2)",
+      "section_ref": "§5.2",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9814,
+        "y0": 7.4458,
+        "x1": 7.086,
+        "y1": 7.8472
+      },
+      "text": "SEC-REQ-007 — La metodología de evaluación de riesgos deberá estar documentada y ser repetible. Tipo: Riesgo · IS.I.OR.205 · Verif.: revisión documental.",
+      "enunciado": "La metodología de evaluación de riesgos deberá estar documentada y ser repetible",
+      "tipo_req": "Riesgo",
+      "clausula_declarada": "IS.I.OR.205",
+      "cited_clauses": [
+        "IS.I.OR.205"
+      ],
+      "verificacion": "revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-008",
+      "ubicacion": "SEC-REQ-008 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9782,
+        "y0": 8.2272,
+        "x1": 7.2926,
+        "y1": 8.8731
+      },
+      "text": "SEC-REQ-008 — El enlace C2 entre el GCS y la aeronave deberá cifrarse en tránsito con un algoritmo estándar de la industria no inferior a AES-256. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "El enlace C2 entre el GCS y la aeronave deberá cifrarse en tránsito con un algoritmo estándar de la industria no inferior a AES-256",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-009",
+      "ubicacion": "SEC-REQ-009 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9814,
+        "y0": 9.003,
+        "x1": 6.8922,
+        "y1": 9.3897
+      },
+      "text": "SEC-REQ-009 — Se recomienda cifrar los datos de misión almacenados en reposo en el repositorio del GCS. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "Se recomienda cifrar los datos de misión almacenados en reposo en el repositorio del GCS",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "se recomienda"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-010",
+      "ubicacion": "SEC-REQ-010 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 0.9815,
+        "y0": 9.5121,
+        "x1": 7.3652,
+        "y1": 9.8899
+      },
+      "text": "SEC-REQ-010 — Todo acceso remoto al GCS deberá requerir autenticación multifactor (MFA). Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "Todo acceso remoto al GCS deberá requerir autenticación multifactor (MFA)",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-011",
+      "ubicacion": "SEC-REQ-011 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9814,
+        "y0": 1.0051,
+        "x1": 7.3987,
+        "y1": 1.3909
+      },
+      "text": "SEC-REQ-011 — Para tareas de mantenimiento remoto, se permitirá el acceso al GCS mediante usuario y contraseña. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "Para tareas de mantenimiento remoto, se permitirá el acceso al GCS mediante usuario y contraseña",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-012",
+      "ubicacion": "SEC-REQ-012 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.981,
+        "y0": 1.5122,
+        "x1": 7.3453,
+        "y1": 1.9004
+      },
+      "text": "SEC-REQ-012 — Las sesiones de operador deberán cerrarse automáticamente tras un periodo de inactividad configurable. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "Las sesiones de operador deberán cerrarse automáticamente tras un periodo de inactividad configurable",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-013",
+      "ubicacion": "SEC-REQ-013 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.98,
+        "y0": 2.0096,
+        "x1": 7.0895,
+        "y1": 2.4101
+      },
+      "text": "SEC-REQ-013 — El acceso a las funciones del GCS deberá concederse según el principio de mínimo privilegio. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de permisos.",
+      "enunciado": "El acceso a las funciones del GCS deberá concederse según el principio de mínimo privilegio",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de permisos",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-014",
+      "ubicacion": "SEC-REQ-014 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9796,
+        "y0": 2.5223,
+        "x1": 7.0923,
+        "y1": 2.9227
+      },
+      "text": "SEC-REQ-014 — El sistema deberá ser resiliente frente a ciberataques. Tipo: Tratamiento · IS.I.OR.210 · Verif.: —.",
+      "enunciado": "El sistema deberá ser resiliente frente a ciberataques",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "—",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "resiliente"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-015",
+      "ubicacion": "SEC-REQ-015 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9811,
+        "y0": 3.0316,
+        "x1": 7.34,
+        "y1": 3.4258
+      },
+      "text": "SEC-REQ-015 — El GCS deberá verificar la integridad de las actualizaciones de software antes de su instalación. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "El GCS deberá verificar la integridad de las actualizaciones de software antes de su instalación",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-016",
+      "ubicacion": "SEC-REQ-016 (§5.3)",
+      "section_ref": "§5.3",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9797,
+        "y0": 3.5385,
+        "x1": 7.3387,
+        "y1": 3.939
+      },
+      "text": "SEC-REQ-016 — El GCS deberá detectar interferencias o intentos de suplantación en el enlace C2 y alertar al operador. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "El GCS deberá detectar interferencias o intentos de suplantación en el enlace C2 y alertar al operador",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-017",
+      "ubicacion": "SEC-REQ-017 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9815,
+        "y0": 4.3892,
+        "x1": 7.243,
+        "y1": 4.793
+      },
+      "text": "SEC-REQ-017 — Cada usuario del GCS deberá disponer de un identificador único y personal. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "Cada usuario del GCS deberá disponer de un identificador único y personal",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-018",
+      "ubicacion": "SEC-REQ-018 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9806,
+        "y0": 4.8967,
+        "x1": 7.2662,
+        "y1": 5.2918
+      },
+      "text": "SEC-REQ-018 — El acceso a funciones críticas deberá protegerse mediante control de acceso basado en roles (RBAC). Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "El acceso a funciones críticas deberá protegerse mediante control de acceso basado en roles (RBAC)",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-019",
+      "ubicacion": "SEC-REQ-019 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9814,
+        "y0": 5.4048,
+        "x1": 7.2632,
+        "y1": 5.8015
+      },
+      "text": "SEC-REQ-019 — Las cuentas administrativas deberán requerir MFA en todos los casos. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "Las cuentas administrativas deberán requerir MFA en todos los casos",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-020",
+      "ubicacion": "SEC-REQ-020 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9821,
+        "y0": 5.9124,
+        "x1": 6.923,
+        "y1": 6.3135
+      },
+      "text": "SEC-REQ-020 — Los derechos de acceso deberán revisarse al menos cada 6 meses. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de registros.",
+      "enunciado": "Los derechos de acceso deberán revisarse al menos cada 6 meses",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de registros",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 6.0,
+          "unit": "mes",
+          "raw": "6 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-021",
+      "ubicacion": "SEC-REQ-021 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9808,
+        "y0": 6.4227,
+        "x1": 6.909,
+        "y1": 6.8152
+      },
+      "text": "SEC-REQ-021 — Cuando se aplique RBAC, no será necesaria la revisión periódica de los derechos de acceso. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "Cuando se aplique RBAC, no será necesaria la revisión periódica de los derechos de acceso",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-022",
+      "ubicacion": "SEC-REQ-022 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.981,
+        "y0": 6.9325,
+        "x1": 7.4272,
+        "y1": 7.3234
+      },
+      "text": "SEC-REQ-022 — Los accesos deberán revocarse de forma inmediata ante la baja o el cambio de función del personal. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.",
+      "enunciado": "Los accesos deberán revocarse de forma inmediata ante la baja o el cambio de función del personal",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-023",
+      "ubicacion": "SEC-REQ-023 (§5.4)",
+      "section_ref": "§5.4",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9813,
+        "y0": 7.4376,
+        "x1": 7.0173,
+        "y1": 7.8324
+      },
+      "text": "SEC-REQ-023 — La política de contraseñas deberá exigir una complejidad mínima y una caducidad definida. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "La política de contraseñas deberá exigir una complejidad mínima y una caducidad definida",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-024",
+      "ubicacion": "SEC-REQ-024 (§5.5)",
+      "section_ref": "§5.5",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.981,
+        "y0": 8.2931,
+        "x1": 7.1228,
+        "y1": 8.6835
+      },
+      "text": "SEC-REQ-024 — El GCS deberá registrar todos los intentos de acceso, con identificación de usuario, fecha y resultado. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de logs.",
+      "enunciado": "El GCS deberá registrar todos los intentos de acceso, con identificación de usuario, fecha y resultado",
+      "tipo_req": "Registros",
+      "clausula_declarada": "IS.I.OR.245",
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": "revisión de logs",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-025",
+      "ubicacion": "SEC-REQ-025 (§5.5)",
+      "section_ref": "§5.5",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.981,
+        "y0": 8.8022,
+        "x1": 7.2242,
+        "y1": 9.1912
+      },
+      "text": "SEC-REQ-025 — Los registros de auditoría del GCS deberán conservarse durante un periodo mínimo de 30 días. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de configuración.",
+      "enunciado": "Los registros de auditoría del GCS deberán conservarse durante un periodo mínimo de 30 días",
+      "tipo_req": "Registros",
+      "clausula_declarada": "IS.I.OR.245",
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 30.0,
+          "unit": "d",
+          "raw": "30 días"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-026",
+      "ubicacion": "SEC-REQ-026 (§5.5)",
+      "section_ref": "§5.5",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 0.9819,
+        "y0": 9.3143,
+        "x1": 7.4273,
+        "y1": 9.6934
+      },
+      "text": "SEC-REQ-026 — Los registros de auditoría deberán protegerse frente a modificación o borrado no autorizados. Tipo: Registros · IS.I.OR.245 · Verif.: prueba técnica.",
+      "enunciado": "Los registros de auditoría deberán protegerse frente a modificación o borrado no autorizados",
+      "tipo_req": "Registros",
+      "clausula_declarada": "IS.I.OR.245",
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-027",
+      "ubicacion": "SEC-REQ-027 (§5.5)",
+      "section_ref": "§5.5",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.982,
+        "y0": 1.005,
+        "x1": 7.382,
+        "y1": 1.5814
+      },
+      "text": "SEC-REQ-027 — Los relojes de los componentes del GCS deberán sincronizarse con una fuente de tiempo fiable para garantizar la correlación de registros. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de configuración.",
+      "enunciado": "Los relojes de los componentes del GCS deberán sincronizarse con una fuente de tiempo fiable para garantizar la correlación de registros",
+      "tipo_req": "Registros",
+      "clausula_declarada": "IS.I.OR.245",
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-028",
+      "ubicacion": "SEC-REQ-028 (§5.6)",
+      "section_ref": "§5.6",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9816,
+        "y0": 2.0372,
+        "x1": 7.2596,
+        "y1": 2.4345
+      },
+      "text": "SEC-REQ-028 — El GCS deberá disponer de medios para detectar eventos de seguridad. Tipo: Incidentes · IS.I.OR.220 · Verif.: prueba de simulacro.",
+      "enunciado": "El GCS deberá disponer de medios para detectar eventos de seguridad",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.220",
+      "cited_clauses": [
+        "IS.I.OR.220"
+      ],
+      "verificacion": "prueba de simulacro",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-029",
+      "ubicacion": "SEC-REQ-029 (§5.6)",
+      "section_ref": "§5.6",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9817,
+        "y0": 2.5413,
+        "x1": 7.3965,
+        "y1": 3.1308
+      },
+      "text": "SEC-REQ-029 — Ante un incidente de seguridad, deberá activarse el procedimiento de respuesta dentro de los plazos definidos por la organización. Tipo: Incidentes · IS.I.OR.220 · Verif.: prueba de simulacro.",
+      "enunciado": "Ante un incidente de seguridad, deberá activarse el procedimiento de respuesta dentro de los plazos definidos por la organización",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.220",
+      "cited_clauses": [
+        "IS.I.OR.220"
+      ],
+      "verificacion": "prueba de simulacro",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-030",
+      "ubicacion": "SEC-REQ-030 (§5.6)",
+      "section_ref": "§5.6",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9821,
+        "y0": 3.247,
+        "x1": 6.8306,
+        "y1": 3.6519
+      },
+      "text": "SEC-REQ-030 — Los incidentes deberán clasificarse según su impacto en la seguridad operacional. Tipo: Incidentes · IS.I.OR.220 · Verif.: revisión de procedimiento.",
+      "enunciado": "Los incidentes deberán clasificarse según su impacto en la seguridad operacional",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.220",
+      "cited_clauses": [
+        "IS.I.OR.220"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-031",
+      "ubicacion": "SEC-REQ-031 (§5.6)",
+      "section_ref": "§5.6",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9823,
+        "y0": 3.7541,
+        "x1": 7.3229,
+        "y1": 4.1508
+      },
+      "text": "SEC-REQ-031 — El GCS deberá cumplir los requisitos de detección definidos en SEC-REQ-099. Tipo: Incidentes · IS.I.OR.220 · Verif.: revisión documental.",
+      "enunciado": "El GCS deberá cumplir los requisitos de detección definidos en SEC-REQ-099",
+      "tipo_req": "Incidentes",
+      "clausula_declarada": "IS.I.OR.220",
+      "cited_clauses": [
+        "IS.I.OR.220"
+      ],
+      "verificacion": "revisión documental",
+      "refs": [
+        "SEC-REQ-099"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-032",
+      "ubicacion": "SEC-REQ-032 (§5.7)",
+      "section_ref": "§5.7",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9827,
+        "y0": 4.6083,
+        "x1": 7.0959,
+        "y1": 5.1919
+      },
+      "text": "SEC-REQ-032 — Todo evento de seguridad detectado en el GCS deberá comunicarse al responsable de seguridad de la información mediante el esquema de reporte interno. Tipo: Reporte · IS.I.OR.215 · Verif.: revisión de procedimiento.",
+      "enunciado": "Todo evento de seguridad detectado en el GCS deberá comunicarse al responsable de seguridad de la información mediante el esquema de reporte interno",
+      "tipo_req": "Reporte",
+      "clausula_declarada": "IS.I.OR.215",
+      "cited_clauses": [
+        "IS.I.OR.215"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-033",
+      "ubicacion": "SEC-REQ-033 (§5.7)",
+      "section_ref": "§5.7",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9811,
+        "y0": 5.3037,
+        "x1": 7.3906,
+        "y1": 5.7038
+      },
+      "text": "SEC-REQ-033 — Los incidentes con impacto en la seguridad operacional deberán notificarse a la autoridad competente. Tipo: Reporte · IS.I.OR.230 · Verif.: revisión de procedimiento.",
+      "enunciado": "Los incidentes con impacto en la seguridad operacional deberán notificarse a la autoridad competente",
+      "tipo_req": "Reporte",
+      "clausula_declarada": "IS.I.OR.230",
+      "cited_clauses": [
+        "IS.I.OR.230"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-034",
+      "ubicacion": "SEC-REQ-034 (§5.8)",
+      "section_ref": "§5.8",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9825,
+        "y0": 6.1583,
+        "x1": 7.194,
+        "y1": 6.749
+      },
+      "text": "SEC-REQ-034 — Cuando actividades de seguridad del GCS se contraten a terceros, NIMBUS Aerospace deberá mantener la responsabilidad sobre dichas actividades y supervisar su ejecución. Tipo: Subcontratación · IS.I.OR.235 · Verif.: revisión de contratos.",
+      "enunciado": "Cuando actividades de seguridad del GCS se contraten a terceros, NIMBUS Aerospace deberá mantener la responsabilidad sobre dichas actividades y supervisar su ejecución",
+      "tipo_req": "Subcontratación",
+      "clausula_declarada": "IS.I.OR.235",
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": "revisión de contratos",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-035",
+      "ubicacion": "SEC-REQ-035 (§5.8)",
+      "section_ref": "§5.8",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9828,
+        "y0": 6.8565,
+        "x1": 7.4727,
+        "y1": 7.4229
+      },
+      "text": "SEC-REQ-035 — Los contratos con proveedores que traten información del GCS deberán incluir requisitos de seguridad de la información. Tipo: Subcontratación · IS.I.OR.235 · Verif.: revisión de contratos.",
+      "enunciado": "Los contratos con proveedores que traten información del GCS deberán incluir requisitos de seguridad de la información",
+      "tipo_req": "Subcontratación",
+      "clausula_declarada": "IS.I.OR.235",
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": "revisión de contratos",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-036",
+      "ubicacion": "SEC-REQ-036 (§5.9)",
+      "section_ref": "§5.9",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9824,
+        "y0": 7.9009,
+        "x1": 7.3083,
+        "y1": 8.4882
+      },
+      "text": "SEC-REQ-036 — El personal con acceso al GCS deberá disponer de la competencia y la formación en seguridad de la información adecuadas a su función. Tipo: Personal · IS.I.OR.240 · Verif.: revisión de registros de formación.",
+      "enunciado": "El personal con acceso al GCS deberá disponer de la competencia y la formación en seguridad de la información adecuadas a su función",
+      "tipo_req": "Personal",
+      "clausula_declarada": "IS.I.OR.240",
+      "cited_clauses": [
+        "IS.I.OR.240"
+      ],
+      "verificacion": "revisión de registros de formación",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "adecuad"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-037",
+      "ubicacion": "SEC-REQ-037 (§5.9)",
+      "section_ref": "§5.9",
+      "page": 7,
+      "bbox": {
+        "page": 7,
+        "x0": 0.9823,
+        "y0": 8.6034,
+        "x1": 7.4007,
+        "y1": 9.0005
+      },
+      "text": "SEC-REQ-037 — El personal deberá recibir concienciación en seguridad de la información con periodicidad definida. Tipo: Personal · IS.I.OR.255 · Verif.: revisión de registros de formación.",
+      "enunciado": "El personal deberá recibir concienciación en seguridad de la información con periodicidad definida",
+      "tipo_req": "Personal",
+      "clausula_declarada": "IS.I.OR.255",
+      "cited_clauses": [
+        "IS.I.OR.255"
+      ],
+      "verificacion": "revisión de registros de formación",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-038",
+      "ubicacion": "SEC-REQ-038 (§5.10)",
+      "section_ref": "§5.10",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9802,
+        "y0": 1.3298,
+        "x1": 7.0243,
+        "y1": 1.9042
+      },
+      "text": "SEC-REQ-038 — Todo cambio en la configuración de seguridad del GCS deberá evaluarse respecto a su impacto en la seguridad de la información antes de su implantación. Tipo: Cambios · IS.I.OR.255 · Verif.: revisión del registro de cambios.",
+      "enunciado": "Todo cambio en la configuración de seguridad del GCS deberá evaluarse respecto a su impacto en la seguridad de la información antes de su implantación",
+      "tipo_req": "Cambios",
+      "clausula_declarada": "IS.I.OR.255",
+      "cited_clauses": [
+        "IS.I.OR.255"
+      ],
+      "verificacion": "revisión del registro de cambios",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-039",
+      "ubicacion": "SEC-REQ-039 (§5.10)",
+      "section_ref": "§5.10",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9817,
+        "y0": 2.0262,
+        "x1": 7.4699,
+        "y1": 2.4163
+      },
+      "text": "SEC-REQ-039 — Los cambios deberán registrarse con su justificación, aprobación y fecha. Tipo: Cambios · IS.I.OR.255 · Verif.: revisión del registro de cambios.",
+      "enunciado": "Los cambios deberán registrarse con su justificación, aprobación y fecha",
+      "tipo_req": "Cambios",
+      "clausula_declarada": "IS.I.OR.255",
+      "cited_clauses": [
+        "IS.I.OR.255"
+      ],
+      "verificacion": "revisión del registro de cambios",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-040",
+      "ubicacion": "SEC-REQ-040 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9802,
+        "y0": 2.8773,
+        "x1": 7.4996,
+        "y1": 3.2765
+      },
+      "text": "SEC-REQ-040 — Ante la pérdida del enlace C2, el GCS deberá activar el modo seguro definido en el procedimiento de contingencia. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba de simulacro.",
+      "enunciado": "Ante la pérdida del enlace C2, el GCS deberá activar el modo seguro definido en el procedimiento de contingencia",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba de simulacro",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-041",
+      "ubicacion": "SEC-REQ-041 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9811,
+        "y0": 3.3834,
+        "x1": 7.4492,
+        "y1": 3.7926
+      },
+      "text": "SEC-REQ-041 — Los datos de misión deberán respaldarse con una periodicidad que permita su recuperación ante un incidente. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba de recuperación.",
+      "enunciado": "Los datos de misión deberán respaldarse con una periodicidad que permita su recuperación ante un incidente",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba de recuperación",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-042",
+      "ubicacion": "SEC-REQ-042 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9814,
+        "y0": 3.8934,
+        "x1": 7.1884,
+        "y1": 4.2991
+      },
+      "text": "SEC-REQ-042 — El GCS deberá segmentarse a nivel de red respecto a las redes corporativas generales. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de arquitectura.",
+      "enunciado": "El GCS deberá segmentarse a nivel de red respecto a las redes corporativas generales",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de arquitectura",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-043",
+      "ubicacion": "SEC-REQ-043 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.982,
+        "y0": 4.4014,
+        "x1": 7.1793,
+        "y1": 4.8015
+      },
+      "text": "SEC-REQ-043 — Las claves criptográficas del enlace C2 deberán gestionarse y renovarse de forma segura. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.",
+      "enunciado": "Las claves criptográficas del enlace C2 deberán gestionarse y renovarse de forma segura",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-044",
+      "ubicacion": "SEC-REQ-044 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9821,
+        "y0": 4.9066,
+        "x1": 7.0593,
+        "y1": 5.3043
+      },
+      "text": "SEC-REQ-044 — El GCS deberá disponer de una configuración de seguridad de referencia (baseline) documentada. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de configuración.",
+      "enunciado": "El GCS deberá disponer de una configuración de seguridad de referencia (baseline) documentada",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de configuración",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-045",
+      "ubicacion": "SEC-REQ-045 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9807,
+        "y0": 5.4164,
+        "x1": 7.3572,
+        "y1": 6.0174
+      },
+      "text": "SEC-REQ-045 — Las vulnerabilidades conocidas deberán gestionarse mediante un proceso de parcheo con plazos acordes a su severidad. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.",
+      "enunciado": "Las vulnerabilidades conocidas deberán gestionarse mediante un proceso de parcheo con plazos acordes a su severidad",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-046",
+      "ubicacion": "SEC-REQ-046 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9827,
+        "y0": 6.1199,
+        "x1": 7.4316,
+        "y1": 6.5152
+      },
+      "text": "SEC-REQ-046 — Los eventos de seguridad deberán monitorizarse y generar alertas al personal responsable. Tipo: Tratamiento · IS.I.OR.210 · Verif.: prueba técnica.",
+      "enunciado": "Los eventos de seguridad deberán monitorizarse y generar alertas al personal responsable",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-047",
+      "ubicacion": "SEC-REQ-047 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9821,
+        "y0": 6.6306,
+        "x1": 7.2782,
+        "y1": 7.0177
+      },
+      "text": "SEC-REQ-047 — La información tratada por el GCS deberá clasificarse según su sensibilidad. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión documental.",
+      "enunciado": "La información tratada por el GCS deberá clasificarse según su sensibilidad",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión documental",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-048",
+      "ubicacion": "SEC-REQ-048 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9826,
+        "y0": 7.1352,
+        "x1": 7.4716,
+        "y1": 7.5322
+      },
+      "text": "SEC-REQ-048 — Los soportes que contengan información del GCS deberán eliminarse de forma segura al final de su vida útil. Tipo: Tratamiento · IS.I.OR.210 · Verif.: revisión de procedimiento.",
+      "enunciado": "Los soportes que contengan información del GCS deberán eliminarse de forma segura al final de su vida útil",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-049",
+      "ubicacion": "SEC-REQ-049 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9815,
+        "y0": 7.6409,
+        "x1": 7.2008,
+        "y1": 8.0491
+      },
+      "text": "SEC-REQ-049 — Los registros de incidentes deberán conservarse para su análisis posterior. Tipo: Registros · IS.I.OR.245 · Verif.: revisión de registros.",
+      "enunciado": "Los registros de incidentes deberán conservarse para su análisis posterior",
+      "tipo_req": "Registros",
+      "clausula_declarada": "IS.I.OR.245",
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": "revisión de registros",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-050",
+      "ubicacion": "SEC-REQ-050 (§5.11)",
+      "section_ref": "§5.11",
+      "page": 8,
+      "bbox": {
+        "page": 8,
+        "x0": 0.9801,
+        "y0": 8.1486,
+        "x1": 7.3376,
+        "y1": 8.5455
+      },
+      "text": "SEC-REQ-050 — Deberá realizarse una prueba de seguridad del GCS antes de cada entrada en servicio. Tipo: Tratamiento · IS.I.OR.210 · Verif.: informe de pruebas.",
+      "enunciado": "Deberá realizarse una prueba de seguridad del GCS antes de cada entrada en servicio",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": "informe de pruebas",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-051",
+      "ubicacion": "Tabla 2 (§5.12), SEC-REQ-051",
+      "section_ref": "§5.12",
+      "page": 9,
+      "bbox": null,
+      "text": "El intercambio de datos con sistemas externos deberá cifrarse en tránsito.",
+      "enunciado": "El intercambio de datos con sistemas externos deberá cifrarse en tránsito",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [],
+      "verificacion": "Prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-052",
+      "ubicacion": "Tabla 2 (§5.12), SEC-REQ-052",
+      "section_ref": "§5.12",
+      "page": 9,
+      "bbox": null,
+      "text": "Las interfaces externas deberán autenticar mutuamente a ambos extremos.",
+      "enunciado": "Las interfaces externas deberán autenticar mutuamente a ambos extremos",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [],
+      "verificacion": "Prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-053",
+      "ubicacion": "Tabla 2 (§5.12), SEC-REQ-053",
+      "section_ref": "§5.12",
+      "page": 9,
+      "bbox": null,
+      "text": "Los datos de misión exportados deberán registrarse para auditoría.",
+      "enunciado": "Los datos de misión exportados deberán registrarse para auditoría",
+      "tipo_req": "Registros",
+      "clausula_declarada": "IS.I.OR.200",
+      "cited_clauses": [],
+      "verificacion": "Revisión de logs",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-054",
+      "ubicacion": "Tabla 2 (§5.12), SEC-REQ-054",
+      "section_ref": "§5.12",
+      "page": 9,
+      "bbox": null,
+      "text": "El acceso de sistemas externos deberá limitarse a las interfaces autorizadas.",
+      "enunciado": "El acceso de sistemas externos deberá limitarse a las interfaces autorizadas",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [],
+      "verificacion": "Revisión de arquitectura",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-055",
+      "ubicacion": "Tabla 2 (§5.12), SEC-REQ-055",
+      "section_ref": "§5.12",
+      "page": 9,
+      "bbox": null,
+      "text": "Los certificados de las interfaces externas deberán renovarse antes de su caducidad.",
+      "enunciado": "Los certificados de las interfaces externas deberán renovarse antes de su caducidad",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [],
+      "verificacion": "Revisión de procedimiento",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    },
+    {
+      "req_id": "SEC-REQ-056",
+      "ubicacion": "Tabla 2 (§5.12), SEC-REQ-056",
+      "section_ref": "§5.12",
+      "page": 9,
+      "bbox": null,
+      "text": "Las transferencias de datos deberán validarse frente a esquema antes de su procesamiento.",
+      "enunciado": "Las transferencias de datos deberán validarse frente a esquema antes de su procesamiento",
+      "tipo_req": "Tratamiento",
+      "clausula_declarada": "IS.I.OR.210",
+      "cited_clauses": [],
+      "verificacion": "Prueba técnica",
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "tabla",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 1.0059,
+        "y0": 1.9854,
+        "x1": 7.3815,
+        "y1": 3.7564
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "SRS-SEC-NIMBUS-GCS"
+        },
+        {
+          "col1": "Versión",
+          "col2": "3.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.9564,
+        "y0": 4.4188,
+        "x1": 7.5446,
+        "y1": 7.2042
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-01-15",
+          "Autor": "Ingeniería de Seguridad",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-03-02",
+          "Autor": "Ingeniería de Seguridad",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2026-05-20",
+          "Autor": "Ingeniería de Seguridad",
+          "Cambios": "Ampliación tras análisis de riesgos del GCS v3"
+        },
+        {
+          "Versión": "3.0",
+          "Fecha": "2026-07-08",
+          "Autor": "Ingeniería de Seguridad",
+          "Cambios": "Modelo de amenazas, registro de riesgos y matriz de verificación"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "numbered": false,
+      "kind": "contenido",
+      "section_ref": "§1.3",
+      "caption": "",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.9901,
+        "y0": 2.82,
+        "x1": 7.5084,
+        "y1": 6.2091
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "GCS",
+          "Definición": "Ground Control Station — estación de control terrestre"
+        },
+        {
+          "Término": "C2",
+          "Definición": "Command and Control — enlace de mando y control"
+        },
+        {
+          "Término": "ISMS",
+          "Definición": "Information Security Management System"
+        },
+        {
+          "Término": "MFA",
+          "Definición": "Autenticación multifactor"
+        },
+        {
+          "Término": "RBAC",
+          "Definición": "Control de acceso basado en roles"
+        },
+        {
+          "Término": "DMZ",
+          "Definición": "Zona desmilitarizada de red"
+        },
+        {
+          "Término": "Incidente",
+          "Definición": "Evento de seguridad con impacto potencial en la seguridad operacional"
+        },
+        {
+          "Término": "Activo",
+          "Definición": "Elemento de información o sistema con valor para la organización"
+        },
+        {
+          "Término": "Riesgo residual",
+          "Definición": "Riesgo remanente tras aplicar las medidas de tratamiento"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla s/n-1 (§1.3), «GCS»",
+        "Tabla s/n-1 (§1.3), «C2»",
+        "Tabla s/n-1 (§1.3), «ISMS»",
+        "Tabla s/n-1 (§1.3), «MFA»",
+        "Tabla s/n-1 (§1.3), «RBAC»",
+        "Tabla s/n-1 (§1.3), «DMZ»",
+        "Tabla s/n-1 (§1.3), «Incidente»",
+        "Tabla s/n-1 (§1.3), «Activo»",
+        "Tabla s/n-1 (§1.3), «Riesgo residual»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Modelo de amenazas (extracto).",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.973,
+        "y0": 5.3604,
+        "x1": 7.5048,
+        "y1": 9.7265
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Amenaza",
+        "Vector",
+        "Activo afectado",
+        "Control principal"
+      ],
+      "rows": [
+        {
+          "ID": "AMN-01",
+          "Amenaza": "Suplantación del enlace C2",
+          "Vector": "Radiofrecuencia",
+          "Activo afectado": "Enlace C2",
+          "Control principal": "Cifrado y autenticación del enlace"
+        },
+        {
+          "ID": "AMN-02",
+          "Amenaza": "Acceso no autorizado al GCS",
+          "Vector": "Credenciales / acceso remoto",
+          "Activo afectado": "Núcleo del GCS",
+          "Control principal": "MFA y RBAC"
+        },
+        {
+          "ID": "AMN-03",
+          "Amenaza": "Interferencia (jamming)",
+          "Vector": "Radiofrecuencia",
+          "Activo afectado": "Enlace C2",
+          "Control principal": "Detección de interferencias y modo seguro"
+        },
+        {
+          "ID": "AMN-04",
+          "Amenaza": "Manipulación del software",
+          "Vector": "Cadena de suministro",
+          "Activo afectado": "Software del GCS",
+          "Control principal": "Verificación de integridad de actualizaciones"
+        },
+        {
+          "ID": "AMN-05",
+          "Amenaza": "Fuga de datos de misión",
+          "Vector": "Interfaces externas",
+          "Activo afectado": "Datos de misión",
+          "Control principal": "Cifrado en tránsito y control de interfaces"
+        },
+        {
+          "ID": "AMN-06",
+          "Amenaza": "Alteración de registros",
+          "Vector": "Acceso privilegiado",
+          "Activo afectado": "Registros de auditoría",
+          "Control principal": "Protección e integridad de logs"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «AMN-01»",
+        "Tabla 1 (§3), «AMN-02»",
+        "Tabla 1 (§3), «AMN-03»",
+        "Tabla 1 (§3), «AMN-04»",
+        "Tabla 1 (§3), «AMN-05»",
+        "Tabla 1 (§3), «AMN-06»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "ID": "texto",
+        "Amenaza": "texto",
+        "Vector": "texto",
+        "Activo afectado": "texto",
+        "Control principal": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5.12",
+      "caption": "Tabla 2. Requisitos de interfaces y datos externos.",
+      "pages": [
+        9
+      ],
+      "bbox": {
+        "page": 9,
+        "x0": 0.9542,
+        "y0": 0.9917,
+        "x1": 7.5029,
+        "y1": 8.8709
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Requisito",
+        "Tipo",
+        "Cláusula",
+        "Verificación"
+      ],
+      "rows": [
+        {
+          "ID": "SEC-REQ-051",
+          "Requisito": "El intercambio de datos con sistemas externos deberá cifrarse en tránsito.",
+          "Tipo": "Tratamiento",
+          "Cláusula": "IS.I.OR.210",
+          "Verificación": "Prueba técnica"
+        },
+        {
+          "ID": "SEC-REQ-052",
+          "Requisito": "Las interfaces externas deberán autenticar mutuamente a ambos extremos.",
+          "Tipo": "Tratamiento",
+          "Cláusula": "IS.I.OR.210",
+          "Verificación": "Prueba técnica"
+        },
+        {
+          "ID": "SEC-REQ-053",
+          "Requisito": "Los datos de misión exportados deberán registrarse para auditoría.",
+          "Tipo": "Registros",
+          "Cláusula": "IS.I.OR.200",
+          "Verificación": "Revisión de logs"
+        },
+        {
+          "ID": "SEC-REQ-054",
+          "Requisito": "El acceso de sistemas externos deberá limitarse a las interfaces autorizadas.",
+          "Tipo": "Tratamiento",
+          "Cláusula": "IS.I.OR.210",
+          "Verificación": "Revisión de arquitectura"
+        },
+        {
+          "ID": "SEC-REQ-055",
+          "Requisito": "Los certificados de las interfaces externas deberán renovarse antes de su caducidad.",
+          "Tipo": "Tratamiento",
+          "Cláusula": "IS.I.OR.210",
+          "Verificación": "Revisión de procedimiento"
+        },
+        {
+          "ID": "SEC-REQ-056",
+          "Requisito": "Las transferencias de datos deberán validarse frente a esquema antes de su procesamiento.",
+          "Tipo": "Tratamiento",
+          "Cláusula": "IS.I.OR.210",
+          "Verificación": "Prueba técnica"
+        }
+      ],
+      "row_ids": [
+        "SEC-REQ-051",
+        "SEC-REQ-052",
+        "SEC-REQ-053",
+        "SEC-REQ-054",
+        "SEC-REQ-055",
+        "SEC-REQ-056"
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§5.12), SEC-REQ-051",
+        "Tabla 2 (§5.12), SEC-REQ-052",
+        "Tabla 2 (§5.12), SEC-REQ-053",
+        "Tabla 2 (§5.12), SEC-REQ-054",
+        "Tabla 2 (§5.12), SEC-REQ-055",
+        "Tabla 2 (§5.12), SEC-REQ-056"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "ok 6/6",
+      "column_types": {
+        "ID": "id",
+        "Requisito": "texto",
+        "Tipo": "enumerado",
+        "Cláusula": "clausula",
+        "Verificación": "texto"
+      },
+      "typed_rows": [
+        {
+          "ID": "SEC-REQ-051",
+          "Tipo": "tratamiento",
+          "Cláusula": "IS.I.OR.210"
+        },
+        {
+          "ID": "SEC-REQ-052",
+          "Tipo": "tratamiento",
+          "Cláusula": "IS.I.OR.210"
+        },
+        {
+          "ID": "SEC-REQ-053",
+          "Tipo": "registros",
+          "Cláusula": "IS.I.OR.200"
+        },
+        {
+          "ID": "SEC-REQ-054",
+          "Tipo": "tratamiento",
+          "Cláusula": "IS.I.OR.210"
+        },
+        {
+          "ID": "SEC-REQ-055",
+          "Tipo": "tratamiento",
+          "Cláusula": "IS.I.OR.210"
+        },
+        {
+          "ID": "SEC-REQ-056",
+          "Tipo": "tratamiento",
+          "Cláusula": "IS.I.OR.210"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5.13",
+      "caption": "Tabla 3. Clasificación de datos y medidas asociadas.",
+      "pages": [
+        10
+      ],
+      "bbox": {
+        "page": 10,
+        "x0": 1.0004,
+        "y0": 1.3193,
+        "x1": 6.4884,
+        "y1": 3.355
+      },
+      "regions": [],
+      "columns": [
+        "Tipo de dato",
+        "Clasificación",
+        "Cifrado requerido",
+        "Retención"
+      ],
+      "rows": [
+        {
+          "Tipo de dato": "Datos de misión",
+          "Clasificación": "Interno",
+          "Cifrado requerido": "No",
+          "Retención": "12 meses"
+        },
+        {
+          "Tipo de dato": "Credenciales de operador",
+          "Clasificación": "Confidencial",
+          "Cifrado requerido": "Sí",
+          "Retención": "Según política"
+        },
+        {
+          "Tipo de dato": "Registros de auditoría",
+          "Clasificación": "Interno",
+          "Cifrado requerido": "Sí",
+          "Retención": "30 días (ver SEC-REQ-025)"
+        },
+        {
+          "Tipo de dato": "Telemetría de la",
+          "Clasificación": "Restringido",
+          "Cifrado requerido": "Sí",
+          "Retención": "6 meses"
+        },
+        {
+          "Tipo de dato": "aeronave",
+          "Clasificación": "Restringido",
+          "Cifrado requerido": "Sí",
+          "Retención": "6 meses"
+        },
+        {
+          "Tipo de dato": "Datos de",
+          "Clasificación": "Confidencial",
+          "Cifrado requerido": "Sí",
+          "Retención": "Vida del sistema"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§5.13), «Datos de misión»",
+        "Tabla 3 (§5.13), «Credenciales de operador»",
+        "Tabla 3 (§5.13), «Registros de auditoría»",
+        "Tabla 3 (§5.13), «Telemetría de la»",
+        "Tabla 3 (§5.13), «aeronave»",
+        "Tabla 3 (§5.13), «Datos de»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Tipo de dato": "texto",
+        "Clasificación": "enumerado",
+        "Cifrado requerido": "booleano",
+        "Retención": "texto"
+      },
+      "typed_rows": [
+        {
+          "Clasificación": "interno",
+          "Cifrado requerido": false
+        },
+        {
+          "Clasificación": "confidencial",
+          "Cifrado requerido": true
+        },
+        {
+          "Clasificación": "interno",
+          "Cifrado requerido": true
+        },
+        {
+          "Clasificación": "restringido",
+          "Cifrado requerido": true
+        },
+        {
+          "Clasificación": "restringido",
+          "Cifrado requerido": true
+        },
+        {
+          "Clasificación": "confidencial",
+          "Cifrado requerido": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 4. Registro de riesgos (extracto).",
+      "pages": [
+        10
+      ],
+      "bbox": {
+        "page": 10,
+        "x0": 0.9906,
+        "y0": 5.2586,
+        "x1": 7.5148,
+        "y1": 8.3093
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Riesgo",
+        "Nivel",
+        "Tratamiento",
+        "Requisito"
+      ],
+      "rows": [
+        {
+          "ID": "RSK-01",
+          "Riesgo": "Compromiso del enlace C2",
+          "Nivel": "Alto",
+          "Tratamiento": "Cifrado y autenticación del enlace",
+          "Requisito": "SEC-REQ-008"
+        },
+        {
+          "ID": "RSK-02",
+          "Riesgo": "Acceso remoto no autorizado",
+          "Nivel": "Alto",
+          "Tratamiento": "MFA en accesos remotos",
+          "Requisito": "SEC-REQ-010"
+        },
+        {
+          "ID": "RSK-03",
+          "Riesgo": "Exfiltración por interfaz externa",
+          "Nivel": "Alto",
+          "Tratamiento": "—",
+          "Requisito": "—"
+        },
+        {
+          "ID": "RSK-04",
+          "Riesgo": "Pérdida de datos de misión",
+          "Nivel": "Medio",
+          "Tratamiento": "Copias de seguridad",
+          "Requisito": "SEC-REQ-041"
+        },
+        {
+          "ID": "RSK-05",
+          "Riesgo": "Manipulación de software",
+          "Nivel": "Medio",
+          "Tratamiento": "Verificación de integridad",
+          "Requisito": "SEC-REQ-015"
+        },
+        {
+          "ID": "RSK-06",
+          "Riesgo": "Interferencia del enlace",
+          "Nivel": "Medio",
+          "Tratamiento": "Detección y modo seguro",
+          "Requisito": "SEC-REQ-016, 040"
+        }
+      ],
+      "row_ids": [
+        "SEC-REQ-008",
+        "SEC-REQ-010",
+        null,
+        "SEC-REQ-041",
+        "SEC-REQ-015",
+        "SEC-REQ-016"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§6), SEC-REQ-008",
+        "Tabla 4 (§6), SEC-REQ-010",
+        "Tabla 4 (§6), «RSK-03»",
+        "Tabla 4 (§6), SEC-REQ-041",
+        "Tabla 4 (§6), SEC-REQ-015",
+        "Tabla 4 (§6), SEC-REQ-016"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 5/5",
+      "column_types": {
+        "ID": "texto",
+        "Riesgo": "texto",
+        "Nivel": "enumerado",
+        "Tratamiento": "texto",
+        "Requisito": "id"
+      },
+      "typed_rows": [
+        {
+          "Nivel": "alto",
+          "Requisito": "SEC-REQ-008"
+        },
+        {
+          "Nivel": "alto",
+          "Requisito": "SEC-REQ-010"
+        },
+        {
+          "Nivel": "alto",
+          "Requisito": null
+        },
+        {
+          "Nivel": "medio",
+          "Requisito": "SEC-REQ-041"
+        },
+        {
+          "Nivel": "medio",
+          "Requisito": "SEC-REQ-015"
+        },
+        {
+          "Nivel": "medio",
+          "Requisito": "SEC-REQ-016"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§7",
+      "caption": "Tabla 5. Matriz de verificación (extracto).",
+      "pages": [
+        11
+      ],
+      "bbox": {
+        "page": 11,
+        "x0": 0.9933,
+        "y0": 0.9999,
+        "x1": 7.51,
+        "y1": 3.7495
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fase",
+        "Criterio de aceptación"
+      ],
+      "rows": [
+        {
+          "Requisito": "SEC-REQ-008",
+          "Método": "Prueba",
+          "Fase": "Integración",
+          "Criterio de aceptación": "Enlace cifrado AES-256 verificado"
+        },
+        {
+          "Requisito": "SEC-REQ-010",
+          "Método": "N/A",
+          "Fase": "—",
+          "Criterio de aceptación": "—"
+        },
+        {
+          "Requisito": "SEC-REQ-015",
+          "Método": "Prueba",
+          "Fase": "Integración",
+          "Criterio de aceptación": "Firma de actualización validada"
+        },
+        {
+          "Requisito": "SEC-REQ-024",
+          "Método": "Inspección",
+          "Fase": "Aceptación",
+          "Criterio de aceptación": "Registro de accesos presente"
+        },
+        {
+          "Requisito": "SEC-REQ-040",
+          "Método": "Prueba",
+          "Fase": "Aceptación",
+          "Criterio de aceptación": "Modo seguro activado ante pérdida de C2"
+        }
+      ],
+      "row_ids": [
+        "SEC-REQ-008",
+        "SEC-REQ-010",
+        "SEC-REQ-015",
+        "SEC-REQ-024",
+        "SEC-REQ-040"
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§7), SEC-REQ-008",
+        "Tabla 5 (§7), SEC-REQ-010",
+        "Tabla 5 (§7), SEC-REQ-015",
+        "Tabla 5 (§7), SEC-REQ-024",
+        "Tabla 5 (§7), SEC-REQ-040"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 5/12",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "enumerado",
+        "Fase": "enumerado",
+        "Criterio de aceptación": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "SEC-REQ-008",
+          "Método": "prueba",
+          "Fase": "integración"
+        },
+        {
+          "Requisito": "SEC-REQ-010",
+          "Método": null,
+          "Fase": null
+        },
+        {
+          "Requisito": "SEC-REQ-015",
+          "Método": "prueba",
+          "Fase": "integración"
+        },
+        {
+          "Requisito": "SEC-REQ-024",
+          "Método": "inspección",
+          "Fase": "aceptación"
+        },
+        {
+          "Requisito": "SEC-REQ-040",
+          "Método": "prueba",
+          "Fase": "aceptación"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla s/n-2",
+      "numbered": false,
+      "kind": "contenido",
+      "section_ref": "§8",
+      "caption": "",
+      "pages": [
+        11
+      ],
+      "bbox": {
+        "page": 11,
+        "x0": 0.9973,
+        "y0": 4.3706,
+        "x1": 7.5033,
+        "y1": 6.9646
+      },
+      "regions": [],
+      "columns": [
+        "Área",
+        "Cláusula Part-IS",
+        "Requisitos"
+      ],
+      "rows": [
+        {
+          "Área": "Gobernanza",
+          "Cláusula Part-IS": "IS.I.OR.200",
+          "Requisitos": "SEC-REQ-001..003"
+        },
+        {
+          "Área": "Riesgos",
+          "Cláusula Part-IS": "IS.I.OR.205/.210",
+          "Requisitos": "SEC-REQ-004..007"
+        },
+        {
+          "Área": "Medidas técnicas",
+          "Cláusula Part-IS": "IS.I.OR.210",
+          "Requisitos": "SEC-REQ-008..023, 040..048, 050..056"
+        },
+        {
+          "Área": "Registros",
+          "Cláusula Part-IS": "IS.I.OR.245",
+          "Requisitos": "SEC-REQ-024..027, 049"
+        },
+        {
+          "Área": "Incidentes",
+          "Cláusula Part-IS": "IS.I.OR.220",
+          "Requisitos": "SEC-REQ-028..031"
+        },
+        {
+          "Área": "Reporte",
+          "Cláusula Part-IS": "IS.I.OR.215/.230",
+          "Requisitos": "SEC-REQ-032..033"
+        },
+        {
+          "Área": "Subcontratación",
+          "Cláusula Part-IS": "IS.I.OR.235",
+          "Requisitos": "SEC-REQ-034..035"
+        },
+        {
+          "Área": "Personal",
+          "Cláusula Part-IS": "IS.I.OR.240",
+          "Requisitos": "SEC-REQ-036..037"
+        },
+        {
+          "Área": "Cambios",
+          "Cláusula Part-IS": "IS.I.OR.255",
+          "Requisitos": "SEC-REQ-038..039"
+        }
+      ],
+      "row_ids": [
+        "SEC-REQ-001",
+        "SEC-REQ-004",
+        "SEC-REQ-008",
+        "SEC-REQ-024",
+        "SEC-REQ-028",
+        "SEC-REQ-032",
+        "SEC-REQ-034",
+        "SEC-REQ-036",
+        "SEC-REQ-038"
+      ],
+      "row_ubicaciones": [
+        "Tabla s/n-2 (§8), SEC-REQ-001",
+        "Tabla s/n-2 (§8), SEC-REQ-004",
+        "Tabla s/n-2 (§8), SEC-REQ-008",
+        "Tabla s/n-2 (§8), SEC-REQ-024",
+        "Tabla s/n-2 (§8), SEC-REQ-028",
+        "Tabla s/n-2 (§8), SEC-REQ-032",
+        "Tabla s/n-2 (§8), SEC-REQ-034",
+        "Tabla s/n-2 (§8), SEC-REQ-036",
+        "Tabla s/n-2 (§8), SEC-REQ-038"
+      ],
+      "id_column": "Requisitos",
+      "merged_from": 1,
+      "row_check": "ok 9/12",
+      "column_types": {
+        "Área": "texto",
+        "Cláusula Part-IS": "clausula",
+        "Requisitos": "id"
+      },
+      "typed_rows": [
+        {
+          "Cláusula Part-IS": "IS.I.OR.200",
+          "Requisitos": "SEC-REQ-001"
+        },
+        {
+          "Cláusula Part-IS": null,
+          "Requisitos": "SEC-REQ-004"
+        },
+        {
+          "Cláusula Part-IS": "IS.I.OR.210",
+          "Requisitos": "SEC-REQ-008"
+        },
+        {
+          "Cláusula Part-IS": "IS.I.OR.245",
+          "Requisitos": "SEC-REQ-024"
+        },
+        {
+          "Cláusula Part-IS": "IS.I.OR.220",
+          "Requisitos": "SEC-REQ-028"
+        },
+        {
+          "Cláusula Part-IS": null,
+          "Requisitos": "SEC-REQ-032"
+        },
+        {
+          "Cláusula Part-IS": "IS.I.OR.235",
+          "Requisitos": "SEC-REQ-034"
+        },
+        {
+          "Cláusula Part-IS": "IS.I.OR.240",
+          "Requisitos": "SEC-REQ-036"
+        },
+        {
+          "Cláusula Part-IS": "IS.I.OR.255",
+          "Requisitos": "SEC-REQ-038"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§2.2)",
+      "section_ref": "§2.2",
+      "caption": "Figura 1. Arquitectura y zonas de confianza del segmento terrestre NIMBUS-GCS.",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 1.1344,
+        "y0": 4.6851,
+        "x1": 6.9532,
+        "y1": 5.3692
+      },
+      "png_path": "figuras/SRS-SEC-NIMBUS-GCS/Figura_1.png",
+      "ocr_labels": [
+        "Operadores",
+        "login (MFA)",
+        "MFA",
+        "Pasarela MFA",
+        "Acceso mantenimiento remoto",
+        "acceso",
+        "Sistema de planificación externo",
+        "datos de misión",
+        "GCS (núcleo)",
+        "Firewall / Segmentación",
+        "cifrado AES-256",
+        "Enlace C2",
+        "Aeronave (UAS)"
+      ],
+      "nearby_text": "La arquitectura lógica y las zonas de confianza se muestran en la Figura 1. Los accesos de operador y de mantenimiento se canalizan a través de una pasarela de autenticación; el enlace C2 se protege mediante un firewall y un dominio de segmentación.",
+      "graph": null
+    },
+    {
+      "figure_ref": "Figura 2",
+      "ubicacion": "Figura 2 (§2.3)",
+      "section_ref": "§2.3",
+      "caption": "Figura 2. Flujo de datos de misión del GCS.",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 1.1419,
+        "y0": 6.8855,
+        "x1": 6.9488,
+        "y1": 7.1349
+      },
+      "png_path": "figuras/SRS-SEC-NIMBUS-GCS/Figura_2.png",
+      "ocr_labels": [
+        "Sistema de planificación externo",
+        "TLS 1.3",
+        "Ingesta",
+        "GCS (núcleo)",
+        "almacenamiento",
+        "Repositorio de misión (cifrado)",
+        "datos de misión",
+        "Exportación",
+        "datos de misión",
+        "Sistema externo (consumidor)"
+      ],
+      "nearby_text": "El flujo de datos de misión entre los sistemas externos y el GCS se muestra en la Figura 2. Los datos se ingieren desde los sistemas de planificación, se procesan en el núcleo, se almacenan en el repositorio y pueden exportarse a sistemas consumidores.",
+      "graph": null
+    },
+    {
+      "figure_ref": "Figura 3",
+      "ubicacion": "Figura 3 (§2.4)",
+      "section_ref": "§2.4",
+      "caption": "Figura 3. Topología de red del segmento terrestre.",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 1.1444,
+        "y0": 1.1122,
+        "x1": 6.8557,
+        "y1": 3.3744
+      },
+      "png_path": "figuras/SRS-SEC-NIMBUS-GCS/Figura_3.png",
+      "ocr_labels": [
+        "DMZ",
+        "Internet",
+        "HTTPS",
+        "Pasarela web",
+        "firewall",
+        "Red GCS (segmentada)",
+        "Consolas de operador",
+        "GCS (núcleo)",
+        "Controlador C2",
+        "RDP directo",
+        "Mantenimiento remoto"
+      ],
+      "nearby_text": "La topología de red y la segmentación entre zonas se muestran en la Figura 3. El GCS se despliega en una red segmentada, separada de la red corporativa mediante una DMZ y un firewall perimetral.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "SEC-REQ-031",
+      "destino": "SEC-REQ-099",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "§1.4",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1.4",
+      "destino": "PR-SEC-012",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS",
+    "PR-SEC-012"
+  ],
+  "known_ids": [
+    "PR-SEC-012",
+    "SEC-REQ-001",
+    "SEC-REQ-002",
+    "SEC-REQ-003",
+    "SEC-REQ-004",
+    "SEC-REQ-005",
+    "SEC-REQ-006",
+    "SEC-REQ-007",
+    "SEC-REQ-008",
+    "SEC-REQ-009",
+    "SEC-REQ-010",
+    "SEC-REQ-011",
+    "SEC-REQ-012",
+    "SEC-REQ-013",
+    "SEC-REQ-014",
+    "SEC-REQ-015",
+    "SEC-REQ-016",
+    "SEC-REQ-017",
+    "SEC-REQ-018",
+    "SEC-REQ-019",
+    "SEC-REQ-020",
+    "SEC-REQ-021",
+    "SEC-REQ-022",
+    "SEC-REQ-023",
+    "SEC-REQ-024",
+    "SEC-REQ-025",
+    "SEC-REQ-026",
+    "SEC-REQ-027",
+    "SEC-REQ-028",
+    "SEC-REQ-029",
+    "SEC-REQ-030",
+    "SEC-REQ-031",
+    "SEC-REQ-032",
+    "SEC-REQ-033",
+    "SEC-REQ-034",
+    "SEC-REQ-035",
+    "SEC-REQ-036",
+    "SEC-REQ-037",
+    "SEC-REQ-038",
+    "SEC-REQ-039",
+    "SEC-REQ-040",
+    "SEC-REQ-041",
+    "SEC-REQ-042",
+    "SEC-REQ-043",
+    "SEC-REQ-044",
+    "SEC-REQ-045",
+    "SEC-REQ-046",
+    "SEC-REQ-047",
+    "SEC-REQ-048",
+    "SEC-REQ-049",
+    "SEC-REQ-050",
+    "SEC-REQ-051",
+    "SEC-REQ-052",
+    "SEC-REQ-053",
+    "SEC-REQ-054",
+    "SEC-REQ-055",
+    "SEC-REQ-056",
+    "SEC-REQ-099"
+  ],
+  "coherencia": [],
+  "personas": [],
+  "cell_reviews": [],
+  "warnings": []
+}

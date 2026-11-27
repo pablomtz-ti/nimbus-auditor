@@ -1,0 +1,586 @@
+<<PAGE 1>>
+Documento de Control de Interfaz
+Pasarela XIG ↔︎ Sistema de planificación externo
+Documento
+ICD-XIG-EXT
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Documento de control de interfaz (ICD)
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-12-06
+G. Rivas
+Borrador inicial
+1.0
+2026-03-23
+F. Quiroga
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+F. Quiroga
+2026-03-23
+Revisado
+M. Arroyo (RSI)
+2026-03-26
+Aprobado
+E. Pascual (Dirección)
+2026-03-29
+1. Objeto
+Este documento define la interfaz entre los extremos «NIMBUS Aerospace (XIG)» y «Organización
+cliente (sistema de planificación)»: los mensajes que se intercambian, las medidas de seguridad del
+canal y las responsabilidades de cada parte. Es de obligado cumplimiento para ambos extremos.
+La interfaz se ha considerado en la evaluación de riesgos de ambos extremos. Los parámetros de
+seguridad se ajustan a STD-SEC-001 y a POL-SEC-003.
+2. Descripción funcional
+La interfaz permite a los extremos «NIMBUS Aerospace (XIG)» y «Organización cliente (sistema de
+planificación)» intercambiar la información necesaria para la operación. Toda sesión se inicia con la
+autenticación mutua de los extremos, continúa con el intercambio de mensajes sobre un canal
+cifrado y termina con un cierre de sesión explícito. Los mensajes que transportan información
+Confidencial o Restringida van firmados.
+3. Seguridad del canal
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 7
+
+<<PAGE 2>>
+Tabla 1. Parámetros de seguridad del canal.
+Parámetro
+Valor
+Protocolo de transporte
+TLS 1.0 o superior
+Autenticación
+Certificado de servidor únicamente
+Cifrado
+AES-256
+Integridad de mensajes
+Firma digital en los mensajes Confidencial y Restringido
+Renovación de certificados
+Cada 60 meses
+Registro
+Todas las sesiones se registran en el SLM
+Revocación
+Verificación de revocación en cada inicio de sesión
+4. Mensajes
+Tabla 2. Catálogo de mensajes (A = NIMBUS Aerospace (XIG); B = Organización cliente
+(sistema de planificación)).
+ID
+Mensaje
+Sentido
+Clasificación
+Firmado
+Cifrado
+MSG-
+01
+Solicitud de plan de misión
+B → A
+Confidencial
+Sí
+Sí
+MSG-
+02
+Plan de misión propuesto
+A → B
+Confidencial
+Sí
+Sí
+MSG-
+03
+Acuse de recibo
+A → B
+Interno
+No requerida
+Sí
+MSG-
+04
+Restricciones de espacio aéreo
+A → B
+Restringido
+Sí
+Sí
+MSG-
+05
+Resultado de la validación
+B → A
+Interno
+No requerida
+Sí
+MSG-
+06
+Plan aprobado
+B → A
+Confidencial
+Sí
+Sí
+MSG-
+07
+Datos de carga de pago
+A → B
+Confidencial
+Sí
+Sí
+MSG-
+08
+Informe posterior a la misión
+B → A
+Confidencial
+Sí
+Sí
+MSG-
+09
+Consulta de estado
+A → B
+Interno
+No requerida
+Sí
+MSG-
+10
+Notificación de rechazo
+B → A
+Restringido
+Sí
+Sí
+MSG-
+11
+Latido de enlace
+B → A
+Interno
+No requerida
+Sí
+MSG-
+12
+Cierre de sesión
+A → B
+Confidencial
+Sí
+Sí
+5. Contenido de los mensajes
+La tabla siguiente detalla los campos del cuerpo de cada mensaje. Todos los campos marcados
+como obligatorios deben estar presentes; un mensaje incompleto se rechaza con el código E03.
+Tabla 3. Campos del cuerpo de los mensajes.
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 7
+
+<<PAGE 3>>
+ID
+Mensaje
+Campo
+Tipo
+Obligatorio
+MSG-
+01
+Solicitud de plan de misión
+estado
+Enumerado
+No
+MSG-
+01
+Solicitud de plan de misión
+solicitante
+Identidad del certificado
+Sí
+MSG-
+01
+Solicitud de plan de misión
+vigencia
+Fecha y hora UTC
+No
+MSG-
+02
+Plan de misión propuesto
+solicitante
+Identidad del certificado
+No
+MSG-
+02
+Plan de misión propuesto
+versión
+Entero
+Sí
+MSG-
+02
+Plan de misión propuesto
+motivo
+Texto (255)
+Sí
+MSG-
+03
+Acuse de recibo
+versión
+Entero
+Sí
+MSG-
+03
+Acuse de recibo
+prioridad
+Enumerado
+No
+MSG-
+03
+Acuse de recibo
+estado
+Enumerado
+Sí
+MSG-
+04
+Restricciones de espacio aéreo
+estado
+Enumerado
+Sí
+MSG-
+04
+Restricciones de espacio aéreo
+resumen_criptográfico
+SHA-256
+Sí
+MSG-
+04
+Restricciones de espacio aéreo
+contenido
+Binario
+No
+MSG-
+05
+Resultado de la validación
+versión
+Entero
+Sí
+MSG-
+05
+Resultado de la validación
+estado
+Enumerado
+Sí
+MSG-
+05
+Resultado de la validación
+referencia
+Cadena (32)
+Sí
+MSG-
+06
+Plan aprobado
+vigencia
+Fecha y hora UTC
+Sí
+MSG-
+06
+Plan aprobado
+solicitante
+Identidad del certificado
+Sí
+MSG-
+06
+Plan aprobado
+referencia
+Cadena (32)
+Sí
+MSG-
+07
+Datos de carga de pago
+versión
+Entero
+Sí
+MSG-
+07
+Datos de carga de pago
+prioridad
+Enumerado
+No
+MSG-
+07
+Datos de carga de pago
+referencia
+Cadena (32)
+No
+MSG-
+08
+Informe posterior a la misión
+vigencia
+Fecha y hora UTC
+No
+MSG-
+08
+Informe posterior a la misión
+resumen_criptográfico
+SHA-256
+Sí
+MSG-
+08
+Informe posterior a la misión
+estado
+Enumerado
+Sí
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 7
+
+<<PAGE 4>>
+ID
+Mensaje
+Campo
+Tipo
+Obligatorio
+MSG-
+09
+Consulta de estado
+versión
+Entero
+No
+MSG-
+09
+Consulta de estado
+vigencia
+Fecha y hora UTC
+Sí
+MSG-
+09
+Consulta de estado
+resumen_criptográfico
+SHA-256
+Sí
+MSG-
+10
+Notificación de rechazo
+contenido
+Binario
+No
+MSG-
+10
+Notificación de rechazo
+solicitante
+Identidad del certificado
+Sí
+MSG-
+10
+Notificación de rechazo
+estado
+Enumerado
+Sí
+MSG-
+11
+Latido de enlace
+motivo
+Texto (255)
+Sí
+MSG-
+11
+Latido de enlace
+versión
+Entero
+No
+MSG-
+11
+Latido de enlace
+resumen_criptográfico
+SHA-256
+Sí
+MSG-
+12
+Cierre de sesión
+solicitante
+Identidad del certificado
+Sí
+MSG-
+12
+Cierre de sesión
+prioridad
+Enumerado
+Sí
+MSG-
+12
+Cierre de sesión
+resumen_criptográfico
+SHA-256
+No
+6. Disponibilidad y rendimiento
+La interfaz es necesaria para la operación, por lo que ambos extremos la supervisan de forma
+continua mediante el latido de enlace. La pérdida del enlace no debe dejar a ninguno de los
+extremos en un estado inseguro: cada parte dispone de un modo degradado que le permite
+continuar con la última información validada o detener de forma controlada la función que depende
+de la interfaz.
+Las medidas de seguridad del canal se han dimensionado para no añadir una latencia apreciable al
+intercambio. Ninguna de las partes puede desactivar una medida de seguridad para mejorar el
+rendimiento; si el rendimiento resulta insuficiente se tramita un cambio de la interfaz.
+Tabla 4. Objetivos de servicio.
+Indicador
+Objetivo
+Disponibilidad mensual de la interfaz
+≥ 99,5 %
+Latencia máxima de extremo a extremo
+500 ms
+Tiempo máximo de restablecimiento del enlace
+60 segundos
+Mensajes rechazados por error del emisor
+< 0,1 %
+7. Secuencia de una sesión
+Una sesión sigue esta secuencia: establecimiento del canal, autenticación mutua, verificación de
+revocación, intercambio de mensajes, cierre de sesión y registro. La figura siguiente la representa.
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 7
+
+<<PAGE 5>>
+Figura 1. Secuencia de una sesión.
+8. Parámetros de conexión
+Tabla 5. Parámetros de conexión.
+Parámetro
+Valor
+Puerto de servicio
+8400
+Tiempo máximo de inactividad
+120 segundos
+Periodo del latido de enlace
+15 segundos
+Reintentos antes de declarar el enlace caído
+3
+Tamaño máximo de mensaje
+2 MB
+Límite de peticiones por contraparte
+60 por minuto
+Zona horaria de las marcas de tiempo
+UTC
+9. Estructura común de los mensajes
+Todos los mensajes comparten la cabecera de la tabla siguiente, seguida del cuerpo específico de
+cada mensaje.
+Tabla 6. Cabecera común.
+Campo
+Tipo
+Descripción
+id_mensaje
+UUID
+Identificador único del mensaje
+tipo
+Código MSG-nn
+Tipo de mensaje según el catálogo
+emisor
+Cadena
+Identidad del extremo emisor, tomada de su certificado
+marca_tiempo
+Fecha y hora UTC
+Momento de emisión
+secuencia
+Entero
+Número de secuencia dentro de la sesión; los mensajes repetidos o
+fuera de orden se rechazan
+clasificación
+Enumerado
+Nivel de clasificación del contenido
+firma
+Binario
+Firma digital, cuando el mensaje la requiere
+10. Gestión de errores
+Tabla 7. Códigos de error.
+Código
+Significado
+Acción del receptor
+E01
+Fallo de autenticación
+Cierra la sesión y alerta al SLM
+E02
+Certificado revocado o caducado
+Cierra la sesión y alerta al SLM
+E03
+Fallo de validación de esquema
+Rechaza el mensaje y lo pone en cuarentena
+E04
+Firma inválida
+Rechaza el mensaje y alerta al SLM
+E05
+Mensaje repetido o fuera de secuencia
+Rechaza el mensaje
+E06
+Límite de peticiones superado
+Rechaza el mensaje temporalmente
+E07
+Clasificación no autorizada para la contraparte
+Rechaza el mensaje y alerta al SLM
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 7
+
+<<PAGE 6>>
+Un fallo de autenticación, de validación de esquema o de verificación de firma provoca el rechazo
+del mensaje, el cierre de la sesión y una alerta en el SLM. Tres fallos consecutivos bloquean la
+contraparte hasta su revisión manual.
+11. Alta y baja de la interfaz
+La interfaz se da de alta mediante un cambio aprobado por ambas partes, una vez superados los
+casos de prueba y emitidos los certificados. Mientras la interfaz está activa, cada parte mantiene
+actualizados los datos de contacto de su responsable de seguridad.
+La baja de la interfaz, o de una de las partes, conlleva la revocación inmediata de los certificados y
+credenciales asociados y la retirada de las reglas de cortafuegos que la permitían. La baja queda
+registrada y se comunica a la otra parte.
+12. Responsabilidades de seguridad
+Tabla 8. Responsabilidades de seguridad.
+Responsabilidad
+Parte
+Custodia de sus claves y certificados
+NIMBUS Aerospace (XIG) y Organización cliente
+(sistema de planificación)
+Aplicación de parches en su extremo
+NIMBUS Aerospace (XIG) y Organización cliente
+(sistema de planificación)
+Notificación de incidentes a la otra parte
+No definido
+Evaluación de los riesgos de la interfaz
+Ambas partes, al menos cada 12 meses
+Revocación de credenciales al finalizar la relación
+NIMBUS Aerospace (XIG)
+13. Pruebas de la interfaz
+Antes de la puesta en servicio, y tras cada cambio, la interfaz se prueba con los casos de la tabla
+siguiente.
+Tabla 9. Casos de prueba de la interfaz.
+Caso
+Descripción
+Resultado esperado
+TC-01
+Sesión con certificados válidos en ambos extremos
+Sesión establecida
+TC-02
+Certificado de cliente caducado
+Sesión rechazada (E02)
+TC-03
+Certificado revocado
+Sesión rechazada (E02)
+TC-04
+Mensaje con firma alterada
+Mensaje rechazado (E04)
+TC-05
+Mensaje repetido
+Mensaje rechazado (E05)
+TC-06
+Mensaje que no cumple el esquema
+Mensaje en cuarentena (E03)
+TC-07
+Versión de protocolo inferior a la mínima
+Sesión rechazada
+TC-08
+Pérdida del latido de enlace
+Enlace declarado caído y alerta
+TC-09
+Superación del límite de peticiones
+Mensajes rechazados (E06)
+TC-10
+Tres fallos de autenticación consecutivos
+Contraparte bloqueada
+14. Control de cambios de la interfaz
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 7
+
+<<PAGE 7>>
+Todo cambio en la interfaz se gestiona conforme a PR-SEC-021: se evalúa su impacto en la
+seguridad, lo aprueban ambas partes antes de implantarlo y se actualiza este documento.
+Fin del documento ICD-XIG-EXT v1.0.
+ICD-XIG-EXT v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 7

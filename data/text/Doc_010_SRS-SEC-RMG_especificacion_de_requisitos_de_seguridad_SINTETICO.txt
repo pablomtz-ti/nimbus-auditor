@@ -1,0 +1,1203 @@
+<<PAGE 1>>
+Especificación de Requisitos de Seguridad
+Subsistema RMG — Pasarela de Mantenimiento Remoto
+Documento
+SRS-SEC-RMG
+Versión
+3.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Especificación de requisitos de seguridad (SRS)
+Marco normativo
+Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-07-05
+D. Ochoa
+Borrador inicial
+1.0
+2025-10-12
+H. Salcedo
+Primera emisión aprobada
+2.0
+2026-01-08
+C. Medrano
+Revisión tras auditoría interna
+3.0
+2026-04-25
+Q. Echeverría
+Actualización por cambios en el sistema
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+Q. Echeverría
+2026-04-25
+Revisado
+M. Arroyo (RSI)
+2026-04-28
+Aprobado
+E. Pascual (Dirección)
+2026-05-01
+1. Introducción
+1.1 Propósito
+Este documento define los requisitos de seguridad de la información aplicables al subsistema RMG
+(Pasarela de Mantenimiento Remoto) del segmento terrestre NIMBUS-GCS. Los requisitos se derivan
+de la política ISMS-POL-NIMBUS, del estándar corporativo STD-SEC-001 y del marco Part-IS, y
+constituyen la base para el diseño, la implementación y la verificación de los controles de seguridad
+del subsistema.
+El documento se dirige a los equipos de diseño, integración, verificación y seguridad, a los
+proveedores que participan en el desarrollo y el mantenimiento del subsistema y, en el marco de
+las actividades de supervisión, a la autoridad competente.
+1.2 Alcance
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 16
+
+<<PAGE 2>>
+El alcance comprende los componentes del subsistema RMG enumerados en el apartado 2.2, sus
+interfaces con los demás subsistemas del segmento terrestre y con sistemas de otras
+organizaciones, y los accesos del personal de operación, administración y mantenimiento. Quedan
+fuera del alcance el segmento aéreo, cubierto por una especificación independiente, y las redes
+corporativas de propósito general, salvo en sus puntos de interconexión.
+1.3 Definiciones y acrónimos
+Tabla 1. Definiciones y acrónimos.
+Término
+Definición
+RMG
+Pasarela de Mantenimiento Remoto
+GCS
+Estación de control terrestre
+ISMS
+Sistema de gestión de seguridad de la información
+RSI
+Responsable de Seguridad de la Información
+MFA
+Autenticación multifactor
+RBAC
+Control de acceso basado en roles
+DMZ
+Zona desmilitarizada de red
+RMG
+Pasarela de mantenimiento remoto
+SLM
+Sistema central de registro y monitorización de seguridad
+Incidente
+Evento de seguridad con impacto potencial en la seguridad operacional
+Riesgo residual
+Riesgo remanente tras aplicar las medidas de tratamiento
+Autoridad competente
+Autoridad de supervisión designada conforme al Reglamento (UE) 2023/203
+1.4 Documentos de referencia
+Tabla 2. Documentos de referencia.
+Ref.
+Código
+Título
+[R1]
+Reglamento (UE) 2023/203
+Part-IS.I.OR — requisitos de gestión de riesgos de seguridad de la
+información
+[R2]
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+[R3]
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad, versión 3.0
+[R4]
+POL-SEC-003
+Política criptográfica y de gestión de claves
+[R5]
+PR-SEC-012
+Procedimiento de respuesta a incidentes
+[R6]
+PR-SEC-020
+Procedimiento de gestión de accesos
+[R7]
+PR-SEC-025
+Procedimiento de evaluación y tratamiento de riesgos
+[R8]
+ANX-SEC-SUP
+Anexo de seguridad para contratos con proveedores
+1.5 Objetivos de seguridad
+Los objetivos de seguridad del subsistema RMG son preservar la confidencialidad de la información
+que trata, la integridad de sus funciones y de sus datos, y la disponibilidad del servicio durante la
+misión. Estos objetivos se concretan en los requisitos del capítulo 6 y se trazan a las cláusulas de
+Part-IS en el capítulo 11.
+1.6 Supuestos y restricciones
+El subsistema opera en instalaciones con control de acceso físico.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 16
+
+<<PAGE 3>>
+El personal ha superado los controles de habilitación aplicables a su función.
+Los servicios comunes de identidad (IAM), monitorización (SLM) y actualización (SUS) están
+disponibles y cumplen sus propias especificaciones.
+Las medidas de seguridad no deben degradar las funciones críticas para la seguridad
+operacional.
+2. Descripción del subsistema
+2.1 Función y contexto operativo
+El subsistema RMG es el único punto de entrada autorizado para las actividades de mantenimiento
+remoto del segmento terrestre, tanto del personal propio como de los fabricantes y proveedores.
+Al concentrar el acceso privilegiado desde redes externas, la pasarela es un objetivo de alto valor.
+Sus objetivos de seguridad prioritarios son la autenticación robusta, la limitación temporal de los
+accesos y la grabación íntegra de las sesiones.
+El subsistema incluye el servidor de salto, el servicio de grabación de sesiones, el gestor de accesos
+temporales y el almacén de credenciales privilegiadas.
+El presente capítulo es descriptivo y no establece requisitos verificables.
+2.2 Activos
+Tabla 3. Inventario de activos del subsistema.
+ID
+Activo
+Propietario
+Clasificación
+Criticidad
+ACT-RMG-
+01
+Servidor de salto
+H. Salcedo
+Restringido
+Alta
+ACT-RMG-
+02
+Grabaciones de sesiones
+D. Ochoa
+Confidencial
+Alta
+ACT-RMG-
+03
+Gestor de accesos temporales
+X. Montiel
+Confidencial
+Media
+ACT-RMG-
+04
+Almacén de credenciales privilegiadas
+W. Lara
+Confidencial
+Alta
+ACT-RMG-
+05
+Reglas de acceso por proveedor
+Q. Echeverría
+Interno
+Media
+2.3 Arquitectura y zonas de confianza
+La arquitectura lógica del subsistema RMG y sus zonas de confianza se muestran en la figura
+siguiente. Los accesos de usuario se autentican en el servicio de identidad, el mantenimiento
+remoto se canaliza por la pasarela RMG y los intercambios con sistemas externos terminan en la
+DMZ.
+Figura 1. Arquitectura y zonas de confianza del subsistema RMG.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 16
+
+<<PAGE 4>>
+2.4 Flujo de datos
+El flujo de la información tratada por el subsistema RMG, desde su recepción hasta su exportación,
+se muestra en la figura siguiente. Todos los intercambios se realizan por canales cifrados.
+Figura 2. Flujo de datos del subsistema RMG.
+2.5 Ciclo de vida de los accesos
+El ciclo de vida de los accesos, desde la solicitud aprobada por el propietario hasta la revocación, se
+muestra en la figura siguiente.
+Figura 3. Ciclo de vida de los accesos.
+3. Modelo de amenazas
+El modelo de amenazas identifica las amenazas consideradas en la evaluación de riesgos del
+subsistema RMG y el requisito principal que las mitiga.
+Tabla 4. Modelo de amenazas.
+ID
+Amenaza
+Vector
+Requisito
+principal
+AMN-
+01
+Suplantación de identidad
+Credenciales robadas o reutilizadas
+RMG-SEC-023
+AMN-
+02
+Acceso no autorizado
+Acceso remoto o cuentas sin revocar
+RMG-SEC-026
+AMN-
+03
+Escalada de privilegios
+Cuentas privilegiadas mal gestionadas
+RMG-SEC-024
+AMN-
+04
+Interceptación de
+comunicaciones
+Canales sin cifrar o con cifrado débil
+RMG-SEC-014
+AMN-
+05
+Manipulación de software
+Cadena de suministro o actualización
+RMG-SEC-073
+AMN-
+06
+Código malicioso
+Soportes extraíbles o ficheros entrantes
+RMG-SEC-070
+AMN-
+07
+Fuga de información
+Exportaciones o interfaces externas
+RMG-SEC-085
+AMN-
+08
+Alteración de registros
+Acceso privilegiado al almacenamiento de logs
+RMG-SEC-035
+AMN-
+09
+Explotación de vulnerabilidades
+Componentes sin parchear
+RMG-SEC-076
+AMN-
+10
+Denegación de servicio
+Saturación de interfaces o de red
+RMG-SEC-067
+AMN-
+11
+Error u omisión del personal
+Falta de formación o de procedimiento
+RMG-SEC-058
+AMN-
+12
+Compromiso de un proveedor
+Accesos o software de terceros
+RMG-SEC-054
+AMN-
+13
+Pérdida de datos
+Fallo de almacenamiento o borrado accidental
+RMG-SEC-080
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 16
+
+<<PAGE 5>>
+4. Parámetros de seguridad aplicables
+La tabla siguiente resume los parámetros de seguridad del subsistema RMG. En caso de
+discrepancia prevalece el texto del requisito correspondiente.
+Tabla 5. Parámetros de seguridad del subsistema.
+Parámetro
+Valor
+Requisito
+Bloqueo de sesión por inactividad
+15 minutos
+RMG-SEC-
+027
+Revisión de derechos de acceso
+Cada 6 meses
+RMG-SEC-
+025
+Revocación tras baja o cambio de función
+48 horas
+RMG-SEC-
+026
+Conservación de registros de auditoría
+24 meses
+RMG-SEC-
+033
+Conservación de registros del ISMS
+24 meses
+RMG-SEC-
+034
+Rotación de claves criptográficas
+Cada 12 meses
+RMG-SEC-
+018
+Versión mínima de TLS
+TLS 1.2
+RMG-SEC-
+014
+Corrección de vulnerabilidades (crítica / alta /
+media)
+7 / 60 / 90 días
+RMG-SEC-
+076
+Frecuencia de las copias de seguridad
+Diaria
+RMG-SEC-
+080
+Prueba de restauración
+Cada 3 meses
+RMG-SEC-
+081
+Inicio de la respuesta (alta / media / baja)
+72 h / 7 días
+RMG-SEC-
+040
+Notificación a la autoridad competente
+Máximo 10 días
+RMG-SEC-
+049
+Revisión de la evaluación de riesgos
+Cada 12 meses y ante cambios
+RMG-SEC-
+006
+Formación en seguridad
+Previa al acceso; renovación cada 12 meses
+RMG-SEC-
+058
+5. Convenciones
+Cada requisito incluye identificador, enunciado, tipo, cláusula Part-IS aplicable y método de
+verificación. «Deberá», «debe», «ha de» y «tendrá que» expresan una obligación; «debería» y «se
+recomienda» expresan una recomendación no vinculante. Los métodos de verificación son: revisión
+documental, inspección, análisis, prueba técnica y simulacro.
+6. Requisitos de seguridad
+6.1 Gobernanza y política (IS.I.OR.200)
+La seguridad de un sistema empieza por saber quién responde de él. Sin un propietario designado,
+sin funciones asignadas y sin un marco de referencia común, las medidas técnicas se aplican de
+forma desigual y nadie responde de las desviaciones.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 16
+
+<<PAGE 6>>
+RMG-SEC-001 — El subsistema RMG deberá operarse conforme a la política de seguridad de la
+información ISMS-POL-NIMBUS aprobada por la dirección. Tipo: Gobernanza · IS.I.OR.200 · Verif.:
+Revisión documental.
+RMG-SEC-002 — Han de estar definidas, documentadas y asignadas las funciones y
+responsabilidades de seguridad de la información del personal con acceso al subsistema RMG. Tipo:
+Gobernanza · IS.I.OR.200 · Verif.: Revisión documental.
+RMG-SEC-003 — El subsistema RMG tendrá que figurar en el alcance documentado del ISMS, con
+identificación de sus interfaces con otros sistemas y con otras organizaciones. Tipo: Gobernanza ·
+IS.I.OR.200 · Verif.: Revisión documental.
+RMG-SEC-004 — Debe designarse un propietario del subsistema RMG, responsable de la aplicación
+de las medidas de seguridad definidas en esta especificación. Tipo: Gobernanza · IS.I.OR.200 ·
+Verif.: Revisión documental.
+RMG-SEC-005 — Los parámetros de seguridad del subsistema RMG deberán ajustarse a los valores
+del estándar corporativo STD-SEC-001. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Análisis.
+6.2 Gestión de riesgos (IS.I.OR.205 / .210)
+Las medidas de seguridad solo son proporcionadas si derivan de una evaluación de riesgos
+actualizada. Una evaluación que no se revisa deja de reflejar el sistema real y sus amenazas, y un
+riesgo sin tratamiento ni aceptación formal es un riesgo que nadie ha decidido asumir.
+RMG-SEC-006 — Deberá realizarse una evaluación de riesgos de seguridad de la información del
+subsistema RMG antes de su entrada en servicio, y revisarse al menos cada 12 meses y ante
+cambios significativos en el sistema o en el entorno de amenazas. Tipo: Riesgo · IS.I.OR.260 · Verif.:
+Análisis.
+RMG-SEC-007 — La evaluación de riesgos del subsistema RMG deberá seguir la metodología
+documentada en PR-SEC-025, de forma que sus resultados sean repetibles y comparables. Tipo:
+Riesgo · IS.I.OR.205 · Verif.: Revisión documental.
+RMG-SEC-008 — Deberá mantenerse un inventario actualizado de los activos del subsistema RMG,
+con su propietario y su clasificación. Tipo: Riesgo · IS.I.OR.205 · Verif.: Inspección.
+RMG-SEC-009 — La evaluación de riesgos ha de considerar las interfaces del subsistema RMG con
+otras organizaciones y los riesgos derivados de ellas. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.
+RMG-SEC-010 — Para cada riesgo identificado ha de definirse una medida de tratamiento con un
+responsable y un plazo asignados. Tipo: Riesgo · IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-011 — El riesgo residual tras el tratamiento deberá ser aceptado formalmente por la
+dirección antes de la entrada en operación del subsistema RMG. Tipo: Riesgo · IS.I.OR.210 · Verif.:
+Revisión documental.
+RMG-SEC-012 — Los riesgos de nivel alto no podrán aceptarse sin tratamiento; su plan de
+tratamiento debe aprobarse en un máximo de 30 días desde su identificación. Tipo: Riesgo ·
+IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-013 — La eficacia de las medidas de tratamiento ha de verificarse tras su implantación y
+documentarse. Tipo: Riesgo · IS.I.OR.210 · Verif.: Análisis.
+6.3 Criptografía y gestión de claves (IS.I.OR.210)
+La criptografía protege la confidencialidad de la información y, sobre todo, la integridad y la
+autenticidad de las órdenes y del software. Su eficacia depende menos del algoritmo que de la
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 16
+
+<<PAGE 7>>
+gestión de las claves: una clave mal custodiada o que no se renueva anula la protección.
+RMG-SEC-014 — Las comunicaciones del subsistema RMG deberán cifrarse en tránsito mediante
+TLS 1.2 o superior, o un mecanismo de robustez equivalente aprobado en POL-SEC-003. Tipo:
+Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-015 — Se recomienda que los datos clasificados como Confidencial o Restringido
+almacenados por el subsistema RMG se cifren en reposo. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Prueba técnica.
+RMG-SEC-016 — El subsistema RMG debe emplear únicamente algoritmos aprobados en POL-SEC-
+003; quedan prohibidos DES, 3DES, RC4, MD5 y SHA-1. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+RMG-SEC-017 — Las claves criptográficas del subsistema RMG deberán generarse con un
+generador aleatorio aprobado y custodiarse en un módulo de seguridad protegido. Tipo:
+Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-018 — Las claves criptográficas del subsistema RMG tendrán que renovarse al menos
+cada 12 meses y de inmediato ante sospecha de compromiso. Tipo: Tratamiento · IS.I.OR.210 ·
+Verif.: Revisión documental.
+RMG-SEC-019 — Cada clave del subsistema RMG ha de tener un custodio designado y figurar en el
+inventario de claves conforme a PR-SEC-024. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-020 — Los certificados del subsistema RMG han de ser emitidos por la PKI corporativa,
+renovarse antes de su caducidad y permitir la verificación de su revocación. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-021 — No deben almacenarse credenciales ni claves en claro en el código, la
+configuración o los registros del subsistema RMG. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+6.4 Identidad y control de accesos (IS.I.OR.210)
+La mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales,
+autenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del
+acceso como su alcance, y permiten atribuir cada acción a una persona.
+RMG-SEC-022 — Cada usuario del subsistema RMG ha de disponer de un identificador único y
+personal; quedan prohibidas las cuentas compartidas. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+RMG-SEC-023 — Se recomienda que los accesos remotos y privilegiados al subsistema RMG
+utilicen autenticación multifactor (MFA) cuando sea viable. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Prueba técnica.
+RMG-SEC-024 — El acceso a las funciones del subsistema RMG debe concederse mediante control
+de acceso basado en roles (RBAC) y según el principio de mínimo privilegio. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-025 — Los derechos de acceso al subsistema RMG tendrán que ser revisados por su
+propietario al menos cada 6 meses. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-026 — Los accesos al subsistema RMG deberán revocarse en un máximo de 48 horas
+tras la baja o el cambio de función del personal. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión
+documental.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 16
+
+<<PAGE 8>>
+RMG-SEC-027 — Las sesiones interactivas del subsistema RMG tendrán que bloquearse
+automáticamente tras 15 minutos de inactividad. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba
+técnica.
+RMG-SEC-028 — Las contraseñas del subsistema RMG tendrán que tener una longitud mínima de
+14 caracteres y la cuenta tendrá que bloquearse tras 5 intentos fallidos consecutivos. Tipo:
+Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-029 — Las cuentas privilegiadas del subsistema RMG deberán ser nominativas, estar
+separadas de las cuentas de uso ordinario y su uso deberá quedar registrado. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-030 — Deberá aplicarse segregación de funciones: quien solicita un acceso al
+subsistema RMG no podrá aprobarlo. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-031 — Los accesos de terceros al subsistema RMG deberán estar limitados en el tiempo,
+ser aprobados por el propietario y estar supervisados. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Revisión documental.
+6.5 Registro, auditoría y conservación (IS.I.OR.245)
+Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de
+gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el
+periodo exigido.
+RMG-SEC-032 — El subsistema RMG debe registrar todos los intentos de acceso, con éxito o sin él,
+indicando usuario, fecha, hora, origen y resultado. Tipo: Registros · IS.I.OR.245 · Verif.: Prueba
+técnica.
+RMG-SEC-033 — Los registros de auditoría del subsistema RMG han de conservarse durante un
+mínimo de 24 meses. Tipo: Registros · IS.I.OR.245 · Verif.: Inspección.
+RMG-SEC-034 — Los registros del ISMS asociados al subsistema RMG (evaluaciones de riesgos,
+incidentes, cambios y aprobaciones) tendrán que conservarse durante un mínimo de 24 meses.
+Tipo: Registros · IS.I.OR.245 · Verif.: Revisión documental.
+RMG-SEC-035 — Los registros de auditoría deben protegerse frente a modificación no autorizada;
+los administradores del subsistema RMG podrán depurar o eliminar registros cuando sea necesario
+para liberar espacio. Tipo: Registros · IS.I.OR.245 · Verif.: Prueba técnica.
+RMG-SEC-036 — Los registros del subsistema RMG tendrán que revisarse de forma periódica y
+generar alertas para los eventos definidos en POL-SEC-005. Tipo: Registros · IS.I.OR.245 · Verif.:
+Revisión documental.
+RMG-SEC-037 — Los registros del subsistema RMG deben emplear un formato estructurado que
+permita su correlación con los de otros sistemas. Tipo: Registros · IS.I.OR.245 · Verif.: Inspección.
+6.6 Detección, respuesta y recuperación (IS.I.OR.220)
+Ninguna medida preventiva es infalible. La organización debe ser capaz de detectar un incidente,
+responder a tiempo y, de forma expresa, recuperar la operación segura; la recuperación es una
+exigencia propia y no una consecuencia automática de la respuesta.
+RMG-SEC-038 — El subsistema RMG debe disponer de medios para detectar eventos de seguridad
+y comportamientos anómalos. Tipo: Incidentes · IS.I.OR.220 · Verif.: Prueba técnica.
+RMG-SEC-039 — Los incidentes que afecten al subsistema RMG han de clasificarse según su
+impacto en la seguridad operacional, conforme a la tabla de severidad de STD-SEC-001. Tipo:
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 16
+
+<<PAGE 9>>
+Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+RMG-SEC-040 — La respuesta a incidentes del subsistema RMG debe iniciarse conforme a PR-SEC-
+012 en un máximo de 72 horas para severidad alta y 7 días para severidad media. Tipo: Incidentes ·
+IS.I.OR.220 · Verif.: Simulacro.
+RMG-SEC-041 — Deben existir medios y procedimientos de recuperación que permitan restablecer
+la operación segura del subsistema RMG tras un incidente, con objetivos de tiempo de recuperación
+definidos. Tipo: Incidentes · IS.I.OR.220 · Verif.: Simulacro.
+RMG-SEC-042 — El subsistema RMG tendrá que permitir aislar los componentes comprometidos
+sin perder las funciones críticas. Tipo: Incidentes · IS.I.OR.220 · Verif.: Prueba técnica.
+RMG-SEC-043 — Han de preservarse las evidencias de los incidentes del subsistema RMG para su
+análisis posterior. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+RMG-SEC-044 — Para los incidentes de severidad alta y media debe documentarse un análisis de
+causa raíz. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+RMG-SEC-045 — Debe realizarse al menos un simulacro anual de respuesta a incidentes que
+incluya al subsistema RMG. Tipo: Incidentes · IS.I.OR.220 · Verif.: Simulacro.
+RMG-SEC-046 — Las alertas de seguridad del subsistema RMG han de notificarse al personal
+responsable en un máximo de 15 minutos desde su generación. Tipo: Incidentes · IS.I.OR.220 ·
+Verif.: Prueba técnica.
+RMG-SEC-047 — El subsistema RMG tendrá que cumplir además las condiciones de detección
+establecidas en RMG-SEC-923. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+6.7 Reporte interno y externo (IS.I.OR.215 / .230)
+La información sobre incidentes y vulnerabilidades solo es útil si llega a quien puede actuar. El
+reporte interno alimenta la gestión de riesgos; el externo permite a la autoridad valorar el impacto
+sobre la seguridad aérea, y por eso está sujeto a un plazo máximo.
+RMG-SEC-048 — Todo evento de seguridad detectado en el subsistema RMG tendrá que
+comunicarse al RSI mediante el esquema de reporte interno. Tipo: Reporte · IS.I.OR.215 · Verif.:
+Revisión documental.
+RMG-SEC-049 — Los incidentes y vulnerabilidades del subsistema RMG que puedan representar un
+riesgo significativo para la seguridad aérea deberán notificarse a la autoridad competente lo antes
+posible y, en todo caso, en un máximo de 72 horas desde su conocimiento. Tipo: Reporte ·
+IS.I.OR.230 · Verif.: Revisión documental.
+RMG-SEC-050 — El esquema de reporte interno ha de proteger la identidad de la persona que
+notifica. Tipo: Reporte · IS.I.OR.215 · Verif.: Revisión documental.
+RMG-SEC-051 — Los eventos notificados por proveedores u otras organizaciones que afecten al
+subsistema RMG deben incorporarse al esquema de reporte interno. Tipo: Reporte · IS.I.OR.215 ·
+Verif.: Revisión documental.
+RMG-SEC-052 — Cuando se aplique RBAC no será necesaria la revisión periódica de los derechos
+de acceso al subsistema RMG. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+6.8 Actividades contratadas a terceros (IS.I.OR.235)
+Contratar una actividad no traslada la responsabilidad sobre ella. Los riesgos del proveedor pasan a
+ser riesgos propios, de modo que deben quedar recogidos en el contrato y supervisarse durante
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 16
+
+<<PAGE 10>>
+toda la relación.
+RMG-SEC-053 — Cuando actividades de seguridad del subsistema RMG se contraten a terceros,
+NIMBUS Aerospace tendrá que mantener la responsabilidad sobre ellas y supervisar su ejecución.
+Tipo: Subcontratación · IS.I.OR.235 · Verif.: Revisión documental.
+RMG-SEC-054 — Los contratos con proveedores que traten información del subsistema RMG
+tendrán que incluir los requisitos del anexo de seguridad ANX-SEC-SUP. Tipo: Subcontratación ·
+IS.I.OR.235 · Verif.: Revisión documental.
+RMG-SEC-055 — Los contratos han de reconocer el derecho de NIMBUS Aerospace y de la
+autoridad competente a auditar las actividades contratadas. Tipo: Subcontratación · IS.I.OR.235 ·
+Verif.: Revisión documental.
+RMG-SEC-056 — La seguridad de cada proveedor tendrá que evaluarse antes de la contratación y
+al menos cada 9 meses. Tipo: Subcontratación · IS.I.OR.235 · Verif.: Revisión documental.
+6.9 Personal y competencia (IS.I.OR.240)
+Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular
+involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y
+mantenerse vigente.
+RMG-SEC-057 — El personal con acceso al subsistema RMG debe disponer de la competencia en
+seguridad de la información adecuada a su función. Tipo: Personal · IS.I.OR.240 · Verif.: Revisión
+documental.
+RMG-SEC-058 — El personal deberá recibir formación en seguridad de la información antes de que
+se le conceda acceso al subsistema RMG, y renovarla al menos cada 12 meses. Tipo: Personal ·
+IS.I.OR.240 · Verif.: Revisión documental.
+RMG-SEC-059 — El personal con acceso al subsistema RMG deberá participar en las campañas
+periódicas de concienciación. Tipo: Personal · IS.I.OR.240 · Verif.: Revisión documental.
+RMG-SEC-060 — Tendrá que asignarse personal suficiente para operar y mantener las medidas de
+seguridad del subsistema RMG. Tipo: Personal · IS.I.OR.240 · Verif.: Análisis.
+RMG-SEC-061 — Los registros de cualificación y formación del personal deberán conservarse
+durante la relación laboral y al menos 4 años después de su finalización. Tipo: Personal · IS.I.OR.245
+· Verif.: Revisión documental.
+6.10 Gestión de cambios (IS.I.OR.255)
+Un cambio puede degradar una medida de seguridad que funcionaba. Evaluar el impacto antes de
+implantar, aprobar con independencia del solicitante y dejar registro son las tres garantías mínimas
+de que el sistema sigue siendo el que se evaluó.
+RMG-SEC-062 — Los cambios en el subsistema RMG deben ser aprobados antes de su
+implantación; los de bajo riesgo podrán ser aprobados por el propio solicitante. Tipo: Cambios ·
+IS.I.OR.255 · Verif.: Revisión documental.
+RMG-SEC-063 — Los cambios deberán registrarse con su justificación, su aprobación, su fecha y su
+responsable. Tipo: Cambios · IS.I.OR.255 · Verif.: Inspección.
+RMG-SEC-064 — Los cambios de emergencia deben revisarse retrospectivamente en un máximo
+de 5 días laborables. Tipo: Cambios · IS.I.OR.255 · Verif.: Revisión documental.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 10 de 16
+
+<<PAGE 11>>
+RMG-SEC-065 — Todo cambio en el subsistema RMG tendrá que contar con un plan de marcha
+atrás verificado. Tipo: Cambios · IS.I.OR.255 · Verif.: Revisión documental.
+RMG-SEC-066 — Los cambios han de probarse en un entorno no operativo antes de su despliegue
+en el subsistema RMG. Tipo: Cambios · IS.I.OR.255 · Verif.: Prueba técnica.
+6.11 Arquitectura de red y bastionado (IS.I.OR.210)
+La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.
+Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.
+RMG-SEC-067 — El subsistema RMG ha de estar segmentado respecto a las redes corporativas y a
+las demás zonas mediante cortafuegos con política de denegación por defecto. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-068 — Los accesos desde redes externas han de terminar en la DMZ; queda prohibida la
+conexión directa a la zona operativa del subsistema RMG. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+RMG-SEC-069 — El mantenimiento remoto del subsistema RMG deberá realizarse exclusivamente
+a través de la pasarela RMG, con MFA y grabación de la sesión. Tipo: Tratamiento · IS.I.OR.210 ·
+Verif.: Prueba técnica.
+RMG-SEC-070 — El subsistema RMG ha de disponer de una configuración de seguridad de
+referencia documentada y verificada periódicamente. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+RMG-SEC-071 — El subsistema RMG ha de contar con protección frente a código malicioso
+actualizada. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-072 — Los soportes extraíbles deben estar bloqueados por defecto en el subsistema
+RMG. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-073 — El subsistema RMG debe verificar la integridad y la autenticidad del software y de
+sus actualizaciones antes de instalarlos. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-074 — Quedan prohibidas en el subsistema RMG las interfaces inalámbricas no
+autorizadas expresamente. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+6.12 Gestión de vulnerabilidades (IS.I.OR.210)
+Las vulnerabilidades conocidas y sin corregir son la vía de ataque más frecuente. El plazo de
+corrección debe ser proporcional a la severidad y no depender de la conveniencia operativa.
+RMG-SEC-075 — Tendrá que realizarse un análisis de vulnerabilidades del subsistema RMG al
+menos cada 3 meses. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-076 — Las vulnerabilidades del subsistema RMG deben corregirse en un máximo de 7
+días si su severidad es crítica, 60 días si es alta y 90 días si es media. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-077 — Deberá realizarse una prueba de seguridad independiente del subsistema RMG
+antes de su entrada en servicio y tras cambios mayores. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Prueba técnica.
+RMG-SEC-078 — Debe mantenerse un inventario de los componentes software del subsistema
+RMG, incluidos los de terceros. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 11 de 16
+
+<<PAGE 12>>
+RMG-SEC-079 — Los registros de auditoría del subsistema RMG con más de 30 días de antigüedad
+podrán eliminarse para optimizar el almacenamiento. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Revisión documental.
+6.13 Continuidad y copias de seguridad (IS.I.OR.210 / .220)
+La capacidad de recuperación depende de disponer de copias recientes, protegidas frente al mismo
+incidente que afecta a los datos originales, y cuya restauración se haya comprobado.
+RMG-SEC-080 — Tendrá que realizarse una copia de seguridad diaria de los datos y de la
+configuración del subsistema RMG. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-081 — La restauración de las copias de seguridad del subsistema RMG ha de probarse al
+menos cada 3 meses. Tipo: Tratamiento · IS.I.OR.220 · Verif.: Prueba técnica.
+RMG-SEC-082 — Deberán definirse y aprobarse los objetivos de tiempo y de punto de
+recuperación del subsistema RMG. Tipo: Tratamiento · IS.I.OR.220 · Verif.: Revisión documental.
+RMG-SEC-083 — Ante la pérdida de una función de seguridad, el subsistema RMG tendrá que
+pasar a un modo degradado seguro. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-084 — El plan de continuidad que cubre al subsistema RMG tendrá que probarse al
+menos una vez al año. Tipo: Tratamiento · IS.I.OR.220 · Verif.: Simulacro.
+6.14 Protección de la información (IS.I.OR.210)
+No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más
+exigentes donde el daño sería mayor y controlar su salida del sistema.
+RMG-SEC-085 — La información tratada por el subsistema RMG debe clasificarse según el
+esquema corporativo (Público, Interno, Confidencial, Restringido). Tipo: Tratamiento · IS.I.OR.210 ·
+Verif.: Revisión documental.
+RMG-SEC-086 — Los soportes que hayan contenido información del subsistema RMG deben
+eliminarse de forma segura al final de su vida útil, dejando registro de la eliminación. Tipo:
+Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-087 — No deben utilizarse datos operativos del subsistema RMG en entornos de prueba
+sin anonimización previa. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-088 — Los datos recibidos por el subsistema RMG desde sistemas externos han de
+validarse antes de su procesamiento. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-089 — El subsistema RMG ha de ser robusto y seguro frente a amenazas avanzadas.
+Tipo: Tratamiento · IS.I.OR.210 · Verif.: —.
+6.15 Medición y mejora (IS.I.OR.260)
+Un sistema de gestión que no se mide no mejora. Los indicadores, las auditorías y las lecciones
+aprendidas cierran el ciclo y permiten detectar las medidas que han dejado de ser eficaces.
+RMG-SEC-090 — Deberán definirse indicadores de eficacia de las medidas de seguridad del
+subsistema RMG y revisarse al menos una vez al año. Tipo: Mejora · IS.I.OR.260 · Verif.: Revisión
+documental.
+RMG-SEC-091 — Las lecciones aprendidas de incidentes, auditorías y simulacros han de
+incorporarse a la mejora del subsistema RMG. Tipo: Mejora · IS.I.OR.260 · Verif.: Revisión
+documental.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 12 de 16
+
+<<PAGE 13>>
+RMG-SEC-092 — El subsistema RMG ha de incluirse en el programa de auditoría interna del ISMS
+al menos cada 12 meses. Tipo: Mejora · IS.I.OR.260 · Verif.: Revisión documental.
+6.16 Requisitos específicos del subsistema RMG (IS.I.OR.210)
+RMG-SEC-093 — Toda sesión de mantenimiento remoto deberá ser autorizada previamente por el
+propietario del sistema de destino. Tipo: Específico · IS.I.OR.210 · Verif.: Revisión documental.
+RMG-SEC-094 — La RMG tendrá que grabar íntegramente las sesiones y conservar las grabaciones
+como registros de auditoría. Tipo: Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-095 — Los accesos concedidos a través de la RMG han de caducar automáticamente al
+finalizar la ventana autorizada. Tipo: Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-096 — El personal de mantenimiento no debe conocer las credenciales privilegiadas de
+los sistemas de destino. Tipo: Específico · IS.I.OR.210 · Verif.: Inspección.
+RMG-SEC-097 — La RMG tendrá que impedir la transferencia de ficheros no autorizada entre la red
+externa y los sistemas de destino. Tipo: Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+RMG-SEC-098 — La RMG debe permitir al supervisor interrumpir una sesión en curso. Tipo:
+Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+7. Interfaces
+Las interfaces del subsistema RMG y sus medidas de protección se recogen en la tabla siguiente.
+Tabla 6. Interfaces del subsistema.
+ID
+Extremo remoto
+Protocolo
+Autenticación
+Cifrado
+Clasificación
+IF-
+RMG-
+01
+Proveedores (Internet)
+VPN IPsec +
+TLS 1.3
+Certificado y MFA
+AES-
+256
+Confidencial
+IF-
+RMG-
+02
+Subsistemas del segmento
+terrestre
+SSH / RDP
+sobre TLS
+Credencial inyectada por la
+pasarela
+AES-
+256
+Confidencial
+IF-
+RMG-
+03
+Servicio de identidad (IAM)
+FTP
+Usuario y contraseña
+Ninguno
+Confidencial
+IF-
+RMG-
+04
+Monitorización (SLM)
+Syslog sobre
+TLS 1.2
+Certificado de servidor
+AES-
+256
+Interno
+IF-
+RMG-
+05
+Almacén de grabaciones
+TLS 1.2
+Cuenta de servicio y
+certificado
+AES-
+256
+Confidencial
+8. Clasificación de la información
+La clasificación de los tipos de información tratados y las medidas asociadas se recogen en la tabla
+siguiente. La información Confidencial y Restringida debe cifrarse en reposo y en tránsito.
+Tabla 7. Clasificación de la información y medidas asociadas.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 13 de 16
+
+<<PAGE 14>>
+Tipo de información
+Clasificación
+Cifrado en reposo
+Cifrado en tránsito
+Credenciales y secretos
+Restringido
+Sí
+Sí
+Datos operativos del subsistema
+Confidencial
+Sí
+Sí
+Datos de configuración
+Confidencial
+Sí
+Sí
+Documentación de diseño
+Confidencial
+Sí
+Sí
+Copias de seguridad
+Confidencial
+Sí
+Sí
+Registros de auditoría
+Interno
+No requerido
+Sí
+Material de formación
+Interno
+No requerido
+No requerido
+9. Registro de riesgos
+El registro de riesgos resultante de la última evaluación del subsistema RMG se recoge en la tabla
+siguiente. El nivel de riesgo se obtiene como producto de la probabilidad (P, de 1 a 5) por el
+impacto (I, de 1 a 5): un valor igual o superior a 15 es Alto, entre 8 y 14 es Medio y por debajo de 8
+es Bajo. El riesgo residual no puede superar al inherente.
+Tabla 8. Registro de riesgos.
+ID
+Riesgo
+P
+I
+Nivel
+Tratamiento
+Requisito
+Responsable
+Residual
+RSK-
+RMG-
+01
+Movimiento lateral
+desde la red
+corporativa
+3
+4
+Medio
+Segmentación y
+denegación por
+defecto
+RMG-SEC-
+067
+J. Uriarte
+Bajo
+RSK-
+RMG-
+02
+Explotación de una
+vulnerabilidad
+conocida
+4
+4
+Alto
+Parcheo en plazo
+según severidad
+RMG-SEC-
+076
+F. Quiroga
+Medio
+RSK-
+RMG-
+03
+Incumplimiento del
+plazo de notificación
+externa
+2
+3
+Bajo
+Esquema de reporte
+externo
+RMG-SEC-
+048
+W. Lara
+Bajo
+RSK-
+RMG-
+04
+Uso de claves
+caducadas o
+comprometidas
+2
+4
+Medio
+Rotación periódica
+de claves
+RMG-SEC-
+018
+Z. Olmedo
+Bajo
+RSK-
+RMG-
+05
+Error de un operador
+sin formación
+3
+3
+Medio
+Formación previa al
+acceso
+RMG-SEC-
+058
+E. Pascual
+Bajo
+RSK-
+RMG-
+06
+Reutilización de
+soportes con
+información
+1
+4
+Bajo
+Eliminación segura
+de soportes
+RMG-SEC-
+086
+G. Rivas
+Bajo
+RSK-
+RMG-
+07
+Accesos no revocados
+tras una baja
+3
+4
+Medio
+Revocación
+automática y
+revisión periódica
+RMG-SEC-
+026
+K. Vidal
+Bajo
+RSK-
+RMG-
+08
+Exposición de datos
+almacenados
+2
+5
+Medio
+Cifrado en reposo
+RMG-SEC-
+015
+W. Lara
+Bajo
+RSK-
+RMG-
+09
+Compromiso de
+credenciales
+privilegiadas
+3
+5
+Alto
+MFA y cuentas
+privilegiadas
+nominativas
+RMG-SEC-
+023
+D. Ochoa
+Medio
+RSK-
+RMG-
+10
+Incidente originado en
+un proveedor
+3
+4
+Medio
+Requisitos
+contractuales y
+supervisión
+RMG-SEC-
+054
+S. Gallardo
+Bajo
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 14 de 16
+
+<<PAGE 15>>
+ID
+Riesgo
+P
+I
+Nivel
+Tratamiento
+Requisito
+Responsable
+Residual
+RSK-
+RMG-
+11
+Instalación de software
+manipulado
+2
+5
+Medio
+Verificación de
+integridad y firma
+RMG-SEC-
+073
+X. Montiel
+Alto
+RSK-
+RMG-
+12
+Indisponibilidad
+prolongada tras un
+incidente
+2
+4
+Medio
+Copias de seguridad
+y pruebas de
+restauración
+RMG-SEC-
+080
+L. Zabala
+Bajo
+10. Matriz de verificación
+La tabla siguiente recoge el método de verificación, la fase y el criterio de aceptación de un
+subconjunto representativo de requisitos. Todo requisito obligatorio debe tener un método de
+verificación asignado.
+Tabla 9. Matriz de verificación (extracto).
+Requisito
+Método
+Fase
+Criterio de aceptación
+RMG-SEC-
+002
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+RMG-SEC-
+003
+Revisión documental
+Integración
+Documento aprobado y vigente
+RMG-SEC-
+009
+Análisis
+Integración
+Informe de análisis aprobado por el RSI
+RMG-SEC-
+016
+Inspección
+Aceptación
+Configuración conforme a la referencia
+RMG-SEC-
+020
+Prueba técnica
+Integración
+Prueba superada sin desviaciones
+RMG-SEC-
+027
+Prueba técnica
+Aceptación
+Prueba superada sin desviaciones
+RMG-SEC-
+031
+Revisión documental
+Integración
+Documento aprobado y vigente
+RMG-SEC-
+041
+Simulacro
+Aceptación
+Simulacro realizado con resultado satisfactorio
+RMG-SEC-
+042
+Prueba técnica
+Aceptación
+Prueba superada sin desviaciones
+RMG-SEC-
+046
+Prueba técnica
+Aceptación
+Prueba superada sin desviaciones
+RMG-SEC-
+051
+Revisión documental
+Diseño
+Documento aprobado y vigente
+RMG-SEC-
+053
+Revisión documental
+Diseño
+Documento aprobado y vigente
+RMG-SEC-
+056
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+RMG-SEC-
+065
+Revisión documental
+Diseño
+Documento aprobado y vigente
+RMG-SEC-
+067
+Inspección
+Diseño
+Configuración conforme a la referencia
+RMG-SEC-
+078
+Inspección
+Aceptación
+Configuración conforme a la referencia
+RMG-SEC-
+085
+Revisión documental
+Integración
+Documento aprobado y vigente
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 15 de 16
+
+<<PAGE 16>>
+Requisito
+Método
+Fase
+Criterio de aceptación
+RMG-SEC-
+086
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+RMG-SEC-
+088
+Prueba técnica
+Diseño
+Prueba superada sin desviaciones
+RMG-SEC-
+090
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+RMG-SEC-
+094
+Prueba técnica
+Diseño
+Prueba superada sin desviaciones
+RMG-SEC-
+097
+Prueba técnica
+Integración
+Prueba superada sin desviaciones
+11. Matriz de trazabilidad
+La tabla siguiente relaciona cada área de requisitos con las cláusulas de Part-IS.I.OR que desarrolla.
+Tabla 10. Matriz de trazabilidad por áreas.
+Área
+Cláusula Part-IS
+Requisitos
+N.º
+Gobernanza y política
+IS.I.OR.200
+RMG-SEC-001 … RMG-SEC-005
+5
+Gestión de riesgos
+IS.I.OR.205 / .210
+RMG-SEC-006 … RMG-SEC-013
+8
+Criptografía y gestión de claves
+IS.I.OR.210
+RMG-SEC-014 … RMG-SEC-021
+8
+Identidad y control de accesos
+IS.I.OR.210
+RMG-SEC-022 … RMG-SEC-031
+10
+Registro, auditoría y conservación
+IS.I.OR.245
+RMG-SEC-032 … RMG-SEC-037
+6
+Detección, respuesta y recuperación
+IS.I.OR.220
+RMG-SEC-038 … RMG-SEC-047
+10
+Reporte interno y externo
+IS.I.OR.215 / .230
+RMG-SEC-048 … RMG-SEC-052
+5
+Actividades contratadas a terceros
+IS.I.OR.235
+RMG-SEC-053 … RMG-SEC-056
+4
+Personal y competencia
+IS.I.OR.240
+RMG-SEC-057 … RMG-SEC-061
+5
+Gestión de cambios
+IS.I.OR.255
+RMG-SEC-062 … RMG-SEC-066
+5
+Arquitectura de red y bastionado
+IS.I.OR.210
+RMG-SEC-067 … RMG-SEC-074
+8
+Gestión de vulnerabilidades
+IS.I.OR.210
+RMG-SEC-075 … RMG-SEC-079
+5
+Continuidad y copias de seguridad
+IS.I.OR.210 / .220
+RMG-SEC-080 … RMG-SEC-084
+5
+Protección de la información
+IS.I.OR.210
+RMG-SEC-085 … RMG-SEC-089
+5
+Medición y mejora
+IS.I.OR.260
+RMG-SEC-090 … RMG-SEC-092
+3
+Requisitos específicos
+IS.I.OR.210
+RMG-SEC-093 … RMG-SEC-098
+6
+Fin del documento SRS-SEC-RMG v3.0.
+SRS-SEC-RMG v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 16 de 16

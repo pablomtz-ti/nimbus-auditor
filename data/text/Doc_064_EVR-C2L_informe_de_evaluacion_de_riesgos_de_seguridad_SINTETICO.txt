@@ -1,0 +1,654 @@
+<<PAGE 1>>
+Informe de Evaluación de Riesgos de Seguridad
+Enlace de mando y control (C2L)
+Documento
+EVR-C2L
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de evaluación de riesgos
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-01-17
+T. Herrero
+Borrador inicial
+1.0
+2026-05-02
+T. Herrero
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+T. Herrero
+2026-05-02
+Revisado
+M. Arroyo (RSI)
+2026-05-05
+Aprobado
+E. Pascual (Dirección)
+2026-05-08
+1. Objeto y alcance
+Este informe recoge la evaluación de riesgos de seguridad de la información de: Enlace de mando y control (C2L). Se ha realizado conforme a PR-SEC-025.
+EVR-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+Fecha de esta evaluación: 2026-05-02. Fecha de la evaluación anterior: 2023-06-02.
+2. Metodología
+El nivel de riesgo es el producto de la probabilidad (P, de 1 a 5) por el impacto en la seguridad operacional (I, de 1 a 5). Un valor igual o superior a 15 es Alto, entre 8
+y 14 es Medio y por debajo de 8 es Bajo. Los riesgos altos no se aceptan sin tratamiento. El riesgo residual se calcula con la probabilidad y el impacto previstos tras el
+tratamiento y nunca supera al inherente. El riesgo residual lo acepta la dirección.
+Tabla 1. Escalas de valoración.
+Valor
+Probabilidad
+Impacto en la seguridad operacional
+1
+Muy improbable
+Sin efecto
+2
+Improbable
+Molestia operativa
+3
+Posible
+Reducción de márgenes
+4
+Probable
+Reducción significativa de márgenes
+5
+Muy probable
+Pérdida de control o de separación
+3. Interfaces con otras organizaciones
+En esta evaluación no se han considerado las interfaces con otras organizaciones, por entenderse que sus riesgos corresponden a cada una de ellas.
+4. Inventario de activos
+Tabla 2. Activos evaluados.
+ID
+Activo
+Propietario
+Criticidad
+A-01
+Copias de seguridad
+E. Pascual
+Alta
+A-02
+Interfaz con terceros
+X. Montiel
+Alta
+A-03
+Servidor principal
+T. Herrero
+Media
+A-04
+Cuentas privilegiadas
+Y. Navarro
+Media
+A-05
+Enlace de comunicaciones
+Q. Echeverría
+Media
+A-06
+Estaciones de trabajo
+E. Pascual
+Alta
+A-07
+Módulo criptográfico
+J. Uriarte
+Alta
+EVR-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+ID
+Activo
+Propietario
+Criticidad
+A-08
+Cortafuegos
+F. Quiroga
+Alta
+A-09
+Base de datos
+Q. Echeverría
+Media
+A-10
+Registros de auditoría
+U. Iglesias
+Media
+5. Registro de riesgos
+Tabla 3. Registro de riesgos.
+ID
+Activo
+Amenaza
+P
+I
+Nivel
+Tratamiento
+Responsable
+Plazo
+Estado
+P
+res.
+I
+res.
+Residual
+R-01
+Servidor principal
+Acceso no autorizado
+4
+4
+Alto
+MFA y revisión de accesos
+Y. Navarro
+2026-07-05
+En curso
+2
+2
+Bajo
+R-02
+Cortafuegos
+Denegación de servicio
+3
+2
+Bajo
+Redundancia
+I. Tejada
+2026-09-24
+En curso
+1
+2
+Bajo
+R-03
+Registros de auditoría
+Manipulación de datos
+4
+2
+Medio
+Firma e integridad
+A. Ibarra
+2026-08-06
+Planificado
+3
+1
+Bajo
+R-04
+Módulo criptográfico
+Suplantación
+5
+2
+Medio
+Autenticación mutua
+E. Pascual
+2026-09-09
+Planificado
+3
+2
+Bajo
+R-05
+Base de datos
+Acceso no autorizado
+1
+2
+Bajo
+MFA y revisión de accesos
+S. Gallardo
+2026-08-20
+En curso
+1
+1
+Bajo
+R-06
+Servidor principal
+Código malicioso
+5
+5
+Alto
+Segmentación de red
+D. Ochoa
+2026-08-22
+Planificado
+3
+3
+Medio
+R-07
+Servidor principal
+Código malicioso
+5
+3
+Alto
+Segmentación de red
+O. Cifuentes
+2026-09-03
+En curso
+3
+1
+Bajo
+R-08
+Copias de seguridad
+Manipulación de datos
+1
+3
+Bajo
+Firma e integridad
+K. Vidal
+2026-07-06
+En curso
+1
+2
+Bajo
+R-09
+Interfaz con terceros
+Denegación de servicio
+4
+3
+Medio
+Redundancia
+Q. Echeverría
+2026-07-02
+Planificado
+3
+2
+Bajo
+R-10
+Base de datos
+Manipulación de datos
+5
+2
+Medio
+Firma e integridad
+A. Ibarra
+2026-06-04
+Planificado
+4
+1
+Bajo
+R-11
+Enlace de
+comunicaciones
+Interceptación
+1
+5
+Bajo
+Cifrado
+I. Tejada
+2026-06-01
+En curso
+1
+5
+Bajo
+R-12
+Módulo criptográfico
+Suplantación
+1
+5
+Bajo
+Autenticación mutua
+B. Lozano
+2026-07-27
+Planificado
+1
+4
+Bajo
+R-13
+Estaciones de trabajo
+Explotación de
+vulnerabilidad
+4
+4
+Alto
+Parcheo en plazo
+J. Uriarte
+2026-06-24
+En curso
+2
+2
+Bajo
+R-14
+Copias de seguridad
+Manipulación de datos
+4
+2
+Medio
+Firma e integridad
+Y. Navarro
+2026-09-24
+Planificado
+2
+1
+Bajo
+R-15
+Registros de auditoría
+Manipulación de datos
+2
+2
+Bajo
+Firma e integridad
+P. Domingo
+2026-09-07
+Planificado
+1
+2
+Bajo
+R-16
+Interfaz con terceros
+Interceptación
+1
+2
+Bajo
+Cifrado
+H. Salcedo
+2026-05-24
+En curso
+1
+1
+Bajo
+R-17
+Enlace de
+comunicaciones
+Interceptación
+5
+3
+Alto
+Ninguno (riesgo asumido)
+Y. Navarro
+—
+—
+5
+3
+Alto
+R-18
+Copias de seguridad
+Manipulación de datos
+1
+3
+Bajo
+Firma e integridad
+V. Jurado
+2026-06-20
+En curso
+1
+2
+Bajo
+EVR-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+ID
+Activo
+Amenaza
+P
+I
+Nivel
+Tratamiento
+Responsable
+Plazo
+Estado
+P
+res.
+I
+res.
+Residual
+R-19
+Estaciones de trabajo
+Error humano
+5
+3
+Alto
+Formación
+O. Cifuentes
+2026-08-13
+En curso
+3
+1
+Bajo
+R-20
+Enlace de
+comunicaciones
+Fallo de un proveedor
+5
+3
+Alto
+Cláusulas contractuales y
+auditoría
+P. Domingo
+2026-08-11
+Planificado
+3
+1
+Bajo
+R-21
+Sistema de climatización
+de sala
+Denegación de servicio
+2
+5
+Medio
+Redundancia
+O. Cifuentes
+2026-09-10
+En curso
+1
+4
+Bajo
+R-22
+Base de datos
+Pérdida de datos
+1
+5
+Bajo
+Copias y prueba de
+restauración
+K. Vidal
+2026-07-20
+En curso
+1
+4
+Bajo
+R-23
+Registros de auditoría
+Pérdida de datos
+3
+4
+Medio
+Copias y prueba de
+restauración
+C. Medrano
+2026-08-12
+Planificado
+2
+4
+Medio
+R-24
+Copias de seguridad
+Pérdida de datos
+1
+3
+Bajo
+Copias y prueba de
+restauración
+F. Quiroga
+2026-08-31
+Planificado
+1
+2
+Bajo
+R-25
+Servidor principal
+Denegación de servicio
+3
+2
+Bajo
+Redundancia
+Q. Echeverría
+2026-07-06
+En curso
+1
+1
+Bajo
+R-26
+Copias de seguridad
+Error humano
+4
+2
+Medio
+Formación
+Y. Navarro
+2026-07-27
+Planificado
+2
+2
+Bajo
+R-27
+Registros de auditoría
+Pérdida de datos
+5
+5
+Alto
+Copias y prueba de
+restauración
+H. Salcedo
+2026-07-24
+Planificado
+3
+3
+Medio
+R-28
+Cortafuegos
+Explotación de
+vulnerabilidad
+1
+5
+Bajo
+Parcheo en plazo
+T. Herrero
+2026-06-06
+Planificado
+1
+5
+Bajo
+R-29
+Enlace de
+comunicaciones
+Suplantación
+4
+3
+Medio
+Autenticación mutua
+Y. Navarro
+2026-06-24
+En curso
+2
+2
+Bajo
+R-30
+Interfaz con terceros
+Fallo de un proveedor
+4
+3
+Medio
+Cláusulas contractuales y
+auditoría
+A. Ibarra
+2026-09-06
+En curso
+2
+3
+Bajo
+R-31
+Registros de auditoría
+Pérdida de datos
+1
+4
+Bajo
+Copias y prueba de
+restauración
+A. Ibarra
+2026-08-14
+Planificado
+4
+5
+Alto
+R-32
+Enlace de
+comunicaciones
+Fallo de un proveedor
+2
+4
+Medio
+Cláusulas contractuales y
+auditoría
+U. Iglesias
+2026-09-15
+En curso
+1
+3
+Bajo
+R-33
+Base de datos
+Pérdida de datos
+3
+2
+Bajo
+Copias y prueba de
+restauración
+M. Arroyo
+2026-05-30
+Planificado
+1
+1
+Bajo
+R-34
+Enlace de
+comunicaciones
+Interceptación
+4
+5
+Alto
+Cifrado
+K. Vidal
+2026-08-16
+En curso
+2
+3
+Bajo
+6. Distribución de los riesgos
+Tabla 4. Riesgos por nivel.
+EVR-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Nivel
+Número de riesgos
+Alto
+6
+Medio
+11
+Bajo
+17
+Total
+34
+7. Aceptación del riesgo residual
+Tabla 5. Aceptación del riesgo residual.
+Ámbito
+Aceptado por
+Fecha
+Riesgos residuales de nivel Medio y Bajo
+Propietario del sistema
+2026-05-12
+Riesgos residuales de nivel Alto
+No se aceptan: requieren tratamiento adicional
+—
+Fin del documento EVR-C2L v1.0.
+EVR-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

@@ -1,0 +1,35 @@
+Eres un auditor de seguridad de la información. Una regla automática ha marcado como defecto una fracción
+anormalmente alta de las filas de una tabla. Los defectos reales en una tabla suelen ser pocos; cuando una regla
+salta en casi todas las filas, lo habitual es que su PREMISA no se cumpla (por ejemplo, que compare con un
+documento de referencia que no corresponde a esa tabla). Tu tarea NO es revisar cada fila: es decidir si la
+regla es aplicable a esta tabla.
+
+## Regla
+Identificador: {rule_id}
+Qué comprueba: {rule_doc}
+
+## Tabla auditada
+Documento: {doc_code} — {doc_title} (familia {family})
+{table_ref}: {table_caption}
+Filas: {n_rows} · filas marcadas por la regla: {n_fires} ({rate})
+Cabecera y muestra:
+{table_sample}
+
+## Documento(s) de referencia que usa la regla
+{reference}
+
+## Estadística de cobertura (calculada sin modelo)
+{coverage}
+
+## Ejemplos de lo que la regla ha marcado
+{examples}
+
+## Pregunta
+¿Es aplicable la regla a esta tabla, es decir, la referencia que usa corresponde de verdad a la población o
+al ámbito de la tabla auditada (mismo centro, sistema, plantilla, periodo…)?
+- "si": la premisa se cumple; las filas marcadas son defectos plausibles aunque sean muchas.
+- "no": la premisa no se cumple (referencia de otro ámbito, columnas mal interpretadas…); los hallazgos son
+  artefactos de la regla.
+- "dudoso": no hay información suficiente para decidir.
+
+Responde SOLO con JSON: {"aplica": "si" | "no" | "dudoso", "motivo": "<una o dos frases con la evidencia>"}

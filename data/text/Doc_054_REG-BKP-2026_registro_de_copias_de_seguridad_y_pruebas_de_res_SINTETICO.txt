@@ -1,0 +1,733 @@
+<<PAGE 1>>
+Registro de Copias de Seguridad y Pruebas de Restauración
+Segmento terrestre NIMBUS-GCS — ejercicio 2026
+Documento
+REG-BKP-2026
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.220
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-07-06
+G. Rivas
+Borrador inicial
+1.0
+2026-10-12
+S. Gallardo
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+S. Gallardo
+2026-10-12
+Revisado
+M. Arroyo (RSI)
+2026-10-15
+Aprobado
+E. Pascual (Dirección)
+2026-10-18
+1. Objeto
+Este documento es el registro de copias de seguridad y de pruebas de restauración de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-
+029. Fecha de corte del registro: 2026-09-30.
+REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+2. Pruebas de restauración
+Tabla 1. Pruebas de restauración.
+Sistema
+Fecha de la prueba
+RTO objetivo (h)
+Tiempo real (h)
+Resultado
+Acción correctiva
+C2L
+2025-07-04
+4
+3.3
+Satisfactoria
+—
+C2L
+2025-12-01
+4
+2.0
+Satisfactoria
+—
+C2L
+2026-05-11
+4
+2.1
+Fallida
+—
+MPS
+2025-08-22
+4
+2.0
+Satisfactoria
+—
+MPS
+2026-01-30
+4
+2.5
+Satisfactoria
+—
+MPS
+2026-07-12
+4
+2.2
+Satisfactoria
+—
+MDR
+2025-08-12
+4
+3.6
+Satisfactoria
+—
+MDR
+2026-01-16
+4
+1.9
+Satisfactoria
+—
+MDR
+2026-06-15
+4
+3.3
+Satisfactoria
+—
+OPC
+2025-07-19
+2
+1.2
+Satisfactoria
+—
+OPC
+2025-12-25
+2
+1.5
+Satisfactoria
+—
+OPC
+2026-06-04
+2
+1.5
+Satisfactoria
+—
+RMG
+2025-09-05
+4
+2.5
+Satisfactoria
+—
+RMG
+2026-02-02
+4
+3.4
+Satisfactoria
+—
+RMG
+2026-07-14
+4
+15.0
+Satisfactoria
+—
+TLM
+2025-02-08
+4
+2.9
+Satisfactoria
+—
+TLM
+2025-07-18
+4
+3.7
+Satisfactoria
+—
+TLM
+2026-05-30
+4
+3.6
+Satisfactoria
+—
+XIG
+2025-06-20
+8
+5.3
+Satisfactoria
+—
+XIG
+2025-12-11
+8
+6.3
+Satisfactoria
+—
+XIG
+2026-05-27
+8
+4.0
+Satisfactoria
+—
+IAM
+2025-09-12
+8
+6.0
+Satisfactoria
+—
+IAM
+2026-02-19
+8
+3.9
+Satisfactoria
+—
+IAM
+2026-07-28
+8
+4.6
+Satisfactoria
+—
+SLM
+2025-06-30
+8
+4.3
+Satisfactoria
+—
+SLM
+2025-12-07
+8
+5.4
+Satisfactoria
+—
+REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Sistema
+Fecha de la prueba
+RTO objetivo (h)
+Tiempo real (h)
+Resultado
+Acción correctiva
+SLM
+2026-05-09
+8
+6.1
+Satisfactoria
+—
+SUS
+2025-07-27
+2
+1.0
+Satisfactoria
+—
+SUS
+2026-01-03
+2
+1.2
+Satisfactoria
+—
+3. Incidencias de copia
+Tabla 2. Incidencias de copia.
+Fecha
+Sistema
+Incidencia
+Corregida
+Copia repetida
+2026-01-05 23:43
+MPS
+Fallo de verificación
+2026-01-06 08:43
+Sí
+2026-01-06 12:17
+SLM
+Soporte lleno
+2026-01-06 17:17
+Sí
+2026-01-22 21:46
+OPC
+Soporte lleno
+2026-02-01 21:46
+Sí
+2026-01-23 16:35
+RMG
+Fallo de conexión
+2026-01-24 10:35
+Sí
+2026-01-26 00:46
+OPC
+Copia incompleta
+2026-01-26 18:46
+Sí
+2026-01-26 18:15
+MPS
+Fallo de conexión
+2026-01-27 07:15
+Sí
+2026-01-26 20:58
+MPS
+Soporte lleno
+2026-01-27 07:58
+Sí
+2026-01-27 01:09
+XIG
+Soporte lleno
+2026-01-27 10:09
+Sí
+2026-01-28 07:42
+XIG
+Fallo de conexión
+2026-01-29 01:42
+Sí
+2026-02-01 10:36
+TLM
+Fallo de verificación
+2026-02-01 19:36
+Sí
+2026-02-06 05:42
+SLM
+Soporte lleno
+2026-02-06 16:42
+Sí
+2026-02-06 23:35
+MDR
+Fallo de verificación
+2026-02-07 21:35
+Sí
+2026-02-07 15:21
+SLM
+Fallo de conexión
+2026-02-08 01:21
+Sí
+2026-02-08 06:49
+TLM
+Clave de cifrado no disponible
+2026-02-08 13:49
+Sí
+2026-02-18 10:02
+OPC
+Soporte lleno
+2026-02-19 03:02
+Sí
+2026-02-18 16:03
+SUS
+Copia incompleta
+2026-02-19 09:03
+Sí
+2026-02-19 21:06
+MPS
+Fallo de conexión
+2026-02-20 02:06
+Sí
+2026-02-26 18:04
+IAM
+Clave de cifrado no disponible
+2026-02-27 00:04
+Sí
+2026-02-27 05:23
+MDR
+Fallo de conexión
+2026-02-27 22:23
+Sí
+2026-03-01 13:35
+SLM
+Clave de cifrado no disponible
+2026-03-01 18:35
+Sí
+2026-03-08 07:01
+MDR
+Fallo de verificación
+2026-03-08 10:01
+Sí
+REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+Fecha
+Sistema
+Incidencia
+Corregida
+Copia repetida
+2026-03-13 13:38
+MDR
+Copia incompleta
+2026-03-14 11:38
+Sí
+2026-03-14 03:09
+XIG
+Copia incompleta
+2026-03-14 15:09
+Sí
+2026-03-15 13:59
+SLM
+Soporte lleno
+2026-03-16 10:59
+Sí
+2026-03-16 23:29
+IAM
+Copia incompleta
+2026-03-17 18:29
+Sí
+2026-03-20 08:52
+IAM
+Clave de cifrado no disponible
+2026-03-20 19:52
+Sí
+2026-03-22 10:18
+SUS
+Soporte lleno
+2026-03-22 23:18
+Sí
+2026-03-31 05:15
+SUS
+Fallo de conexión
+2026-03-31 13:15
+Sí
+2026-04-04 02:54
+IAM
+Copia incompleta
+2026-04-04 15:54
+No
+2026-04-04 16:36
+RMG
+Soporte lleno
+2026-04-05 04:36
+Sí
+2026-04-06 01:54
+SLM
+Clave de cifrado no disponible
+2026-04-06 03:54
+Sí
+2026-04-07 18:38
+SLM
+Fallo de verificación
+2026-04-08 15:38
+Sí
+2026-04-08 00:11
+IAM
+Copia incompleta
+2026-04-08 07:11
+Sí
+2026-04-08 03:43
+TLM
+Clave de cifrado no disponible
+2026-04-08 09:43
+Sí
+2026-04-08 21:59
+TLM
+Fallo de verificación
+2026-04-09 18:59
+Sí
+2026-04-15 23:16
+C2L
+Fallo de verificación
+2026-04-16 03:16
+Sí
+2026-04-16 09:06
+SUS
+Copia incompleta
+2026-04-16 17:06
+Sí
+2026-04-17 12:50
+OPC
+Fallo de verificación
+2026-04-17 20:50
+Sí
+2026-04-23 00:46
+OPC
+Clave de cifrado no disponible
+2026-04-23 04:46
+Sí
+2026-04-23 04:07
+MDR
+Fallo de conexión
+2026-04-24 02:07
+Sí
+2026-04-23 08:26
+TLM
+Fallo de verificación
+2026-04-24 01:26
+Sí
+2026-04-23 15:37
+TLM
+Copia incompleta
+2026-04-24 09:37
+Sí
+2026-04-25 12:07
+MDR
+Fallo de verificación
+2026-04-26 02:07
+Sí
+2026-04-26 21:37
+MDR
+Copia incompleta
+2026-04-27 01:37
+Sí
+2026-05-03 07:54
+RMG
+Fallo de conexión
+2026-05-03 22:54
+Sí
+2026-05-07 07:46
+TLM
+Fallo de conexión
+2026-05-07 13:46
+Sí
+2026-05-09 16:18
+SUS
+Copia incompleta
+2026-05-10 02:18
+Sí
+2026-05-10 17:22
+XIG
+Copia incompleta
+2026-05-11 00:22
+Sí
+2026-05-10 20:07
+SLM
+Clave de cifrado no disponible
+2026-05-11 02:07
+Sí
+2026-05-17 02:55
+XIG
+Fallo de verificación
+2026-05-17 13:55
+Sí
+2026-05-19 09:20
+RMG
+Clave de cifrado no disponible
+2026-05-20 02:20
+Sí
+REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Fecha
+Sistema
+Incidencia
+Corregida
+Copia repetida
+2026-05-23 16:49
+XIG
+Fallo de verificación
+2026-05-24 07:49
+Sí
+2026-05-29 15:57
+MDR
+Copia incompleta
+2026-05-30 07:57
+Sí
+2026-05-30 13:57
+RMG
+Fallo de conexión
+2026-05-31 05:57
+Sí
+2026-06-01 03:10
+XIG
+Fallo de conexión
+2026-06-01 08:10
+Sí
+2026-06-01 03:28
+C2L
+Fallo de conexión
+2026-06-01 11:28
+Sí
+2026-06-01 17:20
+SUS
+Clave de cifrado no disponible
+2026-06-02 00:20
+Sí
+2026-06-16 20:21
+C2L
+Copia incompleta
+2026-06-17 10:21
+Sí
+2026-06-16 23:20
+XIG
+Clave de cifrado no disponible
+2026-06-17 19:20
+Sí
+2026-06-24 04:24
+OPC
+Copia incompleta
+2026-06-24 19:24
+Sí
+2026-06-27 23:02
+MDR
+Clave de cifrado no disponible
+2026-06-28 02:02
+No
+2026-07-03 17:08
+MPS
+Soporte lleno
+2026-07-04 00:08
+Sí
+2026-07-05 23:55
+OPC
+Fallo de conexión
+2026-07-06 14:55
+Sí
+2026-07-07 02:20
+MPS
+Fallo de verificación
+2026-07-07 08:20
+Sí
+2026-07-07 14:00
+IAM
+Clave de cifrado no disponible
+2026-07-08 09:00
+Sí
+2026-07-16 02:34
+XIG
+Fallo de conexión
+2026-07-16 09:34
+Sí
+2026-07-17 19:41
+TLM
+Fallo de conexión
+2026-07-17 22:41
+Sí
+2026-07-18 20:31
+SLM
+Soporte lleno
+2026-07-19 15:31
+Sí
+2026-07-19 20:39
+MPS
+Clave de cifrado no disponible
+2026-07-20 18:39
+Sí
+2026-07-19 21:59
+MPS
+Fallo de conexión
+2026-07-20 01:59
+Sí
+2026-07-21 05:25
+C2L
+Soporte lleno
+2026-07-21 14:25
+Sí
+2026-07-23 14:09
+OPC
+Clave de cifrado no disponible
+2026-07-24 01:09
+Sí
+2026-07-23 15:44
+C2L
+Clave de cifrado no disponible
+2026-07-23 23:44
+Sí
+2026-07-26 06:09
+IAM
+Fallo de verificación
+2026-07-26 09:09
+Sí
+2026-07-26 16:52
+OPC
+Fallo de verificación
+2026-07-27 07:52
+Sí
+2026-08-03 13:27
+MDR
+Clave de cifrado no disponible
+2026-08-03 23:27
+Sí
+2026-08-03 22:11
+SUS
+Clave de cifrado no disponible
+2026-08-03 23:11
+Sí
+2026-08-14 03:48
+XIG
+Copia incompleta
+2026-08-14 17:48
+Sí
+2026-08-25 10:12
+XIG
+Copia incompleta
+2026-08-25 12:12
+Sí
+2026-08-25 12:38
+C2L
+Fallo de verificación
+2026-08-25 13:38
+Sí
+2026-09-04 07:27
+SUS
+Clave de cifrado no disponible
+2026-09-05 05:27
+Sí
+REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+Fecha
+Sistema
+Incidencia
+Corregida
+Copia repetida
+2026-09-08 07:16
+RMG
+Copia incompleta
+2026-09-08 18:16
+Sí
+2026-09-12 02:41
+MPS
+Copia incompleta
+2026-09-29 02:41
+Sí
+2026-09-18 12:07
+MDR
+Copia incompleta
+2026-09-18 17:07
+Sí
+4. Copias fuera de línea
+Tabla 3. Copias fuera de línea.
+Sistema
+Última copia fuera de línea
+Soporte
+C2L
+2026-09-30
+Almacenamiento inmutable
+MPS
+2026-04-01
+Cinta en caja fuerte
+MDR
+2026-09-28
+Almacenamiento inmutable
+OPC
+2026-09-25
+Almacenamiento inmutable
+RMG
+2026-09-29
+Cinta en caja fuerte
+TLM
+2026-09-29
+Cinta en caja fuerte
+XIG
+2026-09-29
+Cinta en caja fuerte
+IAM
+—
+No se realiza
+SLM
+2026-09-25
+Cinta en caja fuerte
+SUS
+2026-09-25
+Cinta en caja fuerte
+Fin del documento REG-BKP-2026 v1.0.
+REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

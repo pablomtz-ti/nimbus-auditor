@@ -1,0 +1,252 @@
+{
+  "doc_code": "PR-SEC-012",
+  "doc_code_source": "portada",
+  "title": "Procedimiento de Respuesta a Incidentes de Seguridad de la Información",
+  "subtitle": "",
+  "version": "2.0",
+  "tipo_documento": "",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .230 / .245",
+  "clausulas_declaradas": [
+    "IS.I.OR.220",
+    "IS.I.OR.230",
+    "IS.I.OR.245"
+  ],
+  "family": "00_nucleo",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": null,
+  "cutoff_date": null,
+  "historial": [],
+  "aprobaciones": [],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/00_nucleo/Doc_3_Procedimiento_Respuesta_Incidentes_NIMBUS_SINTETICO.pdf",
+  "file_name": "Doc_3_Procedimiento_Respuesta_Incidentes_NIMBUS_SINTETICO.pdf",
+  "sha256": "277379a46dd605e8afa41ea4ec6d555c3bbc8c004b7c2dffa5dc75ff982ac73f",
+  "url_visor": null,
+  "n_pages": 2,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:20+00:00",
+    "seconds": 2.32,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 60
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "# Procedimiento de Respuesta a Incidentes de Seguridad de la Información\n\nNIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>PR-SEC-012</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesIAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part- IS.I.OR.220 / .230 / .245</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. Organización y contenido ficticios. No\ncontiene información real ni clasificada.\n\n\n## 1. Objeto\n\nEste procedimiento define las actividades de detección, respuesta y gestión de los incidentes de\nseguridad de la información de NIMBUS Aerospace, en desarrollo de la política ISMS-POL-\nNIMBUS y del marco Part-IS.\n\n\n## 2. Alcance\n\nAplica a todos los incidentes de seguridad que afecten a los sistemas dentro del alcance del\nISMS, incluido el GCS de NIMBUS-GCS.\n\n\n## 3. Roles\n\n\n<table>\n<caption>Tabla 1. Roles del procedimiento.</caption>\n<tr>\n<th>Rol</th>\n<th>Responsabilidad en el procedimiento</th>\n</tr>\n<tr>\n<td>Operador de turno</td>\n<td>Lidera la respuesta al incidente y coordina las acciones</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>Es informado de los incidentes y recibe el informe de cierre</td>\n</tr>\n<tr>\n<td>Propietario del sistema</td>\n<td>Aplica las medidas técnicas de contención</td>\n</tr>\n</table>\n\n\n### 4. Clasificación de severidad\n\nLa severidad del incidente se determina según la Tabla 3 de la política ISMS-POL-NIMBUS (alta,\nmedia, baja), que fija los plazos de respuesta aplicables.\n\n<!-- PageBreak -->\n\n\n## 5. Desarrollo del procedimiento\n\n1\\.\nDetección. El evento se detecta por monitorización o por reporte interno y se registra\nen la herramienta de gestión de incidentes.\n\n2\\.\nTriaje y clasificación. El operador de turno clasifica el evento y determina si\nconstituye un incidente y su severidad.\n\n3\\.\nContención. El propietario del sistema aplica las medidas de contención para limitar el\nimpacto.\n\n4\\.\nCierre. Una vez contenido el incidente, se cierra y se documenta en el informe de\nincidente.\n\n\n### 6. Notificación\n\nLos incidentes se comunican internamente al RSI mediante el esquema de reporte interno. El\nRSI valorará, caso por caso, si procede informar a terceros.\n\n\n#### 7. Cierre y lecciones aprendidas\n\nEl informe de cierre recoge la causa, las acciones realizadas y las lecciones aprendidas, que se\ntrasladan a la mejora continua del ISMS.\n\n\n##### 8. Registros\n\nLos informes de incidente se conservan conforme a la política de registros. Los incidentes de\nseveridad baja no se registran.\n\n<!-- PageFooter=\"Fin del documento PR-SEC-012 v2.0.\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este procedimiento define las actividades de detección, respuesta y gestión de los incidentes de seguridad de la información de NIMBUS Aerospace, en desarrollo de la política ISMS-POL-NIMBUS y del marco Part-IS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Aplica a todos los incidentes de seguridad que afecten a los sistemas dentro del alcance del ISMS, incluido el GCS de NIMBUS-GCS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Roles",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Clasificación de severidad",
+      "level": 1,
+      "page": 1,
+      "text": "La severidad del incidente se determina según la Tabla 3 de la política ISMS-POL-NIMBUS (alta, media, baja), que fija los plazos de respuesta aplicables.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Desarrollo del procedimiento",
+      "level": 1,
+      "page": 2,
+      "text": "1. Detección. El evento se detecta por monitorización o por reporte interno y se registra en la herramienta de gestión de incidentes.\n2. Triaje y clasificación. El operador de turno clasifica el evento y determina si constituye un incidente y su severidad.\n3. Contención. El propietario del sistema aplica las medidas de contención para limitar el impacto.\n4. Cierre. Una vez contenido el incidente, se cierra y se documenta en el informe de incidente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Notificación",
+      "level": 1,
+      "page": 2,
+      "text": "Los incidentes se comunican internamente al RSI mediante el esquema de reporte interno. El RSI valorará, caso por caso, si procede informar a terceros.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Cierre y lecciones aprendidas",
+      "level": 1,
+      "page": 2,
+      "text": "El informe de cierre recoge la causa, las acciones realizadas y las lecciones aprendidas, que se trasladan a la mejora continua del ISMS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Registros",
+      "level": 1,
+      "page": 2,
+      "text": "Los informes de incidente se conservan conforme a la política de registros. Los incidentes de severidad baja no se registran.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 1.0032,
+        "y0": 2.2637,
+        "x1": 7.3893,
+        "y1": 4.0238
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "PR-SEC-012"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .230 / .245"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Roles del procedimiento.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.9957,
+        "y0": 7.5261,
+        "x1": 7.4915,
+        "y1": 8.8993
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Responsabilidad en el procedimiento"
+      ],
+      "rows": [
+        {
+          "Rol": "Operador de turno",
+          "Responsabilidad en el procedimiento": "Lidera la respuesta al incidente y coordina las acciones"
+        },
+        {
+          "Rol": "RSI",
+          "Responsabilidad en el procedimiento": "Es informado de los incidentes y recibe el informe de cierre"
+        },
+        {
+          "Rol": "Propietario del sistema",
+          "Responsabilidad en el procedimiento": "Aplica las medidas técnicas de contención"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «Operador de turno»",
+        "Tabla 1 (§3), «RSI»",
+        "Tabla 1 (§3), «Propietario del sistema»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Rol": "texto",
+        "Responsabilidad en el procedimiento": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {}
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL",
+    "ISMS-POL-NIMBUS"
+  ],
+  "known_ids": [
+    "PR-SEC-012"
+  ],
+  "coherencia": [],
+  "personas": [],
+  "cell_reviews": [],
+  "warnings": []
+}

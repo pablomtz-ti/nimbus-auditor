@@ -1,0 +1,229 @@
+<<PAGE 1>>
+Política del Sistema de Gestión de Seguridad de la Información (ISMS)
+NIMBUS Aerospace
+Documento
+ISMS-POL-NIMBUS
+Versión
+4.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO 
+(uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de 
+sistemas no tripulados
+Marco normativo
+Reglamento (UE) 2023/203, Anexo II (Part-
+IS.I.OR)
+Documento de ejemplo generado para el reto. Organización y contenido ficticios. No 
+contiene información real ni clasificada.
+Control del documento
+Versión
+Fecha
+Responsable
+Estado
+2.0
+2025-09-10
+Responsable de 
+Seguridad de la 
+Información
+Aprobado
+3.0
+2026-02-18
+Responsable de 
+Seguridad de la 
+Información
+Aprobado
+3.1
+2026-05-12
+Responsable de 
+Seguridad de la 
+Información
+Aprobado
+4.0
+2026-07-08
+Responsable de 
+Seguridad de la 
+Información
+Aprobado
+1. Alcance y objeto
+Esta política establece el marco de gestión de la seguridad de la información de NIMBUS 
+Aerospace, con el fin de proteger los sistemas de información y datos cuyo compromiso pudiera 
+afectar a la seguridad operacional. Aplica a todas las áreas, sistemas y personal de la 
+organización, así como a los proveedores que traten información de la organización. La política 
+se revisa de forma periódica y tras cambios significativos en la organización o en su entorno de 
+amenazas.
+
+<<PAGE 2>>
+2. Definiciones y acrónimos
+A efectos de esta política se aplican las definiciones del Reglamento (UE) 2023/203. Se entiende 
+por incidente de seguridad de la información todo evento con impacto potencial, real o 
+sospechado, sobre la seguridad operacional. ISMS designa el sistema de gestión de seguridad de 
+la información; autoridad competente, la autoridad de supervisión designada; RSI, el 
+Responsable de Seguridad de la Información.
+3. Roles y responsabilidades
+Las responsabilidades se asignan según la matriz RACI de la Tabla 1 (R = responsable de 
+ejecutar, A = aprueba y rinde cuentas, C = consultado, I = informado).
+Tabla 1. Matriz RACI del ISMS.
+Actividad
+Dirección
+RSI
+Propietarios 
+de sistemas
+Personal
+Aprobación 
+de la política 
+de seguridad
+—
+R
+I
+I
+Evaluación de 
+riesgos
+I
+A
+R
+I
+Tratamiento 
+de riesgos
+I
+A
+R
+I
+Gestión de 
+incidentes
+I
+A
+R
+C
+Reporte 
+interno
+I
+A
+C
+R
+Formación 
+del personal
+I
+A
+I
+R
+Supervisión 
+de 
+proveedores
+I
+A
+R
+I
+4. Política y gobernanza (IS.I.OR.200)
+La dirección respalda el establecimiento, implementación, operación, revisión y mantenimiento 
+de un ISMS proporcionado a la naturaleza y los riesgos de las actividades de la organización, y 
+aprueba la presente política. La dirección designa a un responsable de seguridad de la 
+información con autoridad para gestionar el ISMS, y asigna los recursos necesarios para su 
+funcionamiento. La seguridad de la información se integra en los procesos de la organización.
+5. Evaluación de riesgos (IS.I.OR.205)
+NIMBUS Aerospace identifica y evalúa los riesgos de seguridad de la información con impacto 
+potencial en la seguridad operacional, considerando amenazas, vulnerabilidades y 
+
+<<PAGE 3>>
+consecuencias. La evaluación emplea los criterios de la Tabla 2. La evaluación de riesgos se 
+revisará cada 3 años.
+Tabla 2. Criterios de nivel de riesgo.
+Nivel
+Criterio
+Acción requerida
+Alto
+Impacto severo en la 
+seguridad operacional
+Tratamiento obligatorio e 
+inmediato
+Medio
+Impacto moderado
+Tratamiento planificado
+Bajo
+Impacto limitado
+Seguimiento
+6. Tratamiento de riesgos (IS.I.OR.210)
+Para cada riesgo identificado se definen y aplican medidas de tratamiento proporcionadas al 
+nivel de riesgo. El plan de tratamiento de riesgos se revisa con periodicidad anual y tras 
+cambios significativos en los sistemas. El riesgo residual se somete a aceptación de la dirección 
+antes de la entrada en operación.
+7. Esquema de reporte interno (IS.I.OR.215)
+La organización mantiene un esquema de reporte interno que permite recoger y evaluar 
+eventos de seguridad, identificar incidentes y vulnerabilidades con posible impacto en la 
+seguridad operacional, y distribuir la información resultante a las partes internas pertinentes. 
+El esquema protege la confidencialidad de quien reporta y fomenta una cultura justa de 
+notificación.
+8. Incidentes: detección, respuesta y recuperación (IS.I.OR.220)
+La organización dispone de medios para detectar eventos de seguridad e identificar aquellos 
+que constituyen incidentes. Ante un incidente, se activan los procesos de respuesta, 
+contención y recuperación, con el objetivo de restablecer la operación en un nivel 
+proporcional al impacto en la seguridad operacional. La clasificación de severidad y los plazos 
+asociados se recogen en la Tabla 3. El flujo de tratamiento de incidentes se muestra en la Figura 
+1.
+Tabla 3. Clasificación de severidad de incidentes.
+Severidad
+Descripción
+Plazo de respuesta
+Plazo de notificación 
+externa
+Alta
+Impacto en la 
+seguridad 
+operacional
+4 h
+—
+Media
+Degradación de 
+funciones
+24 h
+72 h
+Baja
+Sin impacto 
+operacional
+72 h
+No aplica
+
+<<PAGE 4>>
+Figura 1. Flujo de respuesta a incidentes de seguridad.
+9. Subcontratación (IS.I.OR.235)
+Las actividades de seguridad de la información podrán externalizarse por completo, 
+transfiriendo la responsabilidad de su cumplimiento al proveedor que las ejecute. Los acuerdos 
+con proveedores recogen los niveles de servicio aplicables y las obligaciones de seguridad.
+10. Personal (IS.I.OR.240)
+La organización asigna personal suficiente para operar y mantener el ISMS. Las funciones de 
+seguridad de la información se asignan a personal de las áreas correspondientes.
+11. Conservación de registros (IS.I.OR.245)
+Los registros derivados de la operación del ISMS se conservan durante 24 meses y se protegen 
+frente a accesos no autorizados, pérdida o alteración. Los periodos de retención por tipo de 
+registro se recogen en la Tabla 4.
+Tabla 4. Periodos de retención de registros.
+Tipo de registro
+Periodo de retención
+Responsable
+Evaluación de riesgos
+24 meses
+RSI
+Registros de incidentes
+6 meses
+RSI
+Registros de formación
+24 meses
+Recursos Humanos
+Registros de cambios
+24 meses
+Propietarios de sistemas
+12. Manual del ISMS (IS.I.OR.250)
+La organización dispone de un manual de gestión de seguridad de la información que describe 
+el ISMS, su alcance y sus procedimientos.
+13. Gestión de cambios (IS.I.OR.255)
+Los cambios en el ISMS se implementan de forma controlada y, posteriormente, se evalúa su 
+impacto en la seguridad de la información. Los cambios se documentan y se comunican a las 
+partes afectadas.
+14. Mejora continua (IS.I.OR.260)
+La organización mejora de forma continua la idoneidad, adecuación y eficacia del ISMS, a partir 
+de los resultados de las revisiones, las auditorías internas, los incidentes y las lecciones 
+aprendidas. El ciclo de mejora del ISMS se muestra en la Figura 2.
+
+<<PAGE 5>>
+Figura 2. Ciclo de mejora del ISMS.
+Fin del extracto ISMS-POL-NIMBUS v4.0.

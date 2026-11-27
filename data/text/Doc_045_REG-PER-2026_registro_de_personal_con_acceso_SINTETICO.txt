@@ -1,0 +1,2013 @@
+<<PAGE 1>>
+Registro de Personal con Acceso
+Altas, bajas y cambios de función — ejercicio 2026
+Documento
+REG-PER-2026
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo (fuente de referencia de personal)
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.240 / .245
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-07-01
+N. Beltrán
+Borrador inicial
+1.0
+2026-10-12
+P. Domingo
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+P. Domingo
+2026-10-12
+Revisado
+M. Arroyo (RSI)
+2026-10-15
+Aprobado
+E. Pascual (Dirección)
+2026-10-18
+1. Objeto
+Este documento es el registro maestro del personal con acceso a los sistemas del ISMS, mantenido por Recursos Humanos. Es la fuente de referencia de altas, bajas
+y cambios de función. Fecha de corte: 2026-09-30.
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 11
+
+<<PAGE 2>>
+Los registros de cuentas (REG-ACC-2026), de formación (REG-FOR-2026) y de claves (REG-KEY-2026) identifican a las personas por el código de empleado de este
+registro.
+2. Registro
+Tabla 1. Personal con acceso.
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1000
+M. Arroyo
+RSI
+SUS
+2025-01-18
+—
+—
+E-1001
+I. Abad
+Administrador
+SLM
+2024-07-17
+—
+—
+E-1002
+V. Navas
+Operador
+OPC
+2024-02-12
+—
+—
+E-1003
+L. Luna
+Mantenimiento
+OPC
+2023-11-04
+—
+—
+E-1004
+N. Zamora
+Operador
+IAM
+2025-08-09
+—
+—
+E-1005
+E. Yáñez
+Analista
+OPC
+2024-11-19
+2026-07-18 09:48
+Baja
+E-1006
+A. Espinosa
+Operador
+MPS
+2024-05-17
+—
+—
+E-1007
+V. Ibáñez
+Operador
+TLM
+2023-10-26
+—
+—
+E-1008
+H. Pardo
+Analista
+RMG
+2023-03-19
+—
+—
+E-1009
+G. Espinosa
+Mantenimiento
+SLM
+2023-09-06
+2026-05-23 06:54
+Baja
+E-1010
+N. Blanco
+Operador
+C2L
+2025-12-29
+2026-07-20 22:07
+Cambio de función
+E-1011
+N. Herrera
+Operador
+XIG
+2023-05-08
+2026-06-04 12:00
+Baja
+E-1012
+G. Pardo
+Administrador
+SLM
+2022-04-11
+2026-05-31 19:40
+Cambio de función
+E-1013
+H. Soler
+Analista
+XIG
+2021-04-09
+—
+—
+E-1014
+M. Ibáñez
+Administrador
+MPS
+2021-06-13
+—
+—
+E-1015
+G. Esteban
+Administrador
+MDR
+2023-04-21
+—
+—
+E-1016
+R. Pardo
+Analista
+OPC
+2022-06-12
+—
+—
+E-1017
+O. Bravo
+Mantenimiento
+XIG
+2021-12-18
+—
+—
+E-1018
+H. Sanz
+Operador
+TLM
+2024-06-15
+—
+—
+E-1019
+V. Sanz
+Administrador
+SUS
+2025-03-13
+—
+—
+E-1020
+A. Esteban
+Analista
+IAM
+2024-11-29
+—
+—
+E-1021
+T. Esteban
+Mantenimiento
+IAM
+2021-05-22
+—
+—
+E-1022
+V. Mora
+Analista
+C2L
+2025-10-21
+—
+—
+E-1023
+E. Arias
+Planificador
+SUS
+2023-08-27
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 11
+
+<<PAGE 3>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1024
+S. Bermejo
+Operador
+IAM
+2025-08-25
+—
+—
+E-1025
+P. Pardo
+Operador
+MPS
+2025-05-19
+—
+—
+E-1026
+V. Lozano
+Administrador
+OPC
+2022-08-20
+—
+—
+E-1027
+I. Soler
+Planificador
+MPS
+2021-03-11
+—
+—
+E-1028
+S. Luna
+Operador
+XIG
+2025-05-08
+—
+—
+E-1029
+J. Marín
+Administrador
+IAM
+2021-03-25
+2026-08-10 13:04
+Baja
+E-1030
+J. Otero
+Operador
+IAM
+2021-04-09
+—
+—
+E-1031
+H. Campos
+Administrador
+C2L
+2024-04-24
+—
+—
+E-1032
+C. Guerrero
+Planificador
+SLM
+2024-05-07
+—
+—
+E-1033
+J. Franco
+Planificador
+TLM
+2024-01-13
+—
+—
+E-1034
+T. Urbano
+Planificador
+MPS
+2026-01-15
+—
+—
+E-1035
+C. Jaén
+Operador
+OPC
+2024-08-04
+—
+—
+E-1036
+G. Vega
+Mantenimiento
+TLM
+2025-08-20
+2026-07-04 16:22
+Baja
+E-1037
+G. Franco
+Operador
+RMG
+2022-09-29
+—
+—
+E-1038
+L. Sanz
+Administrador
+SLM
+2024-06-11
+—
+—
+E-1039
+V. Abad
+Planificador
+C2L
+2025-03-15
+—
+—
+E-1040
+O. Flores
+Operador
+RMG
+2023-10-26
+—
+—
+E-1041
+N. Bermejo
+Mantenimiento
+C2L
+2024-01-22
+—
+—
+E-1042
+H. Quintana
+Mantenimiento
+SLM
+2021-11-28
+—
+—
+E-1043
+A. Herrera
+Operador
+XIG
+2024-03-26
+—
+—
+E-1044
+G. Urbano
+Analista
+IAM
+2023-05-14
+—
+—
+E-1045
+M. Jaén
+Operador
+TLM
+2022-06-01
+2026-06-12 21:55
+Baja
+E-1046
+R. Trujillo
+Planificador
+MDR
+2024-05-08
+—
+—
+E-1047
+M. Sanz
+Operador
+SLM
+2022-01-09
+—
+—
+E-1048
+I. Lozano
+Planificador
+IAM
+2021-09-27
+—
+—
+E-1049
+T. Tapia
+Administrador
+OPC
+2023-09-16
+—
+—
+E-1050
+A. Ibáñez
+Operador
+SUS
+2022-05-29
+—
+—
+E-1051
+E. Lozano
+Analista
+TLM
+2023-12-13
+—
+—
+E-1052
+P. Yáñez
+Administrador
+RMG
+2022-06-27
+—
+—
+E-1053
+D. Ortega
+Analista
+XIG
+2022-10-20
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 11
+
+<<PAGE 4>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1054
+P. Gallego
+Administrador
+TLM
+2021-07-29
+—
+—
+E-1055
+D. Sanz
+Operador
+MPS
+2025-04-10
+—
+—
+E-1056
+L. Zamora
+Planificador
+XIG
+2021-05-02
+—
+—
+E-1057
+D. Vega
+Administrador
+IAM
+2022-01-21
+—
+—
+E-1058
+P. Luna
+Administrador
+RMG
+2025-09-08
+2026-08-01 08:29
+Baja
+E-1059
+D. Arias
+Operador
+OPC
+2025-09-29
+—
+—
+E-1060
+B. Aguirre
+Analista
+SLM
+2024-03-02
+—
+—
+E-1061
+O. Pardo
+Administrador
+XIG
+2023-02-03
+—
+—
+E-1062
+C. Gil
+Operador
+SLM
+2023-08-05
+—
+—
+E-1063
+B. Ramos
+Administrador
+SUS
+2024-12-28
+2026-07-25 17:57
+Cambio de función
+E-1064
+O. Jaén
+Mantenimiento
+SLM
+2021-03-09
+—
+—
+E-1065
+O. Quintana
+Operador
+C2L
+2022-05-12
+—
+—
+E-1066
+S. Ibáñez
+Operador
+MPS
+2026-02-25
+—
+—
+E-1067
+G. Flores
+Planificador
+TLM
+2025-11-16
+2026-01-30 14:14
+Cambio de función
+E-1068
+E. Bravo
+Planificador
+TLM
+2025-11-25
+—
+—
+E-1069
+P. Sanz
+Planificador
+XIG
+2025-11-30
+—
+—
+E-1070
+R. Urbano
+Administrador
+XIG
+2023-10-09
+—
+—
+E-1071
+F. Delgado
+Operador
+MPS
+2022-05-05
+—
+—
+E-1072
+A. Urbano
+Planificador
+MPS
+2024-09-29
+—
+—
+E-1073
+E. Urbano
+Operador
+IAM
+2022-05-31
+—
+—
+E-1074
+F. Arias
+Mantenimiento
+C2L
+2025-11-18
+—
+—
+E-1075
+S. Campos
+Administrador
+OPC
+2025-02-04
+—
+—
+E-1076
+S. Pardo
+Analista
+TLM
+2024-05-13
+—
+—
+E-1077
+D. Trujillo
+Operador
+XIG
+2021-11-06
+—
+—
+E-1078
+D. Gil
+Operador
+SLM
+2023-04-19
+—
+—
+E-1079
+D. Díez
+Planificador
+TLM
+2025-10-30
+—
+—
+E-1080
+H. Nieto
+Administrador
+RMG
+2023-05-02
+—
+—
+E-1081
+E. Franco
+Planificador
+MDR
+2021-11-26
+—
+—
+E-1082
+P. Campos
+Planificador
+RMG
+2023-04-30
+—
+—
+E-1083
+B. Pardo
+Mantenimiento
+XIG
+2025-11-05
+2026-09-09 19:00
+Baja
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 11
+
+<<PAGE 5>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1084
+R. Calvo
+Operador
+C2L
+2023-06-30
+—
+—
+E-1085
+D. Franco
+Operador
+OPC
+2025-03-01
+—
+—
+E-1086
+V. Duran
+Operador
+OPC
+2022-06-16
+2026-05-13 02:23
+Baja
+E-1087
+A. Abad
+Planificador
+XIG
+2021-09-26
+2026-05-21 09:14
+Cambio de función
+E-1088
+V. Blanco
+Planificador
+RMG
+2021-06-16
+—
+—
+E-1089
+G. Ortega
+Planificador
+RMG
+2026-01-27
+—
+—
+E-1090
+J. Ortega
+Analista
+IAM
+2023-06-01
+—
+—
+E-1091
+H. Gil
+Operador
+SUS
+2025-06-23
+—
+—
+E-1092
+R. Cano
+Planificador
+RMG
+2022-07-21
+—
+—
+E-1093
+N. Bravo
+Operador
+OPC
+2021-03-13
+—
+—
+E-1094
+T. Arias
+Analista
+TLM
+2023-12-16
+—
+—
+E-1095
+A. Prieto
+Administrador
+OPC
+2021-09-10
+—
+—
+E-1096
+D. Luna
+Planificador
+OPC
+2023-12-28
+—
+—
+E-1097
+A. Navas
+Planificador
+OPC
+2022-10-10
+—
+—
+E-1098
+I. Jaén
+Mantenimiento
+OPC
+2021-12-17
+—
+—
+E-1099
+C. Rubio
+Mantenimiento
+SLM
+2023-09-27
+2026-03-23 06:29
+Baja
+E-1100
+O. Navas
+Mantenimiento
+C2L
+2022-02-02
+2026-07-09 23:42
+Baja
+E-1101
+H. Vega
+Mantenimiento
+TLM
+2025-09-05
+2026-08-25 13:06
+Cambio de función
+E-1102
+M. Blanco
+Operador
+SLM
+2024-07-29
+—
+—
+E-1103
+S. Rubio
+Mantenimiento
+TLM
+2023-01-05
+—
+—
+E-1104
+P. Guerrero
+Mantenimiento
+SUS
+2022-12-14
+—
+—
+E-1105
+E. Aguirre
+Operador
+XIG
+2024-08-01
+—
+—
+E-1106
+O. Fuentes
+Operador
+IAM
+2021-05-21
+—
+—
+E-1107
+V. Valle
+Mantenimiento
+SLM
+2024-01-23
+—
+—
+E-1108
+H. Espinosa
+Analista
+C2L
+2024-12-22
+—
+—
+E-1109
+D. Soler
+Operador
+C2L
+2025-08-04
+—
+—
+E-1110
+B. Abad
+Analista
+IAM
+2024-12-04
+—
+—
+E-1111
+L. Soler
+Planificador
+MPS
+2021-09-08
+—
+—
+E-1112
+J. Pardo
+Operador
+MPS
+2024-10-31
+2026-04-25 22:41
+Baja
+E-1113
+T. Quintana
+Planificador
+MDR
+2024-04-09
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 11
+
+<<PAGE 6>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1114
+E. Díez
+Mantenimiento
+TLM
+2025-03-09
+—
+—
+E-1115
+T. Cano
+Administrador
+IAM
+2021-03-26
+—
+—
+E-1116
+M. Abad
+Mantenimiento
+MDR
+2024-06-01
+2026-01-11 09:36
+Cambio de función
+E-1117
+O. Calvo
+Administrador
+OPC
+2023-02-26
+—
+—
+E-1118
+F. Duran
+Mantenimiento
+SLM
+2023-05-05
+—
+—
+E-1119
+B. Sanz
+Operador
+SUS
+2025-12-27
+—
+—
+E-1120
+C. Valle
+Administrador
+TLM
+2024-09-22
+—
+—
+E-1121
+N. Flores
+Operador
+SLM
+2025-11-04
+—
+—
+E-1122
+V. Esteban
+Administrador
+MPS
+2023-09-24
+—
+—
+E-1123
+D. Cano
+Mantenimiento
+SLM
+2023-07-04
+—
+—
+E-1124
+L. Mora
+Operador
+TLM
+2023-05-17
+—
+—
+E-1125
+J. Ibáñez
+Operador
+TLM
+2025-05-21
+—
+—
+E-1126
+L. Campos
+Operador
+SLM
+2022-06-05
+2026-08-25 15:43
+Cambio de función
+E-1127
+C. Izquierdo
+Analista
+SUS
+2023-01-15
+—
+—
+E-1128
+R. Arias
+Operador
+MDR
+2023-11-27
+—
+—
+E-1129
+C. Cano
+Planificador
+MDR
+2022-03-27
+—
+—
+E-1130
+T. Bravo
+Administrador
+XIG
+2024-02-26
+2026-05-30 21:55
+Cambio de función
+E-1131
+M. Prieto
+Operador
+IAM
+2024-11-17
+—
+—
+E-1132
+E. Espinosa
+Operador
+OPC
+2025-01-08
+—
+—
+E-1133
+P. Nieto
+Mantenimiento
+MPS
+2023-11-07
+—
+—
+E-1134
+B. Valle
+Analista
+TLM
+2021-07-11
+—
+—
+E-1135
+P. Díez
+Operador
+MDR
+2023-04-30
+2026-03-12 11:57
+Baja
+E-1136
+C. Zamora
+Operador
+XIG
+2025-11-15
+—
+—
+E-1137
+O. Izquierdo
+Analista
+TLM
+2025-08-25
+—
+—
+E-1138
+C. Ramos
+Mantenimiento
+TLM
+2024-12-23
+—
+—
+E-1139
+P. Marín
+Mantenimiento
+MPS
+2022-08-21
+—
+—
+E-1140
+G. Calvo
+Operador
+IAM
+2023-12-17
+2026-08-01 18:55
+Baja
+E-1141
+V. Guerrero
+Operador
+MPS
+2022-02-27
+—
+—
+E-1142
+R. Prieto
+Mantenimiento
+MPS
+2025-08-02
+—
+—
+E-1143
+L. Bravo
+Operador
+MPS
+2024-11-05
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 11
+
+<<PAGE 7>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1144
+P. Esteban
+Analista
+C2L
+2021-07-05
+—
+—
+E-1145
+H. Esteban
+Mantenimiento
+IAM
+2024-09-30
+—
+—
+E-1146
+E. Marín
+Operador
+SLM
+2021-01-19
+—
+—
+E-1147
+P. Lorenzo
+Operador
+MPS
+2025-02-18
+—
+—
+E-1148
+P. Navas
+Administrador
+RMG
+2026-01-08
+—
+—
+E-1149
+M. Rubio
+Analista
+MPS
+2022-01-15
+—
+—
+E-1150
+I. Izquierdo
+Administrador
+MDR
+2025-10-12
+—
+—
+E-1151
+O. Soler
+Operador
+C2L
+2024-02-11
+—
+—
+E-1152
+M. Bravo
+Operador
+MDR
+2023-03-06
+—
+—
+E-1153
+E. Ortega
+Operador
+XIG
+2024-08-04
+—
+—
+E-1154
+H. Calvo
+Planificador
+SUS
+2022-10-06
+2026-03-03 04:43
+Baja
+E-1155
+C. Duran
+Analista
+TLM
+2021-09-11
+—
+—
+E-1156
+J. Trujillo
+Operador
+RMG
+2021-08-08
+—
+—
+E-1157
+R. Otero
+Analista
+OPC
+2026-02-21
+—
+—
+E-1158
+F. Otero
+Planificador
+IAM
+2023-10-29
+2026-04-27 21:01
+Cambio de función
+E-1159
+G. Mora
+Planificador
+SUS
+2022-05-27
+—
+—
+E-1160
+S. Franco
+Administrador
+C2L
+2021-11-15
+—
+—
+E-1161
+B. Lozano
+Analista
+SUS
+2022-06-11
+2026-08-11 12:50
+Cambio de función
+E-1162
+O. Hidalgo
+Operador
+IAM
+2024-12-10
+—
+—
+E-1163
+M. Hidalgo
+Administrador
+MDR
+2022-09-06
+—
+—
+E-1164
+M. Guerrero
+Planificador
+TLM
+2024-05-22
+2026-05-11 07:33
+Baja
+E-1165
+H. Cano
+Planificador
+TLM
+2021-05-07
+—
+—
+E-1166
+D. Herrera
+Planificador
+SUS
+2025-05-24
+—
+—
+E-1167
+J. Tapia
+Mantenimiento
+TLM
+2025-10-30
+—
+—
+E-1168
+E. Quintana
+Planificador
+TLM
+2022-04-12
+—
+—
+E-1169
+T. Valle
+Analista
+SUS
+2024-12-29
+—
+—
+E-1170
+T. Jaén
+Operador
+SUS
+2024-05-21
+—
+—
+E-1171
+H. Rubio
+Analista
+MDR
+2025-05-24
+—
+—
+E-1172
+J. Cano
+Analista
+C2L
+2022-11-12
+—
+—
+E-1173
+P. Fuentes
+Analista
+RMG
+2026-01-14
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 11
+
+<<PAGE 8>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1174
+P. Herrera
+Administrador
+TLM
+2021-11-22
+—
+—
+E-1175
+E. Delgado
+Administrador
+TLM
+2021-12-04
+—
+—
+E-1176
+H. Arias
+Operador
+SLM
+2023-12-10
+—
+—
+E-1177
+N. Ortega
+Operador
+OPC
+2022-09-21
+2026-08-20 08:06
+Cambio de función
+E-1178
+I. Luna
+Mantenimiento
+RMG
+2023-04-13
+2026-03-11 18:56
+Cambio de función
+E-1179
+N. Fuentes
+Operador
+C2L
+2024-08-01
+2026-02-26 09:45
+Cambio de función
+E-1180
+T. Nieto
+Administrador
+MDR
+2026-02-07
+—
+—
+E-1181
+P. Valle
+Operador
+SUS
+2023-08-14
+2026-06-04 05:16
+Baja
+E-1182
+V. Luna
+Operador
+SUS
+2024-10-31
+—
+—
+E-1183
+G. Aguirre
+Analista
+SLM
+2021-04-11
+2026-07-19 23:37
+Cambio de función
+E-1184
+J. Esteban
+Operador
+IAM
+2021-04-09
+—
+—
+E-1185
+P. Delgado
+Operador
+RMG
+2024-03-19
+—
+—
+E-1186
+V. Campos
+Operador
+MPS
+2025-07-04
+—
+—
+E-1187
+N. Izquierdo
+Operador
+IAM
+2025-08-20
+—
+—
+E-1188
+B. Cano
+Mantenimiento
+XIG
+2024-10-21
+—
+—
+E-1189
+M. Lozano
+Mantenimiento
+C2L
+2021-06-15
+—
+—
+E-1190
+A. Trujillo
+Planificador
+SUS
+2024-11-19
+—
+—
+E-1191
+O. Sanz
+Operador
+XIG
+2025-04-26
+—
+—
+E-1192
+E. Gallego
+Mantenimiento
+RMG
+2022-12-25
+—
+—
+E-1193
+N. Trujillo
+Planificador
+MPS
+2021-05-26
+—
+—
+E-1194
+R. Sanz
+Administrador
+SUS
+2021-03-18
+2026-07-30 23:58
+Baja
+E-1195
+N. Franco
+Analista
+SUS
+2025-06-14
+—
+—
+E-1196
+B. Mora
+Mantenimiento
+SUS
+2024-01-29
+—
+—
+E-1197
+E. Hidalgo
+Analista
+SLM
+2025-06-21
+—
+—
+E-1198
+B. Duran
+Analista
+TLM
+2025-02-16
+—
+—
+E-1199
+V. Fuentes
+Operador
+SUS
+2022-04-21
+—
+—
+E-1200
+B. Herrera
+Administrador
+MDR
+2022-12-30
+2026-05-04 16:22
+Cambio de función
+E-1201
+T. Díez
+Analista
+TLM
+2021-05-31
+—
+—
+E-1202
+M. Quintana
+Mantenimiento
+XIG
+2023-12-17
+—
+—
+E-1203
+N. Vega
+Mantenimiento
+XIG
+2021-08-28
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 11
+
+<<PAGE 9>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1204
+R. Duran
+Operador
+MDR
+2023-09-06
+2026-06-29 09:45
+Cambio de función
+E-1205
+J. Quintana
+Analista
+XIG
+2021-11-07
+2026-02-23 04:16
+Baja
+E-1206
+G. Luna
+Operador
+XIG
+2025-08-23
+—
+—
+E-1207
+D. Ibáñez
+Operador
+MPS
+2021-10-11
+—
+—
+E-1208
+G. Lozano
+Planificador
+C2L
+2021-07-21
+2026-01-24 16:34
+Baja
+E-1209
+V. Espinosa
+Administrador
+SLM
+2022-01-22
+2026-05-05 18:42
+Baja
+E-1210
+M. Arias
+Mantenimiento
+TLM
+2024-02-23
+—
+—
+E-1211
+I. Blanco
+Administrador
+SLM
+2021-09-06
+—
+—
+E-1212
+N. Valle
+Analista
+MPS
+2023-11-12
+—
+—
+E-1213
+H. Aguirre
+Operador
+SUS
+2021-11-03
+—
+—
+E-1214
+V. Delgado
+Operador
+IAM
+2025-12-12
+—
+—
+E-1215
+G. Bermejo
+Mantenimiento
+RMG
+2026-01-14
+—
+—
+E-1216
+H. Lorenzo
+Analista
+TLM
+2025-02-18
+—
+—
+E-1217
+V. Vega
+Operador
+MDR
+2021-12-06
+—
+—
+E-1218
+B. Guerrero
+Administrador
+C2L
+2022-06-15
+—
+—
+E-1219
+I. Flores
+Operador
+C2L
+2022-04-10
+—
+—
+E-1220
+D. Fuentes
+Analista
+MDR
+2021-09-16
+—
+—
+E-1221
+D. Otero
+Administrador
+MPS
+2021-08-25
+—
+—
+E-1222
+V. Cano
+Analista
+C2L
+2021-06-23
+—
+—
+E-1223
+L. Cano
+Analista
+OPC
+2022-06-12
+—
+—
+E-1224
+G. Díez
+Operador
+IAM
+2024-10-13
+—
+—
+E-1225
+S. Trujillo
+Administrador
+RMG
+2024-01-26
+—
+—
+E-1226
+T. Trujillo
+Mantenimiento
+MPS
+2025-01-19
+—
+—
+E-1227
+M. Esteban
+Analista
+IAM
+2024-07-01
+—
+—
+E-1228
+S. Quintana
+Operador
+TLM
+2022-02-14
+2026-04-23 08:30
+Baja
+E-1229
+F. Zamora
+Analista
+OPC
+2023-01-21
+—
+—
+E-1230
+T. Rubio
+Analista
+XIG
+2021-08-29
+2026-05-05 23:33
+Baja
+E-1231
+B. Calvo
+Operador
+SUS
+2021-11-21
+—
+—
+E-1232
+J. Rubio
+Administrador
+TLM
+2024-10-29
+—
+—
+E-1233
+O. Díez
+Administrador
+RMG
+2021-04-03
+2026-05-01 17:37
+Baja
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 11
+
+<<PAGE 10>>
+Empleado
+Nombre
+Rol
+Sistema
+Alta
+Baja o cambio de función
+Tipo
+E-1234
+I. Herrera
+Planificador
+XIG
+2021-02-02
+—
+—
+E-1235
+C. Quintana
+Analista
+OPC
+2023-07-14
+—
+—
+E-1236
+G. Lorenzo
+Operador
+MPS
+2026-02-06
+—
+—
+E-1237
+A. Rubio
+Operador
+MDR
+2025-04-15
+—
+—
+E-1238
+F. Lozano
+Operador
+OPC
+2021-07-24
+—
+—
+E-1239
+B. Quintana
+Operador
+SUS
+2021-07-17
+—
+—
+E-1240
+P. Jaén
+Planificador
+SLM
+2023-02-07
+2026-07-09 19:20
+Cambio de función
+E-1241
+S. Blanco
+Operador
+OPC
+2021-10-25
+—
+—
+E-1242
+D. Bermejo
+Analista
+RMG
+2025-10-25
+—
+—
+E-1243
+B. Rubio
+Planificador
+SLM
+2021-06-07
+2026-04-15 13:20
+Cambio de función
+E-1244
+G. Gil
+Administrador
+SLM
+2023-12-04
+—
+—
+E-1245
+R. Fuentes
+Operador
+IAM
+2025-12-18
+—
+—
+E-1246
+E. Otero
+Administrador
+SUS
+2024-05-31
+—
+—
+E-1247
+A. Hidalgo
+Planificador
+IAM
+2022-10-19
+—
+—
+E-1248
+T. Gallego
+Operador
+TLM
+2025-09-08
+—
+—
+E-1249
+F. Díez
+Planificador
+RMG
+2025-11-02
+2026-04-27 06:50
+Cambio de función
+E-1250
+C. Ibáñez
+Analista
+C2L
+2025-02-25
+—
+—
+E-1251
+P. Quintana
+Analista
+SLM
+2023-09-17
+—
+—
+E-1252
+D. Campos
+Operador
+TLM
+2023-08-10
+—
+—
+E-1253
+H. Blanco
+Administrador
+SLM
+2022-07-13
+2026-01-22 23:28
+Baja
+E-1254
+E. Rubio
+Mantenimiento
+OPC
+2025-06-25
+—
+—
+E-1255
+F. Jaén
+Administrador
+RMG
+2024-05-22
+—
+—
+E-1256
+R. Marín
+Planificador
+SUS
+2021-08-30
+2026-04-30 04:55
+Cambio de función
+E-1257
+E. Lorenzo
+Mantenimiento
+RMG
+2021-08-20
+2026-05-06 02:50
+Cambio de función
+E-1258
+A. Delgado
+Planificador
+MPS
+2025-11-14
+2026-05-25 12:43
+Cambio de función
+E-1259
+C. Esteban
+Mantenimiento
+C2L
+2021-01-29
+2026-01-24 14:33
+Baja
+E-1260
+R. Campos
+Operador
+IAM
+2022-11-17
+—
+—
+E-1261
+P. Izquierdo
+Operador
+RMG
+2023-08-24
+2026-01-24 10:55
+Cambio de función
+E-1262
+O. Esteban
+Operador
+MDR
+2022-06-19
+—
+—
+E-1263
+O. Vega
+Analista
+OPC
+2021-09-03
+—
+—
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 10 de 11
+
+<<PAGE 11>>
+3. Resumen
+Tabla 2. Resumen de la plantilla.
+Concepto
+Número
+Personas registradas
+264
+Bajas y cambios de función en 2026
+50
+Personas activas en la fecha de corte
+214
+Fin del documento REG-PER-2026 v1.0.
+REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 11 de 11

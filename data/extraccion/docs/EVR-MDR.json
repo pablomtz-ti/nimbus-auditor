@@ -1,0 +1,1798 @@
+{
+  "doc_code": "EVR-MDR",
+  "doc_code_source": "portada",
+  "title": "Informe de Evaluación de Riesgos de Seguridad Repositorio de datos de misión (MDR)",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de evaluación de riesgos",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210",
+  "clausulas_declaradas": [
+    "IS.I.OR.205",
+    "IS.I.OR.210"
+  ],
+  "family": "08_evaluaciones_de_riesgos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": "MDR",
+  "doc_date": "2026-06-03",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-02-12",
+      "autor": "I. Tejada",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-05-28",
+      "autor": "F. Quiroga",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "F. Quiroga",
+      "fecha": "2026-05-28"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-05-31"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-06-03"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/08_evaluaciones_de_riesgos/Doc_065_EVR-MDR_informe_de_evaluacion_de_riesgos_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_065_EVR-MDR_informe_de_evaluacion_de_riesgos_de_seguridad_SINTETICO.pdf",
+  "sha256": "b7d7b0d5dc6a42171f9f052f2dcbbc0389f0337b01f2f3c803f92a1309229d63",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:42+00:00",
+    "seconds": 3.26,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1199,
+      "cambiados": 4,
+      "columnas_separadas": 4
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"EVR-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Informe de Evaluación de Riesgos de Seguridad Repositorio de datos de misión (MDR)\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>EVR-MDR</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de evaluación de riesgos</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-02-12</td>\n<td>I. Tejada</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-05-28</td>\n<td>F. Quiroga</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>F. Quiroga</td>\n<td>2026-05-28</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-05-31</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-06-03</td>\n</tr>\n</table>\n\n\n## 1. Objeto y alcance\n\nEste informe recoge la evaluación de riesgos de seguridad de la información de: Repositorio de datos de misión (MDR). Se ha realizado conforme a PR-SEC-025.\n\n<!-- PageNumber=\"Página 1 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"EVR-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nFecha de esta evaluación: 2026-05-28. Fecha de la evaluación anterior: 2025-06-13.\n\n\n## 2. Metodología\n\nEl nivel de riesgo es el producto de la probabilidad (P, de 1 a 5) por el impacto en la seguridad operacional (I, de 1 a 5). Un valor igual o superior a 15 es Alto, entre 8\ny 14 es Medio y por debajo de 8 es Bajo. Los riesgos altos no se aceptan sin tratamiento. El riesgo residual se calcula con la probabilidad y el impacto previstos tras el\ntratamiento y nunca supera al inherente. El riesgo residual lo acepta la dirección.\n\n\n<table>\n<caption>Tabla 1. Escalas de valoración.</caption>\n<tr>\n<th>Valor</th>\n<th>Probabilidad</th>\n<th>Impacto en la seguridad operacional</th>\n</tr>\n<tr>\n<td>1</td>\n<td>Muy improbable</td>\n<td>Sin efecto</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Improbable</td>\n<td>Molestia operativa</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Posible</td>\n<td>Reducción de márgenes</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Probable</td>\n<td>Reducción significativa de márgenes</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Muy probable</td>\n<td>Pérdida de control o de separación</td>\n</tr>\n</table>\n\n\n## 3. Interfaces con otras organizaciones\n\nEn esta evaluación no se han considerado las interfaces con otras organizaciones, por entenderse que sus riesgos corresponden a cada una de ellas.\n\n\n## 4. Inventario de activos\n\n\n<table>\n<caption>Tabla 2. Activos evaluados.</caption>\n<tr>\n<th colspan=\"2\">ID Activo</th>\n<th>Propietario Criticidad</th>\n</tr>\n<tr>\n<td>A-01</td>\n<td>Base de datos</td>\n<td>L. Zabala Media</td>\n</tr>\n<tr>\n<td>A-02</td>\n<td>Copias de seguridad</td>\n<td>U. Iglesias Alta</td>\n</tr>\n<tr>\n<td>A-03</td>\n<td>Servidor principal</td>\n<td>X. Montiel Alta</td>\n</tr>\n<tr>\n<td>A-04</td>\n<td>Estaciones de trabajo</td>\n<td>G. Rivas Media</td>\n</tr>\n<tr>\n<td>A-05</td>\n<td>Enlace de comunicaciones</td>\n<td>G. Rivas Alta</td>\n</tr>\n<tr>\n<td>A-06</td>\n<td>Documentación de diseño</td>\n<td>D. Ochoa Media</td>\n</tr>\n<tr>\n<td>A-07</td>\n<td>Software de aplicación</td>\n<td>S. Gallardo Alta</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"EVR-MDR v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Activo</th>\n<th>Propietario Criticidad</th>\n</tr>\n<tr>\n<td>A-08</td>\n<td>Registros de auditoría</td>\n<td>F. Quiroga Alta</td>\n</tr>\n<tr>\n<td>A-09</td>\n<td>Cuentas privilegiadas</td>\n<td>T. Herrero Alta</td>\n</tr>\n<tr>\n<td>A-10</td>\n<td>Módulo criptográfico</td>\n<td>Q. Echeverría Media</td>\n</tr>\n</table>\n\n\n## 5. Registro de riesgos\n\n\n<table>\n<caption>Tabla 3. Registro de riesgos.</caption>\n<tr>\n<th>ID</th>\n<th>Activo</th>\n<th>Amenaza</th>\n<th>P</th>\n<th>I</th>\n<th>Nivel</th>\n<th>Tratamiento</th>\n<th>Responsable</th>\n<th>Plazo</th>\n<th>Estado</th>\n<th>P res.</th>\n<th>I res.</th>\n<th>Residual</th>\n</tr>\n<tr>\n<td>R-01</td>\n<td>Estaciones de trabajo</td>\n<td>Código malicioso</td>\n<td>5</td>\n<td>4</td>\n<td>Alto</td>\n<td>Segmentación de red</td>\n<td>F. Quiroga</td>\n<td>2026-07-27</td>\n<td>Planificado</td>\n<td>3</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-02</td>\n<td>Sistema de climatización de sala</td>\n<td>Pérdida de datos</td>\n<td>2</td>\n<td>4</td>\n<td>Medio</td>\n<td>Copias y prueba de restauración</td>\n<td>G. Rivas</td>\n<td>2026-07-18</td>\n<td>Planificado</td>\n<td>1</td>\n<td>4</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-03</td>\n<td>Estaciones de trabajo</td>\n<td>Código malicioso</td>\n<td>4</td>\n<td>3</td>\n<td>Medio</td>\n<td>Segmentación de red</td>\n<td>Z. Olmedo</td>\n<td>2026-08-01</td>\n<td>Planificado</td>\n<td>2</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-04</td>\n<td>Software de aplicación</td>\n<td>Fallo de un proveedor</td>\n<td>2</td>\n<td>5</td>\n<td>Medio</td>\n<td>Cláusulas contractuales y auditoría</td>\n<td>L. Zabala</td>\n<td>2026-06-21</td>\n<td>Planificado</td>\n<td>1</td>\n<td>5</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-05</td>\n<td>Copias de seguridad</td>\n<td>Código malicioso</td>\n<td>3</td>\n<td>5</td>\n<td>Alto</td>\n<td>Segmentación de red</td>\n<td>W. Lara</td>\n<td>2026-08-06</td>\n<td>Planificado</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-06</td>\n<td>Servidor principal</td>\n<td>Código malicioso</td>\n<td>3</td>\n<td>4</td>\n<td>Medio</td>\n<td>Segmentación de red</td>\n<td>V. Jurado</td>\n<td>2026-09-30</td>\n<td>Planificado</td>\n<td>2</td>\n<td>4</td>\n<td>Medio</td>\n</tr>\n<tr>\n<td>R-07</td>\n<td>Documentación de diseño</td>\n<td>Pérdida de datos</td>\n<td>4</td>\n<td>5</td>\n<td>Medio</td>\n<td>Copias y prueba de restauración</td>\n<td>L. Zabala</td>\n<td>2026-10-13</td>\n<td>Planificado</td>\n<td>2</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-08</td>\n<td>Estaciones de trabajo</td>\n<td>Error humano</td>\n<td>3</td>\n<td>3</td>\n<td>Medio</td>\n<td>Formación</td>\n<td>J. Uriarte</td>\n<td>2026-10-25</td>\n<td>En curso</td>\n<td>2</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-09</td>\n<td>Base de datos</td>\n<td>Error humano</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n<td>Formación</td>\n<td>M. Arroyo</td>\n<td>2026-09-20</td>\n<td>Planificado</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-10</td>\n<td>Copias de seguridad</td>\n<td>Fallo de un proveedor</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n<td>Cláusulas contractuales y auditoría</td>\n<td>B. Lozano</td>\n<td>2025-09-21</td>\n<td>Planificado</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-11</td>\n<td>Servidor principal</td>\n<td>Denegación de servicio</td>\n<td>4</td>\n<td>4</td>\n<td>Alto</td>\n<td>Redundancia</td>\n<td>N. Beltrán</td>\n<td>2026-07-03</td>\n<td>Planificado</td>\n<td>2</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-12</td>\n<td>Registros de auditoría</td>\n<td>Pérdida de datos</td>\n<td>3</td>\n<td>3</td>\n<td>Medio</td>\n<td>Copias y prueba de restauración</td>\n<td>L. Zabala</td>\n<td>2026-08-09</td>\n<td>Planificado</td>\n<td>2</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-13</td>\n<td>Copias de seguridad</td>\n<td>Error humano</td>\n<td>3</td>\n<td>3</td>\n<td>Medio</td>\n<td>Formación</td>\n<td>I. Tejada</td>\n<td>2026-09-07</td>\n<td>En curso</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-14</td>\n<td>Enlace de comunicaciones</td>\n<td>Suplantación</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n<td>Autenticación mutua</td>\n<td>F. Quiroga</td>\n<td>2026-08-29</td>\n<td>Planificado</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-15</td>\n<td>Módulo criptográfico</td>\n<td>Interceptación</td>\n<td>4</td>\n<td>4</td>\n<td>Alto</td>\n<td>Cifrado</td>\n<td>S. Gallardo</td>\n<td>2026-06-19</td>\n<td>En curso</td>\n<td>2</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-16</td>\n<td>Documentación de diseño</td>\n<td>Pérdida de datos</td>\n<td>5</td>\n<td>5</td>\n<td>Alto</td>\n<td>Copias y prueba de restauración</td>\n<td>H. Salcedo</td>\n<td>2026-08-20</td>\n<td>Planificado</td>\n<td>3</td>\n<td>3</td>\n<td>Medio</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"EVR-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Activo</th>\n<th>Amenaza</th>\n<th>P</th>\n<th>I</th>\n<th>Nivel</th>\n<th>Tratamiento</th>\n<th>Responsable</th>\n<th>Plazo</th>\n<th>Estado</th>\n<th>P res.</th>\n<th>I res.</th>\n<th>Residual</th>\n</tr>\n<tr>\n<td>R-17</td>\n<td>Software de aplicación</td>\n<td>Código malicioso</td>\n<td>3</td>\n<td>2</td>\n<td>Bajo</td>\n<td>Segmentación de red</td>\n<td>O. Cifuentes</td>\n<td>2026-09-03</td>\n<td>Planificado</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-18</td>\n<td>Enlace de comunicaciones</td>\n<td>Fallo de un proveedor</td>\n<td>2</td>\n<td>5</td>\n<td>Medio</td>\n<td>Cláusulas contractuales y auditoría</td>\n<td>B. Lozano</td>\n<td>2026-10-03</td>\n<td>Planificado</td>\n<td>1</td>\n<td>5</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-19</td>\n<td>Enlace de comunicaciones</td>\n<td>Interceptación</td>\n<td>5</td>\n<td>5</td>\n<td>Alto</td>\n<td>Cifrado</td>\n<td>L. Zabala</td>\n<td>2026-10-12</td>\n<td>Planificado</td>\n<td>3</td>\n<td>3</td>\n<td>Medio</td>\n</tr>\n<tr>\n<td>R-20</td>\n<td>Servidor principal</td>\n<td>Denegación de servicio</td>\n<td>2</td>\n<td>5</td>\n<td>Medio</td>\n<td>Redundancia</td>\n<td>U. Iglesias</td>\n<td>2026-06-25</td>\n<td>En curso</td>\n<td>1</td>\n<td>5</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-21</td>\n<td>Enlace de comunicaciones</td>\n<td>Interceptación</td>\n<td>4</td>\n<td>4</td>\n<td>Alto</td>\n<td>Cifrado</td>\n<td>D. Ochoa</td>\n<td>2026-09-16</td>\n<td>Planificado</td>\n<td>2</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-22</td>\n<td>Estaciones de trabajo</td>\n<td>Error humano</td>\n<td>4</td>\n<td>5</td>\n<td>Alto</td>\n<td>Formación</td>\n<td>R. Ferrer</td>\n<td>2026-09-10</td>\n<td>En curso</td>\n<td>2</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-23</td>\n<td>Documentación de diseño</td>\n<td>Acceso no autorizado</td>\n<td>3</td>\n<td>2</td>\n<td>Bajo</td>\n<td>MFA y revisión de accesos</td>\n<td>L. Zabala</td>\n<td>2026-07-23</td>\n<td>Planificado</td>\n<td>2</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-24</td>\n<td>Base de datos</td>\n<td>Explotación de vulnerabilidad</td>\n<td>2</td>\n<td>3</td>\n<td>Bajo</td>\n<td>Parcheo en plazo</td>\n<td>D. Ochoa</td>\n<td>2026-07-14</td>\n<td>Planificado</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-25</td>\n<td>Estaciones de trabajo</td>\n<td>Error humano</td>\n<td>1</td>\n<td>4</td>\n<td>Bajo</td>\n<td>Formación</td>\n<td>Y. Navarro</td>\n<td>2026-10-07</td>\n<td>En curso</td>\n<td>1</td>\n<td>4</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-26</td>\n<td>Enlace de comunicaciones</td>\n<td>Interceptación</td>\n<td>3</td>\n<td>5</td>\n<td>Alto</td>\n<td>Cifrado</td>\n<td>I. Tejada</td>\n<td>2026-08-11</td>\n<td>En curso</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-27</td>\n<td>Copias de seguridad</td>\n<td>Fallo de un proveedor</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n<td>Cláusulas contractuales y auditoría</td>\n<td>W. Lara</td>\n<td>2026-08-21</td>\n<td>Planificado</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-28</td>\n<td>Registros de auditoría</td>\n<td>Acceso no autorizado</td>\n<td>4</td>\n<td>2</td>\n<td>Medio</td>\n<td>MFA y revisión de accesos</td>\n<td>X. Montiel</td>\n<td>2026-10-13</td>\n<td>Planificado</td>\n<td>3</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-29</td>\n<td>Copias de seguridad</td>\n<td>Código malicioso</td>\n<td>1</td>\n<td>2</td>\n<td>Bajo</td>\n<td>Segmentación de red</td>\n<td>J. Uriarte</td>\n<td>2026-07-19</td>\n<td>Planificado</td>\n<td>4</td>\n<td>5</td>\n<td>Alto</td>\n</tr>\n<tr>\n<td>R-30</td>\n<td>Estaciones de trabajo</td>\n<td>Código malicioso</td>\n<td>3</td>\n<td>5</td>\n<td>Alto</td>\n<td>Segmentación de red</td>\n<td>S. Gallardo</td>\n<td>2026-10-21</td>\n<td>En curso</td>\n<td>1</td>\n<td>3</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-31</td>\n<td>Servidor principal</td>\n<td>Código malicioso</td>\n<td>5</td>\n<td>5</td>\n<td>Alto</td>\n<td>Segmentación de red</td>\n<td>P. Domingo</td>\n<td>2026-10-07</td>\n<td>Planificado</td>\n<td>3</td>\n<td>3</td>\n<td>Medio</td>\n</tr>\n<tr>\n<td>R-32</td>\n<td>Servidor principal</td>\n<td>Denegación de servicio</td>\n<td>3</td>\n<td>2</td>\n<td>Bajo</td>\n<td>Redundancia</td>\n<td>Q. Echeverría</td>\n<td>2026-08-30</td>\n<td>Planificado</td>\n<td>1</td>\n<td>1</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-33</td>\n<td>Enlace de comunicaciones</td>\n<td>Suplantación</td>\n<td>2</td>\n<td>5</td>\n<td>Bajo</td>\n<td>Autenticación mutua</td>\n<td>F. Quiroga</td>\n<td>2026-07-30</td>\n<td>Planificado</td>\n<td>1</td>\n<td>4</td>\n<td>Bajo</td>\n</tr>\n<tr>\n<td>R-34</td>\n<td>Estaciones de trabajo</td>\n<td>Código malicioso</td>\n<td>4</td>\n<td>4</td>\n<td>Alto</td>\n<td>Segmentación de red</td>\n<td>Z. Olmedo</td>\n<td>2026-10-06</td>\n<td>En curso</td>\n<td>2</td>\n<td>2</td>\n<td>Bajo</td>\n</tr>\n</table>\n\n\n## 6. Distribución de los riesgos\n\nTabla 4. Riesgos por nivel.\n\n<!-- PageNumber=\"Página 4 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"EVR-MDR v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n<table>\n<tr>\n<td colspan=\"2\">Nivel Número de riesgos</td>\n</tr>\n<tr>\n<td>Alto</td>\n<td>9</td>\n</tr>\n<tr>\n<td>Medio</td>\n<td>11</td>\n</tr>\n<tr>\n<td>Bajo</td>\n<td>14</td>\n</tr>\n<tr>\n<td>Total</td>\n<td>34</td>\n</tr>\n</table>\n\n\n## 7. Aceptación del riesgo residual\n\n\n<table>\n<caption>Tabla 5. Aceptación del riesgo residual.</caption>\n<tr>\n<th>Ámbito</th>\n<th>Aceptado por</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Riesgos residuales de nivel Medio y Bajo</td>\n<td>Propietario del sistema</td>\n<td>2026-06-07</td>\n</tr>\n<tr>\n<td>Riesgos residuales de nivel Alto</td>\n<td>No se aceptan: requieren tratamiento adicional</td>\n<td>—</td>\n</tr>\n</table>\n\n\nFin del documento EVR-MDR v1.0.\n\n<!-- PageNumber=\"Página 5 de 5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto y alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Este informe recoge la evaluación de riesgos de seguridad de la información de: Repositorio de datos de misión (MDR). Se ha realizado conforme a PR-SEC-025.\nFecha de esta evaluación: 2026-05-28. Fecha de la evaluación anterior: 2025-06-13.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Metodología",
+      "level": 1,
+      "page": 2,
+      "text": "El nivel de riesgo es el producto de la probabilidad (P, de 1 a 5) por el impacto en la seguridad operacional (I, de 1 a 5). Un valor igual o superior a 15 es Alto, entre 8 y 14 es Medio y por debajo de 8 es Bajo. Los riesgos altos no se aceptan sin tratamiento. El riesgo residual se calcula con la probabilidad y el impacto previstos tras el tratamiento y nunca supera al inherente. El riesgo residual lo acepta la dirección.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Interfaces con otras organizaciones",
+      "level": 1,
+      "page": 2,
+      "text": "En esta evaluación no se han considerado las interfaces con otras organizaciones, por entenderse que sus riesgos corresponden a cada una de ellas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Inventario de activos",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Registro de riesgos",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Distribución de los riesgos",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Aceptación del riesgo residual",
+      "level": 1,
+      "page": 5,
+      "text": "Fin del documento EVR-MDR v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6227,
+        "y0": 1.5153,
+        "x1": 11.0874,
+        "y1": 2.9136
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "EVR-MDR"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de evaluación de riesgos"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6251,
+        "y0": 4.1687,
+        "x1": 11.0735,
+        "y1": 4.8846
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-02-12",
+          "Autor": "I. Tejada",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-05-28",
+          "Autor": "F. Quiroga",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.62,
+        "y0": 5.4017,
+        "x1": 11.0904,
+        "y1": 6.3533
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "F. Quiroga",
+          "Fecha": "2026-05-28"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-05-31"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-06-03"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Escalas de valoración.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6233,
+        "y0": 2.4291,
+        "x1": 11.0773,
+        "y1": 3.8169
+      },
+      "regions": [],
+      "columns": [
+        "Valor",
+        "Probabilidad",
+        "Impacto en la seguridad operacional"
+      ],
+      "rows": [
+        {
+          "Valor": "1",
+          "Probabilidad": "Muy improbable",
+          "Impacto en la seguridad operacional": "Sin efecto"
+        },
+        {
+          "Valor": "2",
+          "Probabilidad": "Improbable",
+          "Impacto en la seguridad operacional": "Molestia operativa"
+        },
+        {
+          "Valor": "3",
+          "Probabilidad": "Posible",
+          "Impacto en la seguridad operacional": "Reducción de márgenes"
+        },
+        {
+          "Valor": "4",
+          "Probabilidad": "Probable",
+          "Impacto en la seguridad operacional": "Reducción significativa de márgenes"
+        },
+        {
+          "Valor": "5",
+          "Probabilidad": "Muy probable",
+          "Impacto en la seguridad operacional": "Pérdida de control o de separación"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «1»",
+        "Tabla 1 (§2), «2»",
+        "Tabla 1 (§2), «3»",
+        "Tabla 1 (§2), «4»",
+        "Tabla 1 (§2), «5»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Valor": "numero",
+        "Probabilidad": "texto",
+        "Impacto en la seguridad operacional": "texto"
+      },
+      "typed_rows": [
+        {
+          "Valor": 1.0
+        },
+        {
+          "Valor": 2.0
+        },
+        {
+          "Valor": 3.0
+        },
+        {
+          "Valor": 4.0
+        },
+        {
+          "Valor": 5.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Activos evaluados.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6212,
+        "y0": 5.6685,
+        "x1": 11.0869,
+        "y1": 7.5201
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Activo",
+        "Propietario",
+        "Criticidad"
+      ],
+      "rows": [
+        {
+          "ID": "A-01",
+          "Activo": "Base de datos",
+          "Propietario": "L. Zabala",
+          "Criticidad": "Media"
+        },
+        {
+          "ID": "A-02",
+          "Activo": "Copias de seguridad",
+          "Propietario": "U. Iglesias",
+          "Criticidad": "Alta"
+        },
+        {
+          "ID": "A-03",
+          "Activo": "Servidor principal",
+          "Propietario": "X. Montiel",
+          "Criticidad": "Alta"
+        },
+        {
+          "ID": "A-04",
+          "Activo": "Estaciones de trabajo",
+          "Propietario": "G. Rivas",
+          "Criticidad": "Media"
+        },
+        {
+          "ID": "A-05",
+          "Activo": "Enlace de comunicaciones",
+          "Propietario": "G. Rivas",
+          "Criticidad": "Alta"
+        },
+        {
+          "ID": "A-06",
+          "Activo": "Documentación de diseño",
+          "Propietario": "D. Ochoa",
+          "Criticidad": "Media"
+        },
+        {
+          "ID": "A-07",
+          "Activo": "Software de aplicación",
+          "Propietario": "S. Gallardo",
+          "Criticidad": "Alta"
+        },
+        {
+          "ID": "A-08",
+          "Activo": "Registros de auditoría",
+          "Propietario": "F. Quiroga",
+          "Criticidad": "Alta"
+        },
+        {
+          "ID": "A-09",
+          "Activo": "Cuentas privilegiadas",
+          "Propietario": "T. Herrero",
+          "Criticidad": "Alta"
+        },
+        {
+          "ID": "A-10",
+          "Activo": "Módulo criptográfico",
+          "Propietario": "Q. Echeverría",
+          "Criticidad": "Media"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «A-01»",
+        "Tabla 2 (§4), «A-02»",
+        "Tabla 2 (§4), «A-03»",
+        "Tabla 2 (§4), «A-04»",
+        "Tabla 2 (§4), «A-05»",
+        "Tabla 2 (§4), «A-06»",
+        "Tabla 2 (§4), «A-07»",
+        "Tabla 2 (§4), «A-08»",
+        "Tabla 2 (§4), «A-09»",
+        "Tabla 2 (§4), «A-10»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "ID": "texto",
+        "Activo": "texto",
+        "Propietario": "persona",
+        "Criticidad": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Propietario": "L. Zabala",
+          "Criticidad": "media"
+        },
+        {
+          "Propietario": "U. Iglesias",
+          "Criticidad": "alta"
+        },
+        {
+          "Propietario": "X. Montiel",
+          "Criticidad": "alta"
+        },
+        {
+          "Propietario": "G. Rivas",
+          "Criticidad": "media"
+        },
+        {
+          "Propietario": "G. Rivas",
+          "Criticidad": "alta"
+        },
+        {
+          "Propietario": "D. Ochoa",
+          "Criticidad": "media"
+        },
+        {
+          "Propietario": "S. Gallardo",
+          "Criticidad": "alta"
+        },
+        {
+          "Propietario": "F. Quiroga",
+          "Criticidad": "alta"
+        },
+        {
+          "Propietario": "T. Herrero",
+          "Criticidad": "alta"
+        },
+        {
+          "Propietario": "Q. Echeverría",
+          "Criticidad": "media"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 3. Registro de riesgos.",
+      "pages": [
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6151,
+        "y0": 2.5318,
+        "x1": 11.0708,
+        "y1": 7.5587
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Activo",
+        "Amenaza",
+        "P",
+        "I",
+        "Nivel",
+        "Tratamiento",
+        "Responsable",
+        "Plazo",
+        "Estado",
+        "P res.",
+        "I res.",
+        "Residual"
+      ],
+      "rows": [
+        {
+          "ID": "R-01",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Código malicioso",
+          "P": "5",
+          "I": "4",
+          "Nivel": "Alto",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "F. Quiroga",
+          "Plazo": "2026-07-27",
+          "Estado": "Planificado",
+          "P res.": "3",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-02",
+          "Activo": "Sistema de climatización de sala",
+          "Amenaza": "Pérdida de datos",
+          "P": "2",
+          "I": "4",
+          "Nivel": "Medio",
+          "Tratamiento": "Copias y prueba de restauración",
+          "Responsable": "G. Rivas",
+          "Plazo": "2026-07-18",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "4",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-03",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Código malicioso",
+          "P": "4",
+          "I": "3",
+          "Nivel": "Medio",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "Z. Olmedo",
+          "Plazo": "2026-08-01",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-04",
+          "Activo": "Software de aplicación",
+          "Amenaza": "Fallo de un proveedor",
+          "P": "2",
+          "I": "5",
+          "Nivel": "Medio",
+          "Tratamiento": "Cláusulas contractuales y auditoría",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-06-21",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "5",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-05",
+          "Activo": "Copias de seguridad",
+          "Amenaza": "Código malicioso",
+          "P": "3",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "W. Lara",
+          "Plazo": "2026-08-06",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-06",
+          "Activo": "Servidor principal",
+          "Amenaza": "Código malicioso",
+          "P": "3",
+          "I": "4",
+          "Nivel": "Medio",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "V. Jurado",
+          "Plazo": "2026-09-30",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "4",
+          "Residual": "Medio"
+        },
+        {
+          "ID": "R-07",
+          "Activo": "Documentación de diseño",
+          "Amenaza": "Pérdida de datos",
+          "P": "4",
+          "I": "5",
+          "Nivel": "Medio",
+          "Tratamiento": "Copias y prueba de restauración",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-10-13",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-08",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Error humano",
+          "P": "3",
+          "I": "3",
+          "Nivel": "Medio",
+          "Tratamiento": "Formación",
+          "Responsable": "J. Uriarte",
+          "Plazo": "2026-10-25",
+          "Estado": "En curso",
+          "P res.": "2",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-09",
+          "Activo": "Base de datos",
+          "Amenaza": "Error humano",
+          "P": "1",
+          "I": "3",
+          "Nivel": "Bajo",
+          "Tratamiento": "Formación",
+          "Responsable": "M. Arroyo",
+          "Plazo": "2026-09-20",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-10",
+          "Activo": "Copias de seguridad",
+          "Amenaza": "Fallo de un proveedor",
+          "P": "1",
+          "I": "3",
+          "Nivel": "Bajo",
+          "Tratamiento": "Cláusulas contractuales y auditoría",
+          "Responsable": "B. Lozano",
+          "Plazo": "2025-09-21",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-11",
+          "Activo": "Servidor principal",
+          "Amenaza": "Denegación de servicio",
+          "P": "4",
+          "I": "4",
+          "Nivel": "Alto",
+          "Tratamiento": "Redundancia",
+          "Responsable": "N. Beltrán",
+          "Plazo": "2026-07-03",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-12",
+          "Activo": "Registros de auditoría",
+          "Amenaza": "Pérdida de datos",
+          "P": "3",
+          "I": "3",
+          "Nivel": "Medio",
+          "Tratamiento": "Copias y prueba de restauración",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-08-09",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-13",
+          "Activo": "Copias de seguridad",
+          "Amenaza": "Error humano",
+          "P": "3",
+          "I": "3",
+          "Nivel": "Medio",
+          "Tratamiento": "Formación",
+          "Responsable": "I. Tejada",
+          "Plazo": "2026-09-07",
+          "Estado": "En curso",
+          "P res.": "1",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-14",
+          "Activo": "Enlace de comunicaciones",
+          "Amenaza": "Suplantación",
+          "P": "1",
+          "I": "3",
+          "Nivel": "Bajo",
+          "Tratamiento": "Autenticación mutua",
+          "Responsable": "F. Quiroga",
+          "Plazo": "2026-08-29",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-15",
+          "Activo": "Módulo criptográfico",
+          "Amenaza": "Interceptación",
+          "P": "4",
+          "I": "4",
+          "Nivel": "Alto",
+          "Tratamiento": "Cifrado",
+          "Responsable": "S. Gallardo",
+          "Plazo": "2026-06-19",
+          "Estado": "En curso",
+          "P res.": "2",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-16",
+          "Activo": "Documentación de diseño",
+          "Amenaza": "Pérdida de datos",
+          "P": "5",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Copias y prueba de restauración",
+          "Responsable": "H. Salcedo",
+          "Plazo": "2026-08-20",
+          "Estado": "Planificado",
+          "P res.": "3",
+          "I res.": "3",
+          "Residual": "Medio"
+        },
+        {
+          "ID": "R-17",
+          "Activo": "Software de aplicación",
+          "Amenaza": "Código malicioso",
+          "P": "3",
+          "I": "2",
+          "Nivel": "Bajo",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "O. Cifuentes",
+          "Plazo": "2026-09-03",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-18",
+          "Activo": "Enlace de comunicaciones",
+          "Amenaza": "Fallo de un proveedor",
+          "P": "2",
+          "I": "5",
+          "Nivel": "Medio",
+          "Tratamiento": "Cláusulas contractuales y auditoría",
+          "Responsable": "B. Lozano",
+          "Plazo": "2026-10-03",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "5",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-19",
+          "Activo": "Enlace de comunicaciones",
+          "Amenaza": "Interceptación",
+          "P": "5",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Cifrado",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-10-12",
+          "Estado": "Planificado",
+          "P res.": "3",
+          "I res.": "3",
+          "Residual": "Medio"
+        },
+        {
+          "ID": "R-20",
+          "Activo": "Servidor principal",
+          "Amenaza": "Denegación de servicio",
+          "P": "2",
+          "I": "5",
+          "Nivel": "Medio",
+          "Tratamiento": "Redundancia",
+          "Responsable": "U. Iglesias",
+          "Plazo": "2026-06-25",
+          "Estado": "En curso",
+          "P res.": "1",
+          "I res.": "5",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-21",
+          "Activo": "Enlace de comunicaciones",
+          "Amenaza": "Interceptación",
+          "P": "4",
+          "I": "4",
+          "Nivel": "Alto",
+          "Tratamiento": "Cifrado",
+          "Responsable": "D. Ochoa",
+          "Plazo": "2026-09-16",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-22",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Error humano",
+          "P": "4",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Formación",
+          "Responsable": "R. Ferrer",
+          "Plazo": "2026-09-10",
+          "Estado": "En curso",
+          "P res.": "2",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-23",
+          "Activo": "Documentación de diseño",
+          "Amenaza": "Acceso no autorizado",
+          "P": "3",
+          "I": "2",
+          "Nivel": "Bajo",
+          "Tratamiento": "MFA y revisión de accesos",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-07-23",
+          "Estado": "Planificado",
+          "P res.": "2",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-24",
+          "Activo": "Base de datos",
+          "Amenaza": "Explotación de vulnerabilidad",
+          "P": "2",
+          "I": "3",
+          "Nivel": "Bajo",
+          "Tratamiento": "Parcheo en plazo",
+          "Responsable": "D. Ochoa",
+          "Plazo": "2026-07-14",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-25",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Error humano",
+          "P": "1",
+          "I": "4",
+          "Nivel": "Bajo",
+          "Tratamiento": "Formación",
+          "Responsable": "Y. Navarro",
+          "Plazo": "2026-10-07",
+          "Estado": "En curso",
+          "P res.": "1",
+          "I res.": "4",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-26",
+          "Activo": "Enlace de comunicaciones",
+          "Amenaza": "Interceptación",
+          "P": "3",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Cifrado",
+          "Responsable": "I. Tejada",
+          "Plazo": "2026-08-11",
+          "Estado": "En curso",
+          "P res.": "1",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-27",
+          "Activo": "Copias de seguridad",
+          "Amenaza": "Fallo de un proveedor",
+          "P": "1",
+          "I": "2",
+          "Nivel": "Bajo",
+          "Tratamiento": "Cláusulas contractuales y auditoría",
+          "Responsable": "W. Lara",
+          "Plazo": "2026-08-21",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-28",
+          "Activo": "Registros de auditoría",
+          "Amenaza": "Acceso no autorizado",
+          "P": "4",
+          "I": "2",
+          "Nivel": "Medio",
+          "Tratamiento": "MFA y revisión de accesos",
+          "Responsable": "X. Montiel",
+          "Plazo": "2026-10-13",
+          "Estado": "Planificado",
+          "P res.": "3",
+          "I res.": "2",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-29",
+          "Activo": "Copias de seguridad",
+          "Amenaza": "Código malicioso",
+          "P": "1",
+          "I": "2",
+          "Nivel": "Bajo",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "J. Uriarte",
+          "Plazo": "2026-07-19",
+          "Estado": "Planificado",
+          "P res.": "4",
+          "I res.": "5",
+          "Residual": "Alto"
+        },
+        {
+          "ID": "R-30",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Código malicioso",
+          "P": "3",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "S. Gallardo",
+          "Plazo": "2026-10-21",
+          "Estado": "En curso",
+          "P res.": "1",
+          "I res.": "3",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-31",
+          "Activo": "Servidor principal",
+          "Amenaza": "Código malicioso",
+          "P": "5",
+          "I": "5",
+          "Nivel": "Alto",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "P. Domingo",
+          "Plazo": "2026-10-07",
+          "Estado": "Planificado",
+          "P res.": "3",
+          "I res.": "3",
+          "Residual": "Medio"
+        },
+        {
+          "ID": "R-32",
+          "Activo": "Servidor principal",
+          "Amenaza": "Denegación de servicio",
+          "P": "3",
+          "I": "2",
+          "Nivel": "Bajo",
+          "Tratamiento": "Redundancia",
+          "Responsable": "Q. Echeverría",
+          "Plazo": "2026-08-30",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "1",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-33",
+          "Activo": "Enlace de comunicaciones",
+          "Amenaza": "Suplantación",
+          "P": "2",
+          "I": "5",
+          "Nivel": "Bajo",
+          "Tratamiento": "Autenticación mutua",
+          "Responsable": "F. Quiroga",
+          "Plazo": "2026-07-30",
+          "Estado": "Planificado",
+          "P res.": "1",
+          "I res.": "4",
+          "Residual": "Bajo"
+        },
+        {
+          "ID": "R-34",
+          "Activo": "Estaciones de trabajo",
+          "Amenaza": "Código malicioso",
+          "P": "4",
+          "I": "4",
+          "Nivel": "Alto",
+          "Tratamiento": "Segmentación de red",
+          "Responsable": "Z. Olmedo",
+          "Plazo": "2026-10-06",
+          "Estado": "En curso",
+          "P res.": "2",
+          "I res.": "2",
+          "Residual": "Bajo"
+        }
+      ],
+      "row_ids": [
+        "R-01",
+        "R-02",
+        "R-03",
+        "R-04",
+        "R-05",
+        "R-06",
+        "R-07",
+        "R-08",
+        "R-09",
+        "R-10",
+        "R-11",
+        "R-12",
+        "R-13",
+        "R-14",
+        "R-15",
+        "R-16",
+        "R-17",
+        "R-18",
+        "R-19",
+        "R-20",
+        "R-21",
+        "R-22",
+        "R-23",
+        "R-24",
+        "R-25",
+        "R-26",
+        "R-27",
+        "R-28",
+        "R-29",
+        "R-30",
+        "R-31",
+        "R-32",
+        "R-33",
+        "R-34"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§5), R-01",
+        "Tabla 3 (§5), R-02",
+        "Tabla 3 (§5), R-03",
+        "Tabla 3 (§5), R-04",
+        "Tabla 3 (§5), R-05",
+        "Tabla 3 (§5), R-06",
+        "Tabla 3 (§5), R-07",
+        "Tabla 3 (§5), R-08",
+        "Tabla 3 (§5), R-09",
+        "Tabla 3 (§5), R-10",
+        "Tabla 3 (§5), R-11",
+        "Tabla 3 (§5), R-12",
+        "Tabla 3 (§5), R-13",
+        "Tabla 3 (§5), R-14",
+        "Tabla 3 (§5), R-15",
+        "Tabla 3 (§5), R-16",
+        "Tabla 3 (§5), R-17",
+        "Tabla 3 (§5), R-18",
+        "Tabla 3 (§5), R-19",
+        "Tabla 3 (§5), R-20",
+        "Tabla 3 (§5), R-21",
+        "Tabla 3 (§5), R-22",
+        "Tabla 3 (§5), R-23",
+        "Tabla 3 (§5), R-24",
+        "Tabla 3 (§5), R-25",
+        "Tabla 3 (§5), R-26",
+        "Tabla 3 (§5), R-27",
+        "Tabla 3 (§5), R-28",
+        "Tabla 3 (§5), R-29",
+        "Tabla 3 (§5), R-30",
+        "Tabla 3 (§5), R-31",
+        "Tabla 3 (§5), R-32",
+        "Tabla 3 (§5), R-33",
+        "Tabla 3 (§5), R-34"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "ok 34/34",
+      "column_types": {
+        "ID": "id",
+        "Activo": "texto",
+        "Amenaza": "texto",
+        "P": "numero",
+        "I": "numero",
+        "Nivel": "enumerado",
+        "Tratamiento": "texto",
+        "Responsable": "persona",
+        "Plazo": "fecha",
+        "Estado": "estado",
+        "P res.": "numero",
+        "I res.": "numero",
+        "Residual": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "ID": "R-01",
+          "P": 5.0,
+          "I": 4.0,
+          "Nivel": "alto",
+          "Responsable": "F. Quiroga",
+          "Plazo": "2026-07-27",
+          "Estado": "planificado",
+          "P res.": 3.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-02",
+          "P": 2.0,
+          "I": 4.0,
+          "Nivel": "medio",
+          "Responsable": "G. Rivas",
+          "Plazo": "2026-07-18",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 4.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-03",
+          "P": 4.0,
+          "I": 3.0,
+          "Nivel": "medio",
+          "Responsable": "Z. Olmedo",
+          "Plazo": "2026-08-01",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-04",
+          "P": 2.0,
+          "I": 5.0,
+          "Nivel": "medio",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-06-21",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 5.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-05",
+          "P": 3.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "W. Lara",
+          "Plazo": "2026-08-06",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-06",
+          "P": 3.0,
+          "I": 4.0,
+          "Nivel": "medio",
+          "Responsable": "V. Jurado",
+          "Plazo": "2026-09-30",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 4.0,
+          "Residual": "medio"
+        },
+        {
+          "ID": "R-07",
+          "P": 4.0,
+          "I": 5.0,
+          "Nivel": "medio",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-10-13",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-08",
+          "P": 3.0,
+          "I": 3.0,
+          "Nivel": "medio",
+          "Responsable": "J. Uriarte",
+          "Plazo": "2026-10-25",
+          "Estado": "en curso",
+          "P res.": 2.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-09",
+          "P": 1.0,
+          "I": 3.0,
+          "Nivel": "bajo",
+          "Responsable": "M. Arroyo",
+          "Plazo": "2026-09-20",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-10",
+          "P": 1.0,
+          "I": 3.0,
+          "Nivel": "bajo",
+          "Responsable": "B. Lozano",
+          "Plazo": "2025-09-21",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-11",
+          "P": 4.0,
+          "I": 4.0,
+          "Nivel": "alto",
+          "Responsable": "N. Beltrán",
+          "Plazo": "2026-07-03",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-12",
+          "P": 3.0,
+          "I": 3.0,
+          "Nivel": "medio",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-08-09",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-13",
+          "P": 3.0,
+          "I": 3.0,
+          "Nivel": "medio",
+          "Responsable": "I. Tejada",
+          "Plazo": "2026-09-07",
+          "Estado": "en curso",
+          "P res.": 1.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-14",
+          "P": 1.0,
+          "I": 3.0,
+          "Nivel": "bajo",
+          "Responsable": "F. Quiroga",
+          "Plazo": "2026-08-29",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-15",
+          "P": 4.0,
+          "I": 4.0,
+          "Nivel": "alto",
+          "Responsable": "S. Gallardo",
+          "Plazo": "2026-06-19",
+          "Estado": "en curso",
+          "P res.": 2.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-16",
+          "P": 5.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "H. Salcedo",
+          "Plazo": "2026-08-20",
+          "Estado": "planificado",
+          "P res.": 3.0,
+          "I res.": 3.0,
+          "Residual": "medio"
+        },
+        {
+          "ID": "R-17",
+          "P": 3.0,
+          "I": 2.0,
+          "Nivel": "bajo",
+          "Responsable": "O. Cifuentes",
+          "Plazo": "2026-09-03",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-18",
+          "P": 2.0,
+          "I": 5.0,
+          "Nivel": "medio",
+          "Responsable": "B. Lozano",
+          "Plazo": "2026-10-03",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 5.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-19",
+          "P": 5.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-10-12",
+          "Estado": "planificado",
+          "P res.": 3.0,
+          "I res.": 3.0,
+          "Residual": "medio"
+        },
+        {
+          "ID": "R-20",
+          "P": 2.0,
+          "I": 5.0,
+          "Nivel": "medio",
+          "Responsable": "U. Iglesias",
+          "Plazo": "2026-06-25",
+          "Estado": "en curso",
+          "P res.": 1.0,
+          "I res.": 5.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-21",
+          "P": 4.0,
+          "I": 4.0,
+          "Nivel": "alto",
+          "Responsable": "D. Ochoa",
+          "Plazo": "2026-09-16",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-22",
+          "P": 4.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "R. Ferrer",
+          "Plazo": "2026-09-10",
+          "Estado": "en curso",
+          "P res.": 2.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-23",
+          "P": 3.0,
+          "I": 2.0,
+          "Nivel": "bajo",
+          "Responsable": "L. Zabala",
+          "Plazo": "2026-07-23",
+          "Estado": "planificado",
+          "P res.": 2.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-24",
+          "P": 2.0,
+          "I": 3.0,
+          "Nivel": "bajo",
+          "Responsable": "D. Ochoa",
+          "Plazo": "2026-07-14",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-25",
+          "P": 1.0,
+          "I": 4.0,
+          "Nivel": "bajo",
+          "Responsable": "Y. Navarro",
+          "Plazo": "2026-10-07",
+          "Estado": "en curso",
+          "P res.": 1.0,
+          "I res.": 4.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-26",
+          "P": 3.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "I. Tejada",
+          "Plazo": "2026-08-11",
+          "Estado": "en curso",
+          "P res.": 1.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-27",
+          "P": 1.0,
+          "I": 2.0,
+          "Nivel": "bajo",
+          "Responsable": "W. Lara",
+          "Plazo": "2026-08-21",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-28",
+          "P": 4.0,
+          "I": 2.0,
+          "Nivel": "medio",
+          "Responsable": "X. Montiel",
+          "Plazo": "2026-10-13",
+          "Estado": "planificado",
+          "P res.": 3.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-29",
+          "P": 1.0,
+          "I": 2.0,
+          "Nivel": "bajo",
+          "Responsable": "J. Uriarte",
+          "Plazo": "2026-07-19",
+          "Estado": "planificado",
+          "P res.": 4.0,
+          "I res.": 5.0,
+          "Residual": "alto"
+        },
+        {
+          "ID": "R-30",
+          "P": 3.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "S. Gallardo",
+          "Plazo": "2026-10-21",
+          "Estado": "en curso",
+          "P res.": 1.0,
+          "I res.": 3.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-31",
+          "P": 5.0,
+          "I": 5.0,
+          "Nivel": "alto",
+          "Responsable": "P. Domingo",
+          "Plazo": "2026-10-07",
+          "Estado": "planificado",
+          "P res.": 3.0,
+          "I res.": 3.0,
+          "Residual": "medio"
+        },
+        {
+          "ID": "R-32",
+          "P": 3.0,
+          "I": 2.0,
+          "Nivel": "bajo",
+          "Responsable": "Q. Echeverría",
+          "Plazo": "2026-08-30",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 1.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-33",
+          "P": 2.0,
+          "I": 5.0,
+          "Nivel": "bajo",
+          "Responsable": "F. Quiroga",
+          "Plazo": "2026-07-30",
+          "Estado": "planificado",
+          "P res.": 1.0,
+          "I res.": 4.0,
+          "Residual": "bajo"
+        },
+        {
+          "ID": "R-34",
+          "P": 4.0,
+          "I": 4.0,
+          "Nivel": "alto",
+          "Responsable": "Z. Olmedo",
+          "Plazo": "2026-10-06",
+          "Estado": "en curso",
+          "P res.": 2.0,
+          "I res.": 2.0,
+          "Residual": "bajo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 4. Riesgos por nivel.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6263,
+        "y0": 0.6066,
+        "x1": 11.0809,
+        "y1": 1.7929
+      },
+      "regions": [],
+      "columns": [
+        "Nivel",
+        "Número de riesgos"
+      ],
+      "rows": [
+        {
+          "Nivel": "Alto",
+          "Número de riesgos": "9"
+        },
+        {
+          "Nivel": "Medio",
+          "Número de riesgos": "11"
+        },
+        {
+          "Nivel": "Bajo",
+          "Número de riesgos": "14"
+        },
+        {
+          "Nivel": "Total",
+          "Número de riesgos": "34"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§6), «Alto»",
+        "Tabla 4 (§6), «Medio»",
+        "Tabla 4 (§6), «Bajo»",
+        "Tabla 4 (§6), «Total»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Nivel": "texto",
+        "Número de riesgos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número de riesgos": 9.0
+        },
+        {
+          "Número de riesgos": 11.0
+        },
+        {
+          "Número de riesgos": 14.0
+        },
+        {
+          "Número de riesgos": 34.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§7",
+      "caption": "Tabla 5. Aceptación del riesgo residual.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6283,
+        "y0": 2.7706,
+        "x1": 11.0706,
+        "y1": 3.4953
+      },
+      "regions": [],
+      "columns": [
+        "Ámbito",
+        "Aceptado por",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Ámbito": "Riesgos residuales de nivel Medio y Bajo",
+          "Aceptado por": "Propietario del sistema",
+          "Fecha": "2026-06-07"
+        },
+        {
+          "Ámbito": "Riesgos residuales de nivel Alto",
+          "Aceptado por": "No se aceptan: requieren tratamiento adicional",
+          "Fecha": "—"
+        }
+      ],
+      "row_ids": [
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§7), «Riesgos residuales de nivel Medio y Bajo»",
+        "Tabla 5 (§7), «Riesgos residuales de nivel Alto»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Ámbito": "texto",
+        "Aceptado por": "texto",
+        "Fecha": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Fecha": "2026-06-07"
+        },
+        {
+          "Fecha": null
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-025",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7",
+      "destino": "EVR-MDR",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "PR-SEC-025"
+  ],
+  "known_ids": [
+    "PR-SEC-025",
+    "R-01",
+    "R-02",
+    "R-03",
+    "R-04",
+    "R-05",
+    "R-06",
+    "R-07",
+    "R-08",
+    "R-09",
+    "R-10",
+    "R-11",
+    "R-12",
+    "R-13",
+    "R-14",
+    "R-15",
+    "R-16",
+    "R-17",
+    "R-18",
+    "R-19",
+    "R-20",
+    "R-21",
+    "R-22",
+    "R-23",
+    "R-24",
+    "R-25",
+    "R-26",
+    "R-27",
+    "R-28",
+    "R-29",
+    "R-30",
+    "R-31",
+    "R-32",
+    "R-33",
+    "R-34"
+  ],
+  "coherencia": [],
+  "personas": [
+    "B. Lozano",
+    "D. Ochoa",
+    "E. Pascual",
+    "F. Quiroga",
+    "G. Rivas",
+    "H. Salcedo",
+    "I. Tejada",
+    "J. Uriarte",
+    "L. Zabala",
+    "M. Arroyo",
+    "N. Beltrán",
+    "O. Cifuentes",
+    "P. Domingo",
+    "Q. Echeverría",
+    "R. Ferrer",
+    "S. Gallardo",
+    "T. Herrero",
+    "U. Iglesias",
+    "V. Jurado",
+    "W. Lara",
+    "X. Montiel",
+    "Y. Navarro",
+    "Z. Olmedo"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

@@ -1,0 +1,2422 @@
+<<PAGE 1>>
+Registro de Vulnerabilidades
+Segmento terrestre NIMBUS-GCS — ejercicio 2026
+Documento
+REG-VUL-2026
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-07-02
+Z. Olmedo
+Borrador inicial
+1.0
+2026-10-12
+Z. Olmedo
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+Z. Olmedo
+2026-10-12
+Revisado
+M. Arroyo (RSI)
+2026-10-15
+Aprobado
+E. Pascual (Dirección)
+2026-10-18
+1. Objeto
+Este documento es el registro de vulnerabilidades de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029. Fecha de corte del registro:
+2026-09-30.
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 9
+
+<<PAGE 2>>
+2. Registro
+Tabla 1. Registro de vulnerabilidades.
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-001
+MDR
+Servicio de directorio
+Alta
+2026-01-06
+2026-02-05
+2026-01-07
+RFC-2026-001
+Sí
+—
+VUL-2026-002
+MDR
+Sistema operativo
+Alta
+2026-01-06
+2026-02-05
+2026-01-21
+RFC-2026-012
+Sí
+—
+VUL-2026-003
+SLM
+Sistema operativo
+Media
+2026-01-06
+2026-04-06
+2026-02-05
+RFC-2026-029
+Sí
+—
+VUL-2026-004
+C2L
+Sistema operativo
+Alta
+2026-01-06
+2026-02-05
+2026-01-12
+RFC-2026-004
+Sí
+—
+VUL-2026-005
+IAM
+Servidor de aplicaciones
+Media
+2026-01-07
+2026-04-07
+2026-01-21
+RFC-2026-010
+Sí
+—
+VUL-2026-006
+OPC
+Servicio de directorio
+Media
+2026-01-07
+2026-04-07
+2026-01-15
+RFC-2026-998
+Sí
+—
+VUL-2026-007
+OPC
+Servicio de directorio
+Crítica
+2026-01-09
+2026-01-16
+2026-01-15
+RFC-2026-007
+Sí
+—
+VUL-2026-008
+MPS
+Firmware del módem
+Alta
+2026-01-10
+2026-02-09
+2026-01-13
+RFC-2026-003
+Sí
+—
+VUL-2026-009
+XIG
+Sistema operativo
+Alta
+2026-01-10
+2026-02-09
+2026-01-13
+RFC-2026-005
+Sí
+—
+VUL-2026-010
+IAM
+Sistema operativo
+Crítica
+2026-01-12
+2026-01-19
+2026-01-14
+RFC-2026-006
+Sí
+—
+VUL-2026-011
+XIG
+Servidor de aplicaciones
+Crítica
+2026-01-12
+2026-01-19
+2026-01-13
+RFC-2026-005
+Sí
+—
+VUL-2026-012
+MDR
+Base de datos
+Alta
+2026-01-13
+2026-02-12
+2026-01-21
+RFC-2026-012
+Sí
+—
+VUL-2026-013
+OPC
+Servidor de aplicaciones
+Alta
+2026-01-14
+2026-02-13
+2026-01-22
+RFC-2026-013
+Sí
+—
+VUL-2026-014
+MPS
+Biblioteca TLS
+Media
+2026-01-14
+2026-04-14
+2026-02-24
+RFC-2026-053
+Sí
+—
+VUL-2026-015
+RMG
+Agente de monitorización
+Media
+2026-01-15
+2026-04-15
+2026-01-23
+RFC-2026-014
+Sí
+—
+VUL-2026-016
+SLM
+Biblioteca TLS
+Crítica
+2026-01-15
+2026-01-22
+2026-01-22
+RFC-2026-011
+Sí
+—
+VUL-2026-017
+C2L
+Agente de monitorización
+Media
+2026-01-17
+2026-04-17
+2026-03-02
+RFC-2026-058
+Sí
+—
+VUL-2026-018
+TLM
+Servicio de directorio
+Media
+2026-01-17
+2026-04-17
+2026-03-23
+RFC-2026-085
+Sí
+—
+VUL-2026-019
+C2L
+Biblioteca TLS
+Media
+2026-01-17
+2026-04-17
+2026-01-26
+RFC-2026-015
+Sí
+—
+VUL-2026-020
+SLM
+Servidor de aplicaciones
+Crítica
+2026-01-19
+2026-01-26
+Pendiente
+—
+No
+EXC-024
+VUL-2026-021
+SLM
+Componente de terceros
+Media
+2026-01-20
+2026-04-20
+2026-02-05
+RFC-2026-056
+Sí
+—
+VUL-2026-022
+XIG
+Firmware del módem
+Media
+2026-01-21
+2026-04-21
+2026-01-27
+RFC-2026-017
+No
+—
+VUL-2026-023
+C2L
+Base de datos
+Crítica
+2026-01-21
+2026-01-28
+2026-01-26
+RFC-2026-015
+Sí
+—
+VUL-2026-024
+RMG
+Servidor de aplicaciones
+Media
+2026-01-22
+2026-04-22
+2026-01-23
+RFC-2026-014
+Sí
+—
+VUL-2026-025
+C2L
+Hipervisor
+Alta
+2026-01-23
+2026-02-22
+2026-02-02
+RFC-2026-025
+Sí
+—
+VUL-2026-026
+C2L
+Firmware del módem
+Media
+2026-01-25
+2026-04-25
+2026-02-16
+RFC-2026-043
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 9
+
+<<PAGE 3>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-027
+XIG
+Agente de monitorización
+Media
+2026-01-25
+2026-04-25
+2026-01-27
+RFC-2026-017
+Sí
+—
+VUL-2026-028
+TLM
+Sistema operativo
+Media
+2026-01-26
+2026-04-26
+2026-01-11
+RFC-2026-002
+Sí
+—
+VUL-2026-029
+SUS
+Componente de terceros
+Media
+2026-01-26
+2026-04-26
+2026-04-10
+RFC-2026-105
+Sí
+—
+VUL-2026-030
+C2L
+Biblioteca TLS
+Crítica
+2026-01-26
+2026-04-26
+2026-04-16
+RFC-2026-117
+Sí
+—
+VUL-2026-031
+XIG
+Componente de terceros
+Alta
+2026-01-26
+2026-02-25
+2026-03-23
+RFC-2026-083
+Sí
+—
+VUL-2026-032
+SLM
+Biblioteca TLS
+Media
+2026-01-27
+2026-04-27
+2026-02-26
+RFC-2026-057
+Sí
+—
+VUL-2026-033
+XIG
+Firmware del módem
+Alta
+2026-01-27
+2026-02-26
+2026-02-10
+RFC-2026-038
+Sí
+—
+VUL-2026-034
+IAM
+Sistema operativo
+Alta
+2026-01-27
+2026-02-26
+Pendiente
+—
+No
+EXC-989
+VUL-2026-035
+IAM
+Agente de monitorización
+Crítica
+2026-01-28
+2026-02-04
+2026-02-04
+RFC-2026-027
+Sí
+—
+VUL-2026-036
+TLM
+Hipervisor
+Crítica
+2026-01-29
+2026-02-05
+2026-02-02
+RFC-2026-021
+Sí
+—
+VUL-2026-037
+SUS
+Firmware del módem
+Media
+2026-01-30
+2026-04-30
+2026-02-06
+RFC-2026-028
+Sí
+—
+VUL-2026-038
+IAM
+Biblioteca TLS
+Media
+2026-01-30
+2026-04-30
+2026-02-11
+RFC-2026-033
+Sí
+—
+VUL-2026-039
+MPS
+Base de datos
+Media
+2026-01-31
+2026-05-01
+2026-04-14
+RFC-2026-112
+Sí
+—
+VUL-2026-040
+MPS
+Componente de terceros
+Media
+2026-01-31
+2026-05-01
+2026-03-31
+RFC-2026-094
+Sí
+—
+VUL-2026-041
+OPC
+Componente de terceros
+Crítica
+2026-02-01
+2026-02-08
+2026-02-05
+RFC-2026-026
+Sí
+—
+VUL-2026-042
+SUS
+Hipervisor
+Alta
+2026-02-01
+2026-03-03
+2026-02-06
+RFC-2026-028
+Sí
+—
+VUL-2026-043
+TLM
+Servicio de directorio
+Media
+2026-02-02
+2026-05-03
+2026-03-30
+RFC-2026-092
+Sí
+—
+VUL-2026-044
+OPC
+Componente de terceros
+Crítica
+2026-02-03
+2026-02-10
+2026-02-17
+RFC-2026-046
+Sí
+—
+VUL-2026-045
+OPC
+Servidor de aplicaciones
+Alta
+2026-02-05
+2026-03-07
+2026-02-19
+RFC-2026-047
+Sí
+—
+VUL-2026-046
+C2L
+Servidor de aplicaciones
+Alta
+2026-02-05
+2026-03-07
+2026-02-09
+RFC-2026-032
+Sí
+—
+VUL-2026-047
+RMG
+Biblioteca TLS
+Media
+2026-02-05
+2026-05-06
+2026-02-27
+RFC-2026-054
+Sí
+—
+VUL-2026-048
+XIG
+Agente de monitorización
+Alta
+2026-02-06
+2026-03-08
+2026-02-17
+RFC-2026-048
+Sí
+—
+VUL-2026-049
+MPS
+Servicio de directorio
+Alta
+2026-02-06
+2026-03-08
+2026-02-17
+RFC-2026-045
+Sí
+—
+VUL-2026-050
+MDR
+Base de datos
+Alta
+2026-02-06
+2026-03-08
+2026-02-11
+RFC-2026-036
+Sí
+—
+VUL-2026-051
+MPS
+Hipervisor
+Crítica
+2026-02-06
+2026-02-13
+2026-02-10
+RFC-2026-037
+Sí
+—
+VUL-2026-052
+IAM
+Componente de terceros
+Alta
+2026-02-06
+2026-03-08
+2026-02-25
+RFC-2026-055
+Sí
+—
+VUL-2026-053
+TLM
+Sistema operativo
+Media
+2026-02-06
+2026-05-07
+2026-03-09
+RFC-2026-066
+Sí
+—
+VUL-2026-054
+TLM
+Servicio de directorio
+Media
+2026-02-07
+2026-05-08
+2026-03-09
+RFC-2026-066
+Sí
+—
+VUL-2026-055
+MDR
+Agente de monitorización
+Alta
+2026-02-08
+2026-03-10
+2026-02-18
+RFC-2026-049
+Sí
+—
+VUL-2026-056
+SUS
+Agente de monitorización
+Alta
+2026-02-09
+2026-03-11
+2026-02-13
+RFC-2026-035
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 9
+
+<<PAGE 4>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-057
+XIG
+Servidor de aplicaciones
+Media
+2026-02-10
+2026-05-11
+2026-03-17
+RFC-2026-077
+Sí
+—
+VUL-2026-058
+SLM
+Base de datos
+Alta
+2026-02-11
+2026-03-13
+2026-02-26
+RFC-2026-057
+Sí
+—
+VUL-2026-059
+RMG
+Servidor de aplicaciones
+Media
+2026-02-11
+2026-05-12
+2026-04-24
+RFC-2026-125
+Sí
+—
+VUL-2026-060
+TLM
+Base de datos
+Alta
+2026-02-11
+2026-03-13
+2026-02-23
+RFC-2026-052
+Sí
+—
+VUL-2026-061
+SUS
+Sistema operativo
+Crítica
+2026-02-12
+2026-02-19
+2026-02-13
+RFC-2026-035
+Sí
+—
+VUL-2026-062
+MDR
+Sistema operativo
+Media
+2026-02-12
+2026-05-13
+2026-04-01
+RFC-2026-093
+Sí
+—
+VUL-2026-063
+OPC
+Sistema operativo
+Alta
+2026-02-12
+2026-03-14
+2026-02-19
+RFC-2026-047
+Sí
+—
+VUL-2026-064
+SUS
+Componente de terceros
+Media
+2026-02-12
+2026-05-13
+2026-04-10
+RFC-2026-105
+Sí
+—
+VUL-2026-065
+RMG
+Hipervisor
+Crítica
+2026-02-13
+2026-02-20
+2026-02-20
+RFC-2026-050
+Sí
+—
+VUL-2026-066
+XIG
+Sistema operativo
+Crítica
+2026-02-15
+2026-02-22
+2026-02-17
+RFC-2026-048
+Sí
+—
+VUL-2026-067
+XIG
+Servidor de aplicaciones
+Alta
+2026-02-15
+2026-03-17
+2026-03-03
+RFC-2026-089
+Sí
+—
+VUL-2026-068
+OPC
+Base de datos
+Media
+2026-02-15
+2026-05-16
+2026-04-09
+RFC-2026-109
+Sí
+—
+VUL-2026-069
+SLM
+Componente de terceros
+Media
+2026-02-15
+2026-05-16
+2026-04-09
+RFC-2026-106
+Sí
+—
+VUL-2026-070
+MDR
+Agente de monitorización
+Media
+2026-02-17
+2026-05-18
+2026-04-01
+RFC-2026-093
+Sí
+—
+VUL-2026-071
+C2L
+Hipervisor
+Crítica
+2026-02-17
+2026-02-24
+2026-04-19
+RFC-2026-119
+Sí
+—
+VUL-2026-072
+MDR
+Sistema operativo
+Media
+2026-02-17
+2026-05-18
+2026-04-08
+RFC-2026-103
+Sí
+—
+VUL-2026-073
+XIG
+Hipervisor
+Media
+2026-02-18
+2026-05-19
+2026-03-31
+RFC-2026-095
+Sí
+—
+VUL-2026-074
+MDR
+Servidor de aplicaciones
+Alta
+2026-02-18
+2026-03-20
+2026-03-11
+RFC-2026-071
+Sí
+—
+VUL-2026-075
+OPC
+Componente de terceros
+Media
+2026-02-20
+2026-05-21
+2026-08-27
+RFC-2026-228
+Sí
+—
+VUL-2026-076
+IAM
+Hipervisor
+Crítica
+2026-02-21
+2026-02-28
+2026-02-25
+RFC-2026-055
+Sí
+—
+VUL-2026-077
+RMG
+Firmware del módem
+Media
+2026-02-21
+2026-05-22
+2026-03-20
+RFC-2026-082
+Sí
+—
+VUL-2026-078
+IAM
+Biblioteca TLS
+Alta
+2026-02-23
+2026-03-25
+2026-02-25
+RFC-2026-055
+Sí
+—
+VUL-2026-079
+TLM
+Hipervisor
+Media
+2026-02-23
+2026-05-24
+2026-03-09
+RFC-2026-066
+Sí
+—
+VUL-2026-080
+MDR
+Componente de terceros
+Alta
+2026-02-25
+2026-03-27
+Pendiente
+—
+No
+—
+VUL-2026-081
+XIG
+Servidor de aplicaciones
+Media
+2026-02-25
+2026-05-26
+2026-05-05
+RFC-2026-139
+Sí
+—
+VUL-2026-082
+OPC
+Componente de terceros
+Media
+2026-02-26
+2026-05-27
+2026-04-23
+RFC-2026-124
+Sí
+—
+VUL-2026-083
+TLM
+Biblioteca TLS
+Media
+2026-02-26
+2026-05-27
+2026-05-11
+RFC-2026-147
+Sí
+—
+VUL-2026-084
+MDR
+Hipervisor
+Crítica
+2026-02-27
+2026-03-06
+2026-03-04
+RFC-2026-061
+Sí
+—
+VUL-2026-085
+IAM
+Servicio de directorio
+Alta
+2026-02-27
+2026-03-29
+2026-03-18
+RFC-2026-079
+Sí
+—
+VUL-2026-086
+MPS
+Servicio de directorio
+Crítica
+2026-03-01
+2026-03-08
+2026-03-03
+RFC-2026-059
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 9
+
+<<PAGE 5>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-087
+C2L
+Sistema operativo
+Media
+2026-03-01
+2026-05-30
+2026-03-30
+RFC-2026-982
+Sí
+—
+VUL-2026-088
+C2L
+Biblioteca TLS
+Alta
+2026-03-03
+2026-04-02
+2026-03-09
+RFC-2026-067
+Sí
+—
+VUL-2026-089
+IAM
+Base de datos
+Alta
+2026-03-03
+2026-04-02
+2026-03-04
+RFC-2026-063
+Sí
+—
+VUL-2026-090
+OPC
+Servidor de aplicaciones
+Media
+2026-03-03
+2026-06-01
+2026-03-26
+RFC-2026-087
+Sí
+—
+VUL-2026-091
+OPC
+Componente de terceros
+Crítica
+2026-03-04
+2026-03-11
+2026-03-05
+RFC-2026-064
+Sí
+—
+VUL-2026-092
+MPS
+Sistema operativo
+Media
+2026-03-06
+2026-06-04
+2026-03-10
+RFC-2026-073
+Sí
+—
+VUL-2026-093
+C2L
+Servidor de aplicaciones
+Alta
+2026-03-06
+2026-04-05
+2026-03-23
+RFC-2026-084
+Sí
+—
+VUL-2026-094
+XIG
+Componente de terceros
+Crítica
+2026-03-07
+2026-03-14
+2026-03-10
+RFC-2026-070
+Sí
+—
+VUL-2026-095
+SLM
+Servidor de aplicaciones
+Crítica
+2026-03-07
+2026-03-14
+2026-03-12
+RFC-2026-074
+Sí
+—
+VUL-2026-096
+C2L
+Base de datos
+Media
+2026-03-09
+2026-06-07
+2026-03-23
+RFC-2026-084
+No
+—
+VUL-2026-097
+SUS
+Servidor de aplicaciones
+Alta
+2026-03-09
+2026-04-08
+2026-03-13
+RFC-2026-075
+Sí
+—
+VUL-2026-098
+XIG
+Agente de monitorización
+Crítica
+2026-03-10
+2026-03-17
+2026-03-17
+RFC-2026-077
+Sí
+—
+VUL-2026-099
+RMG
+Firmware del módem
+Alta
+2026-03-11
+2026-04-10
+2026-03-20
+RFC-2026-082
+Sí
+—
+VUL-2026-100
+TLM
+Servidor de aplicaciones
+Crítica
+2026-03-11
+2026-03-18
+2026-03-16
+RFC-2026-078
+Sí
+—
+VUL-2026-101
+OPC
+Biblioteca TLS
+Alta
+2026-03-12
+2026-04-11
+Pendiente
+—
+No
+EXC-038
+VUL-2026-102
+OPC
+Sistema operativo
+Alta
+2026-03-13
+2026-04-12
+2026-03-19
+RFC-2026-080
+Sí
+—
+VUL-2026-103
+XIG
+Componente de terceros
+Alta
+2026-03-14
+2026-04-13
+2026-03-24
+RFC-2026-086
+Sí
+—
+VUL-2026-104
+IAM
+Biblioteca TLS
+Alta
+2026-03-14
+2026-04-13
+2026-03-18
+RFC-2026-079
+Sí
+—
+VUL-2026-105
+XIG
+Base de datos
+Alta
+2026-03-14
+2026-04-13
+2026-03-24
+RFC-2026-086
+Sí
+—
+VUL-2026-106
+C2L
+Base de datos
+Media
+2026-03-14
+2026-06-12
+2026-04-13
+RFC-2026-110
+Sí
+—
+VUL-2026-107
+MPS
+Biblioteca TLS
+Media
+2026-03-15
+2026-06-13
+2026-05-26
+RFC-2026-168
+Sí
+—
+VUL-2026-108
+RMG
+Agente de monitorización
+Media
+2026-03-16
+2026-06-14
+2026-04-17
+RFC-2026-116
+Sí
+—
+VUL-2026-109
+MPS
+Sistema operativo
+Media
+2026-03-16
+2026-06-14
+2026-03-31
+RFC-2026-094
+Sí
+—
+VUL-2026-110
+OPC
+Servidor de aplicaciones
+Media
+2026-03-16
+2026-06-14
+2026-05-07
+RFC-2026-141
+Sí
+—
+VUL-2026-111
+TLM
+Servidor de aplicaciones
+Media
+2026-03-17
+2026-06-15
+2026-04-06
+RFC-2026-100
+Sí
+—
+VUL-2026-112
+C2L
+Agente de monitorización
+Alta
+2026-03-18
+2026-04-17
+2026-04-06
+RFC-2026-101
+Sí
+—
+VUL-2026-113
+MDR
+Biblioteca TLS
+Media
+2026-03-18
+2026-06-16
+2026-04-22
+RFC-2026-120
+Sí
+—
+VUL-2026-114
+SLM
+Hipervisor
+Alta
+2026-03-20
+2026-04-19
+Pendiente
+—
+No
+EXC-042
+VUL-2026-115
+OPC
+Servicio de directorio
+Crítica
+2026-03-21
+2026-03-28
+2026-03-26
+RFC-2026-087
+Sí
+—
+VUL-2026-116
+IAM
+Servidor de aplicaciones
+Media
+2026-03-22
+2026-06-20
+2026-05-06
+RFC-2026-140
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 9
+
+<<PAGE 6>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-117
+XIG
+Firmware del módem
+Alta
+2026-03-22
+2026-04-21
+2026-03-31
+RFC-2026-095
+Sí
+—
+VUL-2026-118
+C2L
+Biblioteca TLS
+Alta
+2026-03-23
+2026-04-22
+2026-04-06
+RFC-2026-101
+Sí
+—
+VUL-2026-119
+RMG
+Sistema operativo
+Media
+2026-03-24
+2026-06-22
+2026-04-10
+RFC-2026-104
+Sí
+—
+VUL-2026-120
+SLM
+Base de datos
+Media
+2026-03-27
+2026-06-25
+2026-05-14
+RFC-2026-154
+Sí
+—
+VUL-2026-121
+XIG
+Servidor de aplicaciones
+Media
+2026-03-27
+2026-06-25
+2026-04-21
+RFC-2026-123
+Sí
+—
+VUL-2026-122
+RMG
+Biblioteca TLS
+Alta
+2026-03-28
+2026-04-27
+2026-04-03
+RFC-2026-099
+Sí
+—
+VUL-2026-123
+SUS
+Firmware del módem
+Crítica
+2026-03-28
+2026-04-04
+2026-04-03
+RFC-2026-096
+Sí
+—
+VUL-2026-124
+XIG
+Firmware del módem
+Crítica
+2026-03-28
+2026-04-04
+2026-03-31
+RFC-2026-095
+Sí
+—
+VUL-2026-125
+SLM
+Componente de terceros
+Media
+2026-03-28
+2026-06-26
+2026-04-02
+RFC-2026-098
+Sí
+—
+VUL-2026-126
+RMG
+Base de datos
+Media
+2026-03-29
+2026-06-27
+2026-06-05
+RFC-2026-181
+Sí
+—
+VUL-2026-127
+XIG
+Biblioteca TLS
+Crítica
+2026-03-30
+2026-04-06
+2026-03-31
+RFC-2026-095
+Sí
+—
+VUL-2026-128
+IAM
+Servidor de aplicaciones
+Media
+2026-03-31
+2026-06-29
+2026-06-10
+RFC-2026-182
+Sí
+—
+VUL-2026-129
+C2L
+Hipervisor
+Crítica
+2026-04-01
+2026-04-08
+2026-04-06
+RFC-2026-101
+Sí
+—
+VUL-2026-130
+MPS
+Agente de monitorización
+Media
+2026-04-01
+2026-06-30
+Pendiente
+—
+No
+EXC-049
+VUL-2026-131
+XIG
+Agente de monitorización
+Media
+2026-04-03
+2026-07-02
+2026-06-16
+RFC-2026-187
+Sí
+—
+VUL-2026-132
+MDR
+Base de datos
+Media
+2026-04-03
+2026-07-02
+2026-05-13
+RFC-2026-150
+Sí
+—
+VUL-2026-133
+C2L
+Biblioteca TLS
+Media
+2026-04-04
+2026-07-03
+2026-05-25
+RFC-2026-162
+Sí
+—
+VUL-2026-134
+IAM
+Componente de terceros
+Crítica
+2026-04-05
+2026-04-12
+2026-04-08
+RFC-2026-102
+Sí
+—
+VUL-2026-135
+SLM
+Biblioteca TLS
+Crítica
+2026-04-06
+2026-04-13
+2026-04-09
+RFC-2026-106
+Sí
+—
+VUL-2026-136
+SUS
+Hipervisor
+Crítica
+2026-04-06
+2026-04-13
+2026-04-10
+RFC-2026-105
+Sí
+—
+VUL-2026-137
+IAM
+Servicio de directorio
+Alta
+2026-04-08
+2026-05-08
+2026-04-15
+RFC-2026-111
+Sí
+—
+VUL-2026-138
+C2L
+Agente de monitorización
+Media
+2026-04-08
+2026-07-07
+2026-05-04
+RFC-2026-138
+Sí
+—
+VUL-2026-139
+RMG
+Sistema operativo
+Alta
+2026-04-08
+2026-05-08
+2026-04-17
+RFC-2026-116
+Sí
+—
+VUL-2026-140
+C2L
+Hipervisor
+Media
+2026-04-08
+2026-07-07
+2026-06-01
+RFC-2026-175
+Sí
+—
+VUL-2026-141
+RMG
+Servicio de directorio
+Media
+2026-04-09
+2026-07-08
+2026-05-01
+RFC-2026-135
+Sí
+—
+VUL-2026-142
+MDR
+Servicio de directorio
+Alta
+2026-04-09
+2026-05-09
+2026-04-29
+RFC-2026-129
+Sí
+—
+VUL-2026-143
+SLM
+Servidor de aplicaciones
+Media
+2026-04-10
+2026-07-09
+Pendiente
+—
+No
+—
+VUL-2026-144
+XIG
+Firmware del módem
+Crítica
+2026-04-10
+2026-04-17
+2026-04-14
+RFC-2026-114
+Sí
+—
+VUL-2026-145
+OPC
+Agente de monitorización
+Media
+2026-04-12
+2026-07-11
+2026-04-16
+RFC-2026-113
+Sí
+—
+VUL-2026-146
+IAM
+Componente de terceros
+Crítica
+2026-04-13
+2026-04-20
+2026-04-15
+RFC-2026-111
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 9
+
+<<PAGE 7>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-147
+SUS
+Sistema operativo
+Alta
+2026-04-13
+2026-05-13
+2026-05-01
+RFC-2026-136
+Sí
+—
+VUL-2026-148
+RMG
+Biblioteca TLS
+Crítica
+2026-04-13
+2026-04-20
+2026-04-17
+RFC-2026-116
+Sí
+—
+VUL-2026-149
+RMG
+Componente de terceros
+Media
+2026-04-14
+2026-07-13
+2026-06-05
+RFC-2026-181
+Sí
+—
+VUL-2026-150
+TLM
+Servidor de aplicaciones
+Alta
+2026-04-16
+2026-05-16
+2026-04-27
+RFC-2026-130
+Sí
+—
+VUL-2026-151
+IAM
+Sistema operativo
+Media
+2026-04-16
+2026-07-15
+2026-05-27
+RFC-2026-166
+Sí
+—
+VUL-2026-152
+SLM
+Hipervisor
+Media
+2026-04-16
+2026-07-15
+2026-06-18
+RFC-2026-191
+Sí
+—
+VUL-2026-153
+SUS
+Sistema operativo
+Media
+2026-04-17
+2026-07-16
+2026-05-15
+RFC-2026-153
+Sí
+—
+VUL-2026-154
+TLM
+Servicio de directorio
+Crítica
+2026-04-18
+2026-04-25
+2026-04-20
+RFC-2026-121
+Sí
+—
+VUL-2026-155
+OPC
+Hipervisor
+Crítica
+2026-04-19
+2026-04-26
+2026-04-23
+RFC-2026-124
+Sí
+—
+VUL-2026-156
+OPC
+Hipervisor
+Alta
+2026-04-20
+2026-05-20
+2026-04-30
+RFC-2026-132
+Sí
+—
+VUL-2026-157
+OPC
+Sistema operativo
+Alta
+2026-04-20
+2026-05-20
+2026-04-30
+RFC-2026-132
+Sí
+—
+VUL-2026-158
+MDR
+Base de datos
+Media
+2026-04-21
+2026-07-20
+2026-06-17
+RFC-2026-192
+Sí
+—
+VUL-2026-159
+MDR
+Componente de terceros
+Crítica
+2026-04-21
+2026-04-28
+2026-04-22
+RFC-2026-120
+Sí
+—
+VUL-2026-160
+IAM
+Componente de terceros
+Media
+2026-04-22
+2026-07-21
+2026-05-13
+RFC-2026-149
+Sí
+—
+VUL-2026-161
+XIG
+Servicio de directorio
+Media
+2026-04-24
+2026-07-23
+2026-05-26
+RFC-2026-170
+Sí
+—
+VUL-2026-162
+MDR
+Servidor de aplicaciones
+Media
+2026-04-24
+2026-07-23
+2026-06-10
+RFC-2026-185
+Sí
+—
+VUL-2026-163
+XIG
+Componente de terceros
+Media
+2026-04-25
+2026-07-24
+2026-07-07
+RFC-2026-205
+Sí
+—
+VUL-2026-164
+SLM
+Biblioteca TLS
+Alta
+2026-04-25
+2026-05-25
+2026-04-30
+RFC-2026-133
+Sí
+—
+VUL-2026-165
+SLM
+Biblioteca TLS
+Media
+2026-04-26
+2026-07-25
+2026-04-30
+RFC-2026-133
+Sí
+—
+VUL-2026-166
+XIG
+Firmware del módem
+Crítica
+2026-04-28
+2026-05-05
+2026-05-05
+RFC-2026-139
+Sí
+—
+VUL-2026-167
+RMG
+Hipervisor
+Alta
+2026-04-28
+2026-05-28
+2026-05-08
+RFC-2026-143
+Sí
+—
+VUL-2026-168
+C2L
+Firmware del módem
+Media
+2026-04-29
+2026-07-28
+2026-05-18
+RFC-2026-155
+Sí
+—
+VUL-2026-169
+MPS
+Hipervisor
+Alta
+2026-04-29
+2026-05-29
+2026-05-19
+RFC-2026-160
+Sí
+—
+VUL-2026-170
+C2L
+Agente de monitorización
+Crítica
+2026-04-29
+2026-05-06
+2026-05-04
+RFC-2026-138
+Sí
+—
+VUL-2026-171
+MDR
+Sistema operativo
+Alta
+2026-04-29
+2026-05-29
+2026-05-13
+RFC-2026-150
+Sí
+—
+VUL-2026-172
+IAM
+Firmware del módem
+Media
+2026-04-29
+2026-07-28
+2026-06-17
+RFC-2026-188
+Sí
+—
+VUL-2026-173
+SUS
+Base de datos
+Media
+2026-04-30
+2026-07-29
+2026-05-08
+RFC-2026-144
+Sí
+—
+VUL-2026-174
+C2L
+Servicio de directorio
+Media
+2026-04-30
+2026-07-29
+2026-05-18
+RFC-2026-155
+Sí
+—
+VUL-2026-175
+MDR
+Agente de monitorización
+Media
+2026-04-30
+2026-07-29
+2026-07-15
+RFC-2026-209
+Sí
+—
+VUL-2026-176
+XIG
+Servidor de aplicaciones
+Crítica
+2026-05-01
+2026-05-08
+2026-05-05
+RFC-2026-139
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 9
+
+<<PAGE 8>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-177
+XIG
+Base de datos
+Media
+2026-05-02
+2026-07-31
+2026-07-07
+RFC-2026-205
+Sí
+—
+VUL-2026-178
+MPS
+Biblioteca TLS
+Alta
+2026-05-04
+2026-06-03
+2026-05-12
+RFC-2026-151
+Sí
+—
+VUL-2026-179
+OPC
+Servidor de aplicaciones
+Alta
+2026-05-06
+2026-06-05
+2026-05-14
+RFC-2026-152
+Sí
+—
+VUL-2026-180
+RMG
+Biblioteca TLS
+Alta
+2026-05-06
+2026-06-05
+2026-05-08
+RFC-2026-143
+Sí
+—
+VUL-2026-181
+MDR
+Servidor de aplicaciones
+Alta
+2026-05-08
+2026-06-07
+2026-05-13
+RFC-2026-150
+Sí
+—
+VUL-2026-182
+C2L
+Biblioteca TLS
+Crítica
+2026-05-08
+2026-05-15
+2026-05-11
+RFC-2026-145
+Sí
+—
+VUL-2026-183
+IAM
+Sistema operativo
+Media
+2026-05-09
+2026-08-07
+2026-06-10
+RFC-2026-182
+Sí
+—
+VUL-2026-184
+TLM
+Servicio de directorio
+Alta
+2026-05-09
+2026-06-08
+2026-05-25
+RFC-2026-165
+Sí
+—
+VUL-2026-185
+IAM
+Servicio de directorio
+Alta
+2026-05-09
+2026-06-08
+2026-05-20
+RFC-2026-159
+Sí
+—
+VUL-2026-186
+IAM
+Hipervisor
+Media
+2026-05-10
+2026-08-08
+2026-06-17
+RFC-2026-188
+Sí
+—
+VUL-2026-187
+RMG
+Agente de monitorización
+Media
+2026-05-10
+2026-08-08
+2026-05-15
+RFC-2026-148
+Sí
+—
+VUL-2026-188
+IAM
+Firmware del módem
+Media
+2026-05-10
+2026-08-08
+2026-06-24
+RFC-2026-193
+Sí
+—
+VUL-2026-189
+RMG
+Hipervisor
+Media
+2026-05-11
+2026-08-09
+2026-05-15
+RFC-2026-148
+Sí
+—
+VUL-2026-190
+TLM
+Agente de monitorización
+Media
+2026-05-11
+2026-08-09
+2026-06-22
+RFC-2026-196
+Sí
+—
+VUL-2026-191
+IAM
+Hipervisor
+Media
+2026-05-11
+2026-08-09
+2026-05-13
+RFC-2026-149
+Sí
+—
+VUL-2026-192
+OPC
+Servicio de directorio
+Media
+2026-05-12
+2026-08-10
+2026-05-28
+RFC-2026-172
+Sí
+—
+VUL-2026-193
+SLM
+Biblioteca TLS
+Media
+2026-05-14
+2026-08-12
+2026-06-11
+RFC-2026-184
+Sí
+—
+VUL-2026-194
+OPC
+Biblioteca TLS
+Alta
+2026-05-14
+2026-06-13
+2026-05-28
+RFC-2026-172
+Sí
+—
+VUL-2026-195
+TLM
+Agente de monitorización
+Media
+2026-05-16
+2026-08-14
+2026-06-22
+RFC-2026-196
+Sí
+—
+VUL-2026-196
+SLM
+Biblioteca TLS
+Alta
+2026-05-16
+2026-06-15
+2026-05-28
+RFC-2026-173
+Sí
+—
+VUL-2026-197
+C2L
+Biblioteca TLS
+Alta
+2026-05-16
+2026-06-15
+2026-05-25
+RFC-2026-162
+Sí
+—
+VUL-2026-198
+C2L
+Biblioteca TLS
+Crítica
+2026-05-16
+2026-05-23
+2026-05-18
+RFC-2026-155
+Sí
+—
+VUL-2026-199
+MPS
+Agente de monitorización
+Media
+2026-05-17
+2026-08-15
+2026-07-28
+RFC-2026-219
+Sí
+—
+VUL-2026-200
+XIG
+Sistema operativo
+Alta
+2026-05-18
+2026-06-17
+2026-06-02
+RFC-2026-177
+Sí
+—
+VUL-2026-201
+TLM
+Sistema operativo
+Media
+2026-05-18
+2026-08-16
+2026-06-15
+RFC-2026-186
+Sí
+—
+VUL-2026-202
+IAM
+Servidor de aplicaciones
+Crítica
+2026-05-19
+2026-05-26
+2026-05-20
+RFC-2026-159
+Sí
+—
+VUL-2026-203
+C2L
+Componente de terceros
+Media
+2026-05-20
+2026-08-18
+2026-07-06
+RFC-2026-203
+Sí
+—
+VUL-2026-204
+TLM
+Servicio de directorio
+Media
+2026-05-20
+2026-08-18
+Pendiente
+—
+No
+EXC-060
+VUL-2026-205
+SUS
+Firmware del módem
+Media
+2026-05-21
+2026-08-19
+2026-07-24
+RFC-2026-217
+Sí
+—
+VUL-2026-206
+MPS
+Servicio de directorio
+Alta
+2026-05-21
+2026-06-20
+2026-05-26
+RFC-2026-168
+Sí
+—
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 9
+
+<<PAGE 9>>
+ID
+Sistema
+Componente
+Severidad
+Detección
+Fecha límite
+Corrección
+Cambio
+Verificada
+Excepción
+VUL-2026-207
+MPS
+Servidor de aplicaciones
+Media
+2026-05-21
+2026-08-19
+2026-06-16
+RFC-2026-189
+Sí
+—
+VUL-2026-208
+MPS
+Agente de monitorización
+Alta
+2026-05-22
+2026-06-21
+2026-05-26
+RFC-2026-168
+Sí
+—
+VUL-2026-209
+SUS
+Hipervisor
+Alta
+2026-05-22
+2026-06-21
+2026-05-29
+RFC-2026-169
+Sí
+—
+VUL-2026-210
+TLM
+Servicio de directorio
+Crítica
+2026-05-22
+2026-05-29
+2026-05-25
+RFC-2026-165
+Sí
+—
+VUL-2026-211
+SLM
+Hipervisor
+Alta
+2026-05-24
+2026-06-23
+2026-07-28
+RFC-2026-220
+Sí
+—
+VUL-2026-212
+SLM
+Sistema operativo
+Media
+2026-05-24
+2026-08-22
+2026-08-06
+RFC-2026-223
+Sí
+—
+VUL-2026-213
+XIG
+Firmware del módem
+Media
+2026-05-25
+2026-08-23
+2026-07-21
+RFC-2026-214
+Sí
+—
+VUL-2026-214
+IAM
+Hipervisor
+Alta
+2026-05-26
+2026-06-25
+2026-06-03
+RFC-2026-176
+Sí
+—
+VUL-2026-215
+OPC
+Base de datos
+Media
+2026-05-26
+2026-08-24
+2026-06-04
+RFC-2026-179
+Sí
+—
+VUL-2026-216
+IAM
+Servidor de aplicaciones
+Alta
+2026-05-26
+2026-06-25
+2026-06-03
+RFC-2026-176
+Sí
+—
+VUL-2026-217
+MPS
+Sistema operativo
+Media
+2026-05-28
+2026-08-26
+2026-06-23
+RFC-2026-195
+Sí
+—
+VUL-2026-218
+C2L
+Hipervisor
+Alta
+2026-05-29
+2026-06-28
+2026-06-01
+RFC-2026-175
+Sí
+—
+VUL-2026-219
+SUS
+Biblioteca TLS
+Media
+2026-05-29
+2026-08-27
+2026-06-05
+RFC-2026-180
+Sí
+—
+VUL-2026-220
+RMG
+Agente de monitorización
+Alta
+2026-05-30
+2026-06-29
+2026-06-19
+RFC-2026-190
+Sí
+—
+VUL-2026-221
+MPS
+Base de datos
+Media
+2026-05-30
+2026-08-28
+2026-07-14
+RFC-2026-210
+Sí
+—
+VUL-2026-222
+RMG
+Servicio de directorio
+Crítica
+2026-05-31
+2026-06-07
+2026-06-05
+RFC-2026-181
+Sí
+—
+VUL-2026-223
+IAM
+Componente de terceros
+Media
+2026-05-31
+2026-08-29
+2026-07-08
+RFC-2026-206
+Sí
+—
+VUL-2026-224
+MDR
+Hipervisor
+Alta
+2026-06-01
+2026-07-01
+2026-06-10
+RFC-2026-185
+Sí
+—
+VUL-2026-225
+SUS
+Servidor de aplicaciones
+Alta
+2026-06-03
+2026-07-03
+2026-06-05
+RFC-2026-180
+Sí
+—
+VUL-2026-226
+C2L
+Base de datos
+Media
+2026-06-04
+2026-09-02
+2026-07-27
+RFC-2026-218
+Sí
+—
+Fin del documento REG-VUL-2026 v1.0.
+REG-VUL-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 9

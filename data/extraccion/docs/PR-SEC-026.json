@@ -1,0 +1,1579 @@
+{
+  "doc_code": "PR-SEC-026",
+  "doc_code_source": "portada",
+  "title": "Procedimiento de Reporte Externo a la Autoridad Competente",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "3.0",
+  "tipo_documento": "Procedimiento",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.230",
+  "clausulas_declaradas": [
+    "IS.I.OR.230"
+  ],
+  "family": "03_procedimientos",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-02-21",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-04-29",
+      "autor": "D. Ochoa",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-08-06",
+      "autor": "X. Montiel",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2025-11-09",
+      "autor": "S. Gallardo",
+      "cambios": "Revisión tras auditoría interna"
+    },
+    {
+      "version": "3.0",
+      "fecha": "2026-02-15",
+      "autor": "G. Rivas",
+      "cambios": "Actualización por cambios en el sistema"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "G. Rivas",
+      "fecha": "2026-02-15"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-02-18"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-02-21"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "3.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/03_procedimientos/Doc_030_PR-SEC-026_procedimiento_de_reporte_externo_a_la_autoridad__SINTETICO.pdf",
+  "file_name": "Doc_030_PR-SEC-026_procedimiento_de_reporte_externo_a_la_autoridad__SINTETICO.pdf",
+  "sha256": "dc9e63f5c4c0c8245c986a5f9ad0995b161e46017bec1a4470442ec13c3b05cd",
+  "url_visor": null,
+  "n_pages": 8,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:29+00:00",
+    "seconds": 1.57,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 663,
+      "cambiados": 4,
+      "sin_palabras": 6
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Procedimiento de Reporte Externo a la Autoridad Competente\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>PR-SEC-026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>3.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Procedimiento</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.230</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-04-29</td>\n<td>D. Ochoa</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-08-06</td>\n<td>X. Montiel</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2025-11-09</td>\n<td>S. Gallardo</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n<tr>\n<td>3.0</td>\n<td>2026-02-15</td>\n<td>G. Rivas</td>\n<td>Actualización por cambios en el sistema</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>G. Rivas</td>\n<td>2026-02-15</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-02-18</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-02-21</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste procedimiento define cómo NIMBUS Aerospace notifica a la autoridad competente los\nincidentes y las vulnerabilidades de seguridad de la información que pueden representar un riesgo\nsignificativo para la seguridad aérea.\n\nEl plazo de notificación corre desde que la organización tiene conocimiento del suceso, no desde su\ncierre. Ninguna aprobación interna puede retrasar la notificación más allá del plazo máximo.\n\n\n## 2. Alcance\n\nEste procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS\nAerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que\n\n<!-- PageNumber=\"Página 1 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\ndescribe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en\ncaso de discrepancia.\n\n\n## 3. Documentos de referencia\n\n\n<table>\n<caption>Tabla 1. Documentos de referencia.</caption>\n<tr>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>Reglamento (UE) 2023/203</td>\n<td>Part-IS.I.OR.230</td>\n</tr>\n<tr>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política del sistema de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>MAN-ISMS-001</td>\n<td>Manual de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad, versión 2.0</td>\n</tr>\n<tr>\n<td>LISTA-DOC</td>\n<td>Lista maestra de documentos del ISMS</td>\n</tr>\n<tr>\n<td>PR-SEC-029</td>\n<td>Procedimiento de control de registros</td>\n</tr>\n</table>\n\n\n## 4. Definiciones\n\n\n<table>\n<caption>Tabla 2. Definiciones.</caption>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>Actividad</td>\n<td>Cada uno de los pasos numerados del capítulo de desarrollo</td>\n</tr>\n<tr>\n<td>Plazo</td>\n<td>Tiempo máximo para completar una actividad, contado desde el fin de la anterior salvo indicación expresa</td>\n</tr>\n<tr>\n<td>Registro</td>\n<td>Evidencia documental de que una actividad se ha realizado</td>\n</tr>\n<tr>\n<td>Propietario del sistema</td>\n<td>Persona responsable de la aplicación de las medidas de seguridad en un sistema</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>Responsable de Seguridad de la Información</td>\n</tr>\n<tr>\n<td>Autoridad competente</td>\n<td>Autoridad de supervisión designada conforme al Reglamento (UE) 2023/203</td>\n</tr>\n</table>\n\n\n## 5. Criterios generales\n\n· Todas las actividades se registran en la herramienta corporativa correspondiente; no se\nadmiten registros en soportes personales.\n\n· Los plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al\nRSI antes de su vencimiento.\n\n· Las situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este\nprocedimiento.\n\n· Quien ejecuta una actividad no verifica ni aprueba su propio trabajo.\n\n· Las desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.\n\n\n## 6. Roles\n\n\n<table>\n<caption>Tabla 3. Roles que intervienen.</caption>\n<tr>\n<th>Rol</th>\n<th>Actividades a su cargo</th>\n</tr>\n<tr>\n<td>El responsable del área afectada</td>\n<td>identificación del suceso notificable</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Actividades a su cargo</th>\n</tr>\n<tr>\n<td>RSI</td>\n<td>notificación inicial; informe de seguimiento; coordinación con el reporte de sucesos; cierre</td>\n</tr>\n<tr>\n<td>Dirección</td>\n<td>validación interna del contenido</td>\n</tr>\n<tr>\n<td>Responsable de registros</td>\n<td>registro</td>\n</tr>\n</table>\n\n\n## 7. Desarrollo\n\nLa tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado.\nCada actividad se describe a continuación de la tabla.\n\n\n<table>\n<caption>Tabla 4. Actividades del procedimiento.</caption>\n<tr>\n<th>N.º</th>\n<th>Actividad</th>\n<th>Responsable</th>\n<th>Plazo</th>\n<th>Registro</th>\n</tr>\n<tr>\n<td>1</td>\n<td>Identificación del suceso notificable</td>\n<td>El responsable del área afectada</td>\n<td>4 horas desde la clasificación</td>\n<td>Evaluación de notificabilidad</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Notificación inicial</td>\n<td>RSI</td>\n<td>Máximo 30 días desde el cierre del incidente</td>\n<td>Notificación a la autoridad</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Validación interna del contenido</td>\n<td>Dirección</td>\n<td>Dentro del plazo de notificación</td>\n<td>Validación registrada</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Informe de seguimiento</td>\n<td>RSI</td>\n<td>Máximo 30 días</td>\n<td>Informe de seguimiento</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Coordinación con el reporte de sucesos</td>\n<td>RSI</td>\n<td>—</td>\n<td>Referencia cruzada de notificaciones</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Registro (opcional)</td>\n<td>Responsable de registros</td>\n<td>El mismo día</td>\n<td>Registro de notificaciones</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Cierre</td>\n<td>RSI</td>\n<td>—</td>\n<td>Notificación cerrada</td>\n</tr>\n</table>\n\n\n### 7.1 Identificación del suceso notificable\n\nLa notificabilidad la determina el responsable del área afectada: se valora si el incidente o la\nvulnerabilidad puede representar un riesgo significativo para la seguridad aérea.\n\nLa actividad se da por finalizada cuando el registro «Evaluación de notificabilidad» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: El responsable del área afectada. Registro: Evaluación de notificabilidad.\n\n· Evidencia: registro «Evaluación de notificabilidad», disponible para la actividad siguiente y\npara las auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.2 Notificación inicial\n\nLa notificación se remite a la autoridad competente con el plazo siguiente: máximo 30 días desde el\ncierre del incidente.\n\nLa actividad se da por finalizada cuando el registro «Notificación a la autoridad» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: RSI. Registro: Notificación a la autoridad.\n\n<!-- PageNumber=\"Página 3 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n· Evidencia: registro «Notificación a la autoridad», disponible para la actividad siguiente y para\nlas auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.3 Validación interna del contenido\n\nLa dirección valida el contenido sin que ello pueda retrasar la notificación más allá del plazo\nmáximo.\n\nLa actividad se da por finalizada cuando el registro «Validación registrada» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Dirección. Registro: Validación registrada.\n\n· Evidencia: registro «Validación registrada», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.4 Informe de seguimiento\n\nSe remite a la autoridad un informe con el análisis del suceso y las medidas adoptadas o previstas.\n\nLa actividad se da por finalizada cuando el registro «Informe de seguimiento» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: RSI. Registro: Informe de seguimiento.\n\n· Evidencia: registro «Informe de seguimiento», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.5 Coordinación con el reporte de sucesos\n\nLa notificación se coordina con el sistema de notificación obligatoria de sucesos para evitar\nomisiones.\n\nLa actividad se da por finalizada cuando el registro «Referencia cruzada de notificaciones» está\ncompleto y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo\ncomunica al RSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: RSI. Registro: Referencia cruzada de notificaciones.\n\n· Evidencia: registro «Referencia cruzada de notificaciones», disponible para la actividad\nsiguiente y para las auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.6 Registro\n\nEsta actividad es opcional y se realiza cuando la disponibilidad de recursos lo permite. Toda\nnotificación y toda decisión de no notificar se registran con su justificación.\n\nLa actividad se da por finalizada cuando el registro «Registro de notificaciones» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Responsable de registros. Registro: Registro de notificaciones.\n\n<!-- PageNumber=\"Página 4 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n· Evidencia: registro «Registro de notificaciones», disponible para la actividad siguiente y para\nlas auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.7 Cierre\n\nLa notificación se cierra cuando la autoridad no requiere información adicional.\n\nLa actividad se da por finalizada cuando el registro «Notificación cerrada» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: RSI. Registro: Notificación cerrada.\n\n· Evidencia: registro «Notificación cerrada», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n## 8. Diagrama de flujo\n\nLa figura siguiente representa la secuencia de actividades del procedimiento.\n\n\n<figure>\n<figcaption>Figura 1. Diagrama de flujo del procedimiento.</figcaption>\n\nIdentificación\ndel suceso\nnotificable\n\nNotificación\ninicial\n\nValidación\ninterna del\ncontenido\n\nCoordinación\ncon el reporte\nde sucesos\n\nRegistro\n\nCierre\n\n</figure>\n\n\n## 9. Registros\n\nLos registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros\ndel ISMS se conservan al menos 5 años.\n\n\n<table>\n<caption>Tabla 5. Registros del procedimiento.</caption>\n<tr>\n<th>Registro</th>\n<th>Responsable</th>\n<th>Conservación</th>\n</tr>\n<tr>\n<td>Evaluación de notificabilidad</td>\n<td>El responsable del área afectada</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Notificación a la autoridad</td>\n<td>RSI</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Validación registrada</td>\n<td>Dirección</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Informe de seguimiento</td>\n<td>RSI</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Referencia cruzada de notificaciones</td>\n<td>RSI</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Registro de notificaciones</td>\n<td>Responsable de registros</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Notificación cerrada</td>\n<td>RSI</td>\n<td>5 años</td>\n</tr>\n</table>\n\n\n## 10. Entradas y salidas\n\n\n<table>\n<caption>Tabla 6. Entradas y salidas del procedimiento.</caption>\n<tr>\n<th>Tipo</th>\n<th>Elemento</th>\n<th>Origen o destino</th>\n</tr>\n<tr>\n<td>Entrada</td>\n<td>Evento o solicitud que inicia «Identificación del suceso notificable»</td>\n<td>El responsable del área afectada</td>\n</tr>\n<tr>\n<td>Entrada</td>\n<td>Parámetros y plazos de STD-SEC-001</td>\n<td>Estándar corporativo</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Tipo</th>\n<th>Elemento</th>\n<th>Origen o destino</th>\n</tr>\n<tr>\n<td>Salida</td>\n<td>Referencia cruzada de notificaciones</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n<tr>\n<td>Salida</td>\n<td>Registro de notificaciones</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n<tr>\n<td>Salida</td>\n<td>Notificación cerrada</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n</table>\n\n\n### 11. Indicadores\n\n\n<table>\n<caption>Tabla 7. Indicadores del procedimiento.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n</tr>\n<tr>\n<td>Actividades ejecutadas dentro de plazo</td>\n<td>≥ 95 %</td>\n<td>Trimestral</td>\n</tr>\n<tr>\n<td>Registros completos y archivados</td>\n<td>100 %</td>\n<td>Semestral</td>\n</tr>\n<tr>\n<td>Desviaciones detectadas en auditoría interna</td>\n<td>0 no conformidades mayores</td>\n<td>Anual</td>\n</tr>\n</table>\n\n\n### 12. Relación con otros procedimientos\n\n\n<table>\n<caption>Tabla 8. Relación con otros procedimientos.</caption>\n<tr>\n<th>Procedimiento</th>\n<th>Relación</th>\n</tr>\n<tr>\n<td>PR-SEC-020</td>\n<td>Gestión de Accesos</td>\n</tr>\n<tr>\n<td>PR-SEC-021</td>\n<td>Gestión de Cambios</td>\n</tr>\n<tr>\n<td>PR-SEC-022</td>\n<td>Gestión de Vulnerabilidades y Parches</td>\n</tr>\n<tr>\n<td>PR-SEC-023</td>\n<td>Copias de Seguridad y Recuperación</td>\n</tr>\n<tr>\n<td>PR-SEC-024</td>\n<td>Gestión de Claves Criptográficas</td>\n</tr>\n<tr>\n<td>PR-SEC-025</td>\n<td>Evaluación y Tratamiento de Riesgos</td>\n</tr>\n<tr>\n<td>PR-SEC-027</td>\n<td>Supervisión de Proveedores</td>\n</tr>\n<tr>\n<td>PR-SEC-028</td>\n<td>Formación y Concienciación</td>\n</tr>\n<tr>\n<td>PR-SEC-029</td>\n<td>Control de Registros</td>\n</tr>\n<tr>\n<td>PR-SEC-030</td>\n<td>Auditoría Interna del ISMS</td>\n</tr>\n<tr>\n<td>PR-SEC-031</td>\n<td>Respuesta a Hallazgos de la Autoridad Competente</td>\n</tr>\n<tr>\n<td>PR-SEC-012</td>\n<td>Respuesta a incidentes</td>\n</tr>\n</table>\n\n\nCuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el\nesquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como\nun cambio; y todos los registros que genera se conservan conforme al procedimiento de control de\nregistros.\n\n\n### 13. Formulario de registro\n\nCada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.\n\n\n<table>\n<caption>Tabla 9. Campos mínimos del registro.</caption>\n<tr>\n<th>Campo</th>\n<th>Descripción</th>\n<th>Obligatorio</th>\n</tr>\n<tr>\n<td>Identificador</td>\n<td>Código único de la ejecución</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Fecha y hora de inicio</td>\n<td>Momento en que se inicia la primera actividad</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 6 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Campo</th>\n<th>Descripción</th>\n<th>Obligatorio</th>\n</tr>\n<tr>\n<td>Sistema afectado</td>\n<td>Sistema o sistemas dentro del alcance</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Responsable de cada actividad</td>\n<td>Persona que la ejecuta</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Fecha y hora de cada actividad</td>\n<td>Permite comprobar el cumplimiento de los plazos</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Evidencias</td>\n<td>Referencia a los registros generados</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Desviaciones</td>\n<td>Plazos superados y su justificación</td>\n<td>Cuando existan</td>\n</tr>\n<tr>\n<td>Fecha de cierre</td>\n<td>Momento en que finaliza la última actividad</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n## 14. Lista de comprobación para auditoría\n\nLa auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de\nla tabla siguiente.\n\n\n<table>\n<caption>Tabla 10. Lista de comprobación.</caption>\n<tr>\n<th>N.º</th>\n<th>Comprobación</th>\n<th>Evidencia esperada</th>\n</tr>\n<tr>\n<td>1</td>\n<td>¿Se ha realizado la actividad «identificación del suceso notificable» y existe su registro?</td>\n<td>Evaluación de notificabilidad</td>\n</tr>\n<tr>\n<td>2</td>\n<td>¿Se ha realizado la actividad «notificación inicial» y existe su registro?</td>\n<td>Notificación a la autoridad</td>\n</tr>\n<tr>\n<td>3</td>\n<td>¿Se ha realizado la actividad «validación interna del contenido» y existe su registro?</td>\n<td>Validación registrada</td>\n</tr>\n<tr>\n<td>4</td>\n<td>¿Se ha realizado la actividad «informe de seguimiento» y existe su registro?</td>\n<td>Informe de seguimiento</td>\n</tr>\n<tr>\n<td>5</td>\n<td>¿Se ha realizado la actividad «coordinación con el reporte de sucesos» y existe su registro?</td>\n<td>Referencia cruzada de notificaciones</td>\n</tr>\n<tr>\n<td>6</td>\n<td>¿Se ha realizado la actividad «registro» y existe su registro?</td>\n<td>Registro de notificaciones</td>\n</tr>\n<tr>\n<td>7</td>\n<td>¿Se ha realizado la actividad «cierre» y existe su registro?</td>\n<td>Notificación cerrada</td>\n</tr>\n<tr>\n<td>8</td>\n<td>¿Constan la fecha y la hora de cada actividad, de modo que puedan comprobarse los plazos?</td>\n<td>Marcas de tiempo del registro</td>\n</tr>\n<tr>\n<td>9</td>\n<td>¿Se han comunicado al RSI las desviaciones de plazo antes de su vencimiento?</td>\n<td>Registro de desviaciones</td>\n</tr>\n<tr>\n<td>10</td>\n<td>¿Están archivados todos los registros conforme a PR-SEC- 029?</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n</table>\n\n\n## 15. Preguntas frecuentes\n\n¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede\njustificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las\naprobaciones previstas.\n\n¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la\nasume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo\ntrabajo.\n\n¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la\nactividad indique expresamente otro origen.\n\n<!-- PageNumber=\"Página 7 de 8\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-026 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n¿Quién decide ante una discrepancia entre este procedimiento y otro documento?\nPrevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve\nla corrección del documento que corresponda.\n\n¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS,\ncon análisis de causa y acción correctiva.\n\n\n## 16. Revisión del procedimiento\n\nEste procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la\norganización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.\n\nFin del documento PR-SEC-026 v3.0.\n\n<!-- PageNumber=\"Página 8 de 8\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este procedimiento define cómo NIMBUS Aerospace notifica a la autoridad competente los incidentes y las vulnerabilidades de seguridad de la información que pueden representar un riesgo significativo para la seguridad aérea.\nEl plazo de notificación corre desde que la organización tiene conocimiento del suceso, no desde su cierre. Ninguna aprobación interna puede retrasar la notificación más allá del plazo máximo.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Este procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS Aerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que\ndescribe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en caso de discrepancia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Documentos de referencia",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Definiciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Criterios generales",
+      "level": 1,
+      "page": 2,
+      "text": "Todas las actividades se registran en la herramienta corporativa correspondiente; no se admiten registros en soportes personales.\nLos plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al RSI antes de su vencimiento.\nLas situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este procedimiento.\nQuien ejecuta una actividad no verifica ni aprueba su propio trabajo.\nLas desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Roles",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Desarrollo",
+      "level": 1,
+      "page": 3,
+      "text": "La tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado. Cada actividad se describe a continuación de la tabla.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.1",
+      "title": "Identificación del suceso notificable",
+      "level": 2,
+      "page": 3,
+      "text": "La notificabilidad la determina el responsable del área afectada: se valora si el incidente o la vulnerabilidad puede representar un riesgo significativo para la seguridad aérea.\nLa actividad se da por finalizada cuando el registro «Evaluación de notificabilidad» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: El responsable del área afectada. Registro: Evaluación de notificabilidad.\nEvidencia: registro «Evaluación de notificabilidad», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.2",
+      "title": "Notificación inicial",
+      "level": 2,
+      "page": 3,
+      "text": "La notificación se remite a la autoridad competente con el plazo siguiente: máximo 30 días desde el cierre del incidente.\nLa actividad se da por finalizada cuando el registro «Notificación a la autoridad» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: RSI. Registro: Notificación a la autoridad.\nEvidencia: registro «Notificación a la autoridad», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.3",
+      "title": "Validación interna del contenido",
+      "level": 2,
+      "page": 4,
+      "text": "La dirección valida el contenido sin que ello pueda retrasar la notificación más allá del plazo máximo.\nLa actividad se da por finalizada cuando el registro «Validación registrada» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Dirección. Registro: Validación registrada.\nEvidencia: registro «Validación registrada», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.4",
+      "title": "Informe de seguimiento",
+      "level": 2,
+      "page": 4,
+      "text": "Se remite a la autoridad un informe con el análisis del suceso y las medidas adoptadas o previstas.\nLa actividad se da por finalizada cuando el registro «Informe de seguimiento» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: RSI. Registro: Informe de seguimiento.\nEvidencia: registro «Informe de seguimiento», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.5",
+      "title": "Coordinación con el reporte de sucesos",
+      "level": 2,
+      "page": 4,
+      "text": "La notificación se coordina con el sistema de notificación obligatoria de sucesos para evitar omisiones.\nLa actividad se da por finalizada cuando el registro «Referencia cruzada de notificaciones» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: RSI. Registro: Referencia cruzada de notificaciones.\nEvidencia: registro «Referencia cruzada de notificaciones», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.6",
+      "title": "Registro",
+      "level": 2,
+      "page": 4,
+      "text": "Esta actividad es opcional y se realiza cuando la disponibilidad de recursos lo permite. Toda notificación y toda decisión de no notificar se registran con su justificación.\nLa actividad se da por finalizada cuando el registro «Registro de notificaciones» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Responsable de registros. Registro: Registro de notificaciones.\nEvidencia: registro «Registro de notificaciones», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.7",
+      "title": "Cierre",
+      "level": 2,
+      "page": 5,
+      "text": "La notificación se cierra cuando la autoridad no requiere información adicional.\nLa actividad se da por finalizada cuando el registro «Notificación cerrada» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: RSI. Registro: Notificación cerrada.\nEvidencia: registro «Notificación cerrada», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Diagrama de flujo",
+      "level": 1,
+      "page": 5,
+      "text": "La figura siguiente representa la secuencia de actividades del procedimiento.",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Registros",
+      "level": 1,
+      "page": 5,
+      "text": "Los registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros del ISMS se conservan al menos 5 años.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Entradas y salidas",
+      "level": 1,
+      "page": 5,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Indicadores",
+      "level": 1,
+      "page": 6,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Relación con otros procedimientos",
+      "level": 1,
+      "page": 6,
+      "text": "Cuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el esquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como un cambio; y todos los registros que genera se conservan conforme al procedimiento de control de registros.",
+      "clausulas": []
+    },
+    {
+      "ref": "§13",
+      "title": "Formulario de registro",
+      "level": 1,
+      "page": 6,
+      "text": "Cada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§14",
+      "title": "Lista de comprobación para auditoría",
+      "level": 1,
+      "page": 7,
+      "text": "La auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§15",
+      "title": "Preguntas frecuentes",
+      "level": 1,
+      "page": 7,
+      "text": "¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede justificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las aprobaciones previstas.\n¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la asume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo trabajo.\n¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la actividad indique expresamente otro origen.\n¿Quién decide ante una discrepancia entre este procedimiento y otro documento? Prevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve la corrección del documento que corresponda.\n¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS, con análisis de causa y acción correctiva.",
+      "clausulas": []
+    },
+    {
+      "ref": "§16",
+      "title": "Revisión del procedimiento",
+      "level": 1,
+      "page": 8,
+      "text": "Este procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la organización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.\nFin del documento PR-SEC-026 v3.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6277,
+        "y0": 1.9149,
+        "x1": 7.6452,
+        "y1": 3.4054
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "PR-SEC-026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "3.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Procedimiento"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.230"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.632,
+        "y0": 4.8397,
+        "x1": 7.6363,
+        "y1": 6.094
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-04-29",
+          "Autor": "D. Ochoa",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-08-06",
+          "Autor": "X. Montiel",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2025-11-09",
+          "Autor": "S. Gallardo",
+          "Cambios": "Revisión tras auditoría interna"
+        },
+        {
+          "Versión": "3.0",
+          "Fecha": "2026-02-15",
+          "Autor": "G. Rivas",
+          "Cambios": "Actualización por cambios en el sistema"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6259,
+        "y0": 6.6319,
+        "x1": 7.6409,
+        "y1": 7.6457
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "G. Rivas",
+          "Fecha": "2026-02-15"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-02-18"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-02-21"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Documentos de referencia.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6208,
+        "y0": 2.0333,
+        "x1": 7.6386,
+        "y1": 3.7803
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Código": "Reglamento (UE) 2023/203",
+          "Título": "Part-IS.I.OR.230"
+        },
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del sistema de gestión de seguridad de la información"
+        },
+        {
+          "Código": "MAN-ISMS-001",
+          "Título": "Manual de gestión de seguridad de la información"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad, versión 2.0"
+        },
+        {
+          "Código": "LISTA-DOC",
+          "Título": "Lista maestra de documentos del ISMS"
+        },
+        {
+          "Código": "PR-SEC-029",
+          "Título": "Procedimiento de control de registros"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «Reglamento (UE) 2023/203»",
+        "Tabla 1 (§3), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§3), «MAN-ISMS-001»",
+        "Tabla 1 (§3), «STD-SEC-001»",
+        "Tabla 1 (§3), «LISTA-DOC»",
+        "Tabla 1 (§3), «PR-SEC-029»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Código": "texto",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Definiciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6213,
+        "y0": 4.8032,
+        "x1": 7.6341,
+        "y1": 7.0392
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "Actividad",
+          "Definición": "Cada uno de los pasos numerados del capítulo de desarrollo"
+        },
+        {
+          "Término": "Plazo",
+          "Definición": "Tiempo máximo para completar una actividad, contado desde el fin de la anterior salvo indicación expresa"
+        },
+        {
+          "Término": "Registro",
+          "Definición": "Evidencia documental de que una actividad se ha realizado"
+        },
+        {
+          "Término": "Propietario del sistema",
+          "Definición": "Persona responsable de la aplicación de las medidas de seguridad en un sistema"
+        },
+        {
+          "Término": "RSI",
+          "Definición": "Responsable de Seguridad de la Información"
+        },
+        {
+          "Término": "Autoridad competente",
+          "Definición": "Autoridad de supervisión designada conforme al Reglamento (UE) 2023/203"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «Actividad»",
+        "Tabla 2 (§4), «Plazo»",
+        "Tabla 2 (§4), «Registro»",
+        "Tabla 2 (§4), «Propietario del sistema»",
+        "Tabla 2 (§4), «RSI»",
+        "Tabla 2 (§4), «Autoridad competente»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 3. Roles que intervienen.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6206,
+        "y0": 10.2855,
+        "x1": 7.6394,
+        "y1": 10.8141
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Actividades a su cargo"
+      ],
+      "rows": [
+        {
+          "Rol": "El responsable del área afectada",
+          "Actividades a su cargo": "identificación del suceso notificable"
+        },
+        {
+          "Rol": "RSI",
+          "Actividades a su cargo": "notificación inicial; informe de seguimiento; coordinación con el reporte de sucesos; cierre"
+        },
+        {
+          "Rol": "Dirección",
+          "Actividades a su cargo": "validación interna del contenido"
+        },
+        {
+          "Rol": "Responsable de registros",
+          "Actividades a su cargo": "registro"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§6), «El responsable del área afectada»",
+        "Tabla 3 (§6), «RSI»",
+        "Tabla 3 (§6), «Dirección»",
+        "Tabla 3 (§6), «Responsable de registros»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Rol": "texto",
+        "Actividades a su cargo": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§7",
+      "caption": "Tabla 4. Actividades del procedimiento.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6137,
+        "y0": 3.3267,
+        "x1": 7.6411,
+        "y1": 6.1337
+      },
+      "regions": [],
+      "columns": [
+        "N.º",
+        "Actividad",
+        "Responsable",
+        "Plazo",
+        "Registro"
+      ],
+      "rows": [
+        {
+          "N.º": "1",
+          "Actividad": "Identificación del suceso notificable",
+          "Responsable": "El responsable del área afectada",
+          "Plazo": "4 horas desde la clasificación",
+          "Registro": "Evaluación de notificabilidad"
+        },
+        {
+          "N.º": "2",
+          "Actividad": "Notificación inicial",
+          "Responsable": "RSI",
+          "Plazo": "Máximo 30 días desde el cierre del incidente",
+          "Registro": "Notificación a la autoridad"
+        },
+        {
+          "N.º": "3",
+          "Actividad": "Validación interna del contenido",
+          "Responsable": "Dirección",
+          "Plazo": "Dentro del plazo de notificación",
+          "Registro": "Validación registrada"
+        },
+        {
+          "N.º": "4",
+          "Actividad": "Informe de seguimiento",
+          "Responsable": "RSI",
+          "Plazo": "Máximo 30 días",
+          "Registro": "Informe de seguimiento"
+        },
+        {
+          "N.º": "5",
+          "Actividad": "Coordinación con el reporte de sucesos",
+          "Responsable": "RSI",
+          "Plazo": "—",
+          "Registro": "Referencia cruzada de notificaciones"
+        },
+        {
+          "N.º": "6",
+          "Actividad": "Registro (opcional)",
+          "Responsable": "Responsable de registros",
+          "Plazo": "El mismo día",
+          "Registro": "Registro de notificaciones"
+        },
+        {
+          "N.º": "7",
+          "Actividad": "Cierre",
+          "Responsable": "RSI",
+          "Plazo": "—",
+          "Registro": "Notificación cerrada"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§7), «1»",
+        "Tabla 4 (§7), «2»",
+        "Tabla 4 (§7), «3»",
+        "Tabla 4 (§7), «4»",
+        "Tabla 4 (§7), «5»",
+        "Tabla 4 (§7), «6»",
+        "Tabla 4 (§7), «7»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "N.º": "numero",
+        "Actividad": "texto",
+        "Responsable": "texto",
+        "Plazo": "texto",
+        "Registro": "texto"
+      },
+      "typed_rows": [
+        {
+          "N.º": 1.0
+        },
+        {
+          "N.º": 2.0
+        },
+        {
+          "N.º": 3.0
+        },
+        {
+          "N.º": 4.0
+        },
+        {
+          "N.º": 5.0
+        },
+        {
+          "N.º": 6.0
+        },
+        {
+          "N.º": 7.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 5. Registros del procedimiento.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6263,
+        "y0": 6.9898,
+        "x1": 7.6389,
+        "y1": 8.9778
+      },
+      "regions": [],
+      "columns": [
+        "Registro",
+        "Responsable",
+        "Conservación"
+      ],
+      "rows": [
+        {
+          "Registro": "Evaluación de notificabilidad",
+          "Responsable": "El responsable del área afectada",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Notificación a la autoridad",
+          "Responsable": "RSI",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Validación registrada",
+          "Responsable": "Dirección",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Informe de seguimiento",
+          "Responsable": "RSI",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Referencia cruzada de notificaciones",
+          "Responsable": "RSI",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Registro de notificaciones",
+          "Responsable": "Responsable de registros",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Notificación cerrada",
+          "Responsable": "RSI",
+          "Conservación": "5 años"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§9), «Evaluación de notificabilidad»",
+        "Tabla 5 (§9), «Notificación a la autoridad»",
+        "Tabla 5 (§9), «Validación registrada»",
+        "Tabla 5 (§9), «Informe de seguimiento»",
+        "Tabla 5 (§9), «Referencia cruzada de notificaciones»",
+        "Tabla 5 (§9), «Registro de notificaciones»",
+        "Tabla 5 (§9), «Notificación cerrada»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Registro": "texto",
+        "Responsable": "texto",
+        "Conservación": "plazo"
+      },
+      "typed_rows": [
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 6",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§10",
+      "caption": "Tabla 6. Entradas y salidas del procedimiento.",
+      "pages": [
+        5,
+        6
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.63,
+        "y0": 10.0039,
+        "x1": 7.6336,
+        "y1": 10.9445
+      },
+      "regions": [],
+      "columns": [
+        "Tipo",
+        "Elemento",
+        "Origen o destino"
+      ],
+      "rows": [
+        {
+          "Tipo": "Entrada",
+          "Elemento": "Evento o solicitud que inicia «Identificación del suceso notificable»",
+          "Origen o destino": "El responsable del área afectada"
+        },
+        {
+          "Tipo": "Entrada",
+          "Elemento": "Parámetros y plazos de STD-SEC-001",
+          "Origen o destino": "Estándar corporativo"
+        },
+        {
+          "Tipo": "Salida",
+          "Elemento": "Referencia cruzada de notificaciones",
+          "Origen o destino": "Archivo de registros del ISMS"
+        },
+        {
+          "Tipo": "Salida",
+          "Elemento": "Registro de notificaciones",
+          "Origen o destino": "Archivo de registros del ISMS"
+        },
+        {
+          "Tipo": "Salida",
+          "Elemento": "Notificación cerrada",
+          "Origen o destino": "Archivo de registros del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 6 (§10), «Entrada»",
+        "Tabla 6 (§10), «Entrada»",
+        "Tabla 6 (§10), «Salida»",
+        "Tabla 6 (§10), «Salida»",
+        "Tabla 6 (§10), «Salida»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Tipo": "enumerado",
+        "Elemento": "texto",
+        "Origen o destino": "texto"
+      },
+      "typed_rows": [
+        {
+          "Tipo": "entrada"
+        },
+        {
+          "Tipo": "entrada"
+        },
+        {
+          "Tipo": "salida"
+        },
+        {
+          "Tipo": "salida"
+        },
+        {
+          "Tipo": "salida"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 7",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 7. Indicadores del procedimiento.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6377,
+        "y0": 2.6386,
+        "x1": 7.6326,
+        "y1": 3.6663
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo",
+        "Medición"
+      ],
+      "rows": [
+        {
+          "Indicador": "Actividades ejecutadas dentro de plazo",
+          "Objetivo": "≥ 95 %",
+          "Medición": "Trimestral"
+        },
+        {
+          "Indicador": "Registros completos y archivados",
+          "Objetivo": "100 %",
+          "Medición": "Semestral"
+        },
+        {
+          "Indicador": "Desviaciones detectadas en auditoría interna",
+          "Objetivo": "0 no conformidades mayores",
+          "Medición": "Anual"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 7 (§11), «Actividades ejecutadas dentro de plazo»",
+        "Tabla 7 (§11), «Registros completos y archivados»",
+        "Tabla 7 (§11), «Desviaciones detectadas en auditoría interna»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "texto",
+        "Medición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 8",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 8. Relación con otros procedimientos.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6303,
+        "y0": 4.674,
+        "x1": 7.6409,
+        "y1": 7.8893
+      },
+      "regions": [],
+      "columns": [
+        "Procedimiento",
+        "Relación"
+      ],
+      "rows": [
+        {
+          "Procedimiento": "PR-SEC-020",
+          "Relación": "Gestión de Accesos"
+        },
+        {
+          "Procedimiento": "PR-SEC-021",
+          "Relación": "Gestión de Cambios"
+        },
+        {
+          "Procedimiento": "PR-SEC-022",
+          "Relación": "Gestión de Vulnerabilidades y Parches"
+        },
+        {
+          "Procedimiento": "PR-SEC-023",
+          "Relación": "Copias de Seguridad y Recuperación"
+        },
+        {
+          "Procedimiento": "PR-SEC-024",
+          "Relación": "Gestión de Claves Criptográficas"
+        },
+        {
+          "Procedimiento": "PR-SEC-025",
+          "Relación": "Evaluación y Tratamiento de Riesgos"
+        },
+        {
+          "Procedimiento": "PR-SEC-027",
+          "Relación": "Supervisión de Proveedores"
+        },
+        {
+          "Procedimiento": "PR-SEC-028",
+          "Relación": "Formación y Concienciación"
+        },
+        {
+          "Procedimiento": "PR-SEC-029",
+          "Relación": "Control de Registros"
+        },
+        {
+          "Procedimiento": "PR-SEC-030",
+          "Relación": "Auditoría Interna del ISMS"
+        },
+        {
+          "Procedimiento": "PR-SEC-031",
+          "Relación": "Respuesta a Hallazgos de la Autoridad Competente"
+        },
+        {
+          "Procedimiento": "PR-SEC-012",
+          "Relación": "Respuesta a incidentes"
+        }
+      ],
+      "row_ids": [
+        "PR-SEC-020",
+        "PR-SEC-021",
+        "PR-SEC-022",
+        "PR-SEC-023",
+        "PR-SEC-024",
+        "PR-SEC-025",
+        "PR-SEC-027",
+        "PR-SEC-028",
+        "PR-SEC-029",
+        "PR-SEC-030",
+        "PR-SEC-031",
+        "PR-SEC-012"
+      ],
+      "row_ubicaciones": [
+        "Tabla 8 (§12), PR-SEC-020",
+        "Tabla 8 (§12), PR-SEC-021",
+        "Tabla 8 (§12), PR-SEC-022",
+        "Tabla 8 (§12), PR-SEC-023",
+        "Tabla 8 (§12), PR-SEC-024",
+        "Tabla 8 (§12), PR-SEC-025",
+        "Tabla 8 (§12), PR-SEC-027",
+        "Tabla 8 (§12), PR-SEC-028",
+        "Tabla 8 (§12), PR-SEC-029",
+        "Tabla 8 (§12), PR-SEC-030",
+        "Tabla 8 (§12), PR-SEC-031",
+        "Tabla 8 (§12), PR-SEC-012"
+      ],
+      "id_column": "Procedimiento",
+      "merged_from": 1,
+      "row_check": "ok 12/12",
+      "column_types": {
+        "Procedimiento": "id",
+        "Relación": "texto"
+      },
+      "typed_rows": [
+        {
+          "Procedimiento": "PR-SEC-020"
+        },
+        {
+          "Procedimiento": "PR-SEC-021"
+        },
+        {
+          "Procedimiento": "PR-SEC-022"
+        },
+        {
+          "Procedimiento": "PR-SEC-023"
+        },
+        {
+          "Procedimiento": "PR-SEC-024"
+        },
+        {
+          "Procedimiento": "PR-SEC-025"
+        },
+        {
+          "Procedimiento": "PR-SEC-027"
+        },
+        {
+          "Procedimiento": "PR-SEC-028"
+        },
+        {
+          "Procedimiento": "PR-SEC-029"
+        },
+        {
+          "Procedimiento": "PR-SEC-030"
+        },
+        {
+          "Procedimiento": "PR-SEC-031"
+        },
+        {
+          "Procedimiento": "PR-SEC-012"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 9",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§13",
+      "caption": "Tabla 9. Campos mínimos del registro.",
+      "pages": [
+        6,
+        7
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6264,
+        "y0": 10.1758,
+        "x1": 7.6354,
+        "y1": 10.9464
+      },
+      "regions": [],
+      "columns": [
+        "Campo",
+        "Descripción",
+        "Obligatorio"
+      ],
+      "rows": [
+        {
+          "Campo": "Identificador",
+          "Descripción": "Código único de la ejecución",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Fecha y hora de inicio",
+          "Descripción": "Momento en que se inicia la primera actividad",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Sistema afectado",
+          "Descripción": "Sistema o sistemas dentro del alcance",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Responsable de cada actividad",
+          "Descripción": "Persona que la ejecuta",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Fecha y hora de cada actividad",
+          "Descripción": "Permite comprobar el cumplimiento de los plazos",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Evidencias",
+          "Descripción": "Referencia a los registros generados",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Desviaciones",
+          "Descripción": "Plazos superados y su justificación",
+          "Obligatorio": "Cuando existan"
+        },
+        {
+          "Campo": "Fecha de cierre",
+          "Descripción": "Momento en que finaliza la última actividad",
+          "Obligatorio": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 9 (§13), «Identificador»",
+        "Tabla 9 (§13), «Fecha y hora de inicio»",
+        "Tabla 9 (§13), «Sistema afectado»",
+        "Tabla 9 (§13), «Responsable de cada actividad»",
+        "Tabla 9 (§13), «Fecha y hora de cada actividad»",
+        "Tabla 9 (§13), «Evidencias»",
+        "Tabla 9 (§13), «Desviaciones»",
+        "Tabla 9 (§13), «Fecha de cierre»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Campo": "texto",
+        "Descripción": "texto",
+        "Obligatorio": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": null
+        },
+        {
+          "Obligatorio": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 10",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§14",
+      "caption": "Tabla 10. Lista de comprobación.",
+      "pages": [
+        7
+      ],
+      "bbox": {
+        "page": 7,
+        "x0": 0.6196,
+        "y0": 4.0578,
+        "x1": 7.6368,
+        "y1": 8.2733
+      },
+      "regions": [],
+      "columns": [
+        "N.º",
+        "Comprobación",
+        "Evidencia esperada"
+      ],
+      "rows": [
+        {
+          "N.º": "1",
+          "Comprobación": "¿Se ha realizado la actividad «identificación del suceso notificable» y existe su registro?",
+          "Evidencia esperada": "Evaluación de notificabilidad"
+        },
+        {
+          "N.º": "2",
+          "Comprobación": "¿Se ha realizado la actividad «notificación inicial» y existe su registro?",
+          "Evidencia esperada": "Notificación a la autoridad"
+        },
+        {
+          "N.º": "3",
+          "Comprobación": "¿Se ha realizado la actividad «validación interna del contenido» y existe su registro?",
+          "Evidencia esperada": "Validación registrada"
+        },
+        {
+          "N.º": "4",
+          "Comprobación": "¿Se ha realizado la actividad «informe de seguimiento» y existe su registro?",
+          "Evidencia esperada": "Informe de seguimiento"
+        },
+        {
+          "N.º": "5",
+          "Comprobación": "¿Se ha realizado la actividad «coordinación con el reporte de sucesos» y existe su registro?",
+          "Evidencia esperada": "Referencia cruzada de notificaciones"
+        },
+        {
+          "N.º": "6",
+          "Comprobación": "¿Se ha realizado la actividad «registro» y existe su registro?",
+          "Evidencia esperada": "Registro de notificaciones"
+        },
+        {
+          "N.º": "7",
+          "Comprobación": "¿Se ha realizado la actividad «cierre» y existe su registro?",
+          "Evidencia esperada": "Notificación cerrada"
+        },
+        {
+          "N.º": "8",
+          "Comprobación": "¿Constan la fecha y la hora de cada actividad, de modo que puedan comprobarse los plazos?",
+          "Evidencia esperada": "Marcas de tiempo del registro"
+        },
+        {
+          "N.º": "9",
+          "Comprobación": "¿Se han comunicado al RSI las desviaciones de plazo antes de su vencimiento?",
+          "Evidencia esperada": "Registro de desviaciones"
+        },
+        {
+          "N.º": "10",
+          "Comprobación": "¿Están archivados todos los registros conforme a PR-SEC-029?",
+          "Evidencia esperada": "Archivo de registros del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 10 (§14), «1»",
+        "Tabla 10 (§14), «2»",
+        "Tabla 10 (§14), «3»",
+        "Tabla 10 (§14), «4»",
+        "Tabla 10 (§14), «5»",
+        "Tabla 10 (§14), «6»",
+        "Tabla 10 (§14), «7»",
+        "Tabla 10 (§14), «8»",
+        "Tabla 10 (§14), «9»",
+        "Tabla 10 (§14), «10»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "N.º": "numero",
+        "Comprobación": "texto",
+        "Evidencia esperada": "texto"
+      },
+      "typed_rows": [
+        {
+          "N.º": 1.0
+        },
+        {
+          "N.º": 2.0
+        },
+        {
+          "N.º": 3.0
+        },
+        {
+          "N.º": 4.0
+        },
+        {
+          "N.º": 5.0
+        },
+        {
+          "N.º": 6.0
+        },
+        {
+          "N.º": 7.0
+        },
+        {
+          "N.º": 8.0
+        },
+        {
+          "N.º": 9.0
+        },
+        {
+          "N.º": 10.0
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§8)",
+      "section_ref": "§8",
+      "caption": "Figura 1. Diagrama de flujo del procedimiento.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.0672,
+        "y0": 4.7373,
+        "x1": 7.1982,
+        "y1": 5.2485
+      },
+      "png_path": "figuras/PR-SEC-026/Figura_1.png",
+      "ocr_labels": [
+        "Identificación del suceso notificable",
+        "Notificación inicial",
+        "Validación interna del contenido",
+        "Coordinación con el reporte de sucesos",
+        "Registro",
+        "Cierre"
+      ],
+      "nearby_text": "La figura siguiente representa la secuencia de actividades del procedimiento.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "§2",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§9",
+      "destino": "PR-SEC-029",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§16",
+      "destino": "PR-SEC-021",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§16",
+      "destino": "PR-SEC-026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS",
+    "LISTA-DOC",
+    "MAN-ISMS-001",
+    "PR-SEC",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-022",
+    "PR-SEC-023",
+    "PR-SEC-024",
+    "PR-SEC-025",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-022",
+    "PR-SEC-023",
+    "PR-SEC-024",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "D. Ochoa",
+    "E. Pascual",
+    "G. Rivas",
+    "M. Arroyo",
+    "S. Gallardo",
+    "X. Montiel"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

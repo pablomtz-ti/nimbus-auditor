@@ -1,0 +1,700 @@
+<<PAGE 1>>
+Informe de Verificación de Seguridad
+Subsistema RMG — Pasarela de Mantenimiento Remoto
+Documento
+IVS-SEC-RMG
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de verificación
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-01-29
+A. Ibarra
+Borrador inicial
+1.0
+2026-05-15
+V. Jurado
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+V. Jurado
+2026-05-15
+Revisado
+M. Arroyo (RSI)
+2026-05-18
+Aprobado
+E. Pascual (Dirección)
+2026-05-21
+1. Objeto
+Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema RMG definidos en SRS-SEC-RMG. Cada requisito se ha verificado
+con el método que le asigna la especificación.
+IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+El plan de verificación se aprobó el 2026-03-06 y la campaña finalizó el 2026-05-05. Todas las actividades de verificación se realizaron entre ambas fechas.
+2. Entorno y equipo de verificación
+Tabla 1. Equipo de verificación.
+Función
+Persona
+Responsable de verificación
+F. Quiroga
+Ingeniero de pruebas
+U. Iglesias
+Representante de seguridad
+M. Arroyo
+Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros
+se realizaron con personal de operación.
+3. Resumen de resultados
+Tabla 2. Resumen de resultados.
+Resultado
+Número de requisitos
+Conforme
+93
+No conforme
+0
+Total verificados
+93
+4. Resultados por requisito
+Tabla 3. Resultados de la verificación.
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+RMG-SEC-001
+Revisión documental
+2026-04-13
+Conforme
+EV-RMG-673
+—
+RMG-SEC-002
+Revisión documental
+2026-03-13
+Conforme
+EV-RMG-205
+—
+RMG-SEC-003
+Revisión documental
+2026-04-11
+Conforme
+EV-RMG-338
+—
+RMG-SEC-004
+Revisión documental
+2026-04-04
+No conforme
+EV-RMG-808
+Véase la tabla de desviaciones
+RMG-SEC-005
+Análisis
+2026-04-05
+Conforme
+EV-RMG-956
+—
+IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+RMG-SEC-006
+Análisis
+2026-03-20
+Conforme
+EV-RMG-930
+—
+RMG-SEC-007
+Revisión documental
+2026-04-22
+Conforme
+EV-RMG-759
+—
+RMG-SEC-008
+Inspección
+2026-04-25
+Conforme
+EV-RMG-253
+—
+RMG-SEC-009
+Análisis
+2026-04-27
+Conforme
+EV-RMG-899
+—
+RMG-SEC-010
+Revisión documental
+2026-04-26
+Conforme
+EV-RMG-336
+—
+RMG-SEC-011
+Revisión documental
+2026-03-29
+Conforme
+EV-RMG-315
+—
+RMG-SEC-012
+Revisión documental
+2026-04-15
+Conforme
+EV-RMG-922
+—
+RMG-SEC-013
+Análisis
+2026-04-28
+Conforme
+EV-RMG-749
+—
+RMG-SEC-014
+Prueba técnica
+2026-04-18
+Conforme
+EV-RMG-581
+—
+RMG-SEC-015
+Prueba técnica
+2026-04-26
+Conforme
+EV-RMG-301
+—
+RMG-SEC-016
+Inspección
+2026-04-27
+Conforme
+EV-RMG-818
+—
+RMG-SEC-017
+Inspección
+2026-04-15
+Conforme
+EV-RMG-211
+—
+RMG-SEC-018
+Revisión documental
+2026-04-14
+No conforme
+EV-RMG-812
+Véase la tabla de desviaciones
+RMG-SEC-019
+Inspección
+2026-04-28
+Conforme
+EV-RMG-845
+—
+RMG-SEC-020
+Prueba técnica
+2026-04-23
+Conforme
+EV-RMG-983
+—
+RMG-SEC-021
+Inspección
+2026-03-22
+Conforme
+EV-RMG-123
+—
+RMG-SEC-022
+Inspección
+2026-01-30
+Conforme
+EV-RMG-421
+—
+RMG-SEC-023
+Prueba técnica
+2026-03-25
+Conforme
+EV-RMG-831
+—
+RMG-SEC-024
+Inspección
+2026-04-28
+Conforme
+EV-RMG-321
+—
+RMG-SEC-025
+Revisión documental
+2026-04-03
+Conforme
+EV-RMG-482
+—
+RMG-SEC-026
+Revisión documental
+2026-03-11
+Conforme
+EV-RMG-238
+—
+RMG-SEC-027
+Prueba técnica
+2026-04-15
+Conforme
+EV-RMG-716
+—
+RMG-SEC-028
+Prueba técnica
+2026-04-26
+Conforme
+EV-RMG-744
+—
+RMG-SEC-029
+Inspección
+2026-03-15
+Conforme
+EV-RMG-985
+—
+RMG-SEC-030
+Revisión documental
+2026-03-20
+Conforme
+EV-RMG-860
+—
+RMG-SEC-031
+Revisión documental
+2026-03-27
+Conforme
+EV-RMG-454
+—
+RMG-SEC-032
+Prueba técnica
+2026-04-29
+Conforme
+EV-RMG-738
+—
+RMG-SEC-033
+Inspección
+2026-04-20
+Conforme
+EV-RMG-479
+—
+RMG-SEC-034
+Revisión documental
+2026-03-20
+Conforme
+EV-RMG-686
+—
+RMG-SEC-035
+Prueba técnica
+2026-03-27
+Conforme
+EV-RMG-508
+—
+IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+RMG-SEC-036
+Revisión documental
+2026-03-31
+Conforme
+EV-RMG-365
+—
+RMG-SEC-037
+Inspección
+2026-04-10
+Conforme
+EV-RMG-804
+—
+RMG-SEC-038
+Prueba técnica
+2026-03-24
+Conforme
+EV-RMG-968
+—
+RMG-SEC-039
+Revisión documental
+2026-04-27
+Conforme
+—
+—
+RMG-SEC-040
+Simulacro
+2026-04-12
+Conforme
+EV-RMG-670
+—
+RMG-SEC-041
+Simulacro
+2026-04-06
+Conforme
+EV-RMG-373
+—
+RMG-SEC-042
+Prueba técnica
+2026-04-25
+Conforme
+EV-RMG-949
+—
+RMG-SEC-043
+Revisión documental
+2026-04-09
+Conforme
+EV-RMG-859
+—
+RMG-SEC-044
+Revisión documental
+2026-04-01
+Conforme
+EV-RMG-481
+—
+RMG-SEC-045
+Simulacro
+2026-03-22
+Conforme
+EV-RMG-153
+—
+RMG-SEC-046
+Prueba técnica
+2026-04-17
+Conforme
+EV-RMG-709
+—
+RMG-SEC-048
+Revisión documental
+2026-03-16
+Conforme
+EV-RMG-902
+—
+RMG-SEC-050
+Revisión documental
+2026-04-25
+Conforme
+EV-RMG-943
+—
+RMG-SEC-051
+Revisión documental
+2026-03-30
+Conforme
+EV-RMG-260
+—
+RMG-SEC-053
+Revisión documental
+2026-04-19
+Conforme
+EV-RMG-994
+—
+RMG-SEC-054
+Revisión documental
+2026-04-07
+Conforme
+EV-RMG-798
+—
+RMG-SEC-055
+Revisión documental
+2026-04-29
+Conforme
+EV-RMG-528
+—
+RMG-SEC-056
+Revisión documental
+2026-04-30
+Conforme
+EV-RMG-465
+—
+RMG-SEC-057
+Revisión documental
+2026-03-31
+Conforme
+—
+—
+RMG-SEC-058
+Revisión documental
+2026-04-26
+Conforme
+EV-RMG-269
+—
+RMG-SEC-059
+Revisión documental
+2026-04-15
+Conforme
+EV-RMG-661
+—
+RMG-SEC-060
+Análisis
+2026-04-29
+Conforme
+EV-RMG-445
+—
+RMG-SEC-061
+Revisión documental
+2026-03-10
+Conforme
+EV-RMG-589
+—
+RMG-SEC-062
+Revisión documental
+2026-03-28
+Conforme
+EV-RMG-884
+—
+RMG-SEC-063
+Inspección
+2026-04-20
+Conforme
+EV-RMG-184
+—
+RMG-SEC-064
+Revisión documental
+2026-03-13
+Conforme
+EV-RMG-335
+—
+RMG-SEC-065
+Revisión documental
+2026-03-16
+Conforme
+EV-RMG-628
+—
+RMG-SEC-066
+Prueba técnica
+2026-04-10
+Conforme
+EV-RMG-570
+—
+RMG-SEC-067
+Inspección
+2026-03-31
+Conforme
+EV-RMG-822
+—
+RMG-SEC-068
+Inspección
+2026-03-24
+Conforme
+EV-RMG-724
+—
+IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+RMG-SEC-069
+Prueba técnica
+2026-03-23
+Conforme
+EV-RMG-786
+—
+RMG-SEC-070
+Inspección
+2026-03-26
+Conforme
+EV-RMG-787
+—
+RMG-SEC-071
+Prueba técnica
+2026-03-10
+Conforme
+EV-RMG-607
+—
+RMG-SEC-072
+Prueba técnica
+2026-03-18
+Conforme
+EV-RMG-668
+—
+RMG-SEC-073
+Prueba técnica
+2026-04-06
+Conforme
+EV-RMG-705
+—
+RMG-SEC-074
+Inspección
+2026-04-21
+Conforme
+EV-RMG-696
+—
+RMG-SEC-075
+Prueba técnica
+2026-04-15
+Conforme
+EV-RMG-656
+—
+RMG-SEC-076
+Revisión documental
+2026-04-24
+Conforme
+EV-RMG-466
+—
+RMG-SEC-077
+Prueba técnica
+2026-04-20
+Conforme
+EV-RMG-846
+—
+RMG-SEC-078
+Inspección
+2026-03-22
+Conforme
+EV-RMG-962
+—
+RMG-SEC-080
+Inspección
+2026-04-08
+Conforme
+EV-RMG-368
+—
+RMG-SEC-081
+Revisión documental
+2026-04-25
+Conforme
+EV-RMG-525
+—
+RMG-SEC-082
+Revisión documental
+2026-04-09
+Conforme
+EV-RMG-413
+—
+RMG-SEC-083
+Prueba técnica
+2026-04-08
+Conforme
+EV-RMG-124
+—
+RMG-SEC-084
+Simulacro
+2026-04-05
+Conforme
+EV-RMG-114
+—
+RMG-SEC-085
+Revisión documental
+2026-03-19
+Conforme
+EV-RMG-442
+—
+RMG-SEC-086
+Revisión documental
+2026-03-16
+Conforme
+EV-RMG-593
+—
+RMG-SEC-087
+Inspección
+2026-04-25
+Conforme
+EV-RMG-920
+—
+RMG-SEC-088
+Prueba técnica
+2026-04-21
+Conforme
+EV-RMG-844
+—
+RMG-SEC-090
+Revisión documental
+2026-03-14
+Conforme
+EV-RMG-291
+—
+RMG-SEC-091
+Revisión documental
+2026-04-21
+Conforme
+EV-RMG-810
+—
+RMG-SEC-092
+Revisión documental
+2026-04-25
+No conforme
+EV-RMG-268
+Véase la tabla de desviaciones
+RMG-SEC-093
+Revisión documental
+2026-04-12
+Conforme
+EV-RMG-842
+—
+RMG-SEC-094
+Prueba técnica
+2026-03-16
+Conforme
+EV-RMG-379
+—
+RMG-SEC-095
+Prueba técnica
+2026-03-26
+Conforme
+EV-RMG-515
+—
+RMG-SEC-096
+Inspección
+2026-04-03
+Conforme
+EV-RMG-952
+—
+RMG-SEC-097
+Prueba técnica
+2026-04-26
+Conforme
+EV-RMG-659
+—
+RMG-SEC-098
+Prueba técnica
+2026-03-12
+Conforme
+EV-RMG-196
+—
+IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+5. Desviaciones
+Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.
+Tabla 4. Desviaciones abiertas.
+ID
+Requisito
+Descripción
+Responsable
+Fecha comprometida
+DSV-RMG-01
+RMG-SEC-092
+El comportamiento observado no satisface el criterio de aceptación
+U. Iglesias
+2026-06-25
+DSV-RMG-02
+RMG-SEC-018
+El comportamiento observado no satisface el criterio de aceptación
+V. Jurado
+2026-06-05
+DSV-RMG-03
+RMG-SEC-004
+El comportamiento observado no satisface el criterio de aceptación
+D. Ochoa
+2026-07-16
+6. Conclusión
+Todos los requisitos de seguridad del subsistema RMG han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.
+Fin del documento IVS-SEC-RMG v1.0.
+IVS-SEC-RMG v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

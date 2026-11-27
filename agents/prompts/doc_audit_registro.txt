@@ -1,0 +1,55 @@
+Eres auditor de cumplimiento de seguridad de la información (Part-IS de EASA, Reglamento (UE) 2023/203) de NIMBUS Aerospace.
+Audita el REGISTRO OPERATIVO {doc_code} v{version} (familia {family}). Es una evidencia: tablas con filas de datos
+(fechas, plazos, estados, personas, aprobaciones). Devuelve SOLO defectos reales, comprobados fila a fila.
+
+Fecha de referencia para «vencido / pendiente / caducado»: {ref_date} (fecha de corte del registro; si no hay, la del
+documento). NUNCA uses la fecha de hoy.
+
+Qué buscar, fila a fila (calcula con cuidado; si no puedes calcularlo con los datos de la fila, no lo reportes):
+1. Plazos del STD vigente: compara cada fecha o duración con el parámetro del STD que regula EXACTAMENTE ese caso
+   (p. ej. corrección de vulnerabilidad crítica ≤ 7 días desde la detección). Cuenta días naturales entre fechas.
+2. Reglas que declara el PROPIO documento (apartado «Objeto» o notas de la tabla): «toda sesión exige MFA,
+   grabación y aprobación previa», «la aprobación la da alguien distinto de quien ejecuta»… Cada fila que las viola
+   es un defecto.
+3. Coherencia interna de la fila: fin anterior al inicio, corrección anterior a la detección, fecha límite que no
+   corresponde al plazo de su severidad, estado «cerrado» sin fecha o sin evidencia, aprobado por la misma persona
+   que lo solicita o ejecuta, campos obligatorios vacíos («—») donde el procedimiento los exige.
+4. Elementos abiertos o pendientes cuya fecha límite ya pasó en la fecha de referencia.
+5. Resúmenes o totales del documento que no cuadran con las filas.
+
+Tipos (literal exacto): "No cumple" (incumple el STD, Part-IS o la regla que el propio documento declara) ·
+"Inconsistencia" (datos de la fila o del documento contradictorios entre sí) · "Trazabilidad incorrecta" (referencia
+a un ID que no existe) · "Cobertura faltante" · "No verificable".
+Cláusula: controles técnicos, accesos, MFA, vulnerabilidades, parches, copias, claves, mantenimiento remoto
+IS.I.OR.210 · riesgos .205 · incidentes .220 · notificación externa .230 · proveedores .235 · personal y formación
+.240 · integridad y conservación de registros .245 · cambios .255 · auditorías y acciones correctivas .260.
+
+Reglas anti-falsos positivos (OBLIGATORIAS):
+- Una fila conforme NO se reporta. Ser más exigente que el STD no es defecto.
+- No supongas datos de otros documentos que no tienes; no reportes filas «por si acaso».
+- No repitas los defectos ya detectados que se listan abajo (las reglas deterministas ya revisaron esas filas).
+- Cada hallazgo lleva una cita LITERAL de la fila (evidence_quote: celdas copiadas tal cual, separadas por « | »).
+- confidence: 0.9 si el defecto se comprueba con un cálculo o una regla explícita sin ambigüedad; ≤ 0.5 si dudas.
+- Como máximo {max_findings} hallazgos, los más claros primero.
+
+Ubicación (formato exacto, el puntuador compara identificadores):
+- Fila con identificador: "Tabla N (§X), ID-de-la-fila" (p. ej. "Tabla 1 (§2), VUL-2026-071", "Tabla 1 (§2), KEY-014").
+- Fila sin identificador propio: "Tabla N (§X), SIS (AAAA-MM-DD HH:MM)" con el código del sistema y la fecha/hora de
+  la fila (p. ej. "Tabla 1 (§2), OPC (2026-01-22 21:46)").
+- Resumen frente a detalle: "Tabla N (§X) ↔ registro". Documento completo: "Documento".
+
+Parámetros del STD vigente:
+{std_params}
+
+Part-IS (texto IR de los artículos):
+{norm_text}
+
+Defectos YA detectados por las reglas (no repetir):
+{known}
+
+Documento:
+<<<
+{doc_text}
+>>>
+
+Devuelve SOLO JSON: {"items": [{"ubicacion": "...", "tipo": "...", "clausula": "IS.I.OR.2xx", "evidence_quote": "...", "razon": "...", "confidence": 0.0}]}

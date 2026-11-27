@@ -1,0 +1,1448 @@
+{
+  "doc_code": "STD-SEC-001",
+  "doc_code_source": "portada",
+  "title": "Estándar Corporativo de Parámetros de Seguridad",
+  "subtitle": "NIMBUS Aerospace — versión 3.0 (vigente)",
+  "version": "3.0",
+  "tipo_documento": "Estándar corporativo (documento de referencia)",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 2,
+  "es_referencia": true,
+  "subsistema": null,
+  "doc_date": "2026-04-14",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-06-24",
+      "autor": "H. Salcedo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-09-22",
+      "autor": "Q. Echeverría",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2025-12-31",
+      "autor": "R. Ferrer",
+      "cambios": "Revisión tras auditoría interna"
+    },
+    {
+      "version": "3.0",
+      "fecha": "2026-04-08",
+      "autor": "F. Quiroga",
+      "cambios": "Actualización por cambios en el sistema"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "F. Quiroga",
+      "fecha": "2026-04-08"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-04-11"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-04-14"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "3.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/02_politicas_y_estandares/Doc_016_STD-SEC-001_estandar_corporativo_de_parametros_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_016_STD-SEC-001_estandar_corporativo_de_parametros_de_seguridad_SINTETICO.pdf",
+  "sha256": "9d94d66d583cfc0d6918c35daa4ed5c8cfae22df3a997bd1f404c67ddd6d45ac",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:24+00:00",
+    "seconds": 6.12,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 617,
+      "cambiados": 5
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"STD-SEC-001 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Estándar Corporativo de Parámetros de Seguridad\n\n\n## NIMBUS Aerospace - versión 3.0 (vigente)\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>STD-SEC-001</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>3.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Estándar corporativo (documento de referencia)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-06-24</td>\n<td>H. Salcedo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-09-22</td>\n<td>Q. Echeverría</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2025-12-31</td>\n<td>R. Ferrer</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n<tr>\n<td>3.0</td>\n<td>2026-04-08</td>\n<td>F. Quiroga</td>\n<td>Actualización por cambios en el sistema</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>F. Quiroga</td>\n<td>2026-04-08</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-04-11</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-04-14</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste estándar fija los valores numéricos y los criterios comunes de seguridad de la información que\ndeben aplicar todas las políticas, especificaciones, procedimientos y contratos de NIMBUS\nAerospace. Su finalidad es evitar que cada documento defina sus propios umbrales.\n\nLos plazos que fija directamente el Reglamento (UE) 2023/203 no se reproducen en este estándar,\npara evitar divergencias con el texto legal: se aplica el valor del reglamento, que prevalece sobre\ncualquier documento interno. El resto son valores corporativos aprobados por la dirección. Ningún\ndocumento de rango inferior puede fijar un valor menos exigente que el de este estándar. En caso\nde discrepancia entre este estándar y cualquier otro documento interno, prevalece este estándar.\n\n\n## 2. Parámetros de control de accesos\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"STD-SEC-001 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<caption>Tabla 1. Parámetros de control de accesos.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Autenticación multifactor</td>\n<td>Obligatoria en todo acceso remoto y en todo acceso privilegiado</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Revisión de derechos de acceso</td>\n<td>Al menos cada 6 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Revocación tras baja o cambio de función</td>\n<td>Máximo 24 horas</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Bloqueo de sesión por inactividad</td>\n<td>15 minutos</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Longitud mínima de contraseña</td>\n<td>14 caracteres</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Bloqueo de cuenta</td>\n<td>Tras 5 intentos fallidos consecutivos</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Cuentas compartidas</td>\n<td>Prohibidas</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Revisión del uso del acceso de emergencia</td>\n<td>Por el RSI, máximo 5 días laborables</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 3. Parámetros criptográficos\n\n\n<table>\n<caption>Tabla 2. Parámetros criptográficos.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Cifrado en tránsito</td>\n<td>TLS 1.2 o superior</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Cifrado en reposo (Confidencial y Restringido)</td>\n<td>AES-256</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Algoritmos prohibidos</td>\n<td>DES, 3DES, RC4, MD5, SHA-1</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Rotación de claves</td>\n<td>Al menos cada 12 meses y ante sospecha de compromiso</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Custodia de claves</td>\n<td>Módulo de seguridad; custodio designado</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 4. Parámetros de registro y conservación\n\n\n<table>\n<caption>Tabla 3. Parámetros de registro y conservación.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Conservación de los registros del ISMS</td>\n<td>El fijado por el Reglamento (UE) 2023/203 (no se reproduce)</td>\n<td>Part-IS IS.I.OR.245</td>\n</tr>\n<tr>\n<td>Conservación de registros de cualificación del personal</td>\n<td>El fijado por el Reglamento (UE) 2023/203 (no se reproduce)</td>\n<td>Part-IS IS.I.OR.245</td>\n</tr>\n<tr>\n<td>Conservación de registros técnicos de auditoría</td>\n<td>Al menos 24 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Sincronización horaria</td>\n<td>Deriva máxima de 1 segundo</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Protección de registros</td>\n<td>Solo adición; sin capacidad de alteración por los administradores</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 5. Parámetros de gestión de riesgos\n\n\n<table>\n<caption>Tabla 4. Parámetros de gestión de riesgos.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Revisión de la evaluación de riesgos</td>\n<td>Al menos cada 12 meses y ante cambios significativos</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Aceptación del riesgo residual</td>\n<td>Dirección</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"STD-SEC-001 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Riesgos de nivel alto</td>\n<td>No aceptables sin tratamiento; plan aprobado en 30 días</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Cálculo del nivel</td>\n<td>Probabilidad (1-5) x Impacto (1-5): ≥15 Alto; 8-14 Medio; &lt; 8 Bajo</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 6. Severidad de incidentes y plazos\n\nLa severidad de un incidente se determina por su impacto en la seguridad operacional. Los plazos\nde la tabla siguiente son máximos.\n\n\n<table>\n<caption>Tabla 5. Severidad de incidentes y plazos.</caption>\n<tr>\n<th>Severidad</th>\n<th>Criterio</th>\n<th>Inicio de la respuesta</th>\n<th>Notificación a la autoridad competente</th>\n</tr>\n<tr>\n<td>Alta</td>\n<td>Impacto real o potencial en la seguridad operacional</td>\n<td>4 horas</td>\n<td>Siempre; plazo fijado por Part-IS IS.I.OR.230</td>\n</tr>\n<tr>\n<td>Media</td>\n<td>Degradación de funciones sin impacto inmediato en la seguridad operacional</td>\n<td>24 horas</td>\n<td>Si puede suponer un riesgo significativo; plazo fijado por Part-IS IS.I.OR.230</td>\n</tr>\n<tr>\n<td>Baja</td>\n<td>Sin impacto operacional</td>\n<td>72 horas</td>\n<td>No aplica</td>\n</tr>\n</table>\n\n\nTodos los incidentes, cualquiera que sea su severidad, se registran. Los incidentes de severidad alta\ny media requieren análisis de causa raíz y verificación de la recuperación antes de su cierre.\n\n\n## 7. Parámetros de vulnerabilidades, cambios y continuidad\n\n\n<table>\n<caption>Tabla 6. Parámetros de vulnerabilidades, cambios y continuidad.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Corrección de vulnerabilidades críticas</td>\n<td>Máximo 7 días</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Corrección de vulnerabilidades altas</td>\n<td>Máximo 30 días</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Corrección de vulnerabilidades medias</td>\n<td>Máximo 90 días</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Análisis de vulnerabilidades</td>\n<td>Al menos cada 3 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Evaluación del impacto de un cambio</td>\n<td>Siempre antes de su implantación</td>\n<td>Part-IS IS.I.OR.255</td>\n</tr>\n<tr>\n<td>Aprobación de cambios</td>\n<td>Por persona distinta del solicitante, antes de la implantación</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Revisión de cambios de emergencia</td>\n<td>Máximo 5 días laborables</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Copias de seguridad</td>\n<td>Frecuencia diaria; al menos una copia fuera de línea o inmutable</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Prueba de restauración</td>\n<td>Al menos cada 6 meses</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 8. Parámetros de personal y proveedores\n\n\n<table>\n<caption>Tabla 7. Parámetros de personal y proveedores.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Formación en seguridad</td>\n<td>Previa a la concesión de acceso; renovación cada 12 meses</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"STD-SEC-001 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Evaluación de la competencia</td>\n<td>Puntuación mínima del 80 %</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Notificación de incidentes por el proveedor</td>\n<td>Máximo 24 horas</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Evaluación de seguridad del proveedor</td>\n<td>Antes de contratar y al menos cada 12 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Responsabilidad sobre actividades contratadas</td>\n<td>Permanece en NIMBUS Aerospace</td>\n<td>Part-IS IS.I.OR.235</td>\n</tr>\n<tr>\n<td>Derecho de auditoría</td>\n<td>NIMBUS Aerospace y autoridad competente</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Subcontratación en cadena</td>\n<td>Requiere autorización previa</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 9. Parámetros de gobierno del ISMS\n\n\n<table>\n<caption>Tabla 8. Parámetros de gobierno del ISMS.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n<th>Origen</th>\n</tr>\n<tr>\n<td>Revisión de políticas y procedimientos</td>\n<td>Al menos cada 12 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Auditoría interna del ISMS</td>\n<td>Al menos cada 12 meses; auditor independiente del área auditada</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Revisión por la dirección</td>\n<td>Al menos cada 12 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Excepciones</td>\n<td>Aprobadas por el RSI; vigencia máxima de 12 meses</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Cierre de acciones correctivas</td>\n<td>Con evidencia verificada por persona distinta del responsable de la acción</td>\n<td>Corporativo</td>\n</tr>\n<tr>\n<td>Plazo de acciones correctivas</td>\n<td>Mayor: 30 días; menor: 90 días</td>\n<td>Corporativo</td>\n</tr>\n</table>\n\n\n## 10. Criterios de control operativo\n\nLos criterios siguientes se aplican a la operación diaria y a los registros que la evidencian. Son de\nobligado cumplimiento y se auditan con los valores de este estándar.\n\n\n### 10.1 Personal, cuentas y formación\n\n· Toda cuenta pertenece a una persona que figura en el registro maestro de personal; no\nexisten cuentas compartidas.\n\n· Los accesos se revocan dentro del plazo máximo tras la baja o el cambio de función; ninguna\npersona que ha causado baja conserva cuentas activas.\n\n· Las cuentas privilegiadas utilizan autenticación multifactor.\n\n· La formación inicial es anterior a la creación de la cuenta. Con la formación caducada o la\nevaluación no superada, el acceso se suspende.\n\n· Toda persona con una cuenta activa tiene formación vigente.\n\n\n### 10.2 Vulnerabilidades, cambios y excepciones\n\n· El plazo de corrección de una vulnerabilidad se cuenta desde su detección.\n\n· Toda corrección se implanta mediante un cambio registrado; la fecha de corrección es la de\nimplantación de ese cambio.\n\n· Una vulnerabilidad solo puede seguir pendiente tras su fecha límite si la ampara una\nexcepción vigente concedida para el mismo sistema.\n\n· Ninguna vulnerabilidad se cierra sin verificación.\n\n· Todo cambio se prueba en un entorno no operativo antes de implantarse.\n\n· Las excepciones las aprueba el RSI, nunca el solicitante; requieren una medida compensatoria\ny no pueden figurar como activas una vez vencidas.\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"STD-SEC-001 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n### 10.3 Incidentes y notificaciones\n\n· Todo incidente notificable tiene una notificación registrada; el plazo se cuenta desde la\ndetección del incidente.\n\n· Toda notificación va seguida de un informe de seguimiento y corresponde a un incidente\nregistrado.\n\n· Cada incidente, cambio, vulnerabilidad y clave tiene un identificador único.\n\n\n### 10.4 Copias de seguridad y claves\n\n· Una prueba de restauración es satisfactoria solo si el tiempo real de recuperación no supera\nel objetivo (RTO).\n\n· Toda prueba o copia fallida tiene una acción correctiva y se corrige en un máximo de 24\nhoras; la copia se repite.\n\n· Cada sistema dispone de una copia fuera de línea o inmutable con una antigüedad máxima\nde 7 días.\n\n· La fecha límite de rotación de una clave es la de su generación más el periodo de rotación;\nninguna clave activa la supera.\n\n· Cada clave tiene un custodio designado, distinto de quien la utiliza, que es personal en activo.\n\n· Las claves retiradas tienen acta de destrucción.\n\n\n### 11. Clasificación de la información\n\n\n<table>\n<caption>Tabla 9. Esquema de clasificación.</caption>\n<tr>\n<th>Nivel</th>\n<th>Descripción</th>\n<th>Cifrado en reposo</th>\n<th>Cifrado en tránsito</th>\n</tr>\n<tr>\n<td>Público</td>\n<td>Información publicable</td>\n<td>No requerido</td>\n<td>No requerido</td>\n</tr>\n<tr>\n<td>Interno</td>\n<td>Uso interno de la organización</td>\n<td>No requerido</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Confidencial</td>\n<td>Su divulgación causaría un perjuicio a la organización o a la misión</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Restringido</td>\n<td>Su divulgación o alteración afectaría a la seguridad operacional</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n### 12. Correspondencia con Part-IS\n\n\n<table>\n<caption>Tabla 10. Cláusulas de Part-IS.I.OR.</caption>\n<tr>\n<th>Cláusula</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>IS.I.OR.200</td>\n<td>Sistema de gestión de seguridad de la información (ISMS)</td>\n</tr>\n<tr>\n<td>IS.I.OR.205</td>\n<td>Evaluación de riesgos</td>\n</tr>\n<tr>\n<td>IS.I.OR.210</td>\n<td>Tratamiento de riesgos</td>\n</tr>\n<tr>\n<td>IS.I.OR.215</td>\n<td>Esquema de reporte interno</td>\n</tr>\n<tr>\n<td>IS.I.OR.220</td>\n<td>Incidentes: detección, respuesta y recuperación</td>\n</tr>\n<tr>\n<td>IS.I.OR.225</td>\n<td>Respuesta a hallazgos de la autoridad competente</td>\n</tr>\n<tr>\n<td>IS.I.OR.230</td>\n<td>Esquema de reporte externo</td>\n</tr>\n<tr>\n<td>IS.I.OR.235</td>\n<td>Contratación de actividades de gestión de seguridad</td>\n</tr>\n<tr>\n<td>IS.I.OR.240</td>\n<td>Requisitos de personal</td>\n</tr>\n<tr>\n<td>IS.I.OR.245</td>\n<td>Conservación de registros</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\nSTD-SEC-001 v3.0 - DOCUMENTO SINTÉTICO (IndesAhack)\n\n\n<table>\n<tr>\n<th>Cláusula</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>IS.I.OR.250</td>\n<td>Manual de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>IS.I.OR.255</td>\n<td>Cambios en el ISMS</td>\n</tr>\n<tr>\n<td>IS.I.OR.260</td>\n<td>Mejora continua</td>\n</tr>\n</table>\n\n\nFin del documento STD-SEC-001 v3.0.\n\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este estándar fija los valores numéricos y los criterios comunes de seguridad de la información que deben aplicar todas las políticas, especificaciones, procedimientos y contratos de NIMBUS Aerospace. Su finalidad es evitar que cada documento defina sus propios umbrales.\nLos plazos que fija directamente el Reglamento (UE) 2023/203 no se reproducen en este estándar, para evitar divergencias con el texto legal: se aplica el valor del reglamento, que prevalece sobre cualquier documento interno. El resto son valores corporativos aprobados por la dirección. Ningún documento de rango inferior puede fijar un valor menos exigente que el de este estándar. En caso de discrepancia entre este estándar y cualquier otro documento interno, prevalece este estándar.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Parámetros de control de accesos",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Parámetros criptográficos",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Parámetros de registro y conservación",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Parámetros de gestión de riesgos",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Severidad de incidentes y plazos",
+      "level": 1,
+      "page": 3,
+      "text": "La severidad de un incidente se determina por su impacto en la seguridad operacional. Los plazos de la tabla siguiente son máximos.\nTodos los incidentes, cualquiera que sea su severidad, se registran. Los incidentes de severidad alta y media requieren análisis de causa raíz y verificación de la recuperación antes de su cierre.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Parámetros de vulnerabilidades, cambios y continuidad",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Parámetros de personal y proveedores",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Parámetros de gobierno del ISMS",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Criterios de control operativo",
+      "level": 1,
+      "page": 4,
+      "text": "Los criterios siguientes se aplican a la operación diaria y a los registros que la evidencian. Son de obligado cumplimiento y se auditan con los valores de este estándar.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10.1",
+      "title": "Personal, cuentas y formación",
+      "level": 2,
+      "page": 4,
+      "text": "Toda cuenta pertenece a una persona que figura en el registro maestro de personal; no existen cuentas compartidas.\nLos accesos se revocan dentro del plazo máximo tras la baja o el cambio de función; ninguna persona que ha causado baja conserva cuentas activas.\nLas cuentas privilegiadas utilizan autenticación multifactor.\nLa formación inicial es anterior a la creación de la cuenta. Con la formación caducada o la evaluación no superada, el acceso se suspende.\nToda persona con una cuenta activa tiene formación vigente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10.2",
+      "title": "Vulnerabilidades, cambios y excepciones",
+      "level": 2,
+      "page": 4,
+      "text": "El plazo de corrección de una vulnerabilidad se cuenta desde su detección.\nToda corrección se implanta mediante un cambio registrado; la fecha de corrección es la de implantación de ese cambio.\nUna vulnerabilidad solo puede seguir pendiente tras su fecha límite si la ampara una excepción vigente concedida para el mismo sistema.\nNinguna vulnerabilidad se cierra sin verificación.\nTodo cambio se prueba en un entorno no operativo antes de implantarse.\nLas excepciones las aprueba el RSI, nunca el solicitante; requieren una medida compensatoria y no pueden figurar como activas una vez vencidas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10.3",
+      "title": "Incidentes y notificaciones",
+      "level": 2,
+      "page": 5,
+      "text": "Todo incidente notificable tiene una notificación registrada; el plazo se cuenta desde la detección del incidente.\nToda notificación va seguida de un informe de seguimiento y corresponde a un incidente registrado.\nCada incidente, cambio, vulnerabilidad y clave tiene un identificador único.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10.4",
+      "title": "Copias de seguridad y claves",
+      "level": 2,
+      "page": 5,
+      "text": "Una prueba de restauración es satisfactoria solo si el tiempo real de recuperación no supera el objetivo (RTO).\nToda prueba o copia fallida tiene una acción correctiva y se corrige en un máximo de 24 horas; la copia se repite.\nCada sistema dispone de una copia fuera de línea o inmutable con una antigüedad máxima de 7 días.\nLa fecha límite de rotación de una clave es la de su generación más el periodo de rotación; ninguna clave activa la supera.\nCada clave tiene un custodio designado, distinto de quien la utiliza, que es personal en activo.\nLas claves retiradas tienen acta de destrucción.",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Clasificación de la información",
+      "level": 1,
+      "page": 5,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Correspondencia con Part-IS",
+      "level": 1,
+      "page": 5,
+      "text": "STD-SEC-001 v3.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nFin del documento STD-SEC-001 v3.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6294,
+        "y0": 1.9153,
+        "x1": 7.6431,
+        "y1": 3.403
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "STD-SEC-001"
+        },
+        {
+          "col1": "Versión",
+          "col2": "3.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Estándar corporativo (documento de referencia)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6317,
+        "y0": 4.8394,
+        "x1": 7.637,
+        "y1": 6.0934
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-06-24",
+          "Autor": "H. Salcedo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-09-22",
+          "Autor": "Q. Echeverría",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2025-12-31",
+          "Autor": "R. Ferrer",
+          "Cambios": "Revisión tras auditoría interna"
+        },
+        {
+          "Versión": "3.0",
+          "Fecha": "2026-04-08",
+          "Autor": "F. Quiroga",
+          "Cambios": "Actualización por cambios en el sistema"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6263,
+        "y0": 6.6321,
+        "x1": 7.6412,
+        "y1": 7.6459
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "F. Quiroga",
+          "Fecha": "2026-04-08"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-04-11"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-04-14"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Parámetros de control de accesos.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6268,
+        "y0": 0.9347,
+        "x1": 7.6346,
+        "y1": 3.3473
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Autenticación multifactor",
+          "Valor": "Obligatoria en todo acceso remoto y en todo acceso privilegiado",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Revisión de derechos de acceso",
+          "Valor": "Al menos cada 6 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Revocación tras baja o cambio de función",
+          "Valor": "Máximo 24 horas",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Bloqueo de sesión por inactividad",
+          "Valor": "15 minutos",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Longitud mínima de contraseña",
+          "Valor": "14 caracteres",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Bloqueo de cuenta",
+          "Valor": "Tras 5 intentos fallidos consecutivos",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Cuentas compartidas",
+          "Valor": "Prohibidas",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Revisión del uso del acceso de emergencia",
+          "Valor": "Por el RSI, máximo 5 días laborables",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Autenticación multifactor»",
+        "Tabla 1 (§2), «Revisión de derechos de acceso»",
+        "Tabla 1 (§2), «Revocación tras baja o cambio de función»",
+        "Tabla 1 (§2), «Bloqueo de sesión por inactividad»",
+        "Tabla 1 (§2), «Longitud mínima de contraseña»",
+        "Tabla 1 (§2), «Bloqueo de cuenta»",
+        "Tabla 1 (§2), «Cuentas compartidas»",
+        "Tabla 1 (§2), «Revisión del uso del acceso de emergencia»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Parámetros criptográficos.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6327,
+        "y0": 4.3508,
+        "x1": 7.6359,
+        "y1": 6.0259
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Cifrado en tránsito",
+          "Valor": "TLS 1.2 o superior",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Cifrado en reposo (Confidencial y Restringido)",
+          "Valor": "AES-256",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Algoritmos prohibidos",
+          "Valor": "DES, 3DES, RC4, MD5, SHA-1",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Rotación de claves",
+          "Valor": "Al menos cada 12 meses y ante sospecha de compromiso",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Custodia de claves",
+          "Valor": "Módulo de seguridad; custodio designado",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Cifrado en tránsito»",
+        "Tabla 2 (§3), «Cifrado en reposo (Confidencial y Restringido)»",
+        "Tabla 2 (§3), «Algoritmos prohibidos»",
+        "Tabla 2 (§3), «Rotación de claves»",
+        "Tabla 2 (§3), «Custodia de claves»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Parámetros de registro y conservación.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6269,
+        "y0": 7.0461,
+        "x1": 7.6369,
+        "y1": 9.2099
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Conservación de los registros del ISMS",
+          "Valor": "El fijado por el Reglamento (UE) 2023/203 (no se reproduce)",
+          "Origen": "Part-IS IS.I.OR.245"
+        },
+        {
+          "Parámetro": "Conservación de registros de cualificación del personal",
+          "Valor": "El fijado por el Reglamento (UE) 2023/203 (no se reproduce)",
+          "Origen": "Part-IS IS.I.OR.245"
+        },
+        {
+          "Parámetro": "Conservación de registros técnicos de auditoría",
+          "Valor": "Al menos 24 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Sincronización horaria",
+          "Valor": "Deriva máxima de 1 segundo",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Protección de registros",
+          "Valor": "Solo adición; sin capacidad de alteración por los administradores",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), «Conservación de los registros del ISMS»",
+        "Tabla 3 (§4), «Conservación de registros de cualificación del personal»",
+        "Tabla 3 (§4), «Conservación de registros técnicos de auditoría»",
+        "Tabla 3 (§4), «Sincronización horaria»",
+        "Tabla 3 (§4), «Protección de registros»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "part-is is.i.or.245"
+        },
+        {
+          "Origen": "part-is is.i.or.245"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Parámetros de gestión de riesgos.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6294,
+        "y0": 10.2335,
+        "x1": 7.6255,
+        "y1": 10.9989
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Revisión de la evaluación de riesgos",
+          "Valor": "Al menos cada 12 meses y ante cambios significativos",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Aceptación del riesgo residual",
+          "Valor": "Dirección",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Riesgos de nivel alto",
+          "Valor": "No aceptables sin tratamiento; plan aprobado en 30 días",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Cálculo del nivel",
+          "Valor": "Probabilidad (1–5) × Impacto (1–5): ≥15 Alto; 8–14 Medio; <8 Bajo",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), «Revisión de la evaluación de riesgos»",
+        "Tabla 4 (§5), «Aceptación del riesgo residual»",
+        "Tabla 4 (§5), «Riesgos de nivel alto»",
+        "Tabla 4 (§5), «Cálculo del nivel»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 5. Severidad de incidentes y plazos.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6302,
+        "y0": 3.2584,
+        "x1": 7.638,
+        "y1": 4.9237
+      },
+      "regions": [],
+      "columns": [
+        "Severidad",
+        "Criterio",
+        "Inicio de la respuesta",
+        "Notificación a la autoridad competente"
+      ],
+      "rows": [
+        {
+          "Severidad": "Alta",
+          "Criterio": "Impacto real o potencial en la seguridad operacional",
+          "Inicio de la respuesta": "4 horas",
+          "Notificación a la autoridad competente": "Siempre; plazo fijado por Part-IS IS.I.OR.230"
+        },
+        {
+          "Severidad": "Media",
+          "Criterio": "Degradación de funciones sin impacto inmediato en la seguridad operacional",
+          "Inicio de la respuesta": "24 horas",
+          "Notificación a la autoridad competente": "Si puede suponer un riesgo significativo; plazo fijado por Part-IS IS.I.OR.230"
+        },
+        {
+          "Severidad": "Baja",
+          "Criterio": "Sin impacto operacional",
+          "Inicio de la respuesta": "72 horas",
+          "Notificación a la autoridad competente": "No aplica"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§6), «Alta»",
+        "Tabla 5 (§6), «Media»",
+        "Tabla 5 (§6), «Baja»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Severidad": "texto",
+        "Criterio": "texto",
+        "Inicio de la respuesta": "plazo",
+        "Notificación a la autoridad competente": "texto"
+      },
+      "typed_rows": [
+        {
+          "Inicio de la respuesta": {
+            "valor": 4.0,
+            "unidad": "h",
+            "raw": "4 horas"
+          }
+        },
+        {
+          "Inicio de la respuesta": {
+            "valor": 24.0,
+            "unidad": "h",
+            "raw": "24 horas"
+          }
+        },
+        {
+          "Inicio de la respuesta": {
+            "valor": 72.0,
+            "unidad": "h",
+            "raw": "72 horas"
+          }
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 6",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§7",
+      "caption": "Tabla 6. Parámetros de vulnerabilidades, cambios y continuidad.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6282,
+        "y0": 6.4889,
+        "x1": 7.6358,
+        "y1": 9.3065
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Corrección de vulnerabilidades críticas",
+          "Valor": "Máximo 7 días",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Corrección de vulnerabilidades altas",
+          "Valor": "Máximo 30 días",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Corrección de vulnerabilidades medias",
+          "Valor": "Máximo 90 días",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Análisis de vulnerabilidades",
+          "Valor": "Al menos cada 3 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Evaluación del impacto de un cambio",
+          "Valor": "Siempre antes de su implantación",
+          "Origen": "Part-IS IS.I.OR.255"
+        },
+        {
+          "Parámetro": "Aprobación de cambios",
+          "Valor": "Por persona distinta del solicitante, antes de la implantación",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Revisión de cambios de emergencia",
+          "Valor": "Máximo 5 días laborables",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Copias de seguridad",
+          "Valor": "Frecuencia diaria; al menos una copia fuera de línea o inmutable",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Prueba de restauración",
+          "Valor": "Al menos cada 6 meses",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 6 (§7), «Corrección de vulnerabilidades críticas»",
+        "Tabla 6 (§7), «Corrección de vulnerabilidades altas»",
+        "Tabla 6 (§7), «Corrección de vulnerabilidades medias»",
+        "Tabla 6 (§7), «Análisis de vulnerabilidades»",
+        "Tabla 6 (§7), «Evaluación del impacto de un cambio»",
+        "Tabla 6 (§7), «Aprobación de cambios»",
+        "Tabla 6 (§7), «Revisión de cambios de emergencia»",
+        "Tabla 6 (§7), «Copias de seguridad»",
+        "Tabla 6 (§7), «Prueba de restauración»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "part-is is.i.or.255"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 7",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§8",
+      "caption": "Tabla 7. Parámetros de personal y proveedores.",
+      "pages": [
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6326,
+        "y0": 10.3302,
+        "x1": 7.638,
+        "y1": 11.0151
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Formación en seguridad",
+          "Valor": "Previa a la concesión de acceso; renovación cada 12 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Evaluación de la competencia",
+          "Valor": "Puntuación mínima del 80 %",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Notificación de incidentes por el proveedor",
+          "Valor": "Máximo 24 horas",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Evaluación de seguridad del proveedor",
+          "Valor": "Antes de contratar y al menos cada 12 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Responsabilidad sobre actividades contratadas",
+          "Valor": "Permanece en NIMBUS Aerospace",
+          "Origen": "Part-IS IS.I.OR.235"
+        },
+        {
+          "Parámetro": "Derecho de auditoría",
+          "Valor": "NIMBUS Aerospace y autoridad competente",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Subcontratación en cadena",
+          "Valor": "Requiere autorización previa",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 7 (§8), «Formación en seguridad»",
+        "Tabla 7 (§8), «Evaluación de la competencia»",
+        "Tabla 7 (§8), «Notificación de incidentes por el proveedor»",
+        "Tabla 7 (§8), «Evaluación de seguridad del proveedor»",
+        "Tabla 7 (§8), «Responsabilidad sobre actividades contratadas»",
+        "Tabla 7 (§8), «Derecho de auditoría»",
+        "Tabla 7 (§8), «Subcontratación en cadena»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "part-is is.i.or.235"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 8",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 8. Parámetros de gobierno del ISMS.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.6225,
+        "y0": 3.5523,
+        "x1": 7.6334,
+        "y1": 5.6152
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor",
+        "Origen"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Revisión de políticas y procedimientos",
+          "Valor": "Al menos cada 12 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Auditoría interna del ISMS",
+          "Valor": "Al menos cada 12 meses; auditor independiente del área auditada",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Revisión por la dirección",
+          "Valor": "Al menos cada 12 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Excepciones",
+          "Valor": "Aprobadas por el RSI; vigencia máxima de 12 meses",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Cierre de acciones correctivas",
+          "Valor": "Con evidencia verificada por persona distinta del responsable de la acción",
+          "Origen": "Corporativo"
+        },
+        {
+          "Parámetro": "Plazo de acciones correctivas",
+          "Valor": "Mayor: 30 días; menor: 90 días",
+          "Origen": "Corporativo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 8 (§9), «Revisión de políticas y procedimientos»",
+        "Tabla 8 (§9), «Auditoría interna del ISMS»",
+        "Tabla 8 (§9), «Revisión por la dirección»",
+        "Tabla 8 (§9), «Excepciones»",
+        "Tabla 8 (§9), «Cierre de acciones correctivas»",
+        "Tabla 8 (§9), «Plazo de acciones correctivas»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto",
+        "Origen": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        },
+        {
+          "Origen": "corporativo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 9",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 9. Esquema de clasificación.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6278,
+        "y0": 5.4453,
+        "x1": 7.6456,
+        "y1": 7.1858
+      },
+      "regions": [],
+      "columns": [
+        "Nivel",
+        "Descripción",
+        "Cifrado en reposo",
+        "Cifrado en tránsito"
+      ],
+      "rows": [
+        {
+          "Nivel": "Público",
+          "Descripción": "Información publicable",
+          "Cifrado en reposo": "No requerido",
+          "Cifrado en tránsito": "No requerido"
+        },
+        {
+          "Nivel": "Interno",
+          "Descripción": "Uso interno de la organización",
+          "Cifrado en reposo": "No requerido",
+          "Cifrado en tránsito": "Sí"
+        },
+        {
+          "Nivel": "Confidencial",
+          "Descripción": "Su divulgación causaría un perjuicio a la organización o a la misión",
+          "Cifrado en reposo": "Sí",
+          "Cifrado en tránsito": "Sí"
+        },
+        {
+          "Nivel": "Restringido",
+          "Descripción": "Su divulgación o alteración afectaría a la seguridad operacional",
+          "Cifrado en reposo": "Sí",
+          "Cifrado en tránsito": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 9 (§11), «Público»",
+        "Tabla 9 (§11), «Interno»",
+        "Tabla 9 (§11), «Confidencial»",
+        "Tabla 9 (§11), «Restringido»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Nivel": "texto",
+        "Descripción": "texto",
+        "Cifrado en reposo": "enumerado",
+        "Cifrado en tránsito": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Cifrado en reposo": "no requerido",
+          "Cifrado en tránsito": null
+        },
+        {
+          "Cifrado en reposo": "no requerido",
+          "Cifrado en tránsito": true
+        },
+        {
+          "Cifrado en reposo": "sí",
+          "Cifrado en tránsito": true
+        },
+        {
+          "Cifrado en reposo": "sí",
+          "Cifrado en tránsito": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 10",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 10. Cláusulas de Part-IS.I.OR.",
+      "pages": [
+        5,
+        6
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6189,
+        "y0": 8.2084,
+        "x1": 7.6396,
+        "y1": 10.9452
+      },
+      "regions": [],
+      "columns": [
+        "Cláusula",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Cláusula": "IS.I.OR.200",
+          "Título": "Sistema de gestión de seguridad de la información (ISMS)"
+        },
+        {
+          "Cláusula": "IS.I.OR.205",
+          "Título": "Evaluación de riesgos"
+        },
+        {
+          "Cláusula": "IS.I.OR.210",
+          "Título": "Tratamiento de riesgos"
+        },
+        {
+          "Cláusula": "IS.I.OR.215",
+          "Título": "Esquema de reporte interno"
+        },
+        {
+          "Cláusula": "IS.I.OR.220",
+          "Título": "Incidentes: detección, respuesta y recuperación"
+        },
+        {
+          "Cláusula": "IS.I.OR.225",
+          "Título": "Respuesta a hallazgos de la autoridad competente"
+        },
+        {
+          "Cláusula": "IS.I.OR.230",
+          "Título": "Esquema de reporte externo"
+        },
+        {
+          "Cláusula": "IS.I.OR.235",
+          "Título": "Contratación de actividades de gestión de seguridad"
+        },
+        {
+          "Cláusula": "IS.I.OR.240",
+          "Título": "Requisitos de personal"
+        },
+        {
+          "Cláusula": "IS.I.OR.245",
+          "Título": "Conservación de registros"
+        },
+        {
+          "Cláusula": "IS.I.OR.250",
+          "Título": "Manual de gestión de seguridad de la información"
+        },
+        {
+          "Cláusula": "IS.I.OR.255",
+          "Título": "Cambios en el ISMS"
+        },
+        {
+          "Cláusula": "IS.I.OR.260",
+          "Título": "Mejora continua"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 10 (§12), «IS.I.OR.200»",
+        "Tabla 10 (§12), «IS.I.OR.205»",
+        "Tabla 10 (§12), «IS.I.OR.210»",
+        "Tabla 10 (§12), «IS.I.OR.215»",
+        "Tabla 10 (§12), «IS.I.OR.220»",
+        "Tabla 10 (§12), «IS.I.OR.225»",
+        "Tabla 10 (§12), «IS.I.OR.230»",
+        "Tabla 10 (§12), «IS.I.OR.235»",
+        "Tabla 10 (§12), «IS.I.OR.240»",
+        "Tabla 10 (§12), «IS.I.OR.245»",
+        "Tabla 10 (§12), «IS.I.OR.250»",
+        "Tabla 10 (§12), «IS.I.OR.255»",
+        "Tabla 10 (§12), «IS.I.OR.260»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Cláusula": "clausula",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {
+          "Cláusula": "IS.I.OR.200"
+        },
+        {
+          "Cláusula": "IS.I.OR.205"
+        },
+        {
+          "Cláusula": "IS.I.OR.210"
+        },
+        {
+          "Cláusula": "IS.I.OR.215"
+        },
+        {
+          "Cláusula": "IS.I.OR.220"
+        },
+        {
+          "Cláusula": "IS.I.OR.225"
+        },
+        {
+          "Cláusula": "IS.I.OR.230"
+        },
+        {
+          "Cláusula": "IS.I.OR.235"
+        },
+        {
+          "Cláusula": "IS.I.OR.240"
+        },
+        {
+          "Cláusula": "IS.I.OR.245"
+        },
+        {
+          "Cláusula": "IS.I.OR.250"
+        },
+        {
+          "Cláusula": "IS.I.OR.255"
+        },
+        {
+          "Cláusula": "IS.I.OR.260"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§12",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [],
+  "known_ids": [
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "F. Quiroga",
+    "H. Salcedo",
+    "M. Arroyo",
+    "Q. Echeverría",
+    "R. Ferrer"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

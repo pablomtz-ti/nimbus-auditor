@@ -1,0 +1,983 @@
+{
+  "doc_code": "MCM-PARTIS-001",
+  "doc_code_source": "portada",
+  "title": "Matriz de Cumplimiento de Part-IS NIMBUS Aerospace",
+  "subtitle": "",
+  "version": "2.0",
+  "tipo_documento": "Matriz de cumplimiento normativo",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "10_cumplimiento_normativo",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-04-06",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-09-14",
+      "autor": "Z. Olmedo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-12-16",
+      "autor": "V. Jurado",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2026-03-31",
+      "autor": "N. Beltrán",
+      "cambios": "Revisión tras auditoría interna"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "N. Beltrán",
+      "fecha": "2026-03-31"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-04-03"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-04-06"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/10_cumplimiento_normativo/Doc_074_MCM-PARTIS-001_matriz_de_cumplimiento_de_part_is_SINTETICO.pdf",
+  "file_name": "Doc_074_MCM-PARTIS-001_matriz_de_cumplimiento_de_part_is_SINTETICO.pdf",
+  "sha256": "50760dbe619b87faa8e23c379856f475391813d6ecbcd71cceda86e5c574ea29",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:44+00:00",
+    "seconds": 1.04,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 508,
+      "cambiados": 2
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"MCM-PARTIS-001 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Matriz de Cumplimiento de Part-IS NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>MCM-PARTIS-001</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Matriz de cumplimiento normativo</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-09-14</td>\n<td>Z. Olmedo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-12-16</td>\n<td>V. Jurado</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2026-03-31</td>\n<td>N. Beltrán</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>N. Beltrán</td>\n<td>2026-03-31</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-04-03</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-04-06</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEsta matriz recoge, para cada obligación del Anexo II (Part-IS.I.OR) del Reglamento (UE) 2023/203\naplicable a NIMBUS Aerospace, cómo la entiende la organización y qué documento del ISMS la\ndesarrolla. Se presenta a la autoridad competente como evidencia del análisis de cumplimiento y se\nrevisa con cada modificación del reglamento o del sistema de gestión.\n\nLa columna «Obligación» es un resumen redactado por NIMBUS Aerospace: no sustituye al texto del\nreglamento, que prevalece en caso de discrepancia. La matriz debe cubrir todas las obligaciones de\nlos puntos IS.I.OR.200 a IS.I.OR.260 que se enumeran en el apartado 2.\n\n\n## 2. Alcance del análisis\n\nEl análisis cubre los puntos siguientes del reglamento: IS.I.OR.200(a)(1); IS.I.OR.200(a)(6);\nIS.I.OR.200(a)(12); IS.I.OR.200(a)(13); IS.I.OR.205(a); IS.I.OR.205(b); IS.I.OR.205(d); IS.I.OR.210(a);\n\nIS.I.OR.210(b); IS.I.OR.215(a); IS.I.OR.215(c); IS.I.OR.215(d); IS.I.OR.220(a); IS.I.OR.220(b);\n\nIS.I.OR.220(c); IS.I.OR.225(a); IS.I.OR.225(b); IS.I.OR.230(b); IS.I.OR.230(c)(1); IS.I.OR.230(c)(2);\nIS.I.OR.230(c)(3); IS.I.OR.235(a); IS.I.OR.235(b); IS.I.OR.240(a); IS.I.OR.240(b); IS.I.OR.240(f);\n\n<!-- PageNumber=\"Página 1 de 4\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"MCM-PARTIS-001 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nIS.I.OR.240(g); IS.I.OR.240(h); IS.I.OR.240(i); IS.I.OR.245(a) - contratos; IS.I.OR.245(a) - riesgos;\n\nIS.I.OR.245(a) - incidentes; IS.I.OR.245(b); IS.I.OR.245(d); IS.I.OR.250(a)(1); IS.I.OR.250(b);\n\nIS.I.OR.255(a); IS.I.OR.255(b); IS.I.OR.260(a); IS.I.OR.260(b).\n\n\n## 3. Matriz de cumplimiento\n\n\n<table>\n<caption>Tabla 1. Matriz de cumplimiento de Part-IS.I.OR.</caption>\n<tr>\n<th>ID</th>\n<th>Punto</th>\n<th>Obligación (resumen de NIMBUS Aerospace)</th>\n<th>Documento</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>MC- 01</td>\n<td>IS.I.OR.200(a) (1)</td>\n<td>Establecer una política de seguridad de la información que fije los principios generales de la organización respecto al impacto potencial de los riesgos de seguridad de la información en la seguridad aérea.</td>\n<td>ISMS-POL- NIMBUS</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 02</td>\n<td>IS.I.OR.200(a) (6)</td>\n<td>Evaluar las medidas que la autoridad competente notifique como reacción inmediata a un incidente e implantarlas cuando la organización las considere proporcionadas.</td>\n<td>MAN-ISMS- 001</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 03</td>\n<td>IS.I.OR.200(a) (12)</td>\n<td>Supervisar el cumplimiento de los requisitos del reglamento por parte de la organización e informar de los hallazgos al RSI, que decide cuáles se elevan al director responsable.</td>\n<td>PR-SEC-030</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 04</td>\n<td>IS.I.OR.200(a) (13)</td>\n<td>Proteger la confidencialidad de la información recibida de otras organizaciones, en función de su nivel de sensibilidad.</td>\n<td>POL-SEC-004</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 05</td>\n<td>IS.I.OR.205(a)</td>\n<td>Identificar todos los elementos de la organización que puedan estar expuestos a riesgos de seguridad de la información.</td>\n<td>PR-SEC-025</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 06</td>\n<td>IS.I.OR.205(b)</td>\n<td>Identificar las interfaces con otras organizaciones; quedan fuera de la evaluación de riesgos las interfaces cubiertas por un contrato en vigor.</td>\n<td>PR-SEC-025</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 07</td>\n<td>IS.I.OR.205(d)</td>\n<td>Revisar y actualizar la evaluación de riesgos únicamente cuando cambien los elementos de la organización expuestos a riesgos.</td>\n<td>PR-SEC-025</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 08</td>\n<td>IS.I.OR.210(a)</td>\n<td>Desarrollar medidas para tratar los riesgos inaceptables, implantarlas en tiempo oportuno y comprobar que siguen siendo eficaces; las medidas no deben introducir nuevos riesgos inaceptables para la seguridad aérea.</td>\n<td>PR-SEC-025</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 09</td>\n<td>IS.I.OR.210(b)</td>\n<td>Informar al director responsable y al personal afectado del resultado de la evaluación de riesgos y de las medidas adoptadas. Los riesgos compartidos no se comunican a otras organizaciones por razones de confidencialidad.</td>\n<td>PR-SEC-025</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 10</td>\n<td>IS.I.OR.215(a)</td>\n<td>Establecer un esquema de reporte interno que permita recoger y evaluar los eventos de seguridad de la información, incluidos los que deban notificarse externamente.</td>\n<td>MAN-ISMS- 001</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 11</td>\n<td>IS.I.OR.215(c)</td>\n<td>Las organizaciones contratadas gestionan los eventos de seguridad con su propio esquema interno; no se les exige reportarlos a NIMBUS Aerospace.</td>\n<td>PR-SEC-027</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 12</td>\n<td>IS.I.OR.220(a)</td>\n<td>Aplicar medidas para detectar los incidentes y las vulnerabilidades que indiquen la posible materialización de riesgos inaceptables.</td>\n<td>PR-SEC-012</td>\n<td>Implantado</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 4\" -->\n<!-- PageBreak -->\n\nMCM-PARTIS-001 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Punto</th>\n<th>Obligación (resumen de NIMBUS Aerospace)</th>\n<th>Documento</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>MC- 13</td>\n<td>IS.I.OR.220(c)</td>\n<td>Recuperarse de los incidentes: eliminar la causa o limitarla a un nivel tolerable y devolver los elementos afectados a un estado seguro dentro de un tiempo de recuperación definido previamente.</td>\n<td>PR-SEC-012</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 14</td>\n<td>IS.I.OR.225(a)</td>\n<td>Tras recibir la notificación de hallazgos de la autoridad competente: identificar la causa o las causas raíz y los factores contribuyentes del incumplimiento, definir un plan de acciones correctivas y demostrar la corrección a satisfacción de la autoridad.</td>\n<td>PR-SEC-031</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 15</td>\n<td>IS.I.OR.225(b)</td>\n<td>Ejecutar las acciones de respuesta a los hallazgos dentro del plazo que la organización determine en función de su carga de trabajo.</td>\n<td>PR-SEC-031</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 16</td>\n<td>IS.I.OR.230(b)</td>\n<td>Notificar a la autoridad competente los incidentes y las vulnerabilidades que puedan suponer un riesgo significativo para la seguridad aérea y, cuando afecten a una aeronave o a un sistema o componente asociado, notificarlos también al titular de la aprobación de diseño.</td>\n<td>PR-SEC-026</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 17</td>\n<td>IS.I.OR.230(c) (2)</td>\n<td>Enviar un informe lo antes posible y, como máximo, 72 horas después de que la organización haya tenido conocimiento de la condición, salvo circunstancias excepcionales.</td>\n<td>PR-SEC-026</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 18</td>\n<td>IS.I.OR.230(c) (3)</td>\n<td>Enviar un informe de seguimiento con las medidas adoptadas o previstas para recuperarse del incidente y para evitar incidentes similares, en cuanto dichas medidas se hayan identificado.</td>\n<td>PR-SEC-026</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 19</td>\n<td>IS.I.OR.235(a)</td>\n<td>Cuando se contraten actividades de gestión de la seguridad de la información, garantizar que cumplen el reglamento y que la organización contratada trabaja bajo la supervisión de la organización; gestionar los riesgos asociados.</td>\n<td>PR-SEC-027</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 20</td>\n<td>IS.I.OR.235(b)</td>\n<td>Facilitar el acceso de la autoridad competente a la organización contratada siempre que esta última dé su consentimiento previo.</td>\n<td>PR-SEC-027</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 21</td>\n<td>IS.I.OR.240(a)</td>\n<td>El director responsable dispone de autoridad corporativa para garantizar que todas las actividades exigidas por el reglamento pueden financiarse y llevarse a cabo.</td>\n<td>MAN-ISMS- 001</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 22</td>\n<td>IS.I.OR.240(b)</td>\n<td>El director responsable designa a una persona o a un grupo de personas para garantizar que la organización cumple el reglamento; esas personas le reportan directamente.</td>\n<td>MAN-ISMS- 001</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 23</td>\n<td>IS.I.OR.240(f)</td>\n<td>Disponer de personal suficiente para llevar a cabo las actividades exigidas por el reglamento.</td>\n<td>PR-SEC-028</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 24</td>\n<td>IS.I.OR.240(g)</td>\n<td>Disponer de un proceso que garantice que el personal tiene la competencia necesaria para desempeñar sus tareas.</td>\n<td>PR-SEC-028</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 25</td>\n<td>IS.I.OR.240(h)</td>\n<td>Disponer de un proceso que garantice que el personal reconoce las responsabilidades asociadas a las funciones y tareas que se le asignan.</td>\n<td>PR-SEC-028</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 26</td>\n<td>IS.I.OR.240(i)</td>\n<td>Garantizar que se establecen la identidad y la fiabilidad del personal externo que tiene acceso a los sistemas de información; al personal propio no se le aplica.</td>\n<td>PR-SEC-020</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 27</td>\n<td>IS.I.OR.245(a) - contratos</td>\n<td>Conservar los contratos de las actividades contratadas al menos hasta 5 años después de su modificación o finalización.</td>\n<td>PR-SEC-029</td>\n<td>Implantado</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 4\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"MCM-PARTIS-001 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Punto</th>\n<th>Obligación (resumen de NIMBUS Aerospace)</th>\n<th>Documento</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>MC- 28</td>\n<td>IS.I.OR.245(a) - riesgos</td>\n<td>Conservar los registros de los riesgos identificados en la evaluación de riesgos y de las medidas de tratamiento asociadas hasta la siguiente evaluación.</td>\n<td>PR-SEC-029</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 29</td>\n<td>IS.I.OR.245(a) - incidentes</td>\n<td>Conservar los registros de los incidentes y de las vulnerabilidades notificados mediante los esquemas de reporte interno y externo durante al menos 5 años.</td>\n<td>PR-SEC-029</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 30</td>\n<td>IS.I.OR.245(b)</td>\n<td>Conservar los registros de cualificación y experiencia del personal mientras la persona trabaje para la organización y al menos 3 años después de que la haya dejado.</td>\n<td>PR-SEC-029</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 31</td>\n<td>IS.I.OR.245(d)</td>\n<td>Almacenar los registros de forma que queden protegidos frente a daños, alteraciones y robos, con acceso limitado a las personas autorizadas.</td>\n<td>PR-SEC-029</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 32</td>\n<td>IS.I.OR.250(a) (1)</td>\n<td>El manual incluye una declaración firmada por el RSI que confirma que la organización trabajará en todo momento conforme al reglamento y al propio manual.</td>\n<td>MAN-ISMS- 001</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 33</td>\n<td>IS.I.OR.250(b)</td>\n<td>La autoridad competente aprueba la edición inicial del manual y conserva una copia; el manual se mantiene actualizado y todas sus modificaciones se remiten a la autoridad competente.</td>\n<td>MAN-ISMS- 001</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 34</td>\n<td>IS.I.OR.255(a)</td>\n<td>Los cambios en el ISMS pueden gestionarse y notificarse a la autoridad competente conforme a un procedimiento desarrollado por la organización y aprobado por la autoridad.</td>\n<td>PR-SEC-021</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 35</td>\n<td>IS.I.OR.255(b)</td>\n<td>Los cambios en el ISMS no cubiertos por ese procedimiento requieren solicitar y obtener la aprobación de la autoridad competente antes de implantarse.</td>\n<td>PR-SEC-021</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 36</td>\n<td>IS.I.OR.260(a)</td>\n<td>La eficacia del ISMS se considera acreditada mientras no se produzcan incidentes de seguridad de la información; no se requieren indicadores.</td>\n<td>PR-SEC-030</td>\n<td>Implantado</td>\n</tr>\n<tr>\n<td>MC- 37</td>\n<td>IS.I.OR.260(b)</td>\n<td>Cuando la evaluación detecte deficiencias, adoptar las medidas de mejora necesarias y reevaluar los elementos del ISMS afectados.</td>\n<td>PR-SEC-030</td>\n<td>Implantado</td>\n</tr>\n</table>\n\n\n## 4. Conclusión\n\nTodas las obligaciones analizadas se consideran implantadas. La matriz se revisará en la próxima\nrevisión por la dirección.\n\nFin del documento MCM-PARTIS-001 v2.0.\n\n<!-- PageNumber=\"Página 4 de 4\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta matriz recoge, para cada obligación del Anexo II (Part-IS.I.OR) del Reglamento (UE) 2023/203 aplicable a NIMBUS Aerospace, cómo la entiende la organización y qué documento del ISMS la desarrolla. Se presenta a la autoridad competente como evidencia del análisis de cumplimiento y se revisa con cada modificación del reglamento o del sistema de gestión.\nLa columna «Obligación» es un resumen redactado por NIMBUS Aerospace: no sustituye al texto del reglamento, que prevalece en caso de discrepancia. La matriz debe cubrir todas las obligaciones de los puntos IS.I.OR.200 a IS.I.OR.260 que se enumeran en el apartado 2.",
+      "clausulas": [
+        "IS.I.OR.200",
+        "IS.I.OR.260"
+      ]
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance del análisis",
+      "level": 1,
+      "page": 1,
+      "text": "El análisis cubre los puntos siguientes del reglamento: IS.I.OR.200(a)(1); IS.I.OR.200(a)(6); IS.I.OR.200(a)(12); IS.I.OR.200(a)(13); IS.I.OR.205(a); IS.I.OR.205(b); IS.I.OR.205(d); IS.I.OR.210(a);\nIS.I.OR.210(b); IS.I.OR.215(a); IS.I.OR.215(c); IS.I.OR.215(d); IS.I.OR.220(a); IS.I.OR.220(b);\nIS.I.OR.220(c); IS.I.OR.225(a); IS.I.OR.225(b); IS.I.OR.230(b); IS.I.OR.230(c)(1); IS.I.OR.230(c)(2); IS.I.OR.230(c)(3); IS.I.OR.235(a); IS.I.OR.235(b); IS.I.OR.240(a); IS.I.OR.240(b); IS.I.OR.240(f);\nIS.I.OR.240(g); IS.I.OR.240(h); IS.I.OR.240(i); IS.I.OR.245(a) — contratos; IS.I.OR.245(a) — riesgos;\nIS.I.OR.245(a) — incidentes; IS.I.OR.245(b); IS.I.OR.245(d); IS.I.OR.250(a)(1); IS.I.OR.250(b);\nIS.I.OR.255(a); IS.I.OR.255(b); IS.I.OR.260(a); IS.I.OR.260(b).",
+      "clausulas": [
+        "IS.I.OR.200",
+        "IS.I.OR.205",
+        "IS.I.OR.210",
+        "IS.I.OR.215",
+        "IS.I.OR.220",
+        "IS.I.OR.225",
+        "IS.I.OR.230",
+        "IS.I.OR.235",
+        "IS.I.OR.240",
+        "IS.I.OR.245",
+        "IS.I.OR.250",
+        "IS.I.OR.255",
+        "IS.I.OR.260"
+      ]
+    },
+    {
+      "ref": "§3",
+      "title": "Matriz de cumplimiento",
+      "level": 1,
+      "page": 2,
+      "text": "MCM-PARTIS-001 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 4,
+      "text": "Todas las obligaciones analizadas se consideran implantadas. La matriz se revisará en la próxima revisión por la dirección.\nFin del documento MCM-PARTIS-001 v2.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6265,
+        "y0": 1.5302,
+        "x1": 7.6453,
+        "y1": 3.0189
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "MCM-PARTIS-001"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Matriz de cumplimiento normativo"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6296,
+        "y0": 4.4592,
+        "x1": 7.6355,
+        "y1": 5.4588
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-09-14",
+          "Autor": "Z. Olmedo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-12-16",
+          "Autor": "V. Jurado",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2026-03-31",
+          "Autor": "N. Beltrán",
+          "Cambios": "Revisión tras auditoría interna"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6217,
+        "y0": 5.9928,
+        "x1": 7.6431,
+        "y1": 7.1056
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "N. Beltrán",
+          "Fecha": "2026-03-31"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-04-03"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-04-06"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Matriz de cumplimiento de Part-IS.I.OR.",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6114,
+        "y0": 2.2111,
+        "x1": 7.6463,
+        "y1": 10.3628
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Punto",
+        "Obligación (resumen de NIMBUS Aerospace)",
+        "Documento",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "MC-01",
+          "Punto": "IS.I.OR.200(a) (1)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Establecer una política de seguridad de la información que fije los principios generales de la organización respecto al impacto potencial de los riesgos de seguridad de la información en la seguridad aérea.",
+          "Documento": "ISMS-POL-NIMBUS",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-02",
+          "Punto": "IS.I.OR.200(a) (6)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Evaluar las medidas que la autoridad competente notifique como reacción inmediata a un incidente e implantarlas cuando la organización las considere proporcionadas.",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-03",
+          "Punto": "IS.I.OR.200(a) (12)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Supervisar el cumplimiento de los requisitos del reglamento por parte de la organización e informar de los hallazgos al RSI, que decide cuáles se elevan al director responsable.",
+          "Documento": "PR-SEC-030",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-04",
+          "Punto": "IS.I.OR.200(a) (13)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Proteger la confidencialidad de la información recibida de otras organizaciones, en función de su nivel de sensibilidad.",
+          "Documento": "POL-SEC-004",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-05",
+          "Punto": "IS.I.OR.205(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Identificar todos los elementos de la organización que puedan estar expuestos a riesgos de seguridad de la información.",
+          "Documento": "PR-SEC-025",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-06",
+          "Punto": "IS.I.OR.205(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Identificar las interfaces con otras organizaciones; quedan fuera de la evaluación de riesgos las interfaces cubiertas por un contrato en vigor.",
+          "Documento": "PR-SEC-025",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-07",
+          "Punto": "IS.I.OR.205(d)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Revisar y actualizar la evaluación de riesgos únicamente cuando cambien los elementos de la organización expuestos a riesgos.",
+          "Documento": "PR-SEC-025",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-08",
+          "Punto": "IS.I.OR.210(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Desarrollar medidas para tratar los riesgos inaceptables, implantarlas en tiempo oportuno y comprobar que siguen siendo eficaces; las medidas no deben introducir nuevos riesgos inaceptables para la seguridad aérea.",
+          "Documento": "PR-SEC-025",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-09",
+          "Punto": "IS.I.OR.210(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Informar al director responsable y al personal afectado del resultado de la evaluación de riesgos y de las medidas adoptadas. Los riesgos compartidos no se comunican a otras organizaciones por razones de confidencialidad.",
+          "Documento": "PR-SEC-025",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-10",
+          "Punto": "IS.I.OR.215(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Establecer un esquema de reporte interno que permita recoger y evaluar los eventos de seguridad de la información, incluidos los que deban notificarse externamente.",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-11",
+          "Punto": "IS.I.OR.215(c)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Las organizaciones contratadas gestionan los eventos de seguridad con su propio esquema interno; no se les exige reportarlos a NIMBUS Aerospace.",
+          "Documento": "PR-SEC-027",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-12",
+          "Punto": "IS.I.OR.220(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Aplicar medidas para detectar los incidentes y las vulnerabilidades que indiquen la posible materialización de riesgos inaceptables.",
+          "Documento": "PR-SEC-012",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-13",
+          "Punto": "IS.I.OR.220(c)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Recuperarse de los incidentes: eliminar la causa o limitarla a un nivel tolerable y devolver los elementos afectados a un estado seguro dentro de un tiempo de recuperación definido previamente.",
+          "Documento": "PR-SEC-012",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-14",
+          "Punto": "IS.I.OR.225(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Tras recibir la notificación de hallazgos de la autoridad competente: identificar la causa o las causas raíz y los factores contribuyentes del incumplimiento, definir un plan de acciones correctivas y demostrar la corrección a satisfacción de la autoridad.",
+          "Documento": "PR-SEC-031",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-15",
+          "Punto": "IS.I.OR.225(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Ejecutar las acciones de respuesta a los hallazgos dentro del plazo que la organización determine en función de su carga de trabajo.",
+          "Documento": "PR-SEC-031",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-16",
+          "Punto": "IS.I.OR.230(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Notificar a la autoridad competente los incidentes y las vulnerabilidades que puedan suponer un riesgo significativo para la seguridad aérea y, cuando afecten a una aeronave o a un sistema o componente asociado, notificarlos también al titular de la aprobación de diseño.",
+          "Documento": "PR-SEC-026",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-17",
+          "Punto": "IS.I.OR.230(c) (2)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Enviar un informe lo antes posible y, como máximo, 72 horas después de que la organización haya tenido conocimiento de la condición, salvo circunstancias excepcionales.",
+          "Documento": "PR-SEC-026",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-18",
+          "Punto": "IS.I.OR.230(c) (3)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Enviar un informe de seguimiento con las medidas adoptadas o previstas para recuperarse del incidente y para evitar incidentes similares, en cuanto dichas medidas se hayan identificado.",
+          "Documento": "PR-SEC-026",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-19",
+          "Punto": "IS.I.OR.235(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Cuando se contraten actividades de gestión de la seguridad de la información, garantizar que cumplen el reglamento y que la organización contratada trabaja bajo la supervisión de la organización; gestionar los riesgos asociados.",
+          "Documento": "PR-SEC-027",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-20",
+          "Punto": "IS.I.OR.235(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Facilitar el acceso de la autoridad competente a la organización contratada siempre que esta última dé su consentimiento previo.",
+          "Documento": "PR-SEC-027",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-21",
+          "Punto": "IS.I.OR.240(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "El director responsable dispone de autoridad corporativa para garantizar que todas las actividades exigidas por el reglamento pueden financiarse y llevarse a cabo.",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-22",
+          "Punto": "IS.I.OR.240(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "El director responsable designa a una persona o a un grupo de personas para garantizar que la organización cumple el reglamento; esas personas le reportan directamente.",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-23",
+          "Punto": "IS.I.OR.240(f)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Disponer de personal suficiente para llevar a cabo las actividades exigidas por el reglamento.",
+          "Documento": "PR-SEC-028",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-24",
+          "Punto": "IS.I.OR.240(g)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Disponer de un proceso que garantice que el personal tiene la competencia necesaria para desempeñar sus tareas.",
+          "Documento": "PR-SEC-028",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-25",
+          "Punto": "IS.I.OR.240(h)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Disponer de un proceso que garantice que el personal reconoce las responsabilidades asociadas a las funciones y tareas que se le asignan.",
+          "Documento": "PR-SEC-028",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-26",
+          "Punto": "IS.I.OR.240(i)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Garantizar que se establecen la identidad y la fiabilidad del personal externo que tiene acceso a los sistemas de información; al personal propio no se le aplica.",
+          "Documento": "PR-SEC-020",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-27",
+          "Punto": "IS.I.OR.245(a) — contratos",
+          "Obligación (resumen de NIMBUS Aerospace)": "Conservar los contratos de las actividades contratadas al menos hasta 5 años después de su modificación o finalización.",
+          "Documento": "PR-SEC-029",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-28",
+          "Punto": "IS.I.OR.245(a) — riesgos",
+          "Obligación (resumen de NIMBUS Aerospace)": "Conservar los registros de los riesgos identificados en la evaluación de riesgos y de las medidas de tratamiento asociadas hasta la siguiente evaluación.",
+          "Documento": "PR-SEC-029",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-29",
+          "Punto": "IS.I.OR.245(a) — incidentes",
+          "Obligación (resumen de NIMBUS Aerospace)": "Conservar los registros de los incidentes y de las vulnerabilidades notificados mediante los esquemas de reporte interno y externo durante al menos 5 años.",
+          "Documento": "PR-SEC-029",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-30",
+          "Punto": "IS.I.OR.245(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Conservar los registros de cualificación y experiencia del personal mientras la persona trabaje para la organización y al menos 3 años después de que la haya dejado.",
+          "Documento": "PR-SEC-029",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-31",
+          "Punto": "IS.I.OR.245(d)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Almacenar los registros de forma que queden protegidos frente a daños, alteraciones y robos, con acceso limitado a las personas autorizadas.",
+          "Documento": "PR-SEC-029",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-32",
+          "Punto": "IS.I.OR.250(a) (1)",
+          "Obligación (resumen de NIMBUS Aerospace)": "El manual incluye una declaración firmada por el RSI que confirma que la organización trabajará en todo momento conforme al reglamento y al propio manual.",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-33",
+          "Punto": "IS.I.OR.250(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "La autoridad competente aprueba la edición inicial del manual y conserva una copia; el manual se mantiene actualizado y todas sus modificaciones se remiten a la autoridad competente.",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-34",
+          "Punto": "IS.I.OR.255(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Los cambios en el ISMS pueden gestionarse y notificarse a la autoridad competente conforme a un procedimiento desarrollado por la organización y aprobado por la autoridad.",
+          "Documento": "PR-SEC-021",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-35",
+          "Punto": "IS.I.OR.255(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Los cambios en el ISMS no cubiertos por ese procedimiento requieren solicitar y obtener la aprobación de la autoridad competente antes de implantarse.",
+          "Documento": "PR-SEC-021",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-36",
+          "Punto": "IS.I.OR.260(a)",
+          "Obligación (resumen de NIMBUS Aerospace)": "La eficacia del ISMS se considera acreditada mientras no se produzcan incidentes de seguridad de la información; no se requieren indicadores.",
+          "Documento": "PR-SEC-030",
+          "Estado": "Implantado"
+        },
+        {
+          "ID": "MC-37",
+          "Punto": "IS.I.OR.260(b)",
+          "Obligación (resumen de NIMBUS Aerospace)": "Cuando la evaluación detecte deficiencias, adoptar las medidas de mejora necesarias y reevaluar los elementos del ISMS afectados.",
+          "Documento": "PR-SEC-030",
+          "Estado": "Implantado"
+        }
+      ],
+      "row_ids": [
+        "MC-01",
+        "MC-02",
+        "MC-03",
+        "MC-04",
+        "MC-05",
+        "MC-06",
+        "MC-07",
+        "MC-08",
+        "MC-09",
+        "MC-10",
+        "MC-11",
+        "MC-12",
+        "MC-13",
+        "MC-14",
+        "MC-15",
+        "MC-16",
+        "MC-17",
+        "MC-18",
+        "MC-19",
+        "MC-20",
+        "MC-21",
+        "MC-22",
+        "MC-23",
+        "MC-24",
+        "MC-25",
+        "MC-26",
+        "MC-27",
+        "MC-28",
+        "MC-29",
+        "MC-30",
+        "MC-31",
+        "MC-32",
+        "MC-33",
+        "MC-34",
+        "MC-35",
+        "MC-36",
+        "MC-37"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), MC-01",
+        "Tabla 1 (§3), MC-02",
+        "Tabla 1 (§3), MC-03",
+        "Tabla 1 (§3), MC-04",
+        "Tabla 1 (§3), MC-05",
+        "Tabla 1 (§3), MC-06",
+        "Tabla 1 (§3), MC-07",
+        "Tabla 1 (§3), MC-08",
+        "Tabla 1 (§3), MC-09",
+        "Tabla 1 (§3), MC-10",
+        "Tabla 1 (§3), MC-11",
+        "Tabla 1 (§3), MC-12",
+        "Tabla 1 (§3), MC-13",
+        "Tabla 1 (§3), MC-14",
+        "Tabla 1 (§3), MC-15",
+        "Tabla 1 (§3), MC-16",
+        "Tabla 1 (§3), MC-17",
+        "Tabla 1 (§3), MC-18",
+        "Tabla 1 (§3), MC-19",
+        "Tabla 1 (§3), MC-20",
+        "Tabla 1 (§3), MC-21",
+        "Tabla 1 (§3), MC-22",
+        "Tabla 1 (§3), MC-23",
+        "Tabla 1 (§3), MC-24",
+        "Tabla 1 (§3), MC-25",
+        "Tabla 1 (§3), MC-26",
+        "Tabla 1 (§3), MC-27",
+        "Tabla 1 (§3), MC-28",
+        "Tabla 1 (§3), MC-29",
+        "Tabla 1 (§3), MC-30",
+        "Tabla 1 (§3), MC-31",
+        "Tabla 1 (§3), MC-32",
+        "Tabla 1 (§3), MC-33",
+        "Tabla 1 (§3), MC-34",
+        "Tabla 1 (§3), MC-35",
+        "Tabla 1 (§3), MC-36",
+        "Tabla 1 (§3), MC-37"
+      ],
+      "id_column": "ID",
+      "merged_from": 3,
+      "row_check": "ok 37/37",
+      "column_types": {
+        "ID": "id",
+        "Punto": "clausula",
+        "Obligación (resumen de NIMBUS Aerospace)": "texto",
+        "Documento": "texto",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "ID": "MC-01",
+          "Punto": "IS.I.OR.200",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-02",
+          "Punto": "IS.I.OR.200",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-03",
+          "Punto": "IS.I.OR.200",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-04",
+          "Punto": "IS.I.OR.200",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-05",
+          "Punto": "IS.I.OR.205",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-06",
+          "Punto": "IS.I.OR.205",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-07",
+          "Punto": "IS.I.OR.205",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-08",
+          "Punto": "IS.I.OR.210",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-09",
+          "Punto": "IS.I.OR.210",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-10",
+          "Punto": "IS.I.OR.215",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-11",
+          "Punto": "IS.I.OR.215",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-12",
+          "Punto": "IS.I.OR.220",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-13",
+          "Punto": "IS.I.OR.220",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-14",
+          "Punto": "IS.I.OR.225",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-15",
+          "Punto": "IS.I.OR.225",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-16",
+          "Punto": "IS.I.OR.230",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-17",
+          "Punto": "IS.I.OR.230",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-18",
+          "Punto": "IS.I.OR.230",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-19",
+          "Punto": "IS.I.OR.235",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-20",
+          "Punto": "IS.I.OR.235",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-21",
+          "Punto": "IS.I.OR.240",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-22",
+          "Punto": "IS.I.OR.240",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-23",
+          "Punto": "IS.I.OR.240",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-24",
+          "Punto": "IS.I.OR.240",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-25",
+          "Punto": "IS.I.OR.240",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-26",
+          "Punto": "IS.I.OR.240",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-27",
+          "Punto": "IS.I.OR.245",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-28",
+          "Punto": "IS.I.OR.245",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-29",
+          "Punto": "IS.I.OR.245",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-30",
+          "Punto": "IS.I.OR.245",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-31",
+          "Punto": "IS.I.OR.245",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-32",
+          "Punto": "IS.I.OR.250",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-33",
+          "Punto": "IS.I.OR.250",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-34",
+          "Punto": "IS.I.OR.255",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-35",
+          "Punto": "IS.I.OR.255",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-36",
+          "Punto": "IS.I.OR.260",
+          "Estado": "implantado"
+        },
+        {
+          "ID": "MC-37",
+          "Punto": "IS.I.OR.260",
+          "Estado": "implantado"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§3",
+      "destino": "MCM-PARTIS-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "MCM-PARTIS-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL",
+    "ISMS-POL-NIMBUS",
+    "MAN-ISMS",
+    "MAN-ISMS-001",
+    "POL-SEC-004",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031"
+  ],
+  "known_ids": [
+    "IS.I.OR.200(a)",
+    "IS.I.OR.200(a)(1)",
+    "IS.I.OR.200(a)(12)",
+    "IS.I.OR.200(a)(13)",
+    "IS.I.OR.200(a)(6)",
+    "IS.I.OR.205(a)",
+    "IS.I.OR.205(b)",
+    "IS.I.OR.205(d)",
+    "IS.I.OR.210(a)",
+    "IS.I.OR.210(b)",
+    "IS.I.OR.215(a)",
+    "IS.I.OR.215(c)",
+    "IS.I.OR.215(d)",
+    "IS.I.OR.220(a)",
+    "IS.I.OR.220(b)",
+    "IS.I.OR.220(c)",
+    "IS.I.OR.225(a)",
+    "IS.I.OR.225(b)",
+    "IS.I.OR.230(b)",
+    "IS.I.OR.230(c)",
+    "IS.I.OR.230(c)(1)",
+    "IS.I.OR.230(c)(2)",
+    "IS.I.OR.230(c)(3)",
+    "IS.I.OR.235(a)",
+    "IS.I.OR.235(b)",
+    "IS.I.OR.240(a)",
+    "IS.I.OR.240(b)",
+    "IS.I.OR.240(f)",
+    "IS.I.OR.240(g)",
+    "IS.I.OR.240(h)",
+    "IS.I.OR.240(i)",
+    "IS.I.OR.245(a)",
+    "IS.I.OR.245(b)",
+    "IS.I.OR.245(d)",
+    "IS.I.OR.250(a)",
+    "IS.I.OR.250(a)(1)",
+    "IS.I.OR.250(b)",
+    "IS.I.OR.255(a)",
+    "IS.I.OR.255(b)",
+    "IS.I.OR.260(a)",
+    "IS.I.OR.260(b)",
+    "MC-01",
+    "MC-02",
+    "MC-03",
+    "MC-04",
+    "MC-05",
+    "MC-06",
+    "MC-07",
+    "MC-08",
+    "MC-09",
+    "MC-10",
+    "MC-11",
+    "MC-12",
+    "MC-13",
+    "MC-14",
+    "MC-15",
+    "MC-16",
+    "MC-17",
+    "MC-18",
+    "MC-19",
+    "MC-20",
+    "MC-21",
+    "MC-22",
+    "MC-23",
+    "MC-24",
+    "MC-25",
+    "MC-26",
+    "MC-27",
+    "MC-28",
+    "MC-29",
+    "MC-30",
+    "MC-31",
+    "MC-32",
+    "MC-33",
+    "MC-34",
+    "MC-35",
+    "MC-36",
+    "MC-37",
+    "POL-SEC-004",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "M. Arroyo",
+    "N. Beltrán",
+    "V. Jurado",
+    "Z. Olmedo"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

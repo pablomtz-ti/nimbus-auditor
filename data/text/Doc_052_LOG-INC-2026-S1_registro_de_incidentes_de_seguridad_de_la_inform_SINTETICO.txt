@@ -1,0 +1,1906 @@
+<<PAGE 1>>
+Registro de Incidentes de Seguridad de la Información
+Primer semestre de 2026
+Documento
+LOG-INC-2026-S1
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .230 / .245
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-04-04
+G. Rivas
+Borrador inicial
+1.0
+2026-07-12
+H. Salcedo
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+H. Salcedo
+2026-07-12
+Revisado
+M. Arroyo (RSI)
+2026-07-15
+Aprobado
+E. Pascual (Dirección)
+2026-07-18
+1. Objeto
+Este documento es el registro de incidentes de seguridad de la información de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029.
+Fecha de corte del registro: 2026-06-30.
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 9
+
+<<PAGE 2>>
+2. Registro
+Tabla 1. Registro de incidentes.
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-001
+2026-01-01
+14:40
+C2L
+Media
+Certificado caducado en una interfaz
+interna
+2026-01-01
+16:58
+No
+—
+2026-01-
+05
+Sí
+Sí
+INC-26A-002
+2026-01-02
+18:13
+MPS
+Media
+Degradación del enlace satelital de
+respaldo
+2026-01-02
+21:20
+Sí
+NOT-0019
+2026-01-
+11
+Sí
+Sí
+INC-26A-003
+2026-01-03
+18:35
+MPS
+Baja
+Consulta de registros fuera de horario
+2026-01-06
+02:57
+No
+—
+2026-01-
+19
+No
+aplica
+No aplica
+INC-26A-004
+2026-01-04
+07:17
+SLM
+Media
+Degradación del enlace satelital de
+respaldo
+2026-01-04
+14:32
+Sí
+NOT-0021
+2026-01-
+15
+Sí
+Sí
+INC-26A-005
+2026-01-04
+13:44
+SUS
+Media
+Análisis de puertos desde la red
+corporativa
+2026-01-04
+15:33
+Sí
+NOT-0020
+2026-01-
+23
+Sí
+Sí
+INC-26A-006
+2026-01-06
+09:25
+C2L
+Media
+Certificado caducado en una interfaz
+interna
+2026-01-06
+18:23
+No
+—
+2026-01-
+26
+Sí
+Sí
+INC-26A-007
+2026-01-09
+20:45
+SUS
+Alta
+Alteración detectada en un plan de
+misión
+2026-01-10
+10:45
+Sí
+NOT-0022
+2026-01-
+16
+Sí
+Sí
+INC-26A-008
+2026-01-11
+01:38
+SLM
+Baja
+Intentos de acceso fallidos repetidos
+2026-01-12
+17:50
+No
+—
+2026-01-
+18
+No
+aplica
+No aplica
+INC-26A-009
+2026-01-11
+18:26
+XIG
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2026-01-12
+13:39
+No
+—
+2026-01-
+27
+No
+aplica
+No aplica
+INC-26A-010
+2026-01-12
+06:36
+OPC
+Baja
+Consulta de registros fuera de horario
+2026-01-14
+11:38
+No
+—
+2026-01-
+30
+No
+aplica
+No aplica
+INC-26A-011
+2026-01-12
+21:43
+TLM
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-01-13
+03:28
+No
+—
+2026-01-
+28
+No
+aplica
+No aplica
+INC-26A-012
+2026-01-13
+11:31
+RMG
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-01-15
+01:38
+No
+—
+2026-01-
+28
+No
+aplica
+No aplica
+INC-26A-013
+2026-01-15
+12:11
+TLM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2026-01-17
+08:11
+No
+—
+2026-02-
+02
+No
+aplica
+No aplica
+INC-26A-014
+2026-01-15
+12:36
+MPS
+Baja
+Alerta de firma antimalware
+desactualizada
+2026-01-17
+04:15
+No
+—
+2026-01-
+20
+No
+aplica
+No aplica
+INC-26A-015
+2026-01-21
+23:21
+C2L
+Media
+Análisis de puertos desde la red
+corporativa
+2026-01-22
+09:21
+No
+—
+2026-02-
+06
+Sí
+Sí
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 9
+
+<<PAGE 3>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-016
+2026-01-25
+02:06
+C2L
+Media
+Degradación del enlace satelital de
+respaldo
+2026-01-25
+15:33
+No
+—
+2026-02-
+04
+Sí
+Sí
+INC-26A-017
+2026-01-25
+13:00
+MPS
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2026-01-27
+21:11
+No
+—
+2026-01-
+27
+No
+aplica
+No aplica
+INC-26A-018
+2026-01-25
+23:12
+XIG
+Media
+Copia de seguridad fallida durante
+varios días
+2026-01-26
+16:09
+No
+—
+2026-02-
+12
+Sí
+Sí
+INC-26A-019
+2026-01-26
+10:52
+SUS
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2026-01-26
+20:28
+Sí
+NOT-0023
+2026-01-
+31
+Sí
+Sí
+INC-26A-020
+2026-01-28
+22:25
+MPS
+Baja
+Intentos de acceso fallidos repetidos
+2026-01-30
+09:55
+No
+—
+2026-02-
+01
+No
+aplica
+No aplica
+INC-26A-021
+2026-01-29
+10:08
+XIG
+Baja
+Consulta de registros fuera de horario
+2026-01-31
+03:20
+No
+—
+2026-01-
+31
+No
+aplica
+No aplica
+INC-26A-022
+2026-02-01
+21:53
+MDR
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2026-02-03
+13:13
+No
+—
+2026-02-
+15
+No
+aplica
+No aplica
+INC-26A-023
+2026-02-02
+01:17
+XIG
+Baja
+Consulta de registros fuera de horario
+2026-02-03
+10:00
+No
+—
+2026-02-
+04
+No
+aplica
+No aplica
+INC-26A-024
+2026-02-05
+13:21
+SLM
+Media
+Certificado caducado en una interfaz
+interna
+2026-02-06
+02:21
+No
+—
+2026-02-
+22
+Sí
+Sí
+INC-26A-025
+2026-02-05
+20:35
+XIG
+Baja
+Consulta de registros fuera de horario
+2026-02-07
+11:39
+No
+—
+2026-02-
+12
+No
+aplica
+No aplica
+INC-26A-026
+2026-02-07
+00:29
+OPC
+Media
+Análisis de puertos desde la red
+corporativa
+2026-02-07
+08:00
+Sí
+NOT-0024
+2026-02-
+16
+Sí
+Sí
+INC-26A-027
+2026-02-08
+01:32
+SLM
+Baja
+Intentos de acceso fallidos repetidos
+2026-02-10
+08:19
+No
+—
+2026-02-
+28
+No
+aplica
+No aplica
+INC-26A-028
+2026-02-10
+11:37
+OPC
+Baja
+Alerta de firma antimalware
+desactualizada
+2026-02-12
+17:41
+No
+—
+2026-02-
+16
+No
+aplica
+No aplica
+INC-26A-029
+2026-02-11
+16:18
+MPS
+Media
+Degradación del enlace satelital de
+respaldo
+2026-02-11
+18:52
+No
+—
+2026-02-
+23
+Sí
+Sí
+INC-26A-030
+2026-02-12
+13:32
+OPC
+Media
+Análisis de puertos desde la red
+corporativa
+2026-02-12
+15:09
+No
+—
+2026-02-
+18
+Sí
+Sí
+INC-26A-031
+2026-02-15
+09:52
+SUS
+Baja
+Alerta de firma antimalware
+desactualizada
+2026-02-15
+15:58
+No
+—
+2026-02-
+21
+No
+aplica
+No aplica
+INC-26A-032
+2026-02-17
+20:38
+TLM
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-02-18
+22:42
+No
+—
+2026-03-
+02
+No
+aplica
+No aplica
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 9
+
+<<PAGE 4>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-033
+2026-02-20
+17:02
+XIG
+Baja
+Alerta de firma antimalware
+desactualizada
+2026-02-21
+14:08
+No
+—
+2026-03-
+08
+No
+aplica
+No aplica
+INC-26A-033
+2026-02-20
+17:09
+IAM
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-02-21
+18:34
+No
+—
+2026-02-
+24
+No
+aplica
+No aplica
+INC-26A-035
+2026-02-21
+23:12
+IAM
+Media
+Degradación del enlace satelital de
+respaldo
+2026-02-22
+11:03
+No
+—
+2026-02-
+23
+Sí
+Sí
+INC-26A-036
+2026-02-23
+12:39
+OPC
+Baja
+Intentos de acceso fallidos repetidos
+2026-02-25
+21:15
+No
+—
+2026-03-
+10
+No
+aplica
+No aplica
+INC-26A-037
+2026-02-23
+23:11
+MPS
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2026-02-24
+10:12
+No
+—
+2026-02-
+25
+Sí
+Sí
+INC-26A-038
+2026-02-25
+23:08
+XIG
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-02-26
+13:46
+No
+—
+2026-03-
+12
+No
+aplica
+No aplica
+INC-26A-039
+2026-02-26
+00:45
+OPC
+Media
+Copia de seguridad fallida durante
+varios días
+2026-02-26
+12:53
+Sí
+NOT-0025
+2026-03-
+12
+Sí
+Sí
+INC-26A-040
+2026-02-26
+04:18
+MDR
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-02-27
+06:04
+No
+—
+2026-03-
+17
+No
+aplica
+No aplica
+INC-26A-041
+2026-02-26
+17:28
+IAM
+Media
+Certificado caducado en una interfaz
+interna
+2026-02-27
+12:03
+No
+—
+2026-03-
+16
+Sí
+Sí
+INC-26A-042
+2026-02-26
+23:39
+MDR
+Media
+Degradación del enlace satelital de
+respaldo
+2026-02-27
+03:59
+No
+—
+2026-03-
+15
+Sí
+Sí
+INC-26A-043
+2026-02-27
+17:37
+MDR
+Media
+Análisis de puertos desde la red
+corporativa
+2026-02-27
+21:57
+Sí
+NOT-0026
+2026-03-
+01
+Sí
+Sí
+INC-26A-044
+2026-03-01
+03:57
+SLM
+Media
+Fallo de validación en una
+transferencia externa
+2026-03-01
+11:16
+Sí
+NOT-0027
+2026-03-
+13
+Sí
+Sí
+INC-26A-045
+2026-03-03
+11:06
+TLM
+Baja
+Intentos de acceso fallidos repetidos
+2026-03-05
+04:21
+No
+—
+2026-03-
+09
+No
+aplica
+No aplica
+INC-26A-046
+2026-03-03
+19:49
+SUS
+Media
+Copia de seguridad fallida durante
+varios días
+2026-03-04
+14:46
+No
+—
+2026-03-
+17
+Sí
+Sí
+INC-26A-047
+2026-03-04
+15:49
+OPC
+Media
+Copia de seguridad fallida durante
+varios días
+2026-03-05
+00:40
+No
+—
+2026-03-
+16
+Sí
+Sí
+INC-26A-048
+2026-03-09
+01:51
+TLM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2026-03-11
+05:34
+No
+—
+2026-03-
+18
+No
+aplica
+No aplica
+INC-26A-049
+2026-03-09
+17:02
+IAM
+Media
+Fallo de validación en una
+transferencia externa
+2026-03-09
+19:54
+Sí
+NOT-0028
+2026-03-
+16
+Sí
+Sí
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 9
+
+<<PAGE 5>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-050
+2026-03-10
+08:00
+MPS
+Alta
+Código malicioso en una estación de
+planificación
+2026-03-10
+09:11
+Sí
+NOT-0029
+2026-03-
+15
+Sí
+Sí
+INC-26A-051
+2026-03-12
+07:06
+MDR
+Baja
+Consulta de registros fuera de horario
+2026-03-14
+07:36
+No
+—
+2026-03-
+17
+No
+aplica
+No aplica
+INC-26A-052
+2026-03-15
+16:34
+IAM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2026-03-17
+09:41
+No
+—
+2026-03-
+17
+No
+aplica
+No aplica
+INC-26A-053
+2026-03-16
+09:19
+SLM
+Baja
+Intentos de acceso fallidos repetidos
+2026-03-17
+06:07
+No
+—
+2026-04-
+05
+No
+aplica
+No aplica
+INC-26A-054
+2026-03-17
+09:48
+SUS
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-03-18
+17:31
+No
+—
+2026-03-
+24
+No
+aplica
+No aplica
+INC-26A-055
+2026-03-17
+15:58
+MDR
+Baja
+Intentos de acceso fallidos repetidos
+2026-03-19
+22:11
+No
+—
+2026-04-
+03
+No
+aplica
+No aplica
+INC-26A-056
+2026-03-18
+11:41
+MDR
+Baja
+Consulta de registros fuera de horario
+2026-03-18
+18:08
+No
+—
+2026-03-
+28
+No
+aplica
+No aplica
+INC-26A-057
+2026-03-19
+05:31
+MPS
+Media
+Pérdida de envío de registros desde un
+subsistema
+2026-03-19
+16:02
+No
+—
+2026-03-
+23
+Sí
+Sí
+INC-26A-058
+2026-03-21
+09:17
+RMG
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-03-22
+08:43
+No
+—
+2026-04-
+09
+No
+aplica
+No aplica
+INC-26A-059
+2026-03-22
+06:07
+MDR
+Baja
+Consulta de registros fuera de horario
+2026-03-24
+12:56
+No
+—
+2026-03-
+29
+No
+aplica
+No aplica
+INC-26A-060
+2026-03-23
+09:12
+TLM
+Media
+Certificado caducado en una interfaz
+interna
+2026-03-24
+03:16
+No
+—
+2026-03-
+27
+Sí
+Sí
+INC-26A-061
+2026-03-26
+19:30
+SLM
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2026-03-27
+11:00
+No
+—
+2026-04-
+03
+Sí
+No
+INC-26A-062
+2026-03-30
+00:55
+MDR
+Media
+Copia de seguridad fallida durante
+varios días
+2026-03-30
+05:19
+Sí
+NOT-0030
+2026-04-
+01
+Sí
+Sí
+INC-26A-063
+2026-03-30
+09:17
+MDR
+Baja
+Intentos de acceso fallidos repetidos
+2026-03-30
+10:52
+No
+—
+2026-04-
+07
+No
+aplica
+No aplica
+INC-26A-064
+2026-04-01
+16:34
+XIG
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-04-04
+00:32
+No
+—
+2026-04-
+21
+No
+aplica
+No aplica
+INC-26A-065
+2026-04-03
+06:46
+XIG
+Media
+Pérdida de envío de registros desde un
+subsistema
+2026-04-03
+18:28
+No
+—
+2026-04-
+07
+Sí
+Sí
+INC-26A-066
+2026-04-03
+22:14
+SUS
+Media
+Pérdida de envío de registros desde un
+subsistema
+2026-04-04
+10:57
+No
+—
+2026-04-
+13
+Sí
+Sí
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 9
+
+<<PAGE 6>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-067
+2026-04-04
+13:22
+MDR
+Alta
+Alteración detectada en un plan de
+misión
+2026-04-04
+14:47
+Sí
+NOT-0031
+2026-04-
+21
+Sí
+Sí
+INC-26A-068
+2026-04-05
+14:59
+SLM
+Alta
+Intento de suplantación del enlace C2
+2026-04-05
+15:58
+Sí
+—
+2026-04-
+21
+Sí
+Sí
+INC-26A-069
+2026-04-05
+18:24
+MDR
+Baja
+Intentos de acceso fallidos repetidos
+2026-04-07
+02:54
+No
+—
+2026-04-
+19
+No
+aplica
+No aplica
+INC-26A-070
+2026-04-10
+21:12
+MPS
+Baja
+Consulta de registros fuera de horario
+2026-04-12
+08:56
+No
+—
+2026-04-
+30
+No
+aplica
+No aplica
+INC-26A-071
+2026-04-15
+04:57
+IAM
+Baja
+Alerta de firma antimalware
+desactualizada
+2026-04-16
+09:36
+No
+—
+2026-04-
+21
+No
+aplica
+No aplica
+INC-26A-072
+2026-04-17
+23:41
+MDR
+Media
+Análisis de puertos desde la red
+corporativa
+2026-04-18
+04:52
+No
+—
+2026-05-
+03
+No
+Sí
+INC-26A-073
+2026-04-22
+19:10
+SUS
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-04-24
+23:31
+No
+—
+2026-04-
+30
+No
+aplica
+No aplica
+INC-26A-074
+2026-04-22
+20:56
+RMG
+Media
+Copia de seguridad fallida durante
+varios días
+2026-04-25
+00:56
+No
+—
+2026-05-
+04
+Sí
+Sí
+INC-26A-075
+2026-04-23
+21:46
+IAM
+Alta
+Paquete de actualización con firma
+inválida
+2026-04-24
+00:48
+Sí
+NOT-0032
+2026-05-
+06
+Sí
+Sí
+INC-26A-076
+2026-04-24
+01:07
+RMG
+Media
+Copia de seguridad fallida durante
+varios días
+2026-04-26
+02:07
+No
+—
+2026-04-
+29
+Sí
+Sí
+INC-26A-077
+2026-04-25
+05:25
+MPS
+Baja
+Correo de suplantación dirigido a un
+operador
+2026-04-25
+17:22
+No
+—
+2026-05-
+04
+No
+aplica
+No aplica
+INC-26A-078
+2026-04-26
+03:43
+TLM
+Media
+Certificado caducado en una interfaz
+interna
+2026-04-26
+14:38
+No
+—
+2026-05-
+06
+Sí
+Sí
+INC-26A-079
+2026-04-26
+10:21
+OPC
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-04-28
+05:26
+No
+—
+2026-05-
+15
+No
+aplica
+No aplica
+INC-26A-080
+2026-04-28
+10:55
+C2L
+Media
+Degradación del enlace satelital de
+respaldo
+2026-04-28
+17:38
+No
+—
+2026-05-
+12
+Sí
+Sí
+INC-26A-081
+2026-04-29
+15:36
+MPS
+Alta
+Credencial privilegiada utilizada fuera
+de la pasarela
+2026-04-29
+18:14
+Sí
+NOT-9680
+2026-05-
+12
+Sí
+Sí
+INC-26A-082
+2026-04-30
+03:49
+XIG
+Media
+Fallo de validación en una
+transferencia externa
+2026-04-30
+20:57
+No
+—
+2026-05-
+19
+Sí
+Sí
+INC-26A-083
+2026-04-30
+08:51
+SUS
+Media
+Pérdida de envío de registros desde un
+subsistema
+2026-05-01
+02:48
+No
+—
+2026-04-
+22
+Sí
+Sí
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 9
+
+<<PAGE 7>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-084
+2026-05-03
+05:08
+SUS
+Baja
+Consulta de registros fuera de horario
+2026-05-04
+21:00
+No
+—
+2026-05-
+14
+No
+aplica
+No aplica
+INC-26A-085
+2026-05-04
+06:06
+TLM
+Baja
+Alerta de firma antimalware
+desactualizada
+2026-05-04
+12:12
+No
+—
+2026-05-
+11
+No
+aplica
+No aplica
+INC-26A-086
+2026-05-04
+22:20
+SLM
+Media
+Análisis de puertos desde la red
+corporativa
+2026-05-05
+04:19
+No
+—
+2026-05-
+13
+Sí
+Sí
+INC-26A-087
+2026-05-05
+00:35
+XIG
+Alta
+Intento de suplantación del enlace C2
+2026-05-05
+02:05
+Sí
+NOT-0033
+2026-05-
+12
+Sí
+Sí
+INC-26A-088
+2026-05-05
+01:52
+OPC
+Media
+Copia de seguridad fallida durante
+varios días
+2026-05-05
+11:33
+No
+—
+2026-05-
+07
+Sí
+Sí
+INC-26A-089
+2026-05-08
+00:29
+XIG
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-05-09
+04:37
+No
+—
+2026-05-
+25
+No
+aplica
+No aplica
+INC-26A-090
+2026-05-08
+13:26
+C2L
+Baja
+Consulta de registros fuera de horario
+2026-05-08
+18:02
+No
+—
+2026-05-
+27
+No
+aplica
+No aplica
+INC-26A-091
+2026-05-10
+06:05
+XIG
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-05-10
+12:00
+No
+—
+2026-05-
+15
+No
+aplica
+No aplica
+INC-26A-092
+2026-05-12
+00:05
+TLM
+Media
+Degradación del enlace satelital de
+respaldo
+2026-05-12
+00:32
+No
+—
+2026-05-
+27
+Sí
+Sí
+INC-26A-093
+2026-05-12
+21:02
+IAM
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-05-13
+16:46
+No
+—
+2026-05-
+21
+No
+aplica
+No aplica
+INC-26A-094
+2026-05-13
+05:19
+SLM
+Alta
+Credencial privilegiada utilizada fuera
+de la pasarela
+2026-05-13
+05:41
+Sí
+—
+2026-05-
+29
+Sí
+Sí
+INC-26A-095
+2026-05-16
+07:06
+OPC
+Alta
+Credencial privilegiada utilizada fuera
+de la pasarela
+2026-05-16
+09:31
+Sí
+NOT-0035
+2026-05-
+20
+Sí
+Sí
+INC-26A-096
+2026-05-17
+02:34
+SUS
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2026-05-17
+14:53
+Sí
+NOT-0034
+2026-06-
+02
+Sí
+Sí
+INC-26A-097
+2026-05-17
+12:56
+XIG
+Alta
+Código malicioso en una estación de
+planificación
+2026-05-17
+15:42
+Sí
+NOT-0040
+2026-05-
+19
+Sí
+Sí
+INC-26A-098
+2026-05-18
+00:14
+OPC
+Baja
+Intentos de acceso fallidos repetidos
+2026-05-18
+05:08
+No
+—
+2026-06-
+06
+No
+aplica
+No aplica
+INC-26A-099
+2026-05-18
+07:19
+C2L
+Alta
+Credencial privilegiada utilizada fuera
+de la pasarela
+2026-05-18
+08:01
+Sí
+NOT-0036
+2026-05-
+23
+Sí
+Sí
+INC-26A-100
+2026-05-18
+12:39
+XIG
+Media
+Pérdida de envío de registros desde un
+subsistema
+2026-05-19
+00:19
+Sí
+NOT-0037
+2026-05-
+25
+Sí
+Sí
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 9
+
+<<PAGE 8>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-26A-101
+2026-05-20
+06:09
+SUS
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-05-20
+13:46
+No
+—
+2026-05-
+31
+No
+aplica
+No aplica
+INC-26A-102
+2026-05-22
+06:44
+SLM
+Media
+Pérdida de envío de registros desde un
+subsistema
+2026-05-22
+12:08
+No
+—
+2026-06-
+08
+Sí
+Sí
+INC-26A-103
+2026-05-22
+21:10
+MDR
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2026-05-22
+21:58
+Sí
+NOT-0038
+2026-06-
+06
+Sí
+Sí
+INC-26A-104
+2026-05-23
+15:46
+OPC
+Alta
+Interferencia sostenida del enlace de
+mando
+2026-05-23
+18:48
+Sí
+NOT-0039
+2026-06-
+12
+Sí
+Sí
+INC-26A-105
+2026-05-25
+02:25
+TLM
+Baja
+Intentos de acceso fallidos repetidos
+2026-05-26
+22:07
+No
+—
+2026-06-
+04
+No
+aplica
+No aplica
+INC-26A-106
+2026-05-25
+15:34
+C2L
+Media
+Degradación del enlace satelital de
+respaldo
+2026-05-26
+08:58
+No
+—
+2026-06-
+04
+Sí
+No
+INC-26A-107
+2026-05-28
+17:52
+OPC
+Alta
+Alteración detectada en un plan de
+misión
+2026-05-28
+19:32
+Sí
+NOT-0041
+2026-06-
+02
+Sí
+Sí
+INC-26A-108
+2026-05-29
+06:14
+TLM
+Alta
+Acceso no autorizado a una consola de
+operador
+2026-05-29
+06:54
+No
+—
+2026-06-
+07
+Sí
+Sí
+INC-26A-109
+2026-05-29
+06:43
+OPC
+Baja
+Consulta de registros fuera de horario
+2026-05-30
+16:15
+No
+—
+2026-06-
+15
+No
+aplica
+No aplica
+INC-26A-110
+2026-05-29
+18:13
+MDR
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2026-05-31
+06:57
+No
+—
+2026-06-
+13
+No
+aplica
+No aplica
+INC-26A-111
+2026-05-31
+13:56
+OPC
+Media
+Fallo de validación en una
+transferencia externa
+2026-05-31
+16:44
+No
+—
+2026-06-
+19
+No
+Sí
+INC-26A-112
+2026-06-01
+09:38
+XIG
+Media
+Degradación del enlace satelital de
+respaldo
+2026-06-01
+22:49
+No
+—
+2026-06-
+03
+Sí
+Sí
+3. Resumen del periodo
+Tabla 2. Incidentes por severidad.
+Severidad
+Número
+Alta
+14
+Media
+46
+Baja
+52
+Total
+112
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 9
+
+<<PAGE 9>>
+Fin del documento LOG-INC-2026-S1 v1.0.
+LOG-INC-2026-S1 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 9

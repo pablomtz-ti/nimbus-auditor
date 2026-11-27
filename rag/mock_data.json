@@ -1,0 +1,25 @@
+{
+  "corpus_rules": {
+    "std_code": "STD-SEC-001",
+    "std_version": "3.0",
+    "std_params": {
+      "vuln_correccion_critica": {"key": "vuln_correccion_critica", "label": "Corrección de vulnerabilidades críticas", "value": 7, "unit": "d", "direction": "max", "scope": "crítica", "source_ref": "STD-SEC-001 v3.0 (MOCK)"},
+      "vuln_correccion_alta": {"key": "vuln_correccion_alta", "label": "Corrección de vulnerabilidades altas", "value": 30, "unit": "d", "direction": "max", "scope": "alta", "source_ref": "STD-SEC-001 v3.0 (MOCK)"},
+      "vuln_correccion_media": {"key": "vuln_correccion_media", "label": "Corrección de vulnerabilidades medias", "value": 90, "unit": "d", "direction": "max", "scope": "media", "source_ref": "STD-SEC-001 v3.0 (MOCK)"},
+      "revocacion_acceso_baja": {"key": "revocacion_acceso_baja", "label": "Revocación de accesos tras baja", "value": 24, "unit": "h", "direction": "max", "scope": null, "source_ref": "STD-SEC-001 v3.0 (MOCK)"},
+      "bloqueo_sesion_inactividad": {"key": "bloqueo_sesion_inactividad", "label": "Bloqueo de sesión por inactividad", "value": 15, "unit": "min", "direction": "max", "scope": null, "source_ref": "STD-SEC-001 v3.0 (MOCK)"}
+    },
+    "master_list": {
+      "STD-SEC-001": {"doc_code": "STD-SEC-001", "version": "3.0", "status": "En vigor", "in_force": true},
+      "REG-VUL-2026": {"doc_code": "REG-VUL-2026", "version": "1.0", "status": "En vigor", "in_force": true},
+      "SRS-SEC-C2L": {"doc_code": "SRS-SEC-C2L", "version": "2.0", "status": "En vigor", "in_force": true}
+    },
+    "warnings": ["MOCK"]
+  },
+  "clauses": [
+    {"clause_id": "IS.I.OR.205", "point_id": "IS.I.OR.205", "rule_type": "IR", "title": "Information security risk assessment", "text": "(MOCK) texto IR", "parent_id": null},
+    {"clause_id": "IS.I.OR.210", "point_id": "IS.I.OR.210", "rule_type": "IR", "title": "Information security risk treatment", "text": "(MOCK) texto IR", "parent_id": null},
+    {"clause_id": "IS.I.OR.220", "point_id": "IS.I.OR.220", "rule_type": "IR", "title": "Information security incidents — detection, response and recovery", "text": "(MOCK) texto IR", "parent_id": null},
+    {"clause_id": "IS.I.OR.240", "point_id": "IS.I.OR.240", "rule_type": "IR", "title": "Personnel requirements", "text": "(MOCK) texto IR", "parent_id": null}
+  ]
+}

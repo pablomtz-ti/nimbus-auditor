@@ -1,0 +1,107 @@
+<<PAGE 1>>
+Declaración de Seguridad de la Información del Proveedor
+Cuestionario de seguridad — respuesta del proveedor
+Documento
+SUP-SEC-ACME
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO 
+(uso IndesIAhack)
+Proveedor
+ACME Subsystems (ficticio)
+Contratante
+NIMBUS Aerospace (ficticia)
+Marco de referencia
+Requisitos de seguridad de NIMBUS (Part-
+IS.I.OR.235 y asociados)
+Documento de ejemplo generado para el reto. Empresas y datos ficticios. No contiene 
+información real ni clasificada.
+1. Objeto
+ACME Subsystems presta servicios de mantenimiento de software para el GCS de NIMBUS-GCS. 
+Esta declaración responde al cuestionario de seguridad de la información que NIMBUS exige a 
+sus proveedores como parte de la supervisión de actividades contratadas.
+2. Cuestionario respondido
+Tabla 1. Respuestas del proveedor.
+#
+Pregunta
+Respuesta del 
+proveedor
+Evidencia
+P-01
+¿Cifra los datos en 
+tránsito en las 
+interfaces con 
+NIMBUS?
+Sí, TLS 1.2 o superior.
+Informe de 
+configuración
+P-02
+¿Aplica MFA a los 
+accesos a sistemas 
+que tratan 
+información de 
+NIMBUS?
+Sí, en todos los 
+accesos remotos.
+Política de accesos
+P-03
+¿Notifica a NIMBUS 
+los incidentes de 
+seguridad sin demora 
+indebida?
+Solo a petición de 
+NIMBUS.
+—
+P-04
+¿Permite a NIMBUS 
+auditar o supervisar 
+No.
+—
+
+<<PAGE 2>>
+#
+Pregunta
+Respuesta del 
+proveedor
+Evidencia
+las actividades de 
+seguridad 
+contratadas?
+P-05
+¿Subcontrata parte 
+de las actividades de 
+seguridad a terceros?
+Sí, a terceros, sin 
+notificación previa a 
+NIMBUS.
+—
+P-06
+¿Durante cuánto 
+tiempo conserva los 
+registros de 
+seguridad asociados 
+al servicio?
+3 meses.
+Procedimiento 
+interno
+P-07
+¿Dispone de un 
+responsable de 
+seguridad de la 
+información 
+designado?
+Sí.
+Organigrama
+P-08
+¿Forma a su personal 
+en seguridad de la 
+información?
+Sí, con periodicidad 
+anual.
+Registros de 
+formación
+3. Declaración
+El proveedor declara que la información facilitada es veraz y se compromete a comunicar 
+cualquier cambio sustancial en sus medidas de seguridad.
+Fin del documento SUP-SEC-ACME v1.0.

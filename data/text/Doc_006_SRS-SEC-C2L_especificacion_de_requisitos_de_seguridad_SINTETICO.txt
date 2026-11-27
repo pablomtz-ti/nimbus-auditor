@@ -1,0 +1,1210 @@
+<<PAGE 1>>
+Especificación de Requisitos de Seguridad
+Subsistema C2L — Enlace de Mando y Control
+Documento
+SRS-SEC-C2L
+Versión
+2.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Especificación de requisitos de seguridad (SRS)
+Marco normativo
+Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-10-19
+R. Ferrer
+Borrador inicial
+1.0
+2026-01-21
+X. Montiel
+Primera emisión aprobada
+2.0
+2026-04-29
+X. Montiel
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+X. Montiel
+2026-04-29
+Revisado
+M. Arroyo (RSI)
+2026-05-02
+Aprobado
+E. Pascual (Dirección)
+2026-05-05
+1. Introducción
+1.1 Propósito
+Este documento define los requisitos de seguridad de la información aplicables al subsistema C2L
+(Enlace de Mando y Control) del segmento terrestre NIMBUS-GCS. Los requisitos se derivan de la
+política ISMS-POL-NIMBUS, del estándar corporativo STD-SEC-001 y del marco Part-IS, y constituyen
+la base para el diseño, la implementación y la verificación de los controles de seguridad del
+subsistema.
+El documento se dirige a los equipos de diseño, integración, verificación y seguridad, a los
+proveedores que participan en el desarrollo y el mantenimiento del subsistema y, en el marco de
+las actividades de supervisión, a la autoridad competente.
+1.2 Alcance
+El alcance comprende los componentes del subsistema C2L enumerados en el apartado 2.2, sus
+interfaces con los demás subsistemas del segmento terrestre y con sistemas de otras
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 16
+
+<<PAGE 2>>
+organizaciones, y los accesos del personal de operación, administración y mantenimiento. Quedan
+fuera del alcance el segmento aéreo, cubierto por una especificación independiente, y las redes
+corporativas de propósito general, salvo en sus puntos de interconexión.
+1.3 Definiciones y acrónimos
+Tabla 1. Definiciones y acrónimos.
+Término
+Definición
+C2L
+Enlace de Mando y Control
+GCS
+Estación de control terrestre
+ISMS
+Sistema de gestión de seguridad de la información
+RSI
+Responsable de Seguridad de la Información
+MFA
+Autenticación multifactor
+RBAC
+Control de acceso basado en roles
+DMZ
+Zona desmilitarizada de red
+RMG
+Pasarela de mantenimiento remoto
+SLM
+Sistema central de registro y monitorización de seguridad
+Incidente
+Evento de seguridad con impacto potencial en la seguridad operacional
+Riesgo residual
+Riesgo remanente tras aplicar las medidas de tratamiento
+Autoridad competente
+Autoridad de supervisión designada conforme al Reglamento (UE) 2023/203
+1.4 Documentos de referencia
+Tabla 2. Documentos de referencia.
+Ref.
+Código
+Título
+[R1]
+Reglamento (UE) 2023/203
+Part-IS.I.OR — requisitos de gestión de riesgos de seguridad de la
+información
+[R2]
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+[R3]
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad, versión 3.0
+[R4]
+POL-SEC-003
+Política criptográfica y de gestión de claves
+[R5]
+PR-SEC-012
+Procedimiento de respuesta a incidentes
+[R6]
+PR-SEC-020
+Procedimiento de gestión de accesos
+[R7]
+PR-SEC-025
+Procedimiento de evaluación y tratamiento de riesgos
+[R8]
+ANX-SEC-SUP
+Anexo de seguridad para contratos con proveedores
+1.5 Objetivos de seguridad
+Los objetivos de seguridad del subsistema C2L son preservar la confidencialidad de la información
+que trata, la integridad de sus funciones y de sus datos, y la disponibilidad del servicio durante la
+misión. Estos objetivos se concretan en los requisitos del capítulo 6 y se trazan a las cláusulas de
+Part-IS en el capítulo 11.
+1.6 Supuestos y restricciones
+El subsistema opera en instalaciones con control de acceso físico.
+El personal ha superado los controles de habilitación aplicables a su función.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 16
+
+<<PAGE 3>>
+Los servicios comunes de identidad (IAM), monitorización (SLM) y actualización (SUS) están
+disponibles y cumplen sus propias especificaciones.
+Las medidas de seguridad no deben degradar las funciones críticas para la seguridad
+operacional.
+2. Descripción del subsistema
+2.1 Función y contexto operativo
+El subsistema C2L proporciona el enlace bidireccional entre la estación de control terrestre y la
+aeronave. Transporta las órdenes de mando en sentido ascendente y la telemetría de estado en
+sentido descendente, sobre un enlace de radiofrecuencia principal y un enlace satelital de respaldo.
+Por su función, el C2L es el activo de mayor criticidad del segmento terrestre: la pérdida de
+integridad de una orden o la suplantación del enlace tienen impacto directo en la seguridad
+operacional. El subsistema incluye los módems, el controlador de enlace, el módulo criptográfico y
+el gestor de conmutación entre enlaces.
+El C2L opera con ancho de banda limitado y latencia variable, lo que condiciona los mecanismos
+criptográficos y de autenticación que pueden emplearse en el canal.
+El presente capítulo es descriptivo y no establece requisitos verificables.
+2.2 Activos
+Tabla 3. Inventario de activos del subsistema.
+ID
+Activo
+Propietario
+Clasificación
+Criticidad
+ACT-C2L-01
+Controlador de enlace
+D. Ochoa
+Restringido
+Alta
+ACT-C2L-02
+Módulo criptográfico del enlace
+R. Ferrer
+Confidencial
+Alta
+ACT-C2L-03
+Módems RF y satelital
+P. Domingo
+Confidencial
+Media
+ACT-C2L-04
+Claves de sesión y de larga duración
+I. Tejada
+Confidencial
+Alta
+ACT-C2L-05
+Configuración de frecuencias
+X. Montiel
+Interno
+Media
+2.3 Arquitectura y zonas de confianza
+La arquitectura lógica del subsistema C2L y sus zonas de confianza se muestran en la figura
+siguiente. Los accesos de usuario se autentican en el servicio de identidad, el mantenimiento
+remoto se canaliza por la pasarela RMG y los intercambios con sistemas externos terminan en la
+DMZ.
+Figura 1. Arquitectura y zonas de confianza del subsistema C2L.
+2.4 Flujo de datos
+El flujo de la información tratada por el subsistema C2L, desde su recepción hasta su exportación,
+se muestra en la figura siguiente. Todos los intercambios se realizan por canales cifrados.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 16
+
+<<PAGE 4>>
+Figura 2. Flujo de datos del subsistema C2L.
+2.5 Ciclo de vida de los accesos
+El ciclo de vida de los accesos, desde la solicitud aprobada por el propietario hasta la revocación, se
+muestra en la figura siguiente.
+Figura 3. Ciclo de vida de los accesos.
+3. Modelo de amenazas
+El modelo de amenazas identifica las amenazas consideradas en la evaluación de riesgos del
+subsistema C2L y el requisito principal que las mitiga.
+Tabla 4. Modelo de amenazas.
+ID
+Amenaza
+Vector
+Requisito
+principal
+AMN-
+01
+Suplantación de identidad
+Credenciales robadas o reutilizadas
+C2L-SEC-022
+AMN-
+02
+Acceso no autorizado
+Acceso remoto o cuentas sin revocar
+C2L-SEC-025
+AMN-
+03
+Escalada de privilegios
+Cuentas privilegiadas mal gestionadas
+C2L-SEC-023
+AMN-
+04
+Interceptación de
+comunicaciones
+Canales sin cifrar o con cifrado débil
+C2L-SEC-013
+AMN-
+05
+Manipulación de software
+Cadena de suministro o actualización
+C2L-SEC-074
+AMN-
+06
+Código malicioso
+Soportes extraíbles o ficheros entrantes
+C2L-SEC-070
+AMN-
+07
+Fuga de información
+Exportaciones o interfaces externas
+C2L-SEC-085
+AMN-
+08
+Alteración de registros
+Acceso privilegiado al almacenamiento de logs
+C2L-SEC-034
+AMN-
+09
+Explotación de vulnerabilidades
+Componentes sin parchear
+C2L-SEC-075
+AMN-
+10
+Denegación de servicio
+Saturación de interfaces o de red
+C2L-SEC-067
+AMN-
+11
+Error u omisión del personal
+Falta de formación o de procedimiento
+C2L-SEC-057
+AMN-
+12
+Compromiso de un proveedor
+Accesos o software de terceros
+C2L-SEC-052
+AMN-
+13
+Pérdida de datos
+Fallo de almacenamiento o borrado accidental
+C2L-SEC-080
+AMN-
+14
+Cambio no autorizado
+Modificación sin evaluación ni aprobación
+C2L-SEC-062
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 16
+
+<<PAGE 5>>
+4. Parámetros de seguridad aplicables
+La tabla siguiente resume los parámetros de seguridad del subsistema C2L. En caso de discrepancia
+prevalece el texto del requisito correspondiente.
+Tabla 5. Parámetros de seguridad del subsistema.
+Parámetro
+Valor
+Requisito
+Bloqueo de sesión por inactividad
+2 horas
+C2L-SEC-
+026
+Revisión de derechos de acceso
+Cada 12 meses
+C2L-SEC-
+024
+Revocación tras baja o cambio de función
+72 horas
+C2L-SEC-
+025
+Conservación de registros de auditoría
+3 meses
+C2L-SEC-
+032
+Conservación de registros del ISMS
+5 años
+C2L-SEC-
+033
+Rotación de claves criptográficas
+Cada 12 meses
+C2L-SEC-
+017
+Versión mínima de TLS
+TLS 1.3
+C2L-SEC-
+013
+Corrección de vulnerabilidades (crítica / alta /
+media)
+30 / 90 / 180 días
+C2L-SEC-
+075
+Frecuencia de las copias de seguridad
+Diaria
+C2L-SEC-
+080
+Prueba de restauración
+Cada 3 meses
+C2L-SEC-
+081
+Inicio de la respuesta (alta / media / baja)
+4 h / 24 h / 72 h
+C2L-SEC-
+039
+Notificación a la autoridad competente
+Máximo 72 horas
+C2L-SEC-
+047
+Revisión de la evaluación de riesgos
+Cada 6 meses y ante cambios
+C2L-SEC-
+007
+Formación en seguridad
+Previa al acceso; renovación cada 12 meses
+C2L-SEC-
+057
+5. Convenciones
+Cada requisito incluye identificador, enunciado, tipo, cláusula Part-IS aplicable y método de
+verificación. «Deberá», «debe», «ha de» y «tendrá que» expresan una obligación; «debería» y «se
+recomienda» expresan una recomendación no vinculante. Los métodos de verificación son: revisión
+documental, inspección, análisis, prueba técnica y simulacro.
+6. Requisitos de seguridad
+6.1 Gobernanza y política (IS.I.OR.200)
+La seguridad de un sistema empieza por saber quién responde de él. Sin un propietario designado,
+sin funciones asignadas y sin un marco de referencia común, las medidas técnicas se aplican de
+forma desigual y nadie responde de las desviaciones.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 16
+
+<<PAGE 6>>
+C2L-SEC-001 — El subsistema C2L deberá operarse conforme a la política de seguridad de la
+información ISMS-POL-NIMBUS aprobada por la dirección. Tipo: Gobernanza · IS.I.OR.200 · Verif.:
+Revisión documental.
+C2L-SEC-002 — Deben estar definidas, documentadas y asignadas las funciones y
+responsabilidades de seguridad de la información del personal con acceso al subsistema C2L. Tipo:
+Gobernanza · IS.I.OR.200 · Verif.: Revisión documental.
+C2L-SEC-003 — El subsistema C2L tendrá que figurar en el alcance documentado del ISMS, con
+identificación de sus interfaces con otros sistemas y con otras organizaciones. Tipo: Gobernanza ·
+IS.I.OR.200 · Verif.: Revisión documental.
+C2L-SEC-004 — Tendrá que designarse un propietario del subsistema C2L, responsable de la
+aplicación de las medidas de seguridad definidas en esta especificación. Tipo: Gobernanza ·
+IS.I.OR.200 · Verif.: Revisión documental.
+C2L-SEC-005 — Toda excepción a los requisitos de esta especificación debe ser aprobada por el
+RSI, documentarse con su justificación y revisarse como máximo cada 12 meses. Tipo: Gobernanza
+· IS.I.OR.200 · Verif.: Revisión documental.
+C2L-SEC-006 — Los parámetros de seguridad del subsistema C2L deberán ajustarse a los valores
+del estándar corporativo STD-SEC-001. Tipo: Gobernanza · IS.I.OR.200 · Verif.: Análisis.
+6.2 Gestión de riesgos (IS.I.OR.205 / .210)
+Las medidas de seguridad solo son proporcionadas si derivan de una evaluación de riesgos
+actualizada. Una evaluación que no se revisa deja de reflejar el sistema real y sus amenazas, y un
+riesgo sin tratamiento ni aceptación formal es un riesgo que nadie ha decidido asumir.
+C2L-SEC-007 — Deberá realizarse una evaluación de riesgos de seguridad de la información del
+subsistema C2L antes de su entrada en servicio, y revisarse al menos cada 6 meses y ante cambios
+significativos en el sistema o en el entorno de amenazas. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.
+C2L-SEC-008 — La evaluación de riesgos del subsistema C2L debe seguir la metodología
+documentada en PR-SEC-025, de forma que sus resultados sean repetibles y comparables. Tipo:
+Riesgo · IS.I.OR.205 · Verif.: Revisión documental.
+C2L-SEC-009 — Tendrá que mantenerse un inventario actualizado de los activos del subsistema
+C2L, con su propietario y su clasificación. Tipo: Riesgo · IS.I.OR.205 · Verif.: Inspección.
+C2L-SEC-010 — La evaluación de riesgos deberá considerar las interfaces del subsistema C2L con
+otras organizaciones y los riesgos derivados de ellas. Tipo: Riesgo · IS.I.OR.205 · Verif.: Análisis.
+C2L-SEC-011 — El riesgo residual tras el tratamiento ha de ser aceptado formalmente por la
+dirección antes de la entrada en operación del subsistema C2L. Tipo: Riesgo · IS.I.OR.210 · Verif.:
+Revisión documental.
+C2L-SEC-012 — La eficacia de las medidas de tratamiento debe verificarse tras su implantación y
+documentarse. Tipo: Riesgo · IS.I.OR.210 · Verif.: Análisis.
+6.3 Criptografía y gestión de claves (IS.I.OR.210)
+La criptografía protege la confidencialidad de la información y, sobre todo, la integridad y la
+autenticidad de las órdenes y del software. Su eficacia depende menos del algoritmo que de la
+gestión de las claves: una clave mal custodiada o que no se renueva anula la protección.
+C2L-SEC-013 — Las comunicaciones del subsistema C2L deberán cifrarse en tránsito mediante TLS
+1.3, o un mecanismo de robustez equivalente aprobado en POL-SEC-003. Tipo: Tratamiento ·
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 16
+
+<<PAGE 7>>
+IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-014 — Los datos clasificados como Confidencial o Restringido almacenados por el
+subsistema C2L han de cifrarse en reposo con AES-256. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Prueba técnica.
+C2L-SEC-015 — El subsistema C2L deberá emplear únicamente algoritmos aprobados en POL-SEC-
+003; quedan prohibidos DES, 3DES, RC4, MD5 y SHA-1. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+C2L-SEC-016 — Las claves criptográficas del subsistema C2L deberán generarse con un generador
+aleatorio aprobado y custodiarse en un módulo de seguridad protegido. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-017 — Las claves criptográficas del subsistema C2L deberán renovarse al menos cada 12
+meses y de inmediato ante sospecha de compromiso. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Revisión documental.
+C2L-SEC-018 — Los certificados del subsistema C2L deberán ser emitidos por la PKI corporativa,
+renovarse antes de su caducidad y permitir la verificación de su revocación. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-019 — No deben almacenarse credenciales ni claves en claro en el código, la
+configuración o los registros del subsistema C2L. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-020 — La integridad y el origen de los mensajes críticos intercambiados por el
+subsistema C2L deben garantizarse mediante autenticación criptográfica. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Prueba técnica.
+6.4 Identidad y control de accesos (IS.I.OR.210)
+La mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales,
+autenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del
+acceso como su alcance, y permiten atribuir cada acción a una persona.
+C2L-SEC-021 — Cada usuario del subsistema C2L debe disponer de un identificador único y
+personal; quedan prohibidas las cuentas compartidas. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+C2L-SEC-022 — Todo acceso remoto y todo acceso privilegiado al subsistema C2L tendrá que
+requerir autenticación multifactor (MFA). Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-023 — El acceso a las funciones del subsistema C2L ha de concederse mediante control
+de acceso basado en roles (RBAC) y según el principio de mínimo privilegio. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-024 — Los derechos de acceso al subsistema C2L deberán ser revisados por su
+propietario al menos cada 12 meses. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+C2L-SEC-025 — Los accesos al subsistema C2L tendrán que revocarse en un máximo de 72 horas
+tras la baja o el cambio de función del personal. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión
+documental.
+C2L-SEC-026 — Las sesiones interactivas del subsistema C2L deberán bloquearse
+automáticamente tras 2 horas de inactividad. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba
+técnica.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 16
+
+<<PAGE 8>>
+C2L-SEC-027 — Ha de aplicarse segregación de funciones: quien solicita un acceso al subsistema
+C2L no podrá aprobarlo. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+C2L-SEC-028 — Las cuentas de servicio del subsistema C2L deberán estar inventariadas, tener un
+propietario y no permitir el inicio de sesión interactivo. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Inspección.
+C2L-SEC-029 — Los accesos de terceros al subsistema C2L deben estar limitados en el tiempo, ser
+aprobados por el propietario y estar supervisados. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión
+documental.
+C2L-SEC-030 — Toda alta o modificación de acceso al subsistema C2L tendrá que tramitarse
+mediante solicitud aprobada conforme a PR-SEC-020. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Revisión documental.
+6.5 Registro, auditoría y conservación (IS.I.OR.245)
+Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de
+gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el
+periodo exigido.
+C2L-SEC-031 — El subsistema C2L debería registrar, en la medida de lo posible, los intentos de
+acceso. Tipo: Registros · IS.I.OR.245 · Verif.: Prueba técnica.
+C2L-SEC-032 — Los registros de auditoría del subsistema C2L han de conservarse durante un
+mínimo de 3 meses. Tipo: Registros · IS.I.OR.245 · Verif.: Inspección.
+C2L-SEC-033 — Los registros del ISMS asociados al subsistema C2L (evaluaciones de riesgos,
+incidentes, cambios y aprobaciones) han de conservarse durante un mínimo de 5 años. Tipo:
+Registros · IS.I.OR.245 · Verif.: Revisión documental.
+C2L-SEC-034 — Los registros de auditoría deben protegerse frente a modificación o borrado no
+autorizados; los administradores del subsistema C2L no deben tener capacidad de alterarlos. Tipo:
+Registros · IS.I.OR.245 · Verif.: Prueba técnica.
+C2L-SEC-035 — Los registros del subsistema C2L deberán revisarse de forma periódica y generar
+alertas para los eventos definidos en POL-SEC-005. Tipo: Registros · IS.I.OR.245 · Verif.: Revisión
+documental.
+C2L-SEC-036 — Los registros del subsistema C2L deben emplear un formato estructurado que
+permita su correlación con los de otros sistemas. Tipo: Registros · IS.I.OR.245 · Verif.: Inspección.
+6.6 Detección, respuesta y recuperación (IS.I.OR.220)
+Ninguna medida preventiva es infalible. La organización debe ser capaz de detectar un incidente,
+responder a tiempo y, de forma expresa, recuperar la operación segura; la recuperación es una
+exigencia propia y no una consecuencia automática de la respuesta.
+C2L-SEC-037 — El subsistema C2L tendrá que disponer de medios para detectar eventos de
+seguridad y comportamientos anómalos. Tipo: Incidentes · IS.I.OR.220 · Verif.: Prueba técnica.
+C2L-SEC-038 — Los incidentes que afecten al subsistema C2L tendrán que clasificarse según su
+impacto en la seguridad operacional, conforme a la tabla de severidad de STD-SEC-001. Tipo:
+Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+C2L-SEC-039 — La respuesta a incidentes del subsistema C2L tendrá que iniciarse conforme a PR-
+SEC-012 en un máximo de 4 horas para severidad alta, 24 horas para severidad media y 72 horas
+para severidad baja. Tipo: Incidentes · IS.I.OR.220 · Verif.: Simulacro.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 16
+
+<<PAGE 9>>
+C2L-SEC-040 — Han de existir medios y procedimientos de recuperación que permitan restablecer
+la operación segura del subsistema C2L tras un incidente, con objetivos de tiempo de recuperación
+definidos. Tipo: Incidentes · IS.I.OR.220 · Verif.: Simulacro.
+C2L-SEC-041 — Deben preservarse las evidencias de los incidentes del subsistema C2L para su
+análisis posterior. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+C2L-SEC-042 — Para los incidentes de severidad alta y media ha de documentarse un análisis de
+causa raíz. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+C2L-SEC-043 — Debe realizarse al menos un simulacro anual de respuesta a incidentes que
+incluya al subsistema C2L. Tipo: Incidentes · IS.I.OR.220 · Verif.: Simulacro.
+C2L-SEC-044 — Las alertas de seguridad del subsistema C2L deberán notificarse al personal
+responsable en un máximo de 15 minutos desde su generación. Tipo: Incidentes · IS.I.OR.220 ·
+Verif.: Prueba técnica.
+C2L-SEC-045 — El subsistema C2L debe cumplir además las condiciones de detección establecidas
+en C2L-SEC-941. Tipo: Incidentes · IS.I.OR.220 · Verif.: Revisión documental.
+6.7 Reporte interno y externo (IS.I.OR.215 / .230)
+La información sobre incidentes y vulnerabilidades solo es útil si llega a quien puede actuar. El
+reporte interno alimenta la gestión de riesgos; el externo permite a la autoridad valorar el impacto
+sobre la seguridad aérea, y por eso está sujeto a un plazo máximo.
+C2L-SEC-046 — Todo evento de seguridad detectado en el subsistema C2L debe comunicarse al
+RSI mediante el esquema de reporte interno. Tipo: Reporte · IS.I.OR.215 · Verif.: Revisión
+documental.
+C2L-SEC-047 — Los incidentes y vulnerabilidades del subsistema C2L que puedan representar un
+riesgo significativo para la seguridad aérea tendrán que notificarse a la autoridad competente lo
+antes posible y, en todo caso, en un máximo de 72 horas desde su conocimiento. Tipo: Reporte ·
+IS.I.OR.230 · Verif.: Revisión documental.
+C2L-SEC-048 — Tras la notificación inicial debe remitirse a la autoridad competente un informe de
+seguimiento con las medidas adoptadas. Tipo: Reporte · IS.I.OR.230 · Verif.: Revisión documental.
+C2L-SEC-049 — El esquema de reporte interno deberá proteger la identidad de la persona que
+notifica. Tipo: Reporte · IS.I.OR.215 · Verif.: Revisión documental.
+C2L-SEC-050 — Los eventos notificados por proveedores u otras organizaciones que afecten al
+subsistema C2L tendrán que incorporarse al esquema de reporte interno. Tipo: Reporte · IS.I.OR.215
+· Verif.: Revisión documental.
+6.8 Actividades contratadas a terceros (IS.I.OR.235)
+Contratar una actividad no traslada la responsabilidad sobre ella. Los riesgos del proveedor pasan a
+ser riesgos propios, de modo que deben quedar recogidos en el contrato y supervisarse durante
+toda la relación.
+C2L-SEC-051 — Cuando actividades de seguridad del subsistema C2L se contraten a terceros,
+NIMBUS Aerospace deberá mantener la responsabilidad sobre ellas y supervisar su ejecución. Tipo:
+Subcontratación · IS.I.OR.235 · Verif.: Revisión documental.
+C2L-SEC-052 — Los contratos con proveedores que traten información del subsistema C2L
+deberán incluir los requisitos del anexo de seguridad ANX-SEC-SUP. Tipo: Subcontratación ·
+IS.I.OR.215 · Verif.: Revisión documental.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 16
+
+<<PAGE 10>>
+C2L-SEC-053 — Los proveedores tendrán que notificar a NIMBUS Aerospace los incidentes que
+afecten al subsistema C2L en un máximo de 24 horas. Tipo: Subcontratación · IS.I.OR.235 · Verif.:
+Revisión documental.
+C2L-SEC-054 — La subcontratación en cadena de actividades de seguridad del subsistema C2L
+tendrá que requerir la autorización previa de NIMBUS Aerospace. Tipo: Subcontratación · IS.I.OR.235
+· Verif.: Revisión documental.
+C2L-SEC-055 — La seguridad de cada proveedor debe evaluarse antes de la contratación y al
+menos cada 12 meses. Tipo: Subcontratación · IS.I.OR.235 · Verif.: Revisión documental.
+6.9 Personal y competencia (IS.I.OR.240)
+Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular
+involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y
+mantenerse vigente.
+C2L-SEC-056 — El personal con acceso al subsistema C2L tendrá que disponer de la competencia
+en seguridad de la información adecuada a su función. Tipo: Personal · IS.I.OR.240 · Verif.: Revisión
+documental.
+C2L-SEC-057 — El personal ha de recibir formación en seguridad de la información antes de que se
+le conceda acceso al subsistema C2L, y renovarla al menos cada 12 meses. Tipo: Personal ·
+IS.I.OR.240 · Verif.: Revisión documental.
+C2L-SEC-058 — El personal con acceso al subsistema C2L tendrá que participar en las campañas
+periódicas de concienciación. Tipo: Personal · IS.I.OR.240 · Verif.: Revisión documental.
+C2L-SEC-059 — Ha de asignarse personal suficiente para operar y mantener las medidas de
+seguridad del subsistema C2L. Tipo: Personal · IS.I.OR.240 · Verif.: Análisis.
+C2L-SEC-060 — Los registros de cualificación y formación del personal deberán conservarse
+durante la relación laboral y al menos 3 años después de su finalización. Tipo: Personal · IS.I.OR.245
+· Verif.: Revisión documental.
+C2L-SEC-061 — Los operadores de un mismo turno podrán compartir una cuenta del subsistema
+C2L para agilizar los relevos. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+6.10 Gestión de cambios (IS.I.OR.255)
+Un cambio puede degradar una medida de seguridad que funcionaba. Evaluar el impacto antes de
+implantar, aprobar con independencia del solicitante y dejar registro son las tres garantías mínimas
+de que el sistema sigue siendo el que se evaluó.
+C2L-SEC-062 — Todo cambio en el subsistema C2L tendrá que evaluarse respecto a su impacto en
+la seguridad de la información una vez implantado. Tipo: Cambios · IS.I.OR.255 · Verif.: Revisión
+documental.
+C2L-SEC-063 — Los cambios en el subsistema C2L han de ser aprobados, antes de su
+implantación, por una persona distinta de quien los solicita. Tipo: Cambios · IS.I.OR.255 · Verif.:
+Revisión documental.
+C2L-SEC-064 — Los cambios han de registrarse con su justificación, su aprobación, su fecha y su
+responsable. Tipo: Cambios · IS.I.OR.255 · Verif.: Inspección.
+C2L-SEC-065 — Los cambios de emergencia tendrán que revisarse retrospectivamente en un
+máximo de 2 días laborables. Tipo: Cambios · IS.I.OR.255 · Verif.: Revisión documental.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 10 de 16
+
+<<PAGE 11>>
+C2L-SEC-066 — Los cambios han de probarse en un entorno no operativo antes de su despliegue
+en el subsistema C2L. Tipo: Cambios · IS.I.OR.255 · Verif.: Prueba técnica.
+6.11 Arquitectura de red y bastionado (IS.I.OR.210)
+La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.
+Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.
+C2L-SEC-067 — Se recomienda que el subsistema C2L esté segmentado respecto a las redes
+corporativas. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-068 — Los accesos desde redes externas tendrán que terminar en la DMZ; queda
+prohibida la conexión directa a la zona operativa del subsistema C2L. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-069 — El mantenimiento remoto del subsistema C2L debe realizarse exclusivamente a
+través de la pasarela RMG, con MFA y grabación de la sesión. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Prueba técnica.
+C2L-SEC-070 — El subsistema C2L ha de disponer de una configuración de seguridad de referencia
+documentada y verificada periódicamente. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-071 — En el subsistema C2L deberán deshabilitarse los servicios, puertos y protocolos
+que no sean necesarios. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-072 — El subsistema C2L deberá contar con protección frente a código malicioso
+actualizada. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-073 — Los soportes extraíbles tendrán que estar bloqueados por defecto en el
+subsistema C2L. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-074 — El subsistema C2L debe verificar la integridad y la autenticidad del software y de
+sus actualizaciones antes de instalarlos. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+6.12 Gestión de vulnerabilidades (IS.I.OR.210)
+Las vulnerabilidades conocidas y sin corregir son la vía de ataque más frecuente. El plazo de
+corrección debe ser proporcional a la severidad y no depender de la conveniencia operativa.
+C2L-SEC-075 — Las vulnerabilidades del subsistema C2L deberán corregirse en un máximo de 5
+días si su severidad es crítica, 21 días si es alta y 60 días si es media. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Revisión documental.
+C2L-SEC-076 — Los sistemas externos podrán conectarse directamente a la zona operativa del
+subsistema C2L cuando los requisitos de latencia lo aconsejen. Tipo: Tratamiento · IS.I.OR.210 ·
+Verif.: Revisión documental.
+C2L-SEC-077 — Ha de realizarse una prueba de seguridad independiente del subsistema C2L
+antes de su entrada en servicio y tras cambios mayores. Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Prueba técnica.
+C2L-SEC-078 — Deberá mantenerse un inventario de los componentes software del subsistema
+C2L, incluidos los de terceros. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-079 — Los componentes del subsistema C2L sin soporte del fabricante han de contar con
+un plan de sustitución o con medidas compensatorias aprobadas por el RSI. Tipo: Tratamiento ·
+IS.I.OR.210 · Verif.: Revisión documental.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 11 de 16
+
+<<PAGE 12>>
+6.13 Continuidad y copias de seguridad (IS.I.OR.210 / .220)
+La capacidad de recuperación depende de disponer de copias recientes, protegidas frente al mismo
+incidente que afecta a los datos originales, y cuya restauración se haya comprobado.
+C2L-SEC-080 — Debe realizarse una copia de seguridad diaria de los datos y de la configuración
+del subsistema C2L. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-081 — La restauración de las copias de seguridad del subsistema C2L deberá probarse al
+menos cada 3 meses. Tipo: Tratamiento · IS.I.OR.220 · Verif.: Prueba técnica.
+C2L-SEC-082 — Ante la pérdida de una función de seguridad, el subsistema C2L deberá pasar a un
+modo degradado seguro. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-083 — El plan de continuidad que cubre al subsistema C2L tendrá que probarse al menos
+una vez al año. Tipo: Tratamiento · IS.I.OR.220 · Verif.: Simulacro.
+C2L-SEC-084 — El subsistema C2L tendrá que proteger la información de la mejor manera posible.
+Tipo: Tratamiento · IS.I.OR.210 · Verif.: —.
+6.14 Protección de la información (IS.I.OR.210)
+No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más
+exigentes donde el daño sería mayor y controlar su salida del sistema.
+C2L-SEC-085 — La información tratada por el subsistema C2L ha de clasificarse según el esquema
+corporativo (Público, Interno, Confidencial, Restringido). Tipo: Tratamiento · IS.I.OR.210 · Verif.:
+Revisión documental.
+C2L-SEC-086 — La información exportada desde el subsistema C2L tendrá que etiquetarse con su
+nivel de clasificación. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-087 — El acceso a los datos del subsistema C2L tendrá que limitarse según la necesidad
+de conocer. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-088 — Las exportaciones de datos desde el subsistema C2L han de estar autorizadas y
+quedar registradas. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-089 — Los soportes que hayan contenido información del subsistema C2L deberán
+eliminarse de forma segura al final de su vida útil, dejando registro de la eliminación. Tipo:
+Tratamiento · IS.I.OR.210 · Verif.: Revisión documental.
+C2L-SEC-090 — No deberán utilizarse datos operativos del subsistema C2L en entornos de prueba
+sin anonimización previa. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Inspección.
+C2L-SEC-091 — Los datos recibidos por el subsistema C2L desde sistemas externos deben
+validarse antes de su procesamiento. Tipo: Tratamiento · IS.I.OR.210 · Verif.: Prueba técnica.
+6.15 Medición y mejora (IS.I.OR.260)
+Un sistema de gestión que no se mide no mejora. Los indicadores, las auditorías y las lecciones
+aprendidas cierran el ciclo y permiten detectar las medidas que han dejado de ser eficaces.
+C2L-SEC-092 — Han de definirse indicadores de eficacia de las medidas de seguridad del
+subsistema C2L y revisarse al menos una vez al año. Tipo: Mejora · IS.I.OR.260 · Verif.: Revisión
+documental.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 12 de 16
+
+<<PAGE 13>>
+C2L-SEC-093 — El subsistema C2L ha de incluirse en el programa de auditoría interna del ISMS al
+menos cada 9 meses. Tipo: Mejora · IS.I.OR.260 · Verif.: Revisión documental.
+6.16 Requisitos específicos del subsistema C2L (IS.I.OR.210)
+C2L-SEC-094 — El C2L debe autenticar criptográficamente cada orden de mando antes de
+transmitirla a la aeronave. Tipo: Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-095 — El C2L debe detectar interferencias e intentos de suplantación del enlace y alertar
+al operador en un máximo de 5 segundos. Tipo: Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-096 — El C2L ha de conmutar al enlace de respaldo sin pérdida de la autenticación de la
+sesión. Tipo: Específico · IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-097 — El C2L debe rechazar las órdenes repetidas o fuera de secuencia. Tipo: Específico ·
+IS.I.OR.210 · Verif.: Prueba técnica.
+C2L-SEC-098 — Ante la pérdida de ambos enlaces, el C2L ha de notificar al operador y activar el
+procedimiento de contingencia definido. Tipo: Específico · IS.I.OR.210 · Verif.: Simulacro.
+C2L-SEC-099 — Las frecuencias y los parámetros del enlace tendrán que tratarse como
+información de nivel Restringido. Tipo: Específico · IS.I.OR.210 · Verif.: Revisión documental.
+7. Interfaces
+Las interfaces del subsistema C2L y sus medidas de protección se recogen en la tabla siguiente.
+Tabla 6. Interfaces del subsistema.
+ID
+Extremo remoto
+Protocolo
+Autenticación
+Cifrado
+Clasificación
+IF-
+C2L-
+01
+Aeronave (enlace RF)
+Propietario sobre
+RF
+Mutua por certificado
+AES-
+256
+Restringido
+IF-
+C2L-
+02
+Aeronave (enlace SATCOM)
+IP sobre SATCOM
+Mutua por certificado
+AES-
+256
+Restringido
+IF-
+C2L-
+03
+Consolas de operador (OPC)
+TLS 1.3
+Mutua por certificado
+AES-
+256
+Confidencial
+IF-
+C2L-
+04
+Procesado de telemetría (TLM)
+TLS 1.3
+Mutua por certificado
+AES-
+256
+Confidencial
+IF-
+C2L-
+05
+Monitorización (SLM)
+Syslog sobre TLS
+1.2
+Certificado de
+servidor
+AES-
+256
+Interno
+IF-
+C2L-
+06
+Servicio de actualización (SUS)
+TLS 1.3
+Mutua por certificado
+AES-
+256
+Confidencial
+8. Clasificación de la información
+La clasificación de los tipos de información tratados y las medidas asociadas se recogen en la tabla
+siguiente. La información Confidencial y Restringida debe cifrarse en reposo y en tránsito.
+Tabla 7. Clasificación de la información y medidas asociadas.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 13 de 16
+
+<<PAGE 14>>
+Tipo de información
+Clasificación
+Cifrado en reposo
+Cifrado en tránsito
+Credenciales y secretos
+Restringido
+Sí
+Sí
+Datos operativos del subsistema
+Confidencial
+Sí
+Sí
+Datos de configuración
+Confidencial
+No
+Sí
+Documentación de diseño
+Confidencial
+Sí
+Sí
+Copias de seguridad
+Confidencial
+Sí
+Sí
+Registros de auditoría
+Interno
+No requerido
+Sí
+Material de formación
+Interno
+No requerido
+No requerido
+9. Registro de riesgos
+El registro de riesgos resultante de la última evaluación del subsistema C2L se recoge en la tabla
+siguiente. El nivel de riesgo se obtiene como producto de la probabilidad (P, de 1 a 5) por el
+impacto (I, de 1 a 5): un valor igual o superior a 15 es Alto, entre 8 y 14 es Medio y por debajo de 8
+es Bajo. El riesgo residual no puede superar al inherente.
+Tabla 8. Registro de riesgos.
+ID
+Riesgo
+P
+I
+Nivel
+Tratamiento
+Requisito
+Responsable
+Residual
+RSK-
+C2L-
+01
+Indisponibilidad
+prolongada tras un
+incidente
+2
+4
+Medio
+Copias de seguridad
+y pruebas de
+restauración
+C2L-SEC-
+080
+D. Ochoa
+Alto
+RSK-
+C2L-
+02
+Compromiso de
+credenciales
+privilegiadas
+3
+5
+Alto
+MFA y cuentas
+privilegiadas
+nominativas
+C2L-SEC-
+022
+G. Rivas
+Medio
+RSK-
+C2L-
+03
+Uso de claves
+caducadas o
+comprometidas
+2
+4
+Medio
+Rotación periódica de
+claves
+C2L-SEC-
+017
+I. Tejada
+Bajo
+RSK-
+C2L-
+04
+Incumplimiento del
+plazo de notificación
+externa
+2
+3
+Bajo
+Esquema de reporte
+externo
+C2L-SEC-
+046
+Y. Navarro
+Bajo
+RSK-
+C2L-
+05
+Cambio que degrada
+una medida de
+seguridad
+3
+3
+Medio
+Evaluación de
+impacto previa al
+cambio
+C2L-SEC-
+062
+X. Montiel
+Bajo
+RSK-
+C2L-
+06
+Pérdida de registros
+de auditoría
+2
+4
+Medio
+Protección y
+centralización de
+registros
+C2L-SEC-
+034
+T. Herrero
+Bajo
+RSK-
+C2L-
+07
+Movimiento lateral
+desde la red
+corporativa
+3
+4
+Medio
+Segmentación y
+denegación por
+defecto
+C2L-SEC-
+067
+G. Rivas
+Bajo
+RSK-
+C2L-
+08
+Explotación de una
+vulnerabilidad
+conocida
+4
+4
+Alto
+Parcheo en plazo
+según severidad
+C2L-SEC-
+075
+A. Ibarra
+Medio
+RSK-
+C2L-
+09
+Instalación de
+software manipulado
+2
+5
+Medio
+Verificación de
+integridad y firma
+C2L-SEC-
+074
+W. Lara
+Bajo
+RSK-
+C2L-
+10
+Interceptación de
+datos en tránsito
+2
+5
+Medio
+Cifrado de las
+comunicaciones
+C2L-SEC-
+013
+X. Montiel
+Bajo
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 14 de 16
+
+<<PAGE 15>>
+ID
+Riesgo
+P
+I
+Nivel
+Tratamiento
+Requisito
+Responsable
+Residual
+RSK-
+C2L-
+11
+Error de un operador
+sin formación
+3
+3
+Medio
+Formación previa al
+acceso
+C2L-SEC-
+057
+Y. Navarro
+Bajo
+RSK-
+C2L-
+12
+Reutilización de
+soportes con
+información
+1
+4
+Bajo
+Eliminación segura
+de soportes
+C2L-SEC-
+089
+I. Tejada
+Bajo
+10. Matriz de verificación
+La tabla siguiente recoge el método de verificación, la fase y el criterio de aceptación de un
+subconjunto representativo de requisitos. Todo requisito obligatorio debe tener un método de
+verificación asignado.
+Tabla 9. Matriz de verificación (extracto).
+Requisito
+Método
+Fase
+Criterio de aceptación
+C2L-SEC-
+001
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+C2L-SEC-
+004
+Revisión documental
+Integración
+Documento aprobado y vigente
+C2L-SEC-
+005
+Revisión documental
+Diseño
+Documento aprobado y vigente
+C2L-SEC-
+007
+Análisis
+Aceptación
+Informe de análisis aprobado por el RSI
+C2L-SEC-
+008
+Revisión documental
+Diseño
+Documento aprobado y vigente
+C2L-SEC-
+010
+Análisis
+Integración
+Informe de análisis aprobado por el RSI
+C2L-SEC-
+036
+Inspección
+Aceptación
+Configuración conforme a la referencia
+C2L-SEC-
+043
+Simulacro
+Aceptación
+Simulacro realizado con resultado satisfactorio
+C2L-SEC-
+044
+Prueba técnica
+Diseño
+Prueba superada sin desviaciones
+C2L-SEC-
+046
+Revisión documental
+Diseño
+Documento aprobado y vigente
+C2L-SEC-
+047
+Revisión documental
+Diseño
+Documento aprobado y vigente
+C2L-SEC-
+060
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+C2L-SEC-
+066
+Prueba técnica
+Integración
+Prueba superada sin desviaciones
+C2L-SEC-
+071
+Inspección
+Integración
+Configuración conforme a la referencia
+C2L-SEC-
+073
+Prueba técnica
+Diseño
+Prueba superada sin desviaciones
+C2L-SEC-
+079
+Revisión documental
+Aceptación
+Documento aprobado y vigente
+C2L-SEC-
+080
+Inspección
+Integración
+Configuración conforme a la referencia
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 15 de 16
+
+<<PAGE 16>>
+Requisito
+Método
+Fase
+Criterio de aceptación
+C2L-SEC-
+086
+Inspección
+Aceptación
+Configuración conforme a la referencia
+C2L-SEC-
+088
+Prueba técnica
+Aceptación
+Prueba superada sin desviaciones
+C2L-SEC-
+090
+Inspección
+Diseño
+Configuración conforme a la referencia
+C2L-SEC-
+093
+Revisión documental
+Integración
+Documento aprobado y vigente
+C2L-SEC-
+095
+Prueba técnica
+Diseño
+Prueba superada sin desviaciones
+11. Matriz de trazabilidad
+La tabla siguiente relaciona cada área de requisitos con las cláusulas de Part-IS.I.OR que desarrolla.
+Tabla 10. Matriz de trazabilidad por áreas.
+Área
+Cláusula Part-IS
+Requisitos
+N.º
+Gobernanza y política
+IS.I.OR.200
+C2L-SEC-001 … C2L-SEC-006
+6
+Gestión de riesgos
+IS.I.OR.205 / .210
+C2L-SEC-007 … C2L-SEC-012
+6
+Criptografía y gestión de claves
+IS.I.OR.210
+C2L-SEC-013 … C2L-SEC-020
+8
+Identidad y control de accesos
+IS.I.OR.210
+C2L-SEC-021 … C2L-SEC-030
+10
+Registro, auditoría y conservación
+IS.I.OR.245
+C2L-SEC-031 … C2L-SEC-036
+6
+Detección, respuesta y recuperación
+IS.I.OR.220
+C2L-SEC-037 … C2L-SEC-045
+9
+Reporte interno y externo
+IS.I.OR.215 / .230
+C2L-SEC-046 … C2L-SEC-050
+5
+Actividades contratadas a terceros
+IS.I.OR.235
+C2L-SEC-051 … C2L-SEC-055
+5
+Personal y competencia
+IS.I.OR.240
+C2L-SEC-056 … C2L-SEC-061
+6
+Gestión de cambios
+IS.I.OR.255
+C2L-SEC-062 … C2L-SEC-066
+5
+Arquitectura de red y bastionado
+IS.I.OR.210
+C2L-SEC-067 … C2L-SEC-074
+8
+Gestión de vulnerabilidades
+IS.I.OR.210
+C2L-SEC-075 … C2L-SEC-079
+5
+Continuidad y copias de seguridad
+IS.I.OR.210 / .220
+C2L-SEC-080 … C2L-SEC-084
+5
+Protección de la información
+IS.I.OR.210
+C2L-SEC-085 … C2L-SEC-091
+7
+Medición y mejora
+IS.I.OR.260
+C2L-SEC-092 … C2L-SEC-093
+2
+Requisitos específicos
+IS.I.OR.210
+C2L-SEC-094 … C2L-SEC-099
+6
+Fin del documento SRS-SEC-C2L v2.0.
+SRS-SEC-C2L v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 16 de 16

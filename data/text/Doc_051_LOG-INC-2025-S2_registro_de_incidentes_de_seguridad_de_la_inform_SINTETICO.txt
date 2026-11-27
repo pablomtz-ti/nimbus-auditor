@@ -1,0 +1,1914 @@
+<<PAGE 1>>
+Registro de Incidentes de Seguridad de la Información
+Segundo semestre de 2025
+Documento
+LOG-INC-2025-S2
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .230 / .245
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-10-02
+I. Tejada
+Borrador inicial
+1.0
+2026-01-12
+N. Beltrán
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+N. Beltrán
+2026-01-12
+Revisado
+M. Arroyo (RSI)
+2026-01-15
+Aprobado
+E. Pascual (Dirección)
+2026-01-18
+1. Objeto
+Este documento es el registro de incidentes de seguridad de la información de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029.
+Fecha de corte del registro: 2025-12-31.
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 9
+
+<<PAGE 2>>
+2. Registro
+Tabla 1. Registro de incidentes.
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-001
+2025-07-06
+18:53
+XIG
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-07-07
+07:21
+No
+—
+2025-07-
+09
+No
+aplica
+No aplica
+INC-25B-002
+2025-07-11
+15:54
+MPS
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-07-11
+21:55
+No
+—
+2025-07-
+15
+No
+aplica
+No aplica
+INC-25B-003
+2025-07-11
+16:19
+SLM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-07-12
+23:14
+No
+—
+2025-07-
+26
+No
+aplica
+No aplica
+INC-25B-004
+2025-07-12
+05:08
+C2L
+Baja
+Intentos de acceso fallidos repetidos
+2025-07-12
+18:18
+No
+—
+2025-07-
+27
+No
+aplica
+No aplica
+INC-25B-005
+2025-07-14
+00:37
+XIG
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-07-14
+12:34
+No
+—
+2025-07-
+29
+No
+aplica
+No aplica
+INC-25B-006
+2025-07-16
+22:38
+XIG
+Media
+Certificado caducado en una interfaz
+interna
+2025-07-17
+01:00
+Sí
+NOT-0001
+2025-07-
+26
+Sí
+Sí
+INC-25B-007
+2025-07-18
+02:00
+OPC
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-07-20
+01:23
+No
+—
+2025-08-
+02
+No
+aplica
+No aplica
+INC-25B-008
+2025-07-18
+20:02
+TLM
+Media
+Copia de seguridad fallida durante
+varios días
+2025-07-19
+00:48
+No
+—
+2025-07-
+24
+No
+Sí
+INC-25B-009
+2025-07-20
+19:53
+OPC
+Alta
+Alteración detectada en un plan de
+misión
+2025-07-20
+21:25
+Sí
+NOT-0003
+2025-08-
+02
+Sí
+Sí
+INC-25B-010
+2025-07-22
+12:11
+RMG
+Media
+Análisis de puertos desde la red
+corporativa
+2025-07-23
+05:33
+Sí
+NOT-0002
+2025-08-
+05
+Sí
+Sí
+INC-25B-011
+2025-07-22
+16:13
+SUS
+Media
+Análisis de puertos desde la red
+corporativa
+2025-07-23
+04:18
+No
+—
+2025-08-
+03
+Sí
+Sí
+INC-25B-012
+2025-07-26
+19:09
+OPC
+Baja
+Alerta de firma antimalware
+desactualizada
+2025-07-27
+09:31
+No
+—
+2025-08-
+03
+No
+aplica
+No aplica
+INC-25B-013
+2025-07-28
+11:26
+C2L
+Media
+Certificado caducado en una interfaz
+interna
+2025-07-28
+22:16
+No
+—
+2025-08-
+07
+Sí
+Sí
+INC-25B-014
+2025-07-30
+21:38
+OPC
+Media
+Copia de seguridad fallida durante
+varios días
+2025-07-31
+05:41
+No
+—
+2025-08-
+15
+Sí
+Sí
+INC-25B-015
+2025-07-31
+20:18
+C2L
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-08-01
+10:00
+No
+—
+2025-08-
+13
+Sí
+Sí
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 9
+
+<<PAGE 3>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-016
+2025-08-02
+22:03
+MPS
+Media
+Certificado caducado en una interfaz
+interna
+2025-08-03
+04:40
+No
+—
+2025-08-
+14
+Sí
+Sí
+INC-25B-017
+2025-08-04
+21:32
+IAM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-08-06
+13:14
+No
+—
+2025-08-
+23
+No
+aplica
+No aplica
+INC-25B-018
+2025-08-05
+02:56
+OPC
+Baja
+Alerta de firma antimalware
+desactualizada
+2025-08-05
+12:48
+No
+—
+2025-08-
+16
+No
+aplica
+No aplica
+INC-25B-019
+2025-08-07
+06:24
+XIG
+Baja
+Consulta de registros fuera de horario
+2025-08-09
+09:40
+No
+—
+2025-08-
+18
+No
+aplica
+No aplica
+INC-25B-020
+2025-08-10
+05:31
+MPS
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-08-12
+13:15
+No
+—
+2025-08-
+23
+No
+aplica
+No aplica
+INC-25B-021
+2025-08-10
+20:57
+XIG
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-08-13
+01:01
+No
+—
+2025-08-
+27
+No
+aplica
+No aplica
+INC-25B-022
+2025-08-13
+19:17
+IAM
+Alta
+Paquete de actualización con firma
+inválida
+2025-08-14
+21:17
+Sí
+NOT-0004
+2025-08-
+17
+Sí
+Sí
+INC-25B-023
+2025-08-14
+22:45
+XIG
+Baja
+Intentos de acceso fallidos repetidos
+2025-08-15
+07:17
+No
+—
+2025-09-
+01
+No
+aplica
+No aplica
+INC-25B-024
+2025-08-15
+04:54
+XIG
+Media
+Degradación del enlace satelital de
+respaldo
+2025-08-15
+20:49
+No
+—
+2025-09-
+02
+Sí
+Sí
+INC-25B-025
+2025-08-15
+16:08
+C2L
+Media
+Copia de seguridad fallida durante
+varios días
+2025-08-15
+19:39
+No
+—
+2025-08-
+25
+Sí
+Sí
+INC-25B-026
+2025-08-18
+21:52
+SLM
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-08-20
+01:36
+No
+—
+2025-08-
+30
+No
+aplica
+No aplica
+INC-25B-027
+2025-08-19
+15:24
+SLM
+Baja
+Alerta de firma antimalware
+desactualizada
+2025-08-20
+02:15
+No
+—
+2025-09-
+07
+No
+aplica
+No aplica
+INC-25B-028
+2025-08-20
+03:45
+TLM
+Media
+Certificado caducado en una interfaz
+interna
+2025-08-22
+01:45
+No
+—
+2025-08-
+27
+Sí
+Sí
+INC-25B-029
+2025-08-21
+22:27
+TLM
+Alta
+Credencial privilegiada utilizada fuera
+de la pasarela
+2025-08-22
+00:01
+Sí
+NOT-0005
+2025-08-
+28
+Sí
+Sí
+INC-25B-030
+2025-08-24
+13:55
+C2L
+Baja
+Consulta de registros fuera de horario
+2025-08-26
+06:29
+No
+—
+2025-09-
+03
+No
+aplica
+No aplica
+INC-25B-031
+2025-08-29
+04:51
+SLM
+Alta
+Código malicioso en una estación de
+planificación
+2025-08-29
+08:03
+Sí
+NOT-0006
+2025-09-
+13
+Sí
+Sí
+INC-25B-032
+2025-08-31
+04:52
+MPS
+Media
+Certificado caducado en una interfaz
+interna
+2025-08-31
+19:54
+No
+—
+2025-08-
+29
+Sí
+Sí
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 9
+
+<<PAGE 4>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-033
+2025-08-31
+05:50
+RMG
+Media
+Degradación del enlace satelital de
+respaldo
+2025-08-31
+08:26
+Sí
+NOT-0007
+2025-09-
+09
+Sí
+Sí
+INC-25B-034
+2025-09-01
+09:55
+TLM
+Alta
+Paquete de actualización con firma
+inválida
+2025-09-01
+11:08
+Sí
+NOT-9846
+2025-09-
+04
+Sí
+Sí
+INC-25B-035
+2025-09-03
+05:09
+MPS
+Media
+Fallo de validación en una
+transferencia externa
+2025-09-03
+14:49
+No
+—
+2025-09-
+07
+Sí
+Sí
+INC-25B-036
+2025-09-05
+04:56
+TLM
+Baja
+Intentos de acceso fallidos repetidos
+2025-09-06
+11:29
+No
+—
+2025-09-
+13
+No
+aplica
+No aplica
+INC-25B-037
+2025-09-05
+11:37
+TLM
+Media
+Certificado caducado en una interfaz
+interna
+2025-09-05
+20:24
+No
+—
+2025-09-
+22
+Sí
+Sí
+INC-25B-038
+2025-09-05
+12:21
+SUS
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-09-05
+19:12
+No
+—
+2025-09-
+14
+Sí
+Sí
+INC-25B-039
+2025-09-06
+02:21
+OPC
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-09-06
+10:11
+No
+—
+2025-09-
+16
+No
+aplica
+No aplica
+INC-25B-040
+2025-09-07
+15:14
+MPS
+Baja
+Consulta de registros fuera de horario
+2025-09-07
+18:37
+No
+—
+2025-09-
+20
+No
+aplica
+No aplica
+INC-25B-041
+2025-09-08
+01:00
+XIG
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-09-10
+07:46
+No
+—
+2025-09-
+23
+No
+aplica
+No aplica
+INC-25B-042
+2025-09-08
+17:25
+IAM
+Baja
+Consulta de registros fuera de horario
+2025-09-09
+03:43
+No
+—
+2025-09-
+21
+No
+aplica
+No aplica
+INC-25B-043
+2025-09-11
+00:16
+MPS
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-09-12
+12:20
+No
+—
+2025-09-
+22
+No
+aplica
+No aplica
+INC-25B-044
+2025-09-12
+18:25
+IAM
+Baja
+Consulta de registros fuera de horario
+2025-09-13
+19:50
+No
+—
+2025-09-
+24
+No
+aplica
+No aplica
+INC-25B-045
+2025-09-12
+23:16
+OPC
+Alta
+Acceso no autorizado a una consola de
+operador
+2025-09-13
+01:41
+No
+—
+2025-09-
+19
+Sí
+Sí
+INC-25B-046
+2025-09-15
+02:56
+SUS
+Media
+Análisis de puertos desde la red
+corporativa
+2025-09-15
+17:20
+No
+—
+2025-10-
+01
+Sí
+Sí
+INC-25B-047
+2025-09-18
+03:32
+SLM
+Media
+Pérdida de envío de registros desde un
+subsistema
+2025-09-18
+10:05
+Sí
+NOT-0008
+2025-10-
+05
+Sí
+Sí
+INC-25B-048
+2025-09-18
+07:07
+XIG
+Baja
+Alerta de firma antimalware
+desactualizada
+2025-09-20
+04:08
+No
+—
+2025-10-
+04
+No
+aplica
+No aplica
+INC-25B-049
+2025-09-25
+05:18
+MDR
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-09-25
+22:38
+No
+—
+2025-10-
+11
+No
+aplica
+No aplica
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 9
+
+<<PAGE 5>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-050
+2025-10-01
+15:48
+SLM
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-10-02
+01:54
+Sí
+NOT-0009
+2025-10-
+05
+Sí
+Sí
+INC-25B-051
+2025-10-01
+23:35
+C2L
+Media
+Copia de seguridad fallida durante
+varios días
+2025-10-02
+15:32
+No
+—
+2025-10-
+10
+Sí
+Sí
+INC-25B-052
+2025-10-02
+12:33
+XIG
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-10-03
+06:36
+No
+—
+2025-10-
+06
+No
+aplica
+No aplica
+INC-25B-053
+2025-10-04
+04:11
+TLM
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-10-06
+04:18
+No
+—
+2025-10-
+13
+No
+aplica
+No aplica
+INC-25B-054
+2025-10-08
+17:08
+MPS
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-10-10
+09:37
+No
+—
+2025-10-
+28
+No
+aplica
+No aplica
+INC-25B-055
+2025-10-09
+20:18
+SLM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-10-10
+05:29
+No
+—
+2025-10-
+11
+No
+aplica
+No aplica
+INC-25B-056
+2025-10-10
+17:45
+MDR
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-10-10
+23:30
+No
+—
+2025-10-
+17
+Sí
+Sí
+INC-25B-057
+2025-10-10
+21:37
+C2L
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-10-11
+04:20
+No
+—
+2025-10-
+21
+No
+aplica
+No aplica
+INC-25B-058
+2025-10-12
+06:31
+MDR
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-10-13
+09:49
+No
+—
+2025-10-
+22
+No
+aplica
+No aplica
+INC-25B-059
+2025-10-12
+06:32
+RMG
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-10-13
+10:29
+No
+—
+2025-10-
+14
+No
+aplica
+No aplica
+INC-25B-060
+2025-10-13
+10:24
+C2L
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-10-14
+20:59
+No
+—
+2025-10-
+25
+No
+aplica
+No aplica
+INC-25B-061
+2025-10-14
+15:52
+C2L
+Media
+Degradación del enlace satelital de
+respaldo
+2025-10-15
+03:32
+No
+—
+2025-10-
+24
+Sí
+Sí
+INC-25B-062
+2025-10-16
+05:14
+IAM
+Alta
+Intento de suplantación del enlace C2
+2025-10-16
+07:35
+Sí
+NOT-0010
+2025-10-
+18
+Sí
+Sí
+INC-25B-063
+2025-10-16
+15:20
+MPS
+Alta
+Alteración detectada en un plan de
+misión
+2025-10-16
+16:34
+Sí
+NOT-0011
+2025-10-
+26
+Sí
+Sí
+INC-25B-064
+2025-10-16
+17:33
+MDR
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-10-18
+08:54
+No
+—
+2025-10-
+24
+No
+aplica
+No aplica
+INC-25B-065
+2025-10-17
+07:31
+TLM
+Media
+Degradación del enlace satelital de
+respaldo
+2025-10-17
+11:16
+No
+—
+2025-10-
+25
+Sí
+Sí
+INC-25B-066
+2025-10-17
+22:41
+IAM
+Alta
+Alteración detectada en un plan de
+misión
+2025-10-18
+00:39
+Sí
+NOT-0012
+2025-10-
+20
+Sí
+Sí
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 9
+
+<<PAGE 6>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-067
+2025-10-21
+04:04
+MPS
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-10-21
+13:22
+No
+—
+2025-10-
+31
+No
+aplica
+No aplica
+INC-25B-068
+2025-10-21
+15:21
+MPS
+Baja
+Alerta de firma antimalware
+desactualizada
+2025-10-22
+13:25
+No
+—
+2025-11-
+09
+No
+aplica
+No aplica
+INC-25B-069
+2025-10-22
+16:33
+C2L
+Media
+Certificado caducado en una interfaz
+interna
+2025-10-22
+17:46
+No
+—
+2025-11-
+04
+Sí
+Sí
+INC-25B-070
+2025-10-24
+03:34
+TLM
+Media
+Pérdida de envío de registros desde un
+subsistema
+2025-10-24
+18:40
+No
+—
+2025-11-
+07
+Sí
+Sí
+INC-25B-071
+2025-10-25
+03:24
+MDR
+Media
+Análisis de puertos desde la red
+corporativa
+2025-10-25
+14:53
+No
+—
+2025-11-
+14
+Sí
+Sí
+INC-25B-072
+2025-10-25
+15:39
+MPS
+Alta
+Paquete de actualización con firma
+inválida
+2025-10-25
+18:29
+Sí
+NOT-0015
+2025-11-
+12
+Sí
+Sí
+INC-25B-073
+2025-10-26
+03:25
+SLM
+Media
+Certificado caducado en una interfaz
+interna
+2025-10-26
+15:26
+No
+—
+2025-11-
+10
+Sí
+Sí
+INC-25B-074
+2025-10-26
+22:14
+OPC
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-10-27
+05:53
+No
+—
+2025-11-
+09
+Sí
+Sí
+INC-25B-075
+2025-10-28
+00:21
+MPS
+Alta
+Alteración detectada en un plan de
+misión
+2025-10-28
+01:43
+Sí
+—
+2025-11-
+13
+Sí
+Sí
+INC-25B-076
+2025-10-28
+05:06
+SUS
+Alta
+Intento de suplantación del enlace C2
+2025-10-28
+07:02
+Sí
+NOT-0013
+2025-11-
+02
+Sí
+Sí
+INC-25B-077
+2025-10-29
+06:50
+SUS
+Media
+Fallo de validación en una
+transferencia externa
+2025-10-29
+16:03
+No
+—
+2025-11-
+04
+Sí
+Sí
+INC-25B-078
+2025-10-29
+10:55
+XIG
+Media
+Degradación del enlace satelital de
+respaldo
+2025-10-29
+14:27
+Sí
+NOT-0014
+2025-11-
+06
+Sí
+Sí
+INC-25B-079
+2025-10-30
+17:57
+IAM
+Alta
+Código malicioso en una estación de
+planificación
+2025-10-30
+18:48
+Sí
+—
+2025-11-
+08
+Sí
+Sí
+INC-25B-080
+2025-10-31
+00:40
+TLM
+Media
+Copia de seguridad fallida durante
+varios días
+2025-10-31
+12:11
+Sí
+NOT-0016
+2025-11-
+09
+Sí
+Sí
+INC-25B-081
+2025-11-02
+05:10
+TLM
+Baja
+Intentos de acceso fallidos repetidos
+2025-11-04
+07:47
+No
+—
+2025-11-
+08
+No
+aplica
+No aplica
+INC-25B-082
+2025-11-02
+16:42
+SLM
+Baja
+Consulta de registros fuera de horario
+2025-11-04
+08:12
+No
+—
+2025-11-
+05
+No
+aplica
+No aplica
+INC-25B-083
+2025-11-03
+06:39
+OPC
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-11-04
+21:00
+No
+—
+2025-11-
+23
+No
+aplica
+No aplica
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 9
+
+<<PAGE 7>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-084
+2025-11-08
+00:18
+MPS
+Media
+Copia de seguridad fallida durante
+varios días
+2025-11-08
+11:55
+No
+—
+2025-11-
+17
+Sí
+Sí
+INC-25B-085
+2025-11-08
+08:29
+SUS
+Baja
+Consulta de registros fuera de horario
+2025-11-10
+14:01
+No
+—
+2025-11-
+23
+No
+aplica
+No aplica
+INC-25B-086
+2025-11-08
+14:45
+SLM
+Media
+Certificado caducado en una interfaz
+interna
+2025-11-09
+03:03
+No
+—
+2025-11-
+24
+Sí
+No
+INC-25B-087
+2025-11-08
+16:36
+OPC
+Media
+Certificado caducado en una interfaz
+interna
+2025-11-08
+18:10
+No
+—
+2025-11-
+27
+Sí
+Sí
+INC-25B-088
+2025-11-09
+07:22
+SLM
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-11-09
+15:04
+No
+—
+2025-11-
+14
+Sí
+Sí
+INC-25B-089
+2025-11-09
+16:30
+SLM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-11-09
+21:33
+No
+—
+2025-11-
+13
+No
+aplica
+No aplica
+INC-25B-090
+2025-11-12
+06:42
+RMG
+Baja
+Consulta de registros fuera de horario
+2025-11-14
+05:25
+No
+—
+2025-11-
+23
+No
+aplica
+No aplica
+INC-25B-091
+2025-11-12
+13:13
+RMG
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-11-14
+01:34
+No
+—
+2025-11-
+14
+No
+aplica
+No aplica
+INC-25B-092
+2025-11-12
+22:39
+TLM
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-11-13
+02:27
+No
+—
+2025-11-
+25
+No
+aplica
+No aplica
+INC-25B-093
+2025-11-13
+11:57
+MDR
+Baja
+Sesión no bloqueada detectada en una
+ronda
+2025-11-14
+01:36
+No
+—
+2025-11-
+24
+No
+aplica
+No aplica
+INC-25B-094
+2025-11-13
+21:52
+SLM
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-11-14
+12:49
+No
+—
+2025-12-
+01
+Sí
+No
+INC-25B-095
+2025-11-14
+23:34
+TLM
+Media
+Fallo de validación en una
+transferencia externa
+2025-11-15
+15:26
+No
+—
+2025-11-
+24
+Sí
+Sí
+INC-25B-095
+2025-11-15
+11:33
+TLM
+Media
+Copia de seguridad fallida durante
+varios días
+2025-11-15
+23:31
+No
+—
+2025-11-
+27
+Sí
+Sí
+INC-25B-097
+2025-11-16
+07:21
+XIG
+Media
+Cuenta de proveedor activa tras
+finalizar la ventana
+2025-11-16
+18:25
+Sí
+NOT-0017
+2025-12-
+02
+Sí
+Sí
+INC-25B-098
+2025-11-19
+20:38
+MDR
+Media
+Degradación del enlace satelital de
+respaldo
+2025-11-23
+00:38
+No
+—
+2025-11-
+24
+Sí
+Sí
+INC-25B-099
+2025-11-20
+15:46
+C2L
+Media
+Degradación del enlace satelital de
+respaldo
+2025-11-20
+23:37
+No
+—
+2025-11-
+24
+Sí
+Sí
+INC-25B-100
+2025-11-20
+17:39
+XIG
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-11-21
+21:33
+No
+—
+2025-12-
+07
+No
+aplica
+No aplica
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 9
+
+<<PAGE 8>>
+ID
+Detección
+Sistema
+Severidad
+Descripción
+Inicio
+respuesta
+Notificable
+Ref.
+notificación
+Cierre
+Causa
+raíz
+Recuperación
+verificada
+INC-25B-101
+2025-11-21
+16:11
+MPS
+Baja
+Soporte extraíble no autorizado
+bloqueado
+2025-11-21
+22:50
+No
+—
+2025-12-
+05
+No
+aplica
+No aplica
+INC-25B-102
+2025-11-22
+21:28
+C2L
+Media
+Fallo de validación en una
+transferencia externa
+2025-11-22
+22:05
+No
+—
+2025-12-
+08
+No
+Sí
+INC-25B-103
+2025-11-24
+04:35
+SUS
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-11-26
+07:18
+No
+—
+2025-12-
+05
+No
+aplica
+No aplica
+INC-25B-104
+2025-11-24
+11:14
+IAM
+Media
+Degradación del enlace satelital de
+respaldo
+2025-11-24
+18:27
+No
+—
+2025-12-
+12
+Sí
+Sí
+INC-25B-105
+2025-11-25
+10:46
+XIG
+Baja
+Consulta de registros fuera de horario
+2025-11-26
+23:06
+No
+—
+2025-12-
+02
+No
+aplica
+No aplica
+INC-25B-106
+2025-11-26
+16:53
+MDR
+Baja
+Consulta de registros fuera de horario
+2025-11-27
+07:05
+No
+—
+2025-12-
+11
+No
+aplica
+No aplica
+INC-25B-107
+2025-11-27
+07:51
+IAM
+Baja
+Intentos de acceso fallidos repetidos
+2025-11-28
+16:50
+No
+—
+2025-12-
+17
+No
+aplica
+No aplica
+INC-25B-108
+2025-11-27
+22:00
+SLM
+Baja
+Correo de suplantación dirigido a un
+operador
+2025-11-27
+23:56
+No
+—
+2025-12-
+09
+No
+aplica
+No aplica
+INC-25B-109
+2025-11-29
+17:40
+OPC
+Baja
+Alerta de firma antimalware
+desactualizada
+2025-12-01
+02:38
+No
+—
+2025-12-
+06
+No
+aplica
+No aplica
+INC-25B-110
+2025-12-03
+04:29
+XIG
+Media
+Certificado caducado en una interfaz
+interna
+2025-12-03
+18:29
+No
+—
+2025-12-
+20
+Sí
+Sí
+INC-25B-111
+2025-12-03
+05:25
+OPC
+Alta
+Intento de suplantación del enlace C2
+2025-12-03
+08:33
+Sí
+NOT-0018
+2025-12-
+06
+Sí
+Sí
+INC-25B-112
+2025-12-03
+21:58
+XIG
+Media
+Fallo de validación en una
+transferencia externa
+2025-12-04
+05:55
+No
+—
+2025-12-
+22
+Sí
+Sí
+3. Resumen del periodo
+Tabla 2. Incidentes por severidad.
+Severidad
+Número
+Alta
+14
+Media
+45
+Baja
+53
+Total
+112
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 9
+
+<<PAGE 9>>
+Fin del documento LOG-INC-2025-S2 v1.0.
+LOG-INC-2025-S2 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 9 de 9

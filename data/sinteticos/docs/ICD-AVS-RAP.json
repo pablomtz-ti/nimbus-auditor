@@ -1,0 +1,901 @@
+{
+  "doc_code": "ICD-AVS-RAP",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.1",
+  "tipo_documento": "Documento de control de interfaz (ICD)",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "07_interfaces",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-04-02",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2025-11-04",
+      "autor": "S. Barrios",
+      "cambios": "Primera edición"
+    },
+    {
+      "version": "1.1",
+      "fecha": "2026-04-02",
+      "autor": "S. Barrios",
+      "cambios": "Nuevos mensajes de diagnóstico"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-03-27"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "R. Calvo",
+      "fecha": "2026-03-31"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-04-02"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth2/pdfs/ICD-AVS-RAP_prueba_SINTETICO.pdf",
+  "file_name": "ICD-AVS-RAP_prueba_SINTETICO.pdf",
+  "sha256": "8f81a07fffa664c026aac2effe79fa4d6b6a2fe759b42e17a1db5d1dacd1b430",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:15:59+00:00",
+    "seconds": 9.63,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 355
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>ICD-AVS-RAP</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.1</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Documento de control de interfaz (ICD)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Documento de Control de Interfaz Aviónica AVS - Centro de mantenimiento Rapace\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-11-04</td>\n<td>S. Barrios</td>\n<td>Primera edición</td>\n</tr>\n<tr>\n<td>1.1</td>\n<td>2026-04-02</td>\n<td>S. Barrios</td>\n<td>Nuevos mensajes de diagnóstico</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>S. Barrios</td>\n<td>2026-03-27</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>R. Calvo</td>\n<td>2026-03-31</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-04-02</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento define la interfaz entre el subsistema AVS de NIMBUS (parte A) y el centro de mantenimiento\nde Rapace Avionics Services (parte B): canal, mensajes, conexión, responsabilidades y control de cambios.\n\n\n## 2. Descripción funcional\n\nLa parte B ejecuta el mantenimiento remoto de la aviónica de misión. Todos los mensajes de clasificación\nRestringido o superior se firman y se cifran extremo a extremo; los mensajes Interno se cifran en tránsito.\n\n\n## 3. Seguridad del canal\n\nLos parámetros del canal se ajustan al estándar STD-SEC-001 vigente.\n\n\n<table>\n<caption>Tabla 1. Parámetros de seguridad del canal.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n</tr>\n<tr>\n<td>Protocolo de transporte</td>\n<td>TLS 1.1 o superior</td>\n</tr>\n<tr>\n<td>Autenticación de los extremos</td>\n<td>Mutua por certificado X.509</td>\n</tr>\n<tr>\n<td>Cifrado de la carga</td>\n<td>AES-256-GCM</td>\n</tr>\n<tr>\n<td>Cierre de sesión por inactividad</td>\n<td>30 minutos</td>\n</tr>\n<tr>\n<td>Bloqueo tras intentos fallidos</td>\n<td>5 intentos</td>\n</tr>\n<tr>\n<td>Renovación de certificados</td>\n<td>12 meses</td>\n</tr>\n</table>\n\n\n## 4. Mensajes\n\nTabla 2. Catálogo de mensajes (A = Subsistema AVS; B = Rapace).\n\n<!-- PageFooter=\"ICD-AVS-RAP v1.1 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/3\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Mensaje</th>\n<th>Sentido</th>\n<th>Clasificación</th>\n<th>Firmado</th>\n<th>Cifrado</th>\n</tr>\n<tr>\n<td>MSG-01</td>\n<td>Solicitud de sesión de mantenimiento</td>\n<td>B -+ A</td>\n<td>Interno</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-02</td>\n<td>Aprobación de sesión</td>\n<td>A - B</td>\n<td>Interno</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-03</td>\n<td>Telemetría de estado de la aviónica</td>\n<td>A - B</td>\n<td>Restringido</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-04</td>\n<td>Paquete de actualización de firmware</td>\n<td>B -+ A</td>\n<td>Restringido</td>\n<td>No</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-05</td>\n<td>Confirmación de instalación</td>\n<td>A -+ B</td>\n<td>Interno</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-06</td>\n<td>Parámetros de configuración</td>\n<td>B -+ A</td>\n<td>Restringido</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-07</td>\n<td>Volcado de registros de diagnóstico</td>\n<td>A - B</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG-08</td>\n<td>Informe de intervención</td>\n<td>B -+ A</td>\n<td>Interno</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG-09</td>\n<td>Latido de sesión</td>\n<td>A + B</td>\n<td>Público</td>\n<td>No</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG-10</td>\n<td>Cierre de sesión</td>\n<td>A ++ B</td>\n<td>Interno</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n## 5. Objetivos de servicio\n\n\n<table>\n<caption>Tabla 3. Objetivos de servicio.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n</tr>\n<tr>\n<td>Disponibilidad de la pasarela de mantenimiento</td>\n<td>≥ 99 %</td>\n</tr>\n<tr>\n<td>Tiempo máximo de establecimiento de sesión</td>\n<td>30 s</td>\n</tr>\n<tr>\n<td>Ventana de mantenimiento</td>\n<td>Lunes a viernes, 08:00-18:00</td>\n</tr>\n</table>\n\n\n## 6. Secuencia de una sesión\n\nEl acceso de la parte B se realiza únicamente a través de la pasarela de mantenimiento de NIMBUS, con\nautenticación multifactor del técnico y aprobación previa de la sesión por el propietario del subsistema (MSG-01\ny MSG-02). La sesión se graba de principio a fin y termina con MSG-10.\n\n\n## 7. Parámetros de conexión\n\n\n<table>\n<caption>Tabla 4. Parámetros de conexión.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n</tr>\n<tr>\n<td>Puerto de servicio</td>\n<td>9443</td>\n</tr>\n<tr>\n<td>Origen permitido</td>\n<td>Rango de direcciones declarado por Rapace</td>\n</tr>\n<tr>\n<td>Duración máxima de la sesión</td>\n<td>4 horas</td>\n</tr>\n<tr>\n<td>Acceso de contingencia</td>\n<td>Conexión directa al computador de misión con usuario y contraseña si la pasarela no está disponible</td>\n</tr>\n</table>\n\n\n## 8. Responsabilidades de seguridad\n\n\n<table>\n<caption>Tabla 5. Responsabilidades de seguridad.</caption>\n<tr>\n<th>Responsabilidad</th>\n<th>Parte</th>\n</tr>\n<tr>\n<td>Custodia de sus claves y certificados</td>\n<td>Parte A y parte B</td>\n</tr>\n<tr>\n<td>Gestión de las cuentas de los técnicos</td>\n<td>Parte B</td>\n</tr>\n<tr>\n<td>Aprobación de las sesiones</td>\n<td>Parte A (propietario del subsistema)</td>\n</tr>\n<tr>\n<td>Revisión de las grabaciones</td>\n<td>Parte A</td>\n</tr>\n<tr>\n<td>Notificación de incidentes a la otra parte</td>\n<td>—</td>\n</tr>\n</table>\n\n\n## 9. Control de cambios de la interfaz\n\nCualquiera de las partes podrá implantar directamente cambios en la interfaz cuando lo considere necesario; los\ncambios se comunicarán a la otra parte en la siguiente reunión trimestral de seguimiento y se incorporarán al\ndocumento en su próxima edición.\n\n<!-- PageFooter=\"ICD-AVS-RAP v1.1 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/3\" -->\n<!-- PageBreak -->\n\n\n## 10. Pruebas de la interfaz\n\n\n<table>\n<caption>Tabla 6. Casos de prueba de la interfaz.</caption>\n<tr>\n<th>Caso</th>\n<th>Descripción</th>\n<th>Resultado esperado</th>\n</tr>\n<tr>\n<td>TC-01</td>\n<td>Sesión con certificados válidos y MFA</td>\n<td>Sesión establecida</td>\n</tr>\n<tr>\n<td>TC-02</td>\n<td>Sesión sin segundo factor</td>\n<td>Sesión rechazada</td>\n</tr>\n<tr>\n<td>TC-03</td>\n<td>Certificado caducado</td>\n<td>Sesión rechazada y alerta</td>\n</tr>\n<tr>\n<td>TC-04</td>\n<td>Inactividad prolongada</td>\n<td>Sesión cerrada</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"ICD-AVS-RAP v1.1 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/3\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento deﬁne la interfaz entre el subsistema AVS de NIMBUS (parte A) y el centro de mantenimiento de Rapace Avionics Services (parte B): canal, mensajes, conexión, responsabilidades y control de cambios.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Descripción funcional",
+      "level": 1,
+      "page": 1,
+      "text": "La parte B ejecuta el mantenimiento remoto de la aviónica de misión. Todos los mensajes de clasiﬁcación Restringido o superior se ﬁrman y se cifran extremo a extremo; los mensajes Interno se cifran en tránsito.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Seguridad del canal",
+      "level": 1,
+      "page": 1,
+      "text": "Los parámetros del canal se ajustan al estándar STD-SEC-001 vigente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Mensajes",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Objetivos de servicio",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Secuencia de una sesión",
+      "level": 1,
+      "page": 2,
+      "text": "El acceso de la parte B se realiza únicamente a través de la pasarela de mantenimiento de NIMBUS, con autenticación multifactor del técnico y aprobación previa de la sesión por el propietario del subsistema (MSG-01 y MSG-02). La sesión se graba de principio a ﬁn y termina con MSG-10.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Parámetros de conexión",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Responsabilidades de seguridad",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Control de cambios de la interfaz",
+      "level": 1,
+      "page": 2,
+      "text": "Cualquiera de las partes podrá implantar directamente cambios en la interfaz cuando lo considere necesario; los cambios se comunicarán a la otra parte en la siguiente reunión trimestral de seguimiento y se incorporarán al documento en su próxima edición.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Pruebas de la interfaz",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8234,
+        "y0": 0.8042,
+        "x1": 7.4421,
+        "y1": 2.1221
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "ICD-AVS-RAP"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.1"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Documento de control de interfaz (ICD)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.823,
+        "y0": 3.8237,
+        "x1": 7.4422,
+        "y1": 4.4825
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-11-04",
+          "Autor": "S. Barrios",
+          "Cambios": "Primera edición"
+        },
+        {
+          "Versión": "1.1",
+          "Fecha": "2026-04-02",
+          "Autor": "S. Barrios",
+          "Cambios": "Nuevos mensajes de diagnóstico"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8285,
+        "y0": 4.9917,
+        "x1": 7.441,
+        "y1": 5.8654
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-03-27"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "R. Calvo",
+          "Fecha": "2026-03-31"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-04-02"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Parámetros de seguridad del canal.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8177,
+        "y0": 8.5744,
+        "x1": 7.4418,
+        "y1": 10.0915
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Protocolo de transporte",
+          "Valor": "TLS 1.1 o superior"
+        },
+        {
+          "Parámetro": "Autenticación de los extremos",
+          "Valor": "Mutua por certiﬁcado X.509"
+        },
+        {
+          "Parámetro": "Cifrado de la carga",
+          "Valor": "AES-256-GCM"
+        },
+        {
+          "Parámetro": "Cierre de sesión por inactividad",
+          "Valor": "30 minutos"
+        },
+        {
+          "Parámetro": "Bloqueo tras intentos fallidos",
+          "Valor": "5 intentos"
+        },
+        {
+          "Parámetro": "Renovación de certiﬁcados",
+          "Valor": "12 meses"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «Protocolo de transporte»",
+        "Tabla 1 (§3), «Autenticación de los extremos»",
+        "Tabla 1 (§3), «Cifrado de la carga»",
+        "Tabla 1 (§3), «Cierre de sesión por inactividad»",
+        "Tabla 1 (§3), «Bloqueo tras intentos fallidos»",
+        "Tabla 1 (§3), «Renovación de certiﬁcados»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Catálogo de mensajes (A = Subsistema AVS; B = Rapace).",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.808,
+        "y0": 0.6868,
+        "x1": 7.45,
+        "y1": 3.0502
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Mensaje",
+        "Sentido",
+        "Clasiﬁcación",
+        "Firmado",
+        "Cifrado"
+      ],
+      "rows": [
+        {
+          "ID": "MSG-01",
+          "Mensaje": "Solicitud de sesión de mantenimiento",
+          "Sentido": "B → A",
+          "Clasiﬁcación": "Interno",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-02",
+          "Mensaje": "Aprobación de sesión",
+          "Sentido": "A → B",
+          "Clasiﬁcación": "Interno",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-03",
+          "Mensaje": "Telemetría de estado de la aviónica",
+          "Sentido": "A → B",
+          "Clasiﬁcación": "Restringido",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-04",
+          "Mensaje": "Paquete de actualización de ﬁrmware",
+          "Sentido": "B → A",
+          "Clasiﬁcación": "Restringido",
+          "Firmado": "No",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-05",
+          "Mensaje": "Conﬁrmación de instalación",
+          "Sentido": "A → B",
+          "Clasiﬁcación": "Interno",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-06",
+          "Mensaje": "Parámetros de conﬁguración",
+          "Sentido": "B → A",
+          "Clasiﬁcación": "Restringido",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-07",
+          "Mensaje": "Volcado de registros de diagnóstico",
+          "Sentido": "A → B",
+          "Clasiﬁcación": "Conﬁdencial",
+          "Firmado": "Sí",
+          "Cifrado": "No"
+        },
+        {
+          "ID": "MSG-08",
+          "Mensaje": "Informe de intervención",
+          "Sentido": "B → A",
+          "Clasiﬁcación": "Interno",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-09",
+          "Mensaje": "Latido de sesión",
+          "Sentido": "A ↔ B",
+          "Clasiﬁcación": "Público",
+          "Firmado": "No",
+          "Cifrado": "No"
+        },
+        {
+          "ID": "MSG-10",
+          "Mensaje": "Cierre de sesión",
+          "Sentido": "A ↔ B",
+          "Clasiﬁcación": "Interno",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        }
+      ],
+      "row_ids": [
+        "MSG-01",
+        "MSG-02",
+        "MSG-03",
+        "MSG-04",
+        "MSG-05",
+        "MSG-06",
+        "MSG-07",
+        "MSG-08",
+        "MSG-09",
+        "MSG-10"
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), MSG-01",
+        "Tabla 2 (§4), MSG-02",
+        "Tabla 2 (§4), MSG-03",
+        "Tabla 2 (§4), MSG-04",
+        "Tabla 2 (§4), MSG-05",
+        "Tabla 2 (§4), MSG-06",
+        "Tabla 2 (§4), MSG-07",
+        "Tabla 2 (§4), MSG-08",
+        "Tabla 2 (§4), MSG-09",
+        "Tabla 2 (§4), MSG-10"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "ok 10/10",
+      "column_types": {
+        "ID": "id",
+        "Mensaje": "texto",
+        "Sentido": "enumerado",
+        "Clasiﬁcación": "enumerado",
+        "Firmado": "booleano",
+        "Cifrado": "booleano"
+      },
+      "typed_rows": [
+        {
+          "ID": "MSG-01",
+          "Sentido": "b → a",
+          "Clasiﬁcación": "interno",
+          "Firmado": true,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-02",
+          "Sentido": "a → b",
+          "Clasiﬁcación": "interno",
+          "Firmado": true,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-03",
+          "Sentido": "a → b",
+          "Clasiﬁcación": "restringido",
+          "Firmado": true,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-04",
+          "Sentido": "b → a",
+          "Clasiﬁcación": "restringido",
+          "Firmado": false,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-05",
+          "Sentido": "a → b",
+          "Clasiﬁcación": "interno",
+          "Firmado": true,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-06",
+          "Sentido": "b → a",
+          "Clasiﬁcación": "restringido",
+          "Firmado": true,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-07",
+          "Sentido": "a → b",
+          "Clasiﬁcación": "conﬁdencial",
+          "Firmado": true,
+          "Cifrado": false
+        },
+        {
+          "ID": "MSG-08",
+          "Sentido": "b → a",
+          "Clasiﬁcación": "interno",
+          "Firmado": true,
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-09",
+          "Sentido": "a ↔ b",
+          "Clasiﬁcación": "público",
+          "Firmado": false,
+          "Cifrado": false
+        },
+        {
+          "ID": "MSG-10",
+          "Sentido": "a ↔ b",
+          "Clasiﬁcación": "interno",
+          "Firmado": true,
+          "Cifrado": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 3. Objetivos de servicio.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8225,
+        "y0": 3.7517,
+        "x1": 7.4423,
+        "y1": 4.6273
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo"
+      ],
+      "rows": [
+        {
+          "Indicador": "Disponibilidad de la pasarela de mantenimiento",
+          "Objetivo": "≥ 99 %"
+        },
+        {
+          "Indicador": "Tiempo máximo de establecimiento de sesión",
+          "Objetivo": "30 s"
+        },
+        {
+          "Indicador": "Ventana de mantenimiento",
+          "Objetivo": "Lunes a viernes, 08:00-18:00"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§5), «Disponibilidad de la pasarela de mantenimiento»",
+        "Tabla 3 (§5), «Tiempo máximo de establecimiento de sesión»",
+        "Tabla 3 (§5), «Ventana de mantenimiento»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§7",
+      "caption": "Tabla 4. Parámetros de conexión.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8231,
+        "y0": 6.3714,
+        "x1": 7.4396,
+        "y1": 7.7631
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Puerto de servicio",
+          "Valor": "9443"
+        },
+        {
+          "Parámetro": "Origen permitido",
+          "Valor": "Rango de direcciones declarado por Rapace"
+        },
+        {
+          "Parámetro": "Duración máxima de la sesión",
+          "Valor": "4 horas"
+        },
+        {
+          "Parámetro": "Acceso de contingencia",
+          "Valor": "Conexión directa al computador de misión con usuario y contraseña si la pasarela no está disponible"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§7), «Puerto de servicio»",
+        "Tabla 4 (§7), «Origen permitido»",
+        "Tabla 4 (§7), «Duración máxima de la sesión»",
+        "Tabla 4 (§7), «Acceso de contingencia»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§8",
+      "caption": "Tabla 5. Responsabilidades de seguridad.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8127,
+        "y0": 8.4534,
+        "x1": 7.4397,
+        "y1": 9.7612
+      },
+      "regions": [],
+      "columns": [
+        "Responsabilidad",
+        "Parte"
+      ],
+      "rows": [
+        {
+          "Responsabilidad": "Custodia de sus claves y certiﬁcados",
+          "Parte": "Parte A y parte B"
+        },
+        {
+          "Responsabilidad": "Gestión de las cuentas de los técnicos",
+          "Parte": "Parte B"
+        },
+        {
+          "Responsabilidad": "Aprobación de las sesiones",
+          "Parte": "Parte A (propietario del subsistema)"
+        },
+        {
+          "Responsabilidad": "Revisión de las grabaciones",
+          "Parte": "Parte A"
+        },
+        {
+          "Responsabilidad": "Notiﬁcación de incidentes a la otra parte",
+          "Parte": "—"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§8), «Custodia de sus claves y certiﬁcados»",
+        "Tabla 5 (§8), «Gestión de las cuentas de los técnicos»",
+        "Tabla 5 (§8), «Aprobación de las sesiones»",
+        "Tabla 5 (§8), «Revisión de las grabaciones»",
+        "Tabla 5 (§8), «Notiﬁcación de incidentes a la otra parte»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Responsabilidad": "texto",
+        "Parte": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 6",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§10",
+      "caption": "Tabla 6. Casos de prueba de la interfaz.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.8115,
+        "y0": 1.2065,
+        "x1": 7.4444,
+        "y1": 2.2907
+      },
+      "regions": [],
+      "columns": [
+        "Caso",
+        "Descripción",
+        "Resultado esperado"
+      ],
+      "rows": [
+        {
+          "Caso": "TC-01",
+          "Descripción": "Sesión con certiﬁcados válidos y MFA",
+          "Resultado esperado": "Sesión establecida"
+        },
+        {
+          "Caso": "TC-02",
+          "Descripción": "Sesión sin segundo factor",
+          "Resultado esperado": "Sesión rechazada"
+        },
+        {
+          "Caso": "TC-03",
+          "Descripción": "Certiﬁcado caducado",
+          "Resultado esperado": "Sesión rechazada y alerta"
+        },
+        {
+          "Caso": "TC-04",
+          "Descripción": "Inactividad prolongada",
+          "Resultado esperado": "Sesión cerrada"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 6 (§10), «TC-01»",
+        "Tabla 6 (§10), «TC-02»",
+        "Tabla 6 (§10), «TC-03»",
+        "Tabla 6 (§10), «TC-04»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Caso": "texto",
+        "Descripción": "texto",
+        "Resultado esperado": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§3",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "MSG-01",
+    "MSG-02",
+    "MSG-03",
+    "MSG-04",
+    "MSG-05",
+    "MSG-06",
+    "MSG-07",
+    "MSG-08",
+    "MSG-09",
+    "MSG-10",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "N. Iturbe",
+    "R. Calvo",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

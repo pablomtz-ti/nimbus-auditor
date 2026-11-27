@@ -1,0 +1,1546 @@
+{
+  "doc_code": "LOG-INC-AVS-2026",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro del ISMS",
+  "clasificacion": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-06",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "1,0",
+      "fecha": "2026-10-06",
+      "autor": "M. Sorní",
+      "cambios": "Cierre a fecha de corte"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "M. Sorní",
+      "fecha": "2026-10-02"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-10-05"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-10-06"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth3/pdfs/LOG-INC-AVS-2026_prueba_SINTETICO.pdf",
+  "file_name": "LOG-INC-AVS-2026_prueba_SINTETICO.pdf",
+  "sha256": "226f0aad0ff7a8d27a4af474fbfb1e8f0cc564af97d2f13b9bcc7d2fd013e45b",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": true,
+  "scanned_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:43:30+00:00",
+    "seconds": 41.15,
+    "ocr_confidence": 0.9388,
+    "vision_model": null,
+    "text_layer": {},
+    "scan_readers": {
+      "di": "azure-di prebuilt-layout 2024-11-30",
+      "claude": "az-opus",
+      "gpt": "az-gpt-sol"
+    },
+    "consensus": {
+      "unanime": 257,
+      "menor": 22,
+      "mayoria": 3,
+      "fila_faltante": 5,
+      "tablas_sin_pareja": 1
+    }
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>LOG-INC-AVS-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Registro de Incidentes de Seguridad Plataforma AVS en despliegue - tercer trimestre 2026\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1,0</td>\n<td>2026-10-06</td>\n<td>M. Sorní</td>\n<td>Cierre a fecha de corte</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>M. Sorní</td>\n<td>2026-10-02</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-10-05</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-10-06-</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"LOG-INC:AVS-2026 v1:0 - DOCUMENTO SINTÉTICO DE PRUEBA : pág. 1/5\" -->\n<!-- PageBreak -->\n\n\n# 1. Objeto\n\nRegistro de los incidentes de seguridad de la plataforma AVS durante el despliegue del tercer trimestre.\nConforme a STD-SEC-001 y PR-SEC-012, la respuesta a un incidente de severidad alta se inicia en 4 horas\ncomo máximo; todo incidente notificable lleva su referencia de notificación; al cierre se documenta la causa raíz\ny se verifica la recuperación. Fecha de corte: 2026-09-30.\n\n\n# 2. Registro\n\n\n<table>\n<caption>Tabla 1. Registro de incidentes.</caption>\n<tr>\n<th>ID</th>\n<th>Detección</th>\n<th>Sistema</th>\n<th>Severidad</th>\n<th>Descripción</th>\n<th>Inicio respuesta</th>\n<th>Notificable</th>\n<th>Ref. notificación</th>\n<th>Cierre</th>\n<th>Causa raíz</th>\n</tr>\n<tr>\n<td>INC-26B-201</td>\n<td>2026-07-04 13:40</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Intento de acceso a lạ consola de mantenimiento con credenciales erróneas</td>\n<td>2026-07-04 14:05</td>\n<td>No</td>\n<td></td>\n<td>2026-07-06</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC:26B-202</td>\n<td>2026-07-06 14:30</td>\n<td>AVS</td>\n<td>Baja</td>\n<td>Pérdida temporal.del enlace táctico</td>\n<td>2026-07-06 15:00</td>\n<td>No</td>\n<td></td>\n<td>2026-07-08</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-203</td>\n<td>2026-07-08 21:05</td>\n<td>AVS</td>\n<td>Alta</td>\n<td>Certificado caducado en la pasarela de mantenimiento</td>\n<td>2026-07-09 06:05</td>\n<td>Si</td>\n<td>NOT-2612</td>\n<td>2026-07-10</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-204</td>\n<td>2026-07-11 01:25</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Soporte extraíble sin registro de custodia</td>\n<td>2026-07-11 02:05</td>\n<td>No.</td>\n<td></td>\n<td>2026-07-13</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-205</td>\n<td>2026-07-13 10:15</td>\n<td>AVS</td>\n<td>Baja</td>\n<td>Alerta de integridad en el firmware del módem</td>\n<td>2026-07-13 10:40</td>\n<td>No</td>\n<td></td>\n<td>2026-07-15</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-206</td>\n<td>2026-07-15 11:05</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Malware detectado en un portátil de mantenimiento</td>\n<td>2026-07-15 11:35</td>\n<td>No</td>\n<td></td>\n<td>2026-07-17</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-207</td>\n<td>2026-07-17 13:25</td>\n<td>AVS</td>\n<td>Alta</td>\n<td>Interferencia en la sincronización horaria</td>\n<td>2026-07-17 14:00</td>\n<td>Si</td>\n<td>NOT-2616</td>\n<td>2026-07-19</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-208</td>\n<td>2026-07-19 23:15</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Fallo de descarga de registros tras la misión</td>\n<td>2026-07-19 23:55</td>\n<td>No</td>\n<td></td>\n<td>2026-07-21</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-209</td>\n<td>2026-07-22 00:20</td>\n<td>AVS</td>\n<td>Alta</td>\n<td>Acceso físico no autorizado al hangar de despliegue</td>\n<td>2026-07-22 00:45</td>\n<td>Sí</td>\n<td></td>\n<td>2026-07-24</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-210</td>\n<td>2026-07-24 02:40</td>\n<td>AVS®</td>\n<td>Alta</td>\n<td>Configuración de cortafuegos no conforme</td>\n<td>20.26-07-24 03:10</td>\n<td>·No</td>\n<td></td>\n<td>2026-07-26</td>\n<td>Identificada y documentada</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"LOG-INC-AVS-2026 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA - pág. 2/5\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Detección®</th>\n<th>Sistema</th>\n<th>Severidad</th>\n<th>Descripción</th>\n<th>Inicio respuesta</th>\n<th>Notificable</th>\n<th>Ref. notificación</th>\n<th>Cierre</th>\n<th>Causa raíz</th>\n</tr>\n<tr>\n<td>INC-26B-211</td>\n<td>2026-07-26 05:15</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Intento de acceso à la consola de mantenimiento con credenciales erróneas</td>\n<td>2026-07-26 05:50</td>\n<td>No</td>\n<td></td>\n<td>2026-07-28</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-212</td>\n<td>2026-07-28 06:35</td>\n<td>AVS</td>\n<td>Baja</td>\n<td>Pérdida temporal del enlace táctico</td>\n<td>2026-07-28 07:15</td>\n<td>No</td>\n<td></td>\n<td>2026-07-30</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-213</td>\n<td>2026-07-30 09:55</td>\n<td>AVS</td>\n<td>Media®</td>\n<td>Certificado caducado en la pasarela de mantenimiento</td>\n<td>2026-07-30 10:20</td>\n<td>No</td>\n<td></td>\n<td>2026-08-01</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-214</td>\n<td>2026-08-01 17:00</td>\n<td>AVS</td>\n<td>Alfa</td>\n<td>Soporte extraíble sin registro de custodia</td>\n<td>2026-08-01 17:30</td>\n<td>No</td>\n<td></td>\n<td>2026-08-03</td>\n<td></td>\n</tr>\n<tr>\n<td>INC-26B-215</td>\n<td>2026-08-03 21:35</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Alerta de integridad en. el.firmware del módem</td>\n<td>2026-08-03 22:10</td>\n<td>No</td>\n<td></td>\n<td>2026-08-05</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-216</td>\n<td>2026-08-05 22:1.0</td>\n<td>AVȘ</td>\n<td>Baja</td>\n<td>Malware detectado en un portátil de mantenimiento</td>\n<td>2026-08-05. 22:50</td>\n<td>No</td>\n<td></td>\n<td>2026-08-07.</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-217</td>\n<td>2026-08-08 00:45</td>\n<td>AVS</td>\n<td>Alta</td>\n<td>Interferencia en la sincronización horaria</td>\n<td>2026-08-08 01:10</td>\n<td>Sí</td>\n<td>NOT-2626</td>\n<td>2026-08:10</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-218</td>\n<td>2026-08-10 06:35</td>\n<td>AVS</td>\n<td>Media®</td>\n<td>Fallo de descarga de registros tras la misión</td>\n<td>2026-08-10 07:05</td>\n<td>No</td>\n<td></td>\n<td>2026-08-12</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-219</td>\n<td>2026-08-12 13:10</td>\n<td>AVS</td>\n<td>Baja</td>\n<td>Acceso físico no autorizado al hangar de despliegue</td>\n<td>2026-08:12 13:45</td>\n<td>No</td>\n<td></td>\n<td>2026-08-14</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-220</td>\n<td>2026-08-14 17:30</td>\n<td>AVS</td>\n<td>Media.</td>\n<td>Configuración de cortafuegos no conforme</td>\n<td>2026-08-14 18:10</td>\n<td>No</td>\n<td></td>\n<td>2026-08-16</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>ING-26B-221</td>\n<td>2026-08-16 23:20</td>\n<td>AVS</td>\n<td>Alta</td>\n<td>Intento de acceso a la consola de mantenimiento con credenciales erróneas</td>\n<td>2026-08-16 23:45</td>\n<td>Sí</td>\n<td>NOT-2630</td>\n<td>2026-08-18</td>\n<td>Identificada y documentadi</td>\n</tr>\n<tr>\n<td>INC-26B-222</td>\n<td>2026-08-19 04:10</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Pérdida temporal del enlace táctico</td>\n<td>2026-08-19 04:40.</td>\n<td>No</td>\n<td></td>\n<td>2026-08-21</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-223</td>\n<td>2026-08-21 06:00</td>\n<td>AVS</td>\n<td>Baja</td>\n<td>Certificado caducado en la pasarela de mantenimiento</td>\n<td>2026-08-21 06:35</td>\n<td>No</td>\n<td></td>\n<td>2026-08-18</td>\n<td>Identificada y documentada</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"LOG-INC-AVS-2026 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/5\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th rowspan=\"2\">INC-26B-224</th>\n<th rowspan=\"2\">2026-08-23 10:20</th>\n<th>AVS</th>\n<th>Alta</th>\n<th rowspan=\"2\">Soporte extraíble sin registro de custodia</th>\n<th rowspan=\"2\">2026-08-23 11:00</th>\n<th rowspan=\"2\">No</th>\n<th rowspan=\"2\"></th>\n<th>2026-08-25</th>\n<th rowspan=\"2\">Identificada y documentada</th>\n</tr>\n<tr>\n<th></th>\n<th></th>\n<th></th>\n</tr>\n<tr>\n<td>INC-26B-225</td>\n<td>2026-08-25 19:40</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Alerta de integridad en el firmware del módem</td>\n<td>2026-08-25 20:05</td>\n<td>No</td>\n<td></td>\n<td>2026-08-27</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-226</td>\n<td>2026-08-28 00:30</td>\n<td>AVS</td>\n<td>Baja</td>\n<td>Malware detectado en un portátil de mantenimiento</td>\n<td>2026-08-28 01:00</td>\n<td>No</td>\n<td></td>\n<td>2026-08-30</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-227</td>\n<td>2026-08-30 04:35</td>\n<td>AVS</td>\n<td>Media</td>\n<td>Interferencia en la sincronización horaria</td>\n<td>2026-08-30 05:10</td>\n<td>No</td>\n<td></td>\n<td>2026-09-01</td>\n<td>Identificada y documentada</td>\n</tr>\n<tr>\n<td>INC-26B-228</td>\n<td>2026-09-01 06:25</td>\n<td>AVS</td>\n<td>Alta</td>\n<td>Fallo de descarga de registros tras la misión</td>\n<td>2026-09-01 07:05</td>\n<td>No</td>\n<td></td>\n<td>2026-09-03</td>\n<td>Idențificada y documentada</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"LOG:INC-AVS-2026 v1:0 .- DOCUMENTO SINTÉTICO DE PRUEBA, pag. 4/5\" -->\n<!-- PageBreak -->\n\n\n# 3. Resumen\n\n\n<table>\n<caption>Tabla 2. Incidentes por severidad.</caption>\n<tr>\n<th>Severidad</th>\n<th>Número</th>\n</tr>\n<tr>\n<td>Alta</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Media</td>\n<td>13</td>\n</tr>\n<tr>\n<td>Baja</td>\n<td>7</td>\n</tr>\n<tr>\n<td>Total</td>\n<td>28</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"LOG-INC-AVS-2026 v1.0 .- DOCUMENTO SINTÉTICO DE PRUEBA · pág .: 5/5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Registro de los incidentes de seguridad de la plataforma AVS durante el despliegue del tercer trimestre. Conforme a STD-SEC-001 y PR-SEC-012, la respuesta a un incidente de severidad alta se inicia en 4 horas como máximo; todo incidente notificable lleva su referencia de notificación; al cierre se documenta la causa raíz y se verifica la recuperación. Fecha de corte: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen",
+      "level": 1,
+      "page": 5,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8082,
+        "y0": 0.7917,
+        "x1": 7.4312,
+        "y1": 2.1325
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "LOG-INC-AVS-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.7906,
+        "y0": 3.7831,
+        "x1": 7.4449,
+        "y1": 4.2946
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1,0",
+          "Fecha": "2026-10-06",
+          "Autor": "M. Sorní",
+          "Cambios": "Cierre a fecha de corte"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8165,
+        "y0": 4.7617,
+        "x1": 7.437,
+        "y1": 5.654
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "M. Sorní",
+          "Fecha": "2026-10-02"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-10-05"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-10-06"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Registro de incidentes.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.7773,
+        "y0": 2.5941,
+        "x1": 7.6511,
+        "y1": 9.9971
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Detección",
+        "Sistema",
+        "Severidad",
+        "Descripción",
+        "Inicio respuesta",
+        "Notificable",
+        "Ref. notificación",
+        "Cierre",
+        "Causa raíz"
+      ],
+      "rows": [
+        {
+          "ID": "INC-26B-201",
+          "Detección": "2026-07-04 13:40",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+          "Inicio respuesta": "2026-07-04 14:05",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-06",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-202",
+          "Detección": "2026-07-06 14:30",
+          "Sistema": "AVS",
+          "Severidad": "Baja",
+          "Descripción": "Pérdida temporal del enlace táctico",
+          "Inicio respuesta": "2026-07-06 15:00",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-08",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-203",
+          "Detección": "2026-07-08 21:05",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Certificado caducado en la pasarela de mantenimiento",
+          "Inicio respuesta": "2026-07-09 06:05",
+          "Notificable": "Sí",
+          "Ref. notificación": "NOT-2612",
+          "Cierre": "2026-07-10",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-204",
+          "Detección": "2026-07-11 01:25",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Soporte extraíble sin registro de custodia",
+          "Inicio respuesta": "2026-07-11 02:05",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-13",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-205",
+          "Detección": "2026-07-13 10:15",
+          "Sistema": "AVS",
+          "Severidad": "Baja",
+          "Descripción": "Alerta de integridad en el firmware del módem",
+          "Inicio respuesta": "2026-07-13 10:40",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-15",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-206",
+          "Detección": "2026-07-15 11:05",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Malware detectado en un portátil de mantenimiento",
+          "Inicio respuesta": "2026-07-15 11:35",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-17",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-207",
+          "Detección": "2026-07-17 13:25",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Interferencia en la sincronización horaria",
+          "Inicio respuesta": "2026-07-17 14:00",
+          "Notificable": "Sí",
+          "Ref. notificación": "NOT-2616",
+          "Cierre": "2026-07-19",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-208",
+          "Detección": "2026-07-19 23:15",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Fallo de descarga de registros tras la misión",
+          "Inicio respuesta": "2026-07-19 23:55",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-21",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-209",
+          "Detección": "2026-07-22 00:20",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Acceso físico no autorizado al hangar de despliegue",
+          "Inicio respuesta": "2026-07-22 00:45",
+          "Notificable": "Sí",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-24",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-210",
+          "Detección": "2026-07-24 02:40",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Configuración de cortafuegos no conforme",
+          "Inicio respuesta": "2026-07-24 03:10",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-26",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-211",
+          "Detección": "2026-07-26 05:15",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+          "Inicio respuesta": "2026-07-26 05:50",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-28",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-212",
+          "Detección": "2026-07-28 06:35",
+          "Sistema": "AVS",
+          "Severidad": "Baja",
+          "Descripción": "Pérdida temporal del enlace táctico",
+          "Inicio respuesta": "2026-07-28 07:15",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-07-30",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-213",
+          "Detección": "2026-07-30 09:55",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Certificado caducado en la pasarela de mantenimiento",
+          "Inicio respuesta": "2026-07-30 10:20",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-01",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-214",
+          "Detección": "2026-08-01 17:00",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Soporte extraíble sin registro de custodia",
+          "Inicio respuesta": "2026-08-01 17:30",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-03",
+          "Causa raíz": "—"
+        },
+        {
+          "ID": "INC-26B-215",
+          "Detección": "2026-08-03 21:35",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Alerta de integridad en el firmware del módem",
+          "Inicio respuesta": "2026-08-03 22:10",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-05",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-216",
+          "Detección": "2026-08-05 22:10",
+          "Sistema": "AVS",
+          "Severidad": "Baja",
+          "Descripción": "Malware detectado en un portátil de mantenimiento",
+          "Inicio respuesta": "2026-08-05 22:50",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-07",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-217",
+          "Detección": "2026-08-08 00:45",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Interferencia en la sincronización horaria",
+          "Inicio respuesta": "2026-08-08 01:10",
+          "Notificable": "Sí",
+          "Ref. notificación": "NOT-2626",
+          "Cierre": "2026-08-10",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-218",
+          "Detección": "2026-08-10 06:35",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Fallo de descarga de registros tras la misión",
+          "Inicio respuesta": "2026-08-10 07:05",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-12",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-219",
+          "Detección": "2026-08-12 13:10",
+          "Sistema": "AVS",
+          "Severidad": "Baja",
+          "Descripción": "Acceso físico no autorizado al hangar de despliegue",
+          "Inicio respuesta": "2026-08-12 13:45",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-14",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-220",
+          "Detección": "2026-08-14 17:30",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Configuración de cortafuegos no conforme",
+          "Inicio respuesta": "2026-08-14 18:10",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-16",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-221",
+          "Detección": "2026-08-16 23:20",
+          "Sistema": "AVS",
+          "Severidad": "Alta",
+          "Descripción": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+          "Inicio respuesta": "2026-08-16 23:45",
+          "Notificable": "Sí",
+          "Ref. notificación": "NOT-2630",
+          "Cierre": "2026-08-18",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-222",
+          "Detección": "2026-08-19 04:10",
+          "Sistema": "AVS",
+          "Severidad": "Media",
+          "Descripción": "Pérdida temporal del enlace táctico",
+          "Inicio respuesta": "2026-08-19 04:40",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-21",
+          "Causa raíz": "Identificada y documentada"
+        },
+        {
+          "ID": "INC-26B-223",
+          "Detección": "2026-08-21 06:00",
+          "Sistema": "AVS",
+          "Severidad": "Baja",
+          "Descripción": "Certificado caducado en la pasarela de mantenimiento",
+          "Inicio respuesta": "2026-08-21 06:35",
+          "Notificable": "No",
+          "Ref. notificación": "—",
+          "Cierre": "2026-08-18",
+          "Causa raíz": "Identificada y documentada"
+        }
+      ],
+      "row_ids": [
+        "INC-26B-201",
+        "INC-26B-202",
+        "INC-26B-203",
+        "INC-26B-204",
+        "INC-26B-205",
+        "INC-26B-206",
+        "INC-26B-207",
+        "INC-26B-208",
+        "INC-26B-209",
+        "INC-26B-210",
+        "INC-26B-211",
+        "INC-26B-212",
+        "INC-26B-213",
+        "INC-26B-214",
+        "INC-26B-215",
+        "INC-26B-216",
+        "INC-26B-217",
+        "INC-26B-218",
+        "INC-26B-219",
+        "INC-26B-220",
+        "INC-26B-221",
+        "INC-26B-222",
+        "INC-26B-223"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), INC-26B-201",
+        "Tabla 1 (§2), INC-26B-202",
+        "Tabla 1 (§2), INC-26B-203",
+        "Tabla 1 (§2), INC-26B-204",
+        "Tabla 1 (§2), INC-26B-205",
+        "Tabla 1 (§2), INC-26B-206",
+        "Tabla 1 (§2), INC-26B-207",
+        "Tabla 1 (§2), INC-26B-208",
+        "Tabla 1 (§2), INC-26B-209",
+        "Tabla 1 (§2), INC-26B-210",
+        "Tabla 1 (§2), INC-26B-211",
+        "Tabla 1 (§2), INC-26B-212",
+        "Tabla 1 (§2), INC-26B-213",
+        "Tabla 1 (§2), INC-26B-214",
+        "Tabla 1 (§2), INC-26B-215",
+        "Tabla 1 (§2), INC-26B-216",
+        "Tabla 1 (§2), INC-26B-217",
+        "Tabla 1 (§2), INC-26B-218",
+        "Tabla 1 (§2), INC-26B-219",
+        "Tabla 1 (§2), INC-26B-220",
+        "Tabla 1 (§2), INC-26B-221",
+        "Tabla 1 (§2), INC-26B-222",
+        "Tabla 1 (§2), INC-26B-223"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Detección": "texto",
+        "Sistema": "enumerado",
+        "Severidad": "enumerado",
+        "Descripción": "texto",
+        "Inicio respuesta": "texto",
+        "Notificable": "booleano",
+        "Ref. notificación": "texto",
+        "Cierre": "fecha",
+        "Causa raíz": "texto"
+      },
+      "typed_rows": [
+        {
+          "ID": "INC-26B-201",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-07-06"
+        },
+        {
+          "ID": "INC-26B-202",
+          "Sistema": "avs",
+          "Severidad": "baja",
+          "Notificable": false,
+          "Cierre": "2026-07-08"
+        },
+        {
+          "ID": "INC-26B-203",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": true,
+          "Cierre": "2026-07-10"
+        },
+        {
+          "ID": "INC-26B-204",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-07-13"
+        },
+        {
+          "ID": "INC-26B-205",
+          "Sistema": "avs",
+          "Severidad": "baja",
+          "Notificable": false,
+          "Cierre": "2026-07-15"
+        },
+        {
+          "ID": "INC-26B-206",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-07-17"
+        },
+        {
+          "ID": "INC-26B-207",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": true,
+          "Cierre": "2026-07-19"
+        },
+        {
+          "ID": "INC-26B-208",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-07-21"
+        },
+        {
+          "ID": "INC-26B-209",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": true,
+          "Cierre": "2026-07-24"
+        },
+        {
+          "ID": "INC-26B-210",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": false,
+          "Cierre": "2026-07-26"
+        },
+        {
+          "ID": "INC-26B-211",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-07-28"
+        },
+        {
+          "ID": "INC-26B-212",
+          "Sistema": "avs",
+          "Severidad": "baja",
+          "Notificable": false,
+          "Cierre": "2026-07-30"
+        },
+        {
+          "ID": "INC-26B-213",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-08-01"
+        },
+        {
+          "ID": "INC-26B-214",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": false,
+          "Cierre": "2026-08-03"
+        },
+        {
+          "ID": "INC-26B-215",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-08-05"
+        },
+        {
+          "ID": "INC-26B-216",
+          "Sistema": "avs",
+          "Severidad": "baja",
+          "Notificable": false,
+          "Cierre": "2026-08-07"
+        },
+        {
+          "ID": "INC-26B-217",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": true,
+          "Cierre": "2026-08-10"
+        },
+        {
+          "ID": "INC-26B-218",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-08-12"
+        },
+        {
+          "ID": "INC-26B-219",
+          "Sistema": "avs",
+          "Severidad": "baja",
+          "Notificable": false,
+          "Cierre": "2026-08-14"
+        },
+        {
+          "ID": "INC-26B-220",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-08-16"
+        },
+        {
+          "ID": "INC-26B-221",
+          "Sistema": "avs",
+          "Severidad": "alta",
+          "Notificable": true,
+          "Cierre": "2026-08-18"
+        },
+        {
+          "ID": "INC-26B-222",
+          "Sistema": "avs",
+          "Severidad": "media",
+          "Notificable": false,
+          "Cierre": "2026-08-21"
+        },
+        {
+          "ID": "INC-26B-223",
+          "Sistema": "avs",
+          "Severidad": "baja",
+          "Notificable": false,
+          "Cierre": "2026-08-18"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "numbered": false,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.8138,
+        "y0": 0.6508,
+        "x1": 7.6597,
+        "y1": 4.0539
+      },
+      "regions": [],
+      "columns": [
+        "INC-26B-224",
+        "2026-08-23 10:20",
+        "AVS",
+        "Alta",
+        "Soporte extraíble sin registro de custodia",
+        "2026-08-23 11:00",
+        "No",
+        "col8",
+        "2026-08-25",
+        "Identificada y documentada"
+      ],
+      "rows": [
+        {
+          "INC-26B-224": "INC-26B-225",
+          "2026-08-23 10:20": "2026-08-25 19:40",
+          "AVS": "AVS",
+          "Alta": "Media",
+          "Soporte extraíble sin registro de custodia": "Alerta de integridad en el firmware del módem",
+          "2026-08-23 11:00": "2026-08-25 20:05",
+          "No": "No",
+          "col8": "",
+          "2026-08-25": "2026-08-27",
+          "Identificada y documentada": "Identificada y documentada"
+        },
+        {
+          "INC-26B-224": "INC-26B-226",
+          "2026-08-23 10:20": "2026-08-28 00:30",
+          "AVS": "AVS",
+          "Alta": "Baja",
+          "Soporte extraíble sin registro de custodia": "Malware detectado en un portátil de mantenimiento",
+          "2026-08-23 11:00": "2026-08-28 01:00",
+          "No": "No",
+          "col8": "",
+          "2026-08-25": "2026-08-30",
+          "Identificada y documentada": "Identificada y documentada"
+        },
+        {
+          "INC-26B-224": "INC-26B-227",
+          "2026-08-23 10:20": "2026-08-30 04:35",
+          "AVS": "AVS",
+          "Alta": "Media",
+          "Soporte extraíble sin registro de custodia": "Interferencia en la sincronización horaria",
+          "2026-08-23 11:00": "2026-08-30 05:10",
+          "No": "No",
+          "col8": "",
+          "2026-08-25": "2026-09-01",
+          "Identificada y documentada": "Identificada y documentada"
+        },
+        {
+          "INC-26B-224": "INC-26B-228",
+          "2026-08-23 10:20": "2026-09-01 06:25",
+          "AVS": "AVS",
+          "Alta": "Alta",
+          "Soporte extraíble sin registro de custodia": "Fallo de descarga de registros tras la misión",
+          "2026-08-23 11:00": "2026-09-01 07:05",
+          "No": "No",
+          "col8": "",
+          "2026-08-25": "2026-09-03",
+          "Identificada y documentada": "Idențificada y documentada"
+        }
+      ],
+      "row_ids": [
+        "INC-26B-225",
+        "INC-26B-226",
+        "INC-26B-227",
+        "INC-26B-228"
+      ],
+      "row_ubicaciones": [
+        "Tabla s/n-1 (§2), INC-26B-225",
+        "Tabla s/n-1 (§2), INC-26B-226",
+        "Tabla s/n-1 (§2), INC-26B-227",
+        "Tabla s/n-1 (§2), INC-26B-228"
+      ],
+      "id_column": "INC-26B-224",
+      "merged_from": 1,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "INC-26B-224": "id",
+        "2026-08-23 10:20": "texto",
+        "AVS": "enumerado",
+        "Alta": "texto",
+        "Soporte extraíble sin registro de custodia": "texto",
+        "2026-08-23 11:00": "texto",
+        "No": "booleano",
+        "col8": "texto",
+        "2026-08-25": "fecha",
+        "Identificada y documentada": "texto"
+      },
+      "typed_rows": [
+        {
+          "INC-26B-224": "INC-26B-225",
+          "AVS": "avs",
+          "No": false,
+          "2026-08-25": "2026-08-27"
+        },
+        {
+          "INC-26B-224": "INC-26B-226",
+          "AVS": "avs",
+          "No": false,
+          "2026-08-25": "2026-08-30"
+        },
+        {
+          "INC-26B-224": "INC-26B-227",
+          "AVS": "avs",
+          "No": false,
+          "2026-08-25": "2026-09-01"
+        },
+        {
+          "INC-26B-224": "INC-26B-228",
+          "AVS": "avs",
+          "No": false,
+          "2026-08-25": "2026-09-03"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Incidentes por severidad.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.8391,
+        "y0": 1.3466,
+        "x1": 7.4791,
+        "y1": 2.5098
+      },
+      "regions": [],
+      "columns": [
+        "Severidad",
+        "Número"
+      ],
+      "rows": [
+        {
+          "Severidad": "Alta",
+          "Número": "8"
+        },
+        {
+          "Severidad": "Media",
+          "Número": "13"
+        },
+        {
+          "Severidad": "Baja",
+          "Número": "7"
+        },
+        {
+          "Severidad": "Total",
+          "Número": "28"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Alta»",
+        "Tabla 2 (§3), «Media»",
+        "Tabla 2 (§3), «Baja»",
+        "Tabla 2 (§3), «Total»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Severidad": "texto",
+        "Número": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número": 8.0
+        },
+        {
+          "Número": 13.0
+        },
+        {
+          "Número": 7.0
+        },
+        {
+          "Número": 28.0
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-012",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "PR-SEC-012",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "INC-26B-201",
+    "INC-26B-202",
+    "INC-26B-203",
+    "INC-26B-204",
+    "INC-26B-205",
+    "INC-26B-206",
+    "INC-26B-207",
+    "INC-26B-208",
+    "INC-26B-209",
+    "INC-26B-210",
+    "INC-26B-211",
+    "INC-26B-212",
+    "INC-26B-213",
+    "INC-26B-214",
+    "INC-26B-215",
+    "INC-26B-216",
+    "INC-26B-217",
+    "INC-26B-218",
+    "INC-26B-219",
+    "INC-26B-220",
+    "INC-26B-221",
+    "INC-26B-222",
+    "INC-26B-223",
+    "INC-26B-224",
+    "INC-26B-225",
+    "INC-26B-226",
+    "INC-26B-227",
+    "INC-26B-228",
+    "NOT-2612",
+    "NOT-2616",
+    "NOT-2626",
+    "NOT-2630",
+    "PR-SEC-012",
+    "STD-SEC-001"
+  ],
+  "coherencia": [
+    {
+      "tipo": "version",
+      "detalle": "La versión no coincide entre portada «1.0», historial «1,0»",
+      "ubicacion": "Portada / Historial / pie",
+      "valores": {
+        "portada": "1.0",
+        "historial": "1,0"
+      },
+      "posible_ocr": true
+    }
+  ],
+  "personas": [
+    "M. Sorní",
+    "N. Iturbe",
+    "S. Barrios"
+  ],
+  "cell_reviews": [
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "Fecha",
+      "lecturas": {
+        "di": "2026-10-06-",
+        "claude": "2026-10-06",
+        "gpt": "2026-10-06"
+      },
+      "valor": "2026-10-06",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 0,
+      "row_id": "INC-26B-201",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "Intento de acceso a lạ consola de mantenimiento con credenciales erróneas",
+        "claude": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+        "gpt": "Intento de acceso a la consola de mantenimiento con credenciales erróneas"
+      },
+      "valor": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 1,
+      "row_id": "INC-26B-202",
+      "column": "ID",
+      "lecturas": {
+        "di": "INC:26B-202",
+        "claude": "INC-26B-202",
+        "gpt": "INC-26B-202"
+      },
+      "valor": "INC-26B-202",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 1,
+      "row_id": "INC-26B-202",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "Pérdida temporal.del enlace táctico",
+        "claude": "Pérdida temporal del enlace táctico",
+        "gpt": "Pérdida temporal del enlace táctico"
+      },
+      "valor": "Pérdida temporal del enlace táctico",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 2,
+      "row_id": "INC-26B-203",
+      "column": "Notificable",
+      "lecturas": {
+        "di": "Si",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 3,
+      "row_id": "INC-26B-204",
+      "column": "Notificable",
+      "lecturas": {
+        "di": "No.",
+        "claude": "No",
+        "gpt": "No"
+      },
+      "valor": "No",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 6,
+      "row_id": "INC-26B-207",
+      "column": "Notificable",
+      "lecturas": {
+        "di": "Si",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 9,
+      "row_id": "INC-26B-210",
+      "column": "Sistema",
+      "lecturas": {
+        "di": "AVS®",
+        "claude": "AVS",
+        "gpt": "AVS"
+      },
+      "valor": "AVS",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 9,
+      "row_id": "INC-26B-210",
+      "column": "Inicio respuesta",
+      "lecturas": {
+        "di": "20.26-07-24 03:10",
+        "claude": "2026-07-24 03:10",
+        "gpt": "2026-07-24 03:10"
+      },
+      "valor": "2026-07-24 03:10",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 9,
+      "row_id": "INC-26B-210",
+      "column": "Notificable",
+      "lecturas": {
+        "di": "·No",
+        "claude": "No",
+        "gpt": "No"
+      },
+      "valor": "No",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 10,
+      "row_id": "INC-26B-211",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "Intento de acceso à la consola de mantenimiento con credenciales erróneas",
+        "claude": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+        "gpt": "Intento de acceso a la consola de mantenimiento con credenciales erróneas"
+      },
+      "valor": "Intento de acceso a la consola de mantenimiento con credenciales erróneas",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 12,
+      "row_id": "INC-26B-213",
+      "column": "Severidad",
+      "lecturas": {
+        "di": "Media®",
+        "claude": "Media",
+        "gpt": "Media"
+      },
+      "valor": "Media",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 13,
+      "row_id": "INC-26B-214",
+      "column": "Severidad",
+      "lecturas": {
+        "di": "Alfa",
+        "claude": "Alta",
+        "gpt": "Alta"
+      },
+      "valor": "Alta",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 14,
+      "row_id": "INC-26B-215",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "Alerta de integridad en. el.firmware del módem",
+        "claude": "Alerta de integridad en el firmware del módem",
+        "gpt": "Alerta de integridad en el firmware del módem"
+      },
+      "valor": "Alerta de integridad en el firmware del módem",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 15,
+      "row_id": "INC-26B-216",
+      "column": "Detección",
+      "lecturas": {
+        "di": "2026-08-05 22:1.0",
+        "claude": "2026-08-05 22:10",
+        "gpt": "2026-08-05 22:10"
+      },
+      "valor": "2026-08-05 22:10",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 15,
+      "row_id": "INC-26B-216",
+      "column": "Sistema",
+      "lecturas": {
+        "di": "AVȘ",
+        "claude": "AVS",
+        "gpt": "AVS"
+      },
+      "valor": "AVS",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 15,
+      "row_id": "INC-26B-216",
+      "column": "Inicio respuesta",
+      "lecturas": {
+        "di": "2026-08-05. 22:50",
+        "claude": "2026-08-05 22:50",
+        "gpt": "2026-08-05 22:50"
+      },
+      "valor": "2026-08-05 22:50",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 15,
+      "row_id": "INC-26B-216",
+      "column": "Cierre",
+      "lecturas": {
+        "di": "2026-08-07.",
+        "claude": "2026-08-07",
+        "gpt": "2026-08-07"
+      },
+      "valor": "2026-08-07",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 16,
+      "row_id": "INC-26B-217",
+      "column": "Cierre",
+      "lecturas": {
+        "di": "2026-08:10",
+        "claude": "2026-08-10",
+        "gpt": "2026-08-10"
+      },
+      "valor": "2026-08-10",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 17,
+      "row_id": "INC-26B-218",
+      "column": "Severidad",
+      "lecturas": {
+        "di": "Media®",
+        "claude": "Media",
+        "gpt": "Media"
+      },
+      "valor": "Media",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 18,
+      "row_id": "INC-26B-219",
+      "column": "Inicio respuesta",
+      "lecturas": {
+        "di": "2026-08:12 13:45",
+        "claude": "2026-08-12 13:45",
+        "gpt": "2026-08-12 13:45"
+      },
+      "valor": "2026-08-12 13:45",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 19,
+      "row_id": "INC-26B-220",
+      "column": "Severidad",
+      "lecturas": {
+        "di": "Media.",
+        "claude": "Media",
+        "gpt": "Media"
+      },
+      "valor": "Media",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 20,
+      "row_id": "INC-26B-221",
+      "column": "ID",
+      "lecturas": {
+        "di": "ING-26B-221",
+        "claude": "INC-26B-221",
+        "gpt": "INC-26B-221"
+      },
+      "valor": "INC-26B-221",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 20,
+      "row_id": "INC-26B-221",
+      "column": "Causa raíz",
+      "lecturas": {
+        "di": "Identificada y documentadi",
+        "claude": "Identificada y documentada",
+        "gpt": "Identificada y documentada"
+      },
+      "valor": "Identificada y documentada",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 21,
+      "row_id": "INC-26B-222",
+      "column": "Inicio respuesta",
+      "lecturas": {
+        "di": "2026-08-19 04:40.",
+        "claude": "2026-08-19 04:40",
+        "gpt": "2026-08-19 04:40"
+      },
+      "valor": "2026-08-19 04:40",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "claude": "INC-26B-224 | 2026-08-23 10:20 | AVS | Alta | Soporte extraíble sin registro de custodia | 2026-08-23 11:00 | No | — | 2026-08-25 | Identificada y documentada",
+        "gpt": "INC-26B-224 | 2026-08-23 10:20 | AVS | Alta | Soporte extraíble sin registro de custodia | 2026-08-23 11:00 | No | — | 2026-08-25 | Identificada y documentada"
+      },
+      "valor": "",
+      "elegido": "claude",
+      "status": "fila_faltante",
+      "motivo": "fila leída por los LLM y no por DI"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "claude": "INC-26B-225 | 2026-08-25 19:40 | AVS | Media | Alerta de integridad en el firmware del módem | 2026-08-25 20:05 | No | — | 2026-08-27 | Identificada y documentada",
+        "gpt": "INC-26B-225 | 2026-08-25 19:40 | AVS | Media | Alerta de integridad en el firmware del módem | 2026-08-25 20:05 | No | — | 2026-08-27 | Identificada y documentada"
+      },
+      "valor": "",
+      "elegido": "claude",
+      "status": "fila_faltante",
+      "motivo": "fila leída por los LLM y no por DI"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "claude": "INC-26B-226 | 2026-08-28 00:30 | AVS | Baja | Malware detectado en un portátil de mantenimiento | 2026-08-28 01:00 | No | — | 2026-08-30 | Identificada y documentada",
+        "gpt": "INC-26B-226 | 2026-08-28 00:30 | AVS | Baja | Malware detectado en un portátil de mantenimiento | 2026-08-28 01:00 | No | — | 2026-08-30 | Identificada y documentada"
+      },
+      "valor": "",
+      "elegido": "claude",
+      "status": "fila_faltante",
+      "motivo": "fila leída por los LLM y no por DI"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "claude": "INC-26B-227 | 2026-08-30 04:35 | AVS | Media | Interferencia en la sincronización horaria | 2026-08-30 05:10 | No | — | 2026-09-01 | Identificada y documentada",
+        "gpt": "INC-26B-227 | 2026-08-30 04:35 | AVS | Media | Interferencia en la sincronización horaria | 2026-08-30 05:10 | No | — | 2026-09-01 | Identificada y documentada"
+      },
+      "valor": "",
+      "elegido": "claude",
+      "status": "fila_faltante",
+      "motivo": "fila leída por los LLM y no por DI"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "claude": "INC-26B-228 | 2026-09-01 06:25 | AVS | Alta | Fallo de descarga de registros tras la misión | 2026-09-01 07:05 | No | — | 2026-09-03 | Identificada y documentada",
+        "gpt": "INC-26B-228 | 2026-09-01 06:25 | AVS | Alta | Fallo de descarga de registros tras la misión | 2026-09-01 07:05 | No | — | 2026-09-03 | Identificada y documentada"
+      },
+      "valor": "",
+      "elegido": "claude",
+      "status": "fila_faltante",
+      "motivo": "fila leída por los LLM y no por DI"
+    }
+  ],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

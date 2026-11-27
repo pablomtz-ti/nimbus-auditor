@@ -1,0 +1,733 @@
+<<PAGE 1>>
+Registro de Excepciones de Seguridad
+Segmento terrestre NIMBUS-GCS — ejercicio 2026
+Documento
+REG-EXC-2026
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Registro operativo
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-07-03
+W. Lara
+Borrador inicial
+1.0
+2026-10-12
+O. Cifuentes
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+O. Cifuentes
+2026-10-12
+Revisado
+M. Arroyo (RSI)
+2026-10-15
+Aprobado
+E. Pascual (Dirección)
+2026-10-18
+1. Objeto
+Este documento es el registro de excepciones a los requisitos de seguridad de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029.
+Fecha de corte del registro: 2026-09-30.
+REG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+El RSI en el periodo es M. Arroyo.
+2. Registro
+Tabla 1. Registro de excepciones.
+ID
+Sistema
+Requisito exceptuado
+Solicitante
+Aprobador
+Aprobación
+Vigente hasta
+Medida compensatoria
+Estado
+EXC-
+001
+C2L
+Bloqueo de sesión
+N. Zamora
+M. Arroyo
+2025-08-11
+2025-12-07
+Revisión semanal de registros
+Cerrada
+EXC-
+002
+MDR
+Registro centralizado
+E. Hidalgo
+M. Arroyo
+2025-08-22
+2026-02-11
+Monitorización adicional
+Cerrada
+EXC-
+003
+TLM
+Rotación de claves
+C. Izquierdo
+M. Arroyo
+2025-09-01
+2026-02-18
+Monitorización adicional
+Cerrada
+EXC-
+004
+OPC
+MFA en acceso de mantenimiento
+O. Soler
+M. Arroyo
+2025-09-18
+2026-09-02
+Revisión semanal de registros
+Cerrada
+EXC-
+005
+XIG
+Componente sin soporte
+V. Lozano
+M. Arroyo
+2025-09-22
+2026-05-16
+Aislamiento de red reforzado
+Cerrada
+EXC-
+006
+SUS
+Cifrado en reposo
+S. Rubio
+M. Arroyo
+2025-09-24
+2026-05-09
+Restricción horaria
+Cerrada
+EXC-
+007
+XIG
+Parcheo en plazo
+V. Esteban
+M. Arroyo
+2025-09-27
+2026-06-29
+Acceso supervisado
+Cerrada
+EXC-
+008
+SLM
+Bloqueo de sesión
+O. Pardo
+M. Arroyo
+2025-10-03
+2026-05-03
+Aislamiento de red reforzado
+Cerrada
+EXC-
+009
+OPC
+MFA en acceso de mantenimiento
+E. Hidalgo
+M. Arroyo
+2025-10-11
+2026-09-02
+Revisión semanal de registros
+Cerrada
+EXC-
+010
+C2L
+Componente sin soporte
+V. Valle
+M. Arroyo
+2025-10-20
+2026-03-26
+Restricción horaria
+Cerrada
+EXC-
+011
+C2L
+Componente sin soporte
+V. Navas
+M. Arroyo
+2025-10-29
+2026-03-22
+Aislamiento de red reforzado
+Cerrada
+EXC-
+012
+MDR
+Cifrado en reposo
+O. Vega
+M. Arroyo
+2025-11-08
+2026-08-11
+Aislamiento de red reforzado
+Activa
+EXC-
+013
+TLM
+MFA en acceso de mantenimiento
+I. Lozano
+M. Arroyo
+2025-11-13
+2026-06-12
+Revisión semanal de registros
+Activa
+EXC-
+014
+C2L
+Parcheo en plazo
+E. Arias
+M. Arroyo
+2025-11-15
+2026-05-04
+Acceso supervisado
+Cerrada
+EXC-
+015
+C2L
+MFA en acceso de mantenimiento
+N. Vega
+N. Vega
+2025-11-16
+2026-10-12
+Revisión semanal de registros
+Activa
+REG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+ID
+Sistema
+Requisito exceptuado
+Solicitante
+Aprobador
+Aprobación
+Vigente hasta
+Medida compensatoria
+Estado
+EXC-
+016
+SLM
+Bloqueo de sesión
+R. Cano
+M. Arroyo
+2025-11-28
+2026-11-23
+Acceso supervisado
+Activa
+EXC-
+017
+RMG
+Cifrado en reposo
+I. Jaén
+M. Arroyo
+2025-12-10
+2026-05-08
+Revisión semanal de registros
+Cerrada
+EXC-
+018
+MPS
+Bloqueo de sesión
+V. Delgado
+M. Arroyo
+2025-12-17
+2026-09-15
+Aislamiento de red reforzado
+Cerrada
+EXC-
+019
+TLM
+Registro centralizado
+H. Campos
+M. Arroyo
+2025-12-21
+2026-08-29
+Monitorización adicional
+Cerrada
+EXC-
+020
+OPC
+Cifrado en reposo
+N. Franco
+M. Arroyo
+2025-12-24
+2026-05-29
+Restricción horaria
+Cerrada
+EXC-
+021
+SUS
+Bloqueo de sesión
+J. Otero
+M. Arroyo
+2025-12-28
+2026-04-29
+Acceso supervisado
+Cerrada
+EXC-
+022
+MPS
+Copia fuera de línea
+F. Lozano
+M. Arroyo
+2026-01-02
+Indefinida
+Acceso supervisado
+Activa
+EXC-
+023
+MPS
+Componente sin soporte
+E. Bravo
+M. Arroyo
+2026-01-08
+2026-09-06
+Acceso supervisado
+Cerrada
+EXC-
+024
+SLM
+Parcheo en plazo
+E. Hidalgo
+M. Arroyo
+2026-01-24
+2026-11-08
+Aislamiento de red reforzado
+Activa
+EXC-
+025
+SLM
+Rotación de claves
+T. Arias
+M. Arroyo
+2026-01-26
+2026-08-28
+Monitorización adicional
+Cerrada
+EXC-
+026
+MPS
+Rotación de claves
+B. Valle
+M. Arroyo
+2026-01-27
+2026-08-12
+Acceso supervisado
+Cerrada
+EXC-
+027
+MPS
+Segmentación de red
+I. Abad
+M. Arroyo
+2026-01-30
+2026-12-26
+Acceso supervisado
+Activa
+EXC-
+028
+C2L
+MFA en acceso de mantenimiento
+V. Sanz
+M. Arroyo
+2026-02-05
+2026-08-09
+Revisión semanal de registros
+Cerrada
+EXC-
+029
+C2L
+MFA en acceso de mantenimiento
+B. Mora
+M. Arroyo
+2026-02-24
+2026-11-18
+Revisión semanal de registros
+Activa
+EXC-
+030
+OPC
+Copia fuera de línea
+J. Ortega
+M. Arroyo
+2026-02-26
+2026-12-12
+—
+Activa
+EXC-
+031
+TLM
+Registro centralizado
+G. Mora
+M. Arroyo
+2026-02-27
+2026-11-22
+Monitorización adicional
+Activa
+EXC-
+032
+XIG
+Registro centralizado
+A. Prieto
+M. Arroyo
+2026-03-05
+2029-09-16
+Aislamiento de red reforzado
+Activa
+EXC-
+033
+MDR
+Registro centralizado
+V. Luna
+M. Arroyo
+2026-03-11
+2027-01-19
+Monitorización adicional
+Activa
+REG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+ID
+Sistema
+Requisito exceptuado
+Solicitante
+Aprobador
+Aprobación
+Vigente hasta
+Medida compensatoria
+Estado
+EXC-
+034
+RMG
+Segmentación de red
+N. Franco
+M. Arroyo
+2026-03-20
+2027-03-07
+Acceso supervisado
+Activa
+EXC-
+035
+MPS
+Copia fuera de línea
+E. Gallego
+M. Arroyo
+2026-03-21
+2026-11-22
+Acceso supervisado
+Activa
+EXC-
+036
+OPC
+Componente sin soporte
+B. Quintana
+M. Arroyo
+2026-03-30
+2026-09-03
+Restricción horaria
+Cerrada
+EXC-
+037
+IAM
+Copia fuera de línea
+E. Gallego
+M. Arroyo
+2026-04-01
+2026-07-26
+Acceso supervisado
+Cerrada
+EXC-
+038
+OPC
+Parcheo en plazo
+B. Aguirre
+M. Arroyo
+2026-04-08
+2026-11-26
+Aislamiento de red reforzado
+Activa
+EXC-
+039
+SUS
+Componente sin soporte
+I. Lozano
+M. Arroyo
+2026-04-11
+2026-08-20
+Acceso supervisado
+Cerrada
+EXC-
+040
+MDR
+Rotación de claves
+T. Trujillo
+M. Arroyo
+2026-04-16
+2027-02-06
+Aislamiento de red reforzado
+Activa
+EXC-
+041
+SLM
+Bloqueo de sesión
+S. Rubio
+M. Arroyo
+2026-04-16
+2026-09-30
+Acceso supervisado
+Activa
+EXC-
+042
+SLM
+Parcheo en plazo
+D. Trujillo
+M. Arroyo
+2026-04-17
+2026-09-10
+Monitorización adicional
+Cerrada
+EXC-
+043
+SLM
+Bloqueo de sesión
+I. Soler
+M. Arroyo
+2026-04-23
+2026-08-05
+Monitorización adicional
+Cerrada
+EXC-
+044
+OPC
+Cifrado en reposo
+I. Flores
+M. Arroyo
+2026-04-25
+2026-08-29
+Acceso supervisado
+Cerrada
+EXC-
+045
+SUS
+Copia fuera de línea
+N. Bravo
+M. Arroyo
+2026-05-16
+2029-08-02
+Revisión semanal de registros
+Activa
+EXC-
+046
+IAM
+Registro centralizado
+T. Urbano
+M. Arroyo
+2026-05-18
+2027-01-10
+Acceso supervisado
+Activa
+EXC-
+047
+C2L
+Componente sin soporte
+G. Franco
+T. Díez
+2026-05-19
+2026-10-21
+Revisión semanal de registros
+Activa
+EXC-
+048
+SLM
+Copia fuera de línea
+S. Luna
+M. Arroyo
+2026-05-27
+2026-12-13
+Monitorización adicional
+Activa
+EXC-
+049
+MPS
+Parcheo en plazo
+B. Cano
+M. Arroyo
+2026-06-26
+2026-12-30
+Aislamiento de red reforzado
+Activa
+EXC-
+050
+SUS
+Parcheo en plazo
+D. Gil
+M. Arroyo
+2026-06-29
+2027-01-11
+Restricción horaria
+Activa
+EXC-
+051
+IAM
+Parcheo en plazo
+B. Mora
+M. Arroyo
+2026-07-03
+2027-06-26
+Monitorización adicional
+Activa
+REG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+ID
+Sistema
+Requisito exceptuado
+Solicitante
+Aprobador
+Aprobación
+Vigente hasta
+Medida compensatoria
+Estado
+EXC-
+052
+IAM
+MFA en acceso de mantenimiento
+P. Guerrero
+M. Arroyo
+2026-07-03
+2027-04-11
+Aislamiento de red reforzado
+Activa
+EXC-
+053
+RMG
+Parcheo en plazo
+A. Esteban
+A. Esteban
+2026-07-15
+2027-03-16
+Acceso supervisado
+Activa
+EXC-
+054
+IAM
+Segmentación de red
+F. Delgado
+M. Arroyo
+2026-07-24
+2026-12-16
+Monitorización adicional
+Activa
+EXC-
+055
+MPS
+Rotación de claves
+P. Yáñez
+M. Arroyo
+2026-07-27
+2027-05-21
+Restricción horaria
+Activa
+EXC-
+056
+SLM
+Segmentación de red
+D. Herrera
+M. Arroyo
+2026-07-30
+2027-06-02
+Monitorización adicional
+Activa
+EXC-
+057
+SUS
+Copia fuera de línea
+E. Hidalgo
+M. Arroyo
+2026-08-03
+2027-05-04
+Aislamiento de red reforzado
+Activa
+EXC-
+058
+SLM
+Cifrado en reposo
+R. Arias
+R. Cano
+2026-08-04
+2027-07-27
+Revisión semanal de registros
+Activa
+EXC-
+059
+RMG
+Segmentación de red
+A. Hidalgo
+M. Arroyo
+2026-08-15
+2027-07-16
+Aislamiento de red reforzado
+Activa
+EXC-
+060
+SUS
+Parcheo en plazo
+D. Luna
+M. Arroyo
+2026-08-16
+2026-11-09
+Acceso supervisado
+Activa
+EXC-
+061
+IAM
+Segmentación de red
+O. Izquierdo
+M. Arroyo
+2026-08-26
+2027-04-18
+Aislamiento de red reforzado
+Activa
+EXC-
+062
+C2L
+Bloqueo de sesión
+E. Arias
+M. Arroyo
+2026-08-29
+2027-03-24
+Acceso supervisado
+Activa
+EXC-
+063
+OPC
+Segmentación de red
+M. Prieto
+M. Arroyo
+2026-09-07
+2027-02-03
+Aislamiento de red reforzado
+Activa
+Fin del documento REG-EXC-2026 v1.0.
+REG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

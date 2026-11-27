@@ -1,0 +1,2004 @@
+{
+  "doc_code": "REG-BKP-2026",
+  "doc_code_source": "portada",
+  "title": "Registro de Copias de Seguridad y Pruebas de Restauración Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro operativo",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.220",
+  "clausulas_declaradas": [
+    "IS.I.OR.220"
+  ],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-18",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-07-06",
+      "autor": "G. Rivas",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-12",
+      "autor": "S. Gallardo",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "S. Gallardo",
+      "fecha": "2026-10-12"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-10-15"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-10-18"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/05_registros_operativos/Doc_054_REG-BKP-2026_registro_de_copias_de_seguridad_y_pruebas_de_res_SINTETICO.pdf",
+  "file_name": "Doc_054_REG-BKP-2026_registro_de_copias_de_seguridad_y_pruebas_de_res_SINTETICO.pdf",
+  "sha256": "7f860a03fd75d74c8551a147adcc7f459f49083dc2d626f9475e33a1dd5f27b7",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:36+00:00",
+    "seconds": 3.62,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1330,
+      "cambiados": 3,
+      "columnas_separadas": 4
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"REG-BKP-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Registro de Copias de Seguridad y Pruebas de Restauración Segmento terrestre NIMBUS-GCS - ejercicio 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>REG-BKP-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro operativo</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.220</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-07-06</td>\n<td>G. Rivas</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-12</td>\n<td>S. Gallardo</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>S. Gallardo</td>\n<td>2026-10-12</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-10-15</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-10-18</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento es el registro de copias de seguridad y de pruebas de restauración de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-\n029. Fecha de corte del registro: 2026-09-30.\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-BKP-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 2. Pruebas de restauración\n\n\n<table>\n<caption>Tabla 1. Pruebas de restauración.</caption>\n<tr>\n<th>Sistema</th>\n<th>Fecha de la prueba</th>\n<th>RTO objetivo (h)</th>\n<th>Tiempo real (h)</th>\n<th>Resultado</th>\n<th>Acción correctiva</th>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2025-07-04</td>\n<td>4</td>\n<td>3.3</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2025-12-01</td>\n<td>4</td>\n<td>2.0</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2026-05-11</td>\n<td>4</td>\n<td>2.1</td>\n<td>Fallida</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2025-08-22</td>\n<td>4</td>\n<td>2.0</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-01-30</td>\n<td>4</td>\n<td>2.5</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-07-12</td>\n<td>4</td>\n<td>2.2</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2025-08-12</td>\n<td>4</td>\n<td>3.6</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-01-16</td>\n<td>4</td>\n<td>1.9</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-06-15</td>\n<td>4</td>\n<td>3.3</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2025-07-19</td>\n<td>2</td>\n<td>1.2</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2025-12-25</td>\n<td>2</td>\n<td>1.5</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2026-06-04</td>\n<td>2</td>\n<td>1.5</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2025-09-05</td>\n<td>4</td>\n<td>2.5</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-02-02</td>\n<td>4</td>\n<td>3.4</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-07-14</td>\n<td>4</td>\n<td>15.0</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2025-02-08</td>\n<td>4</td>\n<td>2.9</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2025-07-18</td>\n<td>4</td>\n<td>3.7</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2026-05-30</td>\n<td>4</td>\n<td>3.6</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>XIG</td>\n<td>2025-06-20</td>\n<td>8</td>\n<td>5.3</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>XIG</td>\n<td>2025-12-11</td>\n<td>8</td>\n<td>6.3</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>XIG</td>\n<td>2026-05-27</td>\n<td>8</td>\n<td>4.0</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2025-09-12</td>\n<td>8</td>\n<td>6.0</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2026-02-19</td>\n<td>8</td>\n<td>3.9</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2026-07-28</td>\n<td>8</td>\n<td>4.6</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2025-06-30</td>\n<td>8</td>\n<td>4.3</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2025-12-07</td>\n<td>8</td>\n<td>5.4</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-BKP-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Sistema</th>\n<th>Fecha de la prueba</th>\n<th>RTO objetivo (h)</th>\n<th>Tiempo real (h)</th>\n<th>Resultado</th>\n<th>Acción correctiva</th>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2026-05-09</td>\n<td>8</td>\n<td>6.1</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>SUS</td>\n<td>2025-07-27</td>\n<td>2</td>\n<td>1.0</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n<tr>\n<td>SUS</td>\n<td>2026-01-03</td>\n<td>2</td>\n<td>1.2</td>\n<td>Satisfactoria</td>\n<td>—</td>\n</tr>\n</table>\n\n\n## 3. Incidencias de copia\n\n\n<table>\n<caption>Tabla 2. Incidencias de copia.</caption>\n<tr>\n<th>Fecha</th>\n<th>Sistema</th>\n<th>Incidencia</th>\n<th>Corregida Copia repetida</th>\n</tr>\n<tr>\n<td>2026-01-05 23:43</td>\n<td>MPS</td>\n<td>Fallo de verificación</td>\n<td>2026-01-06 08:43 Sí</td>\n</tr>\n<tr>\n<td>2026-01-06 12:17</td>\n<td>SLM</td>\n<td>Soporte lleno</td>\n<td>2026-01-06 17:17 Sí</td>\n</tr>\n<tr>\n<td>2026-01-22 21:46</td>\n<td>OPC</td>\n<td>Soporte lleno</td>\n<td>2026-02-01 21:46 Sí</td>\n</tr>\n<tr>\n<td>2026-01-23 16:35</td>\n<td>RMG</td>\n<td>Fallo de conexión</td>\n<td>2026-01-24 10:35 Sí</td>\n</tr>\n<tr>\n<td>2026-01-26 00:46</td>\n<td>OPC</td>\n<td>Copia incompleta</td>\n<td>2026-01-26 18:46 Sí</td>\n</tr>\n<tr>\n<td>2026-01-26 18:15</td>\n<td>MPS</td>\n<td>Fallo de conexión</td>\n<td>2026-01-27 07:15 Sí</td>\n</tr>\n<tr>\n<td>2026-01-26 20:58</td>\n<td>MPS</td>\n<td>Soporte lleno</td>\n<td>2026-01-27 07:58 Sí</td>\n</tr>\n<tr>\n<td>2026-01-27 01:09</td>\n<td>XIG</td>\n<td>Soporte lleno</td>\n<td>2026-01-27 10:09 Sí</td>\n</tr>\n<tr>\n<td>2026-01-28 07:42</td>\n<td>XIG</td>\n<td>Fallo de conexión</td>\n<td>2026-01-29 01:42 Sí</td>\n</tr>\n<tr>\n<td>2026-02-01 10:36</td>\n<td>TLM</td>\n<td>Fallo de verificación</td>\n<td>2026-02-01 19:36 Sí</td>\n</tr>\n<tr>\n<td>2026-02-06 05:42</td>\n<td>SLM</td>\n<td>Soporte lleno</td>\n<td>2026-02-06 16:42 Sí</td>\n</tr>\n<tr>\n<td>2026-02-06 23:35</td>\n<td>MDR</td>\n<td>Fallo de verificación</td>\n<td>2026-02-07 21:35 Sí</td>\n</tr>\n<tr>\n<td>2026-02-07 15:21</td>\n<td>SLM</td>\n<td>Fallo de conexión</td>\n<td>2026-02-08 01:21 Sí</td>\n</tr>\n<tr>\n<td>2026-02-08 06:49</td>\n<td>TLM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-02-08 13:49 Sí</td>\n</tr>\n<tr>\n<td>2026-02-18 10:02</td>\n<td>OPC</td>\n<td>Soporte lleno</td>\n<td>2026-02-19 03:02 Sí</td>\n</tr>\n<tr>\n<td>2026-02-18 16:03</td>\n<td>SUS</td>\n<td>Copia incompleta</td>\n<td>2026-02-19 09:03 Sí</td>\n</tr>\n<tr>\n<td>2026-02-19 21:06</td>\n<td>MPS</td>\n<td>Fallo de conexión</td>\n<td>2026-02-20 02:06 Sí</td>\n</tr>\n<tr>\n<td>2026-02-26 18:04</td>\n<td>IAM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-02-27 00:04 Sí</td>\n</tr>\n<tr>\n<td>2026-02-27 05:23</td>\n<td>MDR</td>\n<td>Fallo de conexión</td>\n<td>2026-02-27 22:23 Sí</td>\n</tr>\n<tr>\n<td>2026-03-01 13:35</td>\n<td>SLM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-03-01 18:35 Sí</td>\n</tr>\n<tr>\n<td>2026-03-08 07:01</td>\n<td>MDR</td>\n<td>Fallo de verificación</td>\n<td>2026-03-08 10:01 Sí</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\nREG-BKP-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Fecha</th>\n<th>Sistema</th>\n<th>Incidencia</th>\n<th>Corregida Copia repetida</th>\n</tr>\n<tr>\n<td>2026-03-13 13:38</td>\n<td>MDR</td>\n<td>Copia incompleta</td>\n<td>2026-03-14 11:38 Sí</td>\n</tr>\n<tr>\n<td>2026-03-14 03:09</td>\n<td>XIG</td>\n<td>Copia incompleta</td>\n<td>2026-03-14 15:09 Sí</td>\n</tr>\n<tr>\n<td>2026-03-15 13:59</td>\n<td>SLM</td>\n<td>Soporte lleno</td>\n<td>2026-03-16 10:59 Sí</td>\n</tr>\n<tr>\n<td>2026-03-16 23:29</td>\n<td>IAM</td>\n<td>Copia incompleta</td>\n<td>2026-03-17 18:29 Sí</td>\n</tr>\n<tr>\n<td>2026-03-20 08:52</td>\n<td>IAM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-03-20 19:52 Sí</td>\n</tr>\n<tr>\n<td>2026-03-22 10:18</td>\n<td>SUS</td>\n<td>Soporte lleno</td>\n<td>2026-03-22 23:18 Sí</td>\n</tr>\n<tr>\n<td>2026-03-31 05:15</td>\n<td>SUS</td>\n<td>Fallo de conexión</td>\n<td>2026-03-31 13:15 Sí</td>\n</tr>\n<tr>\n<td>2026-04-04 02:54</td>\n<td>IAM</td>\n<td>Copia incompleta</td>\n<td>2026-04-04 15:54 No</td>\n</tr>\n<tr>\n<td>2026-04-04 16:36</td>\n<td>RMG</td>\n<td>Soporte lleno</td>\n<td>2026-04-05 04:36 Sí</td>\n</tr>\n<tr>\n<td>2026-04-06 01:54</td>\n<td>SLM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-04-06 03:54 Sí</td>\n</tr>\n<tr>\n<td>2026-04-07 18:38</td>\n<td>SLM</td>\n<td>Fallo de verificación</td>\n<td>2026-04-08 15:38 Sí</td>\n</tr>\n<tr>\n<td>2026-04-08 00:11</td>\n<td>IAM</td>\n<td>Copia incompleta</td>\n<td>2026-04-08 07:11 Sí</td>\n</tr>\n<tr>\n<td>2026-04-08 03:43</td>\n<td>TLM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-04-08 09:43 Sí</td>\n</tr>\n<tr>\n<td>2026-04-08 21:59</td>\n<td>TLM</td>\n<td>Fallo de verificación</td>\n<td>2026-04-09 18:59 Sí</td>\n</tr>\n<tr>\n<td>2026-04-15 23:16</td>\n<td>C2L</td>\n<td>Fallo de verificación</td>\n<td>2026-04-16 03:16 Sí</td>\n</tr>\n<tr>\n<td>2026-04-16 09:06</td>\n<td>SUS</td>\n<td>Copia incompleta</td>\n<td>2026-04-16 17:06 Sí</td>\n</tr>\n<tr>\n<td>2026-04-17 12:50</td>\n<td>OPC</td>\n<td>Fallo de verificación</td>\n<td>2026-04-17 20:50 Sí</td>\n</tr>\n<tr>\n<td>2026-04-23 00:46</td>\n<td>OPC</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-04-23 04:46 Sí</td>\n</tr>\n<tr>\n<td>2026-04-23 04:07</td>\n<td>MDR</td>\n<td>Fallo de conexión</td>\n<td>2026-04-24 02:07 Sí</td>\n</tr>\n<tr>\n<td>2026-04-23 08:26</td>\n<td>TLM</td>\n<td>Fallo de verificación</td>\n<td>2026-04-24 01:26 Sí</td>\n</tr>\n<tr>\n<td>2026-04-23 15:37</td>\n<td>TLM</td>\n<td>Copia incompleta</td>\n<td>2026-04-24 09:37 Sí</td>\n</tr>\n<tr>\n<td>2026-04-25 12:07</td>\n<td>MDR</td>\n<td>Fallo de verificación</td>\n<td>2026-04-26 02:07 Sí</td>\n</tr>\n<tr>\n<td>2026-04-26 21:37</td>\n<td>MDR</td>\n<td>Copia incompleta</td>\n<td>2026-04-27 01:37 Sí</td>\n</tr>\n<tr>\n<td>2026-05-03 07:54</td>\n<td>RMG</td>\n<td>Fallo de conexión</td>\n<td>2026-05-03 22:54 Sí</td>\n</tr>\n<tr>\n<td>2026-05-07 07:46</td>\n<td>TLM</td>\n<td>Fallo de conexión</td>\n<td>2026-05-07 13:46 Sí</td>\n</tr>\n<tr>\n<td>2026-05-09 16:18</td>\n<td>SUS</td>\n<td>Copia incompleta</td>\n<td>2026-05-10 02:18 Sí</td>\n</tr>\n<tr>\n<td>2026-05-10 17:22</td>\n<td>XIG</td>\n<td>Copia incompleta</td>\n<td>2026-05-11 00:22 Sí</td>\n</tr>\n<tr>\n<td>2026-05-10 20:07</td>\n<td>SLM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-05-11 02:07 Sí</td>\n</tr>\n<tr>\n<td>2026-05-17 02:55</td>\n<td>XIG</td>\n<td>Fallo de verificación</td>\n<td>2026-05-17 13:55 Sí</td>\n</tr>\n<tr>\n<td>2026-05-19 09:20</td>\n<td>RMG</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-05-20 02:20 Sí</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\nREG-BKP-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Fecha</th>\n<th>Sistema</th>\n<th>Incidencia</th>\n<th>Corregida Copia repetida</th>\n</tr>\n<tr>\n<td>2026-05-23 16:49</td>\n<td>XIG</td>\n<td>Fallo de verificación</td>\n<td>2026-05-24 07:49 Sí</td>\n</tr>\n<tr>\n<td>2026-05-29 15:57</td>\n<td>MDR</td>\n<td>Copia incompleta</td>\n<td>2026-05-30 07:57 Sí</td>\n</tr>\n<tr>\n<td>2026-05-30 13:57</td>\n<td>RMG</td>\n<td>Fallo de conexión</td>\n<td>2026-05-31 05:57 Sí</td>\n</tr>\n<tr>\n<td>2026-06-01 03:10</td>\n<td>XIG</td>\n<td>Fallo de conexión</td>\n<td>2026-06-01 08:10 Sí</td>\n</tr>\n<tr>\n<td>2026-06-01 03:28</td>\n<td>C2L</td>\n<td>Fallo de conexión</td>\n<td>2026-06-01 11:28 Sí</td>\n</tr>\n<tr>\n<td>2026-06-01 17:20</td>\n<td>SUS</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-06-02 00:20 Sí</td>\n</tr>\n<tr>\n<td>2026-06-16 20:21</td>\n<td>C2L</td>\n<td>Copia incompleta</td>\n<td>2026-06-17 10:21 Sí</td>\n</tr>\n<tr>\n<td>2026-06-16 23:20</td>\n<td>XIG</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-06-17 19:20 Sí</td>\n</tr>\n<tr>\n<td>2026-06-24 04:24</td>\n<td>OPC</td>\n<td>Copia incompleta</td>\n<td>2026-06-24 19:24 Sí</td>\n</tr>\n<tr>\n<td>2026-06-27 23:02</td>\n<td>MDR</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-06-28 02:02 No</td>\n</tr>\n<tr>\n<td>2026-07-03 17:08</td>\n<td>MPS</td>\n<td>Soporte lleno</td>\n<td>2026-07-04 00:08 Sí</td>\n</tr>\n<tr>\n<td>2026-07-05 23:55</td>\n<td>OPC</td>\n<td>Fallo de conexión</td>\n<td>2026-07-06 14:55 Sí</td>\n</tr>\n<tr>\n<td>2026-07-07 02:20</td>\n<td>MPS</td>\n<td>Fallo de verificación</td>\n<td>2026-07-07 08:20 Sí</td>\n</tr>\n<tr>\n<td>2026-07-07 14:00</td>\n<td>IAM</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-07-08 09:00 Sí</td>\n</tr>\n<tr>\n<td>2026-07-16 02:34</td>\n<td>XIG</td>\n<td>Fallo de conexión</td>\n<td>2026-07-16 09:34 Sí</td>\n</tr>\n<tr>\n<td>2026-07-17 19:41</td>\n<td>TLM</td>\n<td>Fallo de conexión</td>\n<td>2026-07-17 22:41 Sí</td>\n</tr>\n<tr>\n<td>2026-07-18 20:31</td>\n<td>SLM</td>\n<td>Soporte lleno</td>\n<td>2026-07-19 15:31 Sí</td>\n</tr>\n<tr>\n<td>2026-07-19 20:39</td>\n<td>MPS</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-07-20 18:39 Sí</td>\n</tr>\n<tr>\n<td>2026-07-19 21:59</td>\n<td>MPS</td>\n<td>Fallo de conexión</td>\n<td>2026-07-20 01:59 Sí</td>\n</tr>\n<tr>\n<td>2026-07-21 05:25</td>\n<td>C2L</td>\n<td>Soporte lleno</td>\n<td>2026-07-21 14:25 Sí</td>\n</tr>\n<tr>\n<td>2026-07-23 14:09</td>\n<td>OPC</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-07-24 01:09 Sí</td>\n</tr>\n<tr>\n<td>2026-07-23 15:44</td>\n<td>C2L</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-07-23 23:44 Sí</td>\n</tr>\n<tr>\n<td>2026-07-26 06:09</td>\n<td>IAM</td>\n<td>Fallo de verificación</td>\n<td>2026-07-26 09:09 Sí</td>\n</tr>\n<tr>\n<td>2026-07-26 16:52</td>\n<td>OPC</td>\n<td>Fallo de verificación</td>\n<td>2026-07-27 07:52 Sí</td>\n</tr>\n<tr>\n<td>2026-08-03 13:27</td>\n<td>MDR</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-08-03 23:27 Sí</td>\n</tr>\n<tr>\n<td>2026-08-03 22:11</td>\n<td>SUS</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-08-03 23:11 Sí</td>\n</tr>\n<tr>\n<td>2026-08-14 03:48</td>\n<td>XIG</td>\n<td>Copia incompleta</td>\n<td>2026-08-14 17:48 Sí</td>\n</tr>\n<tr>\n<td>2026-08-25 10:12</td>\n<td>XIG</td>\n<td>Copia incompleta</td>\n<td>2026-08-25 12:12 Sí</td>\n</tr>\n<tr>\n<td>2026-08-25 12:38</td>\n<td>C2L</td>\n<td>Fallo de verificación</td>\n<td>2026-08-25 13:38 Sí</td>\n</tr>\n<tr>\n<td>2026-09-04 07:27</td>\n<td>SUS</td>\n<td>Clave de cifrado no disponible</td>\n<td>2026-09-05 05:27 Sí</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-BKP-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n<table>\n<tr>\n<th>Fecha</th>\n<th>Sistema</th>\n<th>Incidencia</th>\n<th>Corregida Copia repetida</th>\n</tr>\n<tr>\n<td>2026-09-08 07:16</td>\n<td>RMG</td>\n<td>Copia incompleta</td>\n<td>2026-09-08 18:16 Sí</td>\n</tr>\n<tr>\n<td>2026-09-12 02:41</td>\n<td>MPS</td>\n<td>Copia incompleta</td>\n<td>2026-09-29 02:41 Sí</td>\n</tr>\n<tr>\n<td>2026-09-18 12:07</td>\n<td>MDR</td>\n<td>Copia incompleta</td>\n<td>2026-09-18 17:07 Sí</td>\n</tr>\n</table>\n\n\n## 4. Copias fuera de línea\n\n\n<table>\n<caption>Tabla 3. Copias fuera de línea.</caption>\n<tr>\n<th>Sistema</th>\n<th>Última copia fuera de línea</th>\n<th>Soporte</th>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2026-09-30</td>\n<td>Almacenamiento inmutable</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-04-01</td>\n<td>Cinta en caja fuerte</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-09-28</td>\n<td>Almacenamiento inmutable</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2026-09-25</td>\n<td>Almacenamiento inmutable</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-09-29</td>\n<td>Cinta en caja fuerte</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2026-09-29</td>\n<td>Cinta en caja fuerte</td>\n</tr>\n<tr>\n<td>XIG</td>\n<td>2026-09-29</td>\n<td>Cinta en caja fuerte</td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>—</td>\n<td>No se realiza</td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2026-09-25</td>\n<td>Cinta en caja fuerte</td>\n</tr>\n<tr>\n<td>SUS</td>\n<td>2026-09-25</td>\n<td>Cinta en caja fuerte</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"Fin del documento REG-BKP-2026 v1.0.\" -->\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento es el registro de copias de seguridad y de pruebas de restauración de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029. Fecha de corte del registro: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Pruebas de restauración",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Incidencias de copia",
+      "level": 1,
+      "page": 3,
+      "text": "REG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-BKP-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Copias fuera de línea",
+      "level": 1,
+      "page": 6,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6199,
+        "y0": 1.5147,
+        "x1": 11.086,
+        "y1": 2.9124
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-BKP-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro operativo"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.220"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6235,
+        "y0": 4.1682,
+        "x1": 11.0733,
+        "y1": 4.8849
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-07-06",
+          "Autor": "G. Rivas",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Autor": "S. Gallardo",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6195,
+        "y0": 5.4022,
+        "x1": 11.0903,
+        "y1": 6.354
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "S. Gallardo",
+          "Fecha": "2026-10-12"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-10-15"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-10-18"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Pruebas de restauración.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6166,
+        "y0": 1.3611,
+        "x1": 11.085,
+        "y1": 7.4842
+      },
+      "regions": [],
+      "columns": [
+        "Sistema",
+        "Fecha de la prueba",
+        "RTO objetivo (h)",
+        "Tiempo real (h)",
+        "Resultado",
+        "Acción correctiva"
+      ],
+      "rows": [
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2025-07-04",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2025-12-01",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.0",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2026-05-11",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.1",
+          "Resultado": "Fallida",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2025-08-22",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.0",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2026-01-30",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2026-07-12",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.2",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2025-08-12",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.6",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2026-01-16",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "1.9",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2026-06-15",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2025-07-19",
+          "RTO objetivo (h)": "2",
+          "Tiempo real (h)": "1.2",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2025-12-25",
+          "RTO objetivo (h)": "2",
+          "Tiempo real (h)": "1.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2026-06-04",
+          "RTO objetivo (h)": "2",
+          "Tiempo real (h)": "1.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2025-09-05",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2026-02-02",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.4",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2026-07-14",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "15.0",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "TLM",
+          "Fecha de la prueba": "2025-02-08",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.9",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "TLM",
+          "Fecha de la prueba": "2025-07-18",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.7",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "TLM",
+          "Fecha de la prueba": "2026-05-30",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.6",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "XIG",
+          "Fecha de la prueba": "2025-06-20",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "5.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "XIG",
+          "Fecha de la prueba": "2025-12-11",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "6.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "XIG",
+          "Fecha de la prueba": "2026-05-27",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "4.0",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2025-09-12",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "6.0",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2026-02-19",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "3.9",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2026-07-28",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "4.6",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2025-06-30",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "4.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2025-12-07",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "5.4",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2026-05-09",
+          "RTO objetivo (h)": "8",
+          "Tiempo real (h)": "6.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SUS",
+          "Fecha de la prueba": "2025-07-27",
+          "RTO objetivo (h)": "2",
+          "Tiempo real (h)": "1.0",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SUS",
+          "Fecha de la prueba": "2026-01-03",
+          "RTO objetivo (h)": "2",
+          "Tiempo real (h)": "1.2",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1, C2L (2025-07-04)",
+        "Tabla 1, C2L (2025-12-01)",
+        "Tabla 1, C2L (2026-05-11)",
+        "Tabla 1, MPS (2025-08-22)",
+        "Tabla 1, MPS (2026-01-30)",
+        "Tabla 1, MPS (2026-07-12)",
+        "Tabla 1, MDR (2025-08-12)",
+        "Tabla 1, MDR (2026-01-16)",
+        "Tabla 1, MDR (2026-06-15)",
+        "Tabla 1, OPC (2025-07-19)",
+        "Tabla 1, OPC (2025-12-25)",
+        "Tabla 1, OPC (2026-06-04)",
+        "Tabla 1, RMG (2025-09-05)",
+        "Tabla 1, RMG (2026-02-02)",
+        "Tabla 1, RMG (2026-07-14)",
+        "Tabla 1, TLM (2025-02-08)",
+        "Tabla 1, TLM (2025-07-18)",
+        "Tabla 1, TLM (2026-05-30)",
+        "Tabla 1, XIG (2025-06-20)",
+        "Tabla 1, XIG (2025-12-11)",
+        "Tabla 1, XIG (2026-05-27)",
+        "Tabla 1, IAM (2025-09-12)",
+        "Tabla 1, IAM (2026-02-19)",
+        "Tabla 1, IAM (2026-07-28)",
+        "Tabla 1, SLM (2025-06-30)",
+        "Tabla 1, SLM (2025-12-07)",
+        "Tabla 1, SLM (2026-05-09)",
+        "Tabla 1, SUS (2025-07-27)",
+        "Tabla 1, SUS (2026-01-03)"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Sistema": "texto",
+        "Fecha de la prueba": "fecha",
+        "RTO objetivo (h)": "numero",
+        "Tiempo real (h)": "numero",
+        "Resultado": "enumerado",
+        "Acción correctiva": "texto"
+      },
+      "typed_rows": [
+        {
+          "Fecha de la prueba": "2025-07-04",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-12-01",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.0,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-05-11",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.1,
+          "Resultado": "fallida"
+        },
+        {
+          "Fecha de la prueba": "2025-08-22",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.0,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-01-30",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-07-12",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.2,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-08-12",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.6,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-01-16",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 1.9,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-06-15",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-07-19",
+          "RTO objetivo (h)": 2.0,
+          "Tiempo real (h)": 1.2,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-12-25",
+          "RTO objetivo (h)": 2.0,
+          "Tiempo real (h)": 1.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-06-04",
+          "RTO objetivo (h)": 2.0,
+          "Tiempo real (h)": 1.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-09-05",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-02-02",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.4,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-07-14",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 15.0,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-02-08",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.9,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-07-18",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.7,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-05-30",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.6,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-06-20",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 5.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-12-11",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 6.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-05-27",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 4.0,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-09-12",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 6.0,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-02-19",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 3.9,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-07-28",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 4.6,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-06-30",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 4.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-12-07",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 5.4,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-05-09",
+          "RTO objetivo (h)": 8.0,
+          "Tiempo real (h)": 6.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2025-07-27",
+          "RTO objetivo (h)": 2.0,
+          "Tiempo real (h)": 1.0,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Fecha de la prueba": "2026-01-03",
+          "RTO objetivo (h)": 2.0,
+          "Tiempo real (h)": 1.2,
+          "Resultado": "satisfactoria"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Incidencias de copia.",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6191,
+        "y0": 2.5335,
+        "x1": 11.078,
+        "y1": 7.5266
+      },
+      "regions": [],
+      "columns": [
+        "Fecha",
+        "Sistema",
+        "Incidencia",
+        "Corregida",
+        "Copia repetida"
+      ],
+      "rows": [
+        {
+          "Fecha": "2026-01-05 23:43",
+          "Sistema": "MPS",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-01-06 08:43",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-06 12:17",
+          "Sistema": "SLM",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-01-06 17:17",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-22 21:46",
+          "Sistema": "OPC",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-02-01 21:46",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-23 16:35",
+          "Sistema": "RMG",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-01-24 10:35",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-26 00:46",
+          "Sistema": "OPC",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-01-26 18:46",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-26 18:15",
+          "Sistema": "MPS",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-01-27 07:15",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-26 20:58",
+          "Sistema": "MPS",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-01-27 07:58",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-27 01:09",
+          "Sistema": "XIG",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-01-27 10:09",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-28 07:42",
+          "Sistema": "XIG",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-01-29 01:42",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-01 10:36",
+          "Sistema": "TLM",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-02-01 19:36",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-06 05:42",
+          "Sistema": "SLM",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-02-06 16:42",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-06 23:35",
+          "Sistema": "MDR",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-02-07 21:35",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-07 15:21",
+          "Sistema": "SLM",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-02-08 01:21",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-08 06:49",
+          "Sistema": "TLM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-02-08 13:49",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-18 10:02",
+          "Sistema": "OPC",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-02-19 03:02",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-18 16:03",
+          "Sistema": "SUS",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-02-19 09:03",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-19 21:06",
+          "Sistema": "MPS",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-02-20 02:06",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-26 18:04",
+          "Sistema": "IAM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-02-27 00:04",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-27 05:23",
+          "Sistema": "MDR",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-02-27 22:23",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-01 13:35",
+          "Sistema": "SLM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-03-01 18:35",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-08 07:01",
+          "Sistema": "MDR",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-03-08 10:01",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-13 13:38",
+          "Sistema": "MDR",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-03-14 11:38",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-14 03:09",
+          "Sistema": "XIG",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-03-14 15:09",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-15 13:59",
+          "Sistema": "SLM",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-03-16 10:59",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-16 23:29",
+          "Sistema": "IAM",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-03-17 18:29",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-20 08:52",
+          "Sistema": "IAM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-03-20 19:52",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-22 10:18",
+          "Sistema": "SUS",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-03-22 23:18",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-31 05:15",
+          "Sistema": "SUS",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-03-31 13:15",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-04 02:54",
+          "Sistema": "IAM",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-04-04 15:54",
+          "Copia repetida": "No"
+        },
+        {
+          "Fecha": "2026-04-04 16:36",
+          "Sistema": "RMG",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-04-05 04:36",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-06 01:54",
+          "Sistema": "SLM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-04-06 03:54",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-07 18:38",
+          "Sistema": "SLM",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-04-08 15:38",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-08 00:11",
+          "Sistema": "IAM",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-04-08 07:11",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-08 03:43",
+          "Sistema": "TLM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-04-08 09:43",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-08 21:59",
+          "Sistema": "TLM",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-04-09 18:59",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-15 23:16",
+          "Sistema": "C2L",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-04-16 03:16",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-16 09:06",
+          "Sistema": "SUS",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-04-16 17:06",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-17 12:50",
+          "Sistema": "OPC",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-04-17 20:50",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-23 00:46",
+          "Sistema": "OPC",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-04-23 04:46",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-23 04:07",
+          "Sistema": "MDR",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-04-24 02:07",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-23 08:26",
+          "Sistema": "TLM",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-04-24 01:26",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-23 15:37",
+          "Sistema": "TLM",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-04-24 09:37",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-25 12:07",
+          "Sistema": "MDR",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-04-26 02:07",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-26 21:37",
+          "Sistema": "MDR",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-04-27 01:37",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-03 07:54",
+          "Sistema": "RMG",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-05-03 22:54",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-07 07:46",
+          "Sistema": "TLM",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-05-07 13:46",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-09 16:18",
+          "Sistema": "SUS",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-05-10 02:18",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-10 17:22",
+          "Sistema": "XIG",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-05-11 00:22",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-10 20:07",
+          "Sistema": "SLM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-05-11 02:07",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-17 02:55",
+          "Sistema": "XIG",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-05-17 13:55",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-19 09:20",
+          "Sistema": "RMG",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-05-20 02:20",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-23 16:49",
+          "Sistema": "XIG",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-05-24 07:49",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-29 15:57",
+          "Sistema": "MDR",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-05-30 07:57",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-30 13:57",
+          "Sistema": "RMG",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-05-31 05:57",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-01 03:10",
+          "Sistema": "XIG",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-06-01 08:10",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-01 03:28",
+          "Sistema": "C2L",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-06-01 11:28",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-01 17:20",
+          "Sistema": "SUS",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-06-02 00:20",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-16 20:21",
+          "Sistema": "C2L",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-06-17 10:21",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-16 23:20",
+          "Sistema": "XIG",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-06-17 19:20",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-24 04:24",
+          "Sistema": "OPC",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-06-24 19:24",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-27 23:02",
+          "Sistema": "MDR",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-06-28 02:02",
+          "Copia repetida": "No"
+        },
+        {
+          "Fecha": "2026-07-03 17:08",
+          "Sistema": "MPS",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-07-04 00:08",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-05 23:55",
+          "Sistema": "OPC",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-07-06 14:55",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-07 02:20",
+          "Sistema": "MPS",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-07-07 08:20",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-07 14:00",
+          "Sistema": "IAM",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-07-08 09:00",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-16 02:34",
+          "Sistema": "XIG",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-07-16 09:34",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-17 19:41",
+          "Sistema": "TLM",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-07-17 22:41",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-18 20:31",
+          "Sistema": "SLM",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-07-19 15:31",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-19 20:39",
+          "Sistema": "MPS",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-07-20 18:39",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-19 21:59",
+          "Sistema": "MPS",
+          "Incidencia": "Fallo de conexión",
+          "Corregida": "2026-07-20 01:59",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-21 05:25",
+          "Sistema": "C2L",
+          "Incidencia": "Soporte lleno",
+          "Corregida": "2026-07-21 14:25",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-23 14:09",
+          "Sistema": "OPC",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-07-24 01:09",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-23 15:44",
+          "Sistema": "C2L",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-07-23 23:44",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-26 06:09",
+          "Sistema": "IAM",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-07-26 09:09",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-26 16:52",
+          "Sistema": "OPC",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-07-27 07:52",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-03 13:27",
+          "Sistema": "MDR",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-08-03 23:27",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-03 22:11",
+          "Sistema": "SUS",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-08-03 23:11",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-14 03:48",
+          "Sistema": "XIG",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-08-14 17:48",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-25 10:12",
+          "Sistema": "XIG",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-08-25 12:12",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-25 12:38",
+          "Sistema": "C2L",
+          "Incidencia": "Fallo de verificación",
+          "Corregida": "2026-08-25 13:38",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-04 07:27",
+          "Sistema": "SUS",
+          "Incidencia": "Clave de cifrado no disponible",
+          "Corregida": "2026-09-05 05:27",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-08 07:16",
+          "Sistema": "RMG",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-09-08 18:16",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-12 02:41",
+          "Sistema": "MPS",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-09-29 02:41",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-18 12:07",
+          "Sistema": "MDR",
+          "Incidencia": "Copia incompleta",
+          "Corregida": "2026-09-18 17:07",
+          "Copia repetida": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2, MPS (2026-01-05 23:43)",
+        "Tabla 2, SLM (2026-01-06 12:17)",
+        "Tabla 2, OPC (2026-01-22 21:46)",
+        "Tabla 2, RMG (2026-01-23 16:35)",
+        "Tabla 2, OPC (2026-01-26 00:46)",
+        "Tabla 2, MPS (2026-01-26 18:15)",
+        "Tabla 2, MPS (2026-01-26 20:58)",
+        "Tabla 2, XIG (2026-01-27 01:09)",
+        "Tabla 2, XIG (2026-01-28 07:42)",
+        "Tabla 2, TLM (2026-02-01 10:36)",
+        "Tabla 2, SLM (2026-02-06 05:42)",
+        "Tabla 2, MDR (2026-02-06 23:35)",
+        "Tabla 2, SLM (2026-02-07 15:21)",
+        "Tabla 2, TLM (2026-02-08 06:49)",
+        "Tabla 2, OPC (2026-02-18 10:02)",
+        "Tabla 2, SUS (2026-02-18 16:03)",
+        "Tabla 2, MPS (2026-02-19 21:06)",
+        "Tabla 2, IAM (2026-02-26 18:04)",
+        "Tabla 2, MDR (2026-02-27 05:23)",
+        "Tabla 2, SLM (2026-03-01 13:35)",
+        "Tabla 2, MDR (2026-03-08 07:01)",
+        "Tabla 2, MDR (2026-03-13 13:38)",
+        "Tabla 2, XIG (2026-03-14 03:09)",
+        "Tabla 2, SLM (2026-03-15 13:59)",
+        "Tabla 2, IAM (2026-03-16 23:29)",
+        "Tabla 2, IAM (2026-03-20 08:52)",
+        "Tabla 2, SUS (2026-03-22 10:18)",
+        "Tabla 2, SUS (2026-03-31 05:15)",
+        "Tabla 2, IAM (2026-04-04 02:54)",
+        "Tabla 2, RMG (2026-04-04 16:36)",
+        "Tabla 2, SLM (2026-04-06 01:54)",
+        "Tabla 2, SLM (2026-04-07 18:38)",
+        "Tabla 2, IAM (2026-04-08 00:11)",
+        "Tabla 2, TLM (2026-04-08 03:43)",
+        "Tabla 2, TLM (2026-04-08 21:59)",
+        "Tabla 2, C2L (2026-04-15 23:16)",
+        "Tabla 2, SUS (2026-04-16 09:06)",
+        "Tabla 2, OPC (2026-04-17 12:50)",
+        "Tabla 2, OPC (2026-04-23 00:46)",
+        "Tabla 2, MDR (2026-04-23 04:07)",
+        "Tabla 2, TLM (2026-04-23 08:26)",
+        "Tabla 2, TLM (2026-04-23 15:37)",
+        "Tabla 2, MDR (2026-04-25 12:07)",
+        "Tabla 2, MDR (2026-04-26 21:37)",
+        "Tabla 2, RMG (2026-05-03 07:54)",
+        "Tabla 2, TLM (2026-05-07 07:46)",
+        "Tabla 2, SUS (2026-05-09 16:18)",
+        "Tabla 2, XIG (2026-05-10 17:22)",
+        "Tabla 2, SLM (2026-05-10 20:07)",
+        "Tabla 2, XIG (2026-05-17 02:55)",
+        "Tabla 2, RMG (2026-05-19 09:20)",
+        "Tabla 2, XIG (2026-05-23 16:49)",
+        "Tabla 2, MDR (2026-05-29 15:57)",
+        "Tabla 2, RMG (2026-05-30 13:57)",
+        "Tabla 2, XIG (2026-06-01 03:10)",
+        "Tabla 2, C2L (2026-06-01 03:28)",
+        "Tabla 2, SUS (2026-06-01 17:20)",
+        "Tabla 2, C2L (2026-06-16 20:21)",
+        "Tabla 2, XIG (2026-06-16 23:20)",
+        "Tabla 2, OPC (2026-06-24 04:24)",
+        "Tabla 2, MDR (2026-06-27 23:02)",
+        "Tabla 2, MPS (2026-07-03 17:08)",
+        "Tabla 2, OPC (2026-07-05 23:55)",
+        "Tabla 2, MPS (2026-07-07 02:20)",
+        "Tabla 2, IAM (2026-07-07 14:00)",
+        "Tabla 2, XIG (2026-07-16 02:34)",
+        "Tabla 2, TLM (2026-07-17 19:41)",
+        "Tabla 2, SLM (2026-07-18 20:31)",
+        "Tabla 2, MPS (2026-07-19 20:39)",
+        "Tabla 2, MPS (2026-07-19 21:59)",
+        "Tabla 2, C2L (2026-07-21 05:25)",
+        "Tabla 2, OPC (2026-07-23 14:09)",
+        "Tabla 2, C2L (2026-07-23 15:44)",
+        "Tabla 2, IAM (2026-07-26 06:09)",
+        "Tabla 2, OPC (2026-07-26 16:52)",
+        "Tabla 2, MDR (2026-08-03 13:27)",
+        "Tabla 2, SUS (2026-08-03 22:11)",
+        "Tabla 2, XIG (2026-08-14 03:48)",
+        "Tabla 2, XIG (2026-08-25 10:12)",
+        "Tabla 2, C2L (2026-08-25 12:38)",
+        "Tabla 2, SUS (2026-09-04 07:27)",
+        "Tabla 2, RMG (2026-09-08 07:16)",
+        "Tabla 2, MPS (2026-09-12 02:41)",
+        "Tabla 2, MDR (2026-09-18 12:07)"
+      ],
+      "id_column": null,
+      "merged_from": 4,
+      "row_check": null,
+      "column_types": {
+        "Fecha": "texto",
+        "Sistema": "texto",
+        "Incidencia": "texto",
+        "Corregida": "texto",
+        "Copia repetida": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": false
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": false
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        },
+        {
+          "Copia repetida": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Copias fuera de línea.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6206,
+        "y0": 2.5272,
+        "x1": 11.0814,
+        "y1": 5.0573
+      },
+      "regions": [],
+      "columns": [
+        "Sistema",
+        "Última copia fuera de línea",
+        "Soporte"
+      ],
+      "rows": [
+        {
+          "Sistema": "C2L",
+          "Última copia fuera de línea": "2026-09-30",
+          "Soporte": "Almacenamiento inmutable"
+        },
+        {
+          "Sistema": "MPS",
+          "Última copia fuera de línea": "2026-04-01",
+          "Soporte": "Cinta en caja fuerte"
+        },
+        {
+          "Sistema": "MDR",
+          "Última copia fuera de línea": "2026-09-28",
+          "Soporte": "Almacenamiento inmutable"
+        },
+        {
+          "Sistema": "OPC",
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "Almacenamiento inmutable"
+        },
+        {
+          "Sistema": "RMG",
+          "Última copia fuera de línea": "2026-09-29",
+          "Soporte": "Cinta en caja fuerte"
+        },
+        {
+          "Sistema": "TLM",
+          "Última copia fuera de línea": "2026-09-29",
+          "Soporte": "Cinta en caja fuerte"
+        },
+        {
+          "Sistema": "XIG",
+          "Última copia fuera de línea": "2026-09-29",
+          "Soporte": "Cinta en caja fuerte"
+        },
+        {
+          "Sistema": "IAM",
+          "Última copia fuera de línea": "—",
+          "Soporte": "No se realiza"
+        },
+        {
+          "Sistema": "SLM",
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "Cinta en caja fuerte"
+        },
+        {
+          "Sistema": "SUS",
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "Cinta en caja fuerte"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3, C2L (2026-09-30)",
+        "Tabla 3, MPS (2026-04-01)",
+        "Tabla 3, MDR (2026-09-28)",
+        "Tabla 3, OPC (2026-09-25)",
+        "Tabla 3, RMG (2026-09-29)",
+        "Tabla 3, TLM (2026-09-29)",
+        "Tabla 3, XIG (2026-09-29)",
+        "Tabla 3, «IAM»",
+        "Tabla 3, SLM (2026-09-25)",
+        "Tabla 3, SUS (2026-09-25)"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Sistema": "texto",
+        "Última copia fuera de línea": "fecha",
+        "Soporte": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Última copia fuera de línea": "2026-09-30",
+          "Soporte": "almacenamiento inmutable"
+        },
+        {
+          "Última copia fuera de línea": "2026-04-01",
+          "Soporte": "cinta en caja fuerte"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-28",
+          "Soporte": "almacenamiento inmutable"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "almacenamiento inmutable"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-29",
+          "Soporte": "cinta en caja fuerte"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-29",
+          "Soporte": "cinta en caja fuerte"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-29",
+          "Soporte": "cinta en caja fuerte"
+        },
+        {
+          "Última copia fuera de línea": null,
+          "Soporte": "no se realiza"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "cinta en caja fuerte"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "cinta en caja fuerte"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-029",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§3",
+      "destino": "REG-BKP-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "PR-SEC"
+  ],
+  "known_ids": [
+    "PR-SEC-029"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "G. Rivas",
+    "M. Arroyo",
+    "S. Gallardo"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

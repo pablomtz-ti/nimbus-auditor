@@ -1,0 +1,2244 @@
+{
+  "doc_code": "IVS-SEC-MDR",
+  "doc_code_source": "portada",
+  "title": "Informe de Verificación de Seguridad Subsistema MDR — Repositorio de Datos de Misión",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de verificación",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.210",
+  "clausulas_declaradas": [
+    "IS.I.OR.210"
+  ],
+  "family": "06_verificacion",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": "MDR",
+  "doc_date": "2026-06-25",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-03-06",
+      "autor": "G. Rivas",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-06-19",
+      "autor": "T. Herrero",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "T. Herrero",
+      "fecha": "2026-06-19"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-06-22"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-06-25"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/06_verificacion/Doc_057_IVS-SEC-MDR_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_057_IVS-SEC-MDR_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "sha256": "94eebeb424013ebdfd52b1ca7d08763881d0084ec0e084fe672fd15dbac238a5",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:38+00:00",
+    "seconds": 3.51,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1418,
+      "cambiados": 4
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"IVS-SEC-MDR v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n# Informe de Verificación de Seguridad Subsistema MDR - Repositorio de Datos de Misión\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>IVS-SEC-MDR</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de verificación</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-03-06</td>\n<td>G. Rivas</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-06-19</td>\n<td>T. Herrero</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<td>Rol</td>\n<td>Nombre</td>\n<td>Fecha</td>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>T. Herrero</td>\n<td>2026-06-19</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-06-22</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-06-25</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema MDR definidos en SRS-SEC-MDR. Cada requisito se ha verificado\ncon el método que le asigna la especificación.\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-MDR v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nEl plan de verificación se aprobó el 2026-04-10 y la campaña finalizó el 2026-06-09. Todas las actividades de verificación se realizaron entre ambas fechas.\n\n\n## 2. Entorno y equipo de verificación\n\n\n<table>\n<caption>Tabla 1. Equipo de verificación.</caption>\n<tr>\n<th>Función</th>\n<th>Persona</th>\n</tr>\n<tr>\n<td>Responsable de verificación</td>\n<td>V. Jurado</td>\n</tr>\n<tr>\n<td>Ingeniero de pruebas</td>\n<td>X. Montiel</td>\n</tr>\n<tr>\n<td>Representante de seguridad</td>\n<td>M. Arroyo</td>\n</tr>\n</table>\n\n\nLas pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros\nse realizaron con personal de operación.\n\n\n## 3. Resumen de resultados\n\n\n<table>\n<caption>Tabla 2. Resumen de resultados.</caption>\n<tr>\n<td>Resultado</td>\n<td>Número de requisitos</td>\n</tr>\n<tr>\n<td>Conforme</td>\n<td>99</td>\n</tr>\n<tr>\n<td>No conforme</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Total verificados</td>\n<td>99</td>\n</tr>\n</table>\n\n\n## 4. Resultados por requisito\n\n\n<table>\n<caption>Tabla 3. Resultados de la verificación.</caption>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>MDR-SEC-001</td>\n<td>Revisión documental</td>\n<td>2026-05-23</td>\n<td>Conforme</td>\n<td>EV-MDR-834</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-002</td>\n<td>Revisión documental</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-MDR-486</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-003</td>\n<td>Revisión documental</td>\n<td>2026-05-24</td>\n<td>Conforme</td>\n<td>EV-MDR-509</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-004</td>\n<td>Revisión documental</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-005</td>\n<td>Revisión documental</td>\n<td>2026-04-23</td>\n<td>Conforme</td>\n<td>EV-MDR-596</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>MDR-SEC-006</td>\n<td>Análisis</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-MDR-184</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-007</td>\n<td>Análisis</td>\n<td>2026-05-23</td>\n<td>Conforme</td>\n<td>EV-MDR-736</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-008</td>\n<td>Revisión documental</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-MDR-283</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-009</td>\n<td>Inspección</td>\n<td>2026-06-04</td>\n<td>Conforme</td>\n<td>EV-MDR-868</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-010</td>\n<td>Revisión documental</td>\n<td>2026-05-02</td>\n<td>Conforme</td>\n<td>EV-MDR-978</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-011</td>\n<td>Revisión documental</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-MDR-618</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-012</td>\n<td>Revisión documental</td>\n<td>2026-05-24</td>\n<td>Conforme</td>\n<td>EV-MDR-696</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-013</td>\n<td>Prueba técnica</td>\n<td>2026-04-21</td>\n<td>No conforme</td>\n<td>EV-MDR-393</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>MDR-SEC-014</td>\n<td>Prueba técnica</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-MDR-442</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-015</td>\n<td>Inspección</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-MDR-707</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-016</td>\n<td>Revisión documental</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>EV-MDR-369</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-017</td>\n<td>Inspección</td>\n<td>2026-05-20</td>\n<td>Conforme</td>\n<td>EV-MDR-411</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-019</td>\n<td>Prueba técnica</td>\n<td>2026-05-27</td>\n<td>Conforme</td>\n<td>EV-MDR-798</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-020</td>\n<td>Inspección</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-MDR-427</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-021</td>\n<td>Prueba técnica</td>\n<td>2026-05-25</td>\n<td>Conforme</td>\n<td>EV-MDR-907</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-022</td>\n<td>Inspección</td>\n<td>2026-01-21</td>\n<td>Conforme</td>\n<td>EV-MDR-384</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-023</td>\n<td>Prueba técnica</td>\n<td>2026-05-15</td>\n<td>Conforme</td>\n<td>EV-MDR-138</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-024</td>\n<td>Inspección</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-MDR-334</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-025</td>\n<td>Revisión documental</td>\n<td>2026-05-24</td>\n<td>Conforme</td>\n<td>EV-MDR-924</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-026</td>\n<td>Revisión documental</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-MDR-356</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-027</td>\n<td>Prueba técnica</td>\n<td>2026-04-30</td>\n<td>Conforme</td>\n<td>EV-MDR-306</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-028</td>\n<td>Prueba técnica</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-MDR-934</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-029</td>\n<td>Revisión documental</td>\n<td>2026-05-20</td>\n<td>Conforme</td>\n<td>EV-MDR-606</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-030</td>\n<td>Inspección</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-MDR-836</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-031</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-MDR-260</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-032</td>\n<td>Revisión documental</td>\n<td>2026-05-27</td>\n<td>Conforme</td>\n<td>EV-MDR-408</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-033</td>\n<td>Revisión documental</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-MDR-460</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-034</td>\n<td>Prueba técnica</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-MDR-244</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-035</td>\n<td>Prueba técnica</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-MDR-119</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-036</td>\n<td>Inspección</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-MDR-540</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>MDR-SEC-037</td>\n<td>Revisión documental</td>\n<td>2026-06-04</td>\n<td>Conforme</td>\n<td>EV-MDR-981</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-038</td>\n<td>Prueba técnica</td>\n<td>2026-05-29</td>\n<td>Conforme</td>\n<td>EV-MDR-652</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-039</td>\n<td>Prueba técnica</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-MDR-305</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-040</td>\n<td>Prueba técnica</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-MDR-870</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-041</td>\n<td>Revisión documental</td>\n<td>2026-05-05</td>\n<td>Conforme</td>\n<td>EV-MDR-862</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-042</td>\n<td>Inspección</td>\n<td>2026-06-04</td>\n<td>Conforme</td>\n<td>EV-MDR-536</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-983</td>\n<td>Prueba técnica</td>\n<td>2026-04-30</td>\n<td>Conforme</td>\n<td>EV-MDR-234</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-043</td>\n<td>Prueba técnica</td>\n<td>2026-05-01</td>\n<td>Conforme</td>\n<td>EV-MDR-756</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-044</td>\n<td>Revisión documental</td>\n<td>2026-05-27</td>\n<td>No conforme</td>\n<td>EV-MDR-539</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>MDR-SEC-045</td>\n<td>Simulacro</td>\n<td>2026-05-05</td>\n<td>Conforme</td>\n<td>EV-MDR-915</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-047</td>\n<td>Simulacro</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-MDR-398</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-048</td>\n<td>Prueba técnica</td>\n<td>2026-06-04</td>\n<td>Conforme</td>\n<td>EV-MDR-452</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-049</td>\n<td>Revisión documental</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>EV-MDR-710</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-050</td>\n<td>Revisión documental</td>\n<td>2026-05-27</td>\n<td>Conforme</td>\n<td>EV-MDR-921</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-051</td>\n<td>Simulacro</td>\n<td>2026-05-20</td>\n<td>Conforme</td>\n<td>EV-MDR-223</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-053</td>\n<td>Revisión documental</td>\n<td>2026-05-11</td>\n<td>Conforme</td>\n<td>EV-MDR-579</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-054</td>\n<td>Revisión documental</td>\n<td>2026-05-20</td>\n<td>Conforme</td>\n<td>EV-MDR-911</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-055</td>\n<td>Revisión documental</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>EV-MDR-399</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-056</td>\n<td>Revisión documental</td>\n<td>2026-06-01</td>\n<td>Conforme</td>\n<td>EV-MDR-451</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-057</td>\n<td>Revisión documental</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-MDR-467</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-058</td>\n<td>Revisión documental</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-MDR-343</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-059</td>\n<td>Revisión documental</td>\n<td>2026-04-18</td>\n<td>Conforme</td>\n<td>EV-MDR-881</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-060</td>\n<td>Revisión documental</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-MDR-201</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-061</td>\n<td>Revisión documental</td>\n<td>2026-05-22</td>\n<td>Conforme</td>\n<td>EV-MDR-529</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-062</td>\n<td>Análisis</td>\n<td>2026-05-12</td>\n<td>Conforme</td>\n<td>EV-MDR-760</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-063</td>\n<td>Revisión documental</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-MDR-601</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-064</td>\n<td>Revisión documental</td>\n<td>2026-04-14</td>\n<td>Conforme</td>\n<td>EV-MDR-695</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-065</td>\n<td>Revisión documental</td>\n<td>2026-06-01</td>\n<td>Conforme</td>\n<td>EV-MDR-219</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-066</td>\n<td>Inspección</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>EV-MDR-571</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-067</td>\n<td>Revisión documental</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-MDR-728</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>MDR-SEC-068</td>\n<td>Revisión documental</td>\n<td>2026-05-17</td>\n<td>Conforme</td>\n<td>EV-MDR-576</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-069</td>\n<td>Prueba técnica</td>\n<td>2026-05-28</td>\n<td>Conforme</td>\n<td>EV-MDR-597</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-070</td>\n<td>Inspección</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-MDR-679</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-071</td>\n<td>Inspección</td>\n<td>2026-05-26</td>\n<td>Conforme</td>\n<td>EV-MDR-850</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-072</td>\n<td>Prueba técnica</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-MDR-840</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-073</td>\n<td>Inspección</td>\n<td>2026-05-04</td>\n<td>No conforme</td>\n<td>EV-MDR-406</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>MDR-SEC-074</td>\n<td>Prueba técnica</td>\n<td>2026-05-27</td>\n<td>Conforme</td>\n<td>EV-MDR-805</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-075</td>\n<td>Prueba técnica</td>\n<td>2026-05-30</td>\n<td>Conforme</td>\n<td>EV-MDR-135</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-076</td>\n<td>Prueba técnica</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-MDR-377</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-077</td>\n<td>Revisión documental</td>\n<td>2026-05-13</td>\n<td>Conforme</td>\n<td>EV-MDR-204</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-078</td>\n<td>Prueba técnica</td>\n<td>2026-04-13</td>\n<td>Conforme</td>\n<td>EV-MDR-666</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-079</td>\n<td>Revisión documental</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-MDR-477</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-080</td>\n<td>Prueba técnica</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-MDR-168</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-081</td>\n<td>Inspección</td>\n<td>2026-05-30</td>\n<td>Conforme</td>\n<td>EV-MDR-421</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-082</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-MDR-140</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-083</td>\n<td>Inspección</td>\n<td>2026-05-17</td>\n<td>Conforme</td>\n<td>EV-MDR-595</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-084</td>\n<td>Prueba técnica</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-MDR-821</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-085</td>\n<td>Inspección</td>\n<td>2026-05-25</td>\n<td>Conforme</td>\n<td>EV-MDR-854</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-086</td>\n<td>Revisión documental</td>\n<td>2026-04-30</td>\n<td>Conforme</td>\n<td>EV-MDR-913</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-087</td>\n<td>Simulacro</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-MDR-928</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-088</td>\n<td>Revisión documental</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-MDR-843</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-089</td>\n<td>Inspección</td>\n<td>2026-04-13</td>\n<td>Conforme</td>\n<td>EV-MDR-178</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-090</td>\n<td>Prueba técnica</td>\n<td>2026-05-13</td>\n<td>Conforme</td>\n<td>EV-MDR-708</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-091</td>\n<td>Revisión documental</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-MDR-256</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-092</td>\n<td>Inspección</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-MDR-925</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-093</td>\n<td>Prueba técnica</td>\n<td>2026-04-18</td>\n<td>Conforme</td>\n<td>EV-MDR-977</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-095</td>\n<td>Revisión documental</td>\n<td>2026-05-02</td>\n<td>Conforme</td>\n<td>EV-MDR-333</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-096</td>\n<td>Revisión documental</td>\n<td>2026-05-11</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-097</td>\n<td>Prueba técnica</td>\n<td>2026-05-15</td>\n<td>Conforme</td>\n<td>EV-MDR-338</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-098</td>\n<td>Prueba técnica</td>\n<td>2026-05-17</td>\n<td>Conforme</td>\n<td>EV-MDR-591</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-MDR v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>MDR-SEC-099</td>\n<td>Prueba técnica</td>\n<td>2026-05-28</td>\n<td>Conforme</td>\n<td>EV-MDR-209</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-100</td>\n<td>Revisión documental</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-MDR-762</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-101</td>\n<td>Prueba técnica</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>EV-MDR-179</td>\n<td>—</td>\n</tr>\n<tr>\n<td>MDR-SEC-102</td>\n<td>Revisión documental</td>\n<td>2026-05-09</td>\n<td>Conforme</td>\n<td>EV-MDR-336</td>\n<td>—</td>\n</tr>\n</table>\n\n\n## 5. Desviaciones\n\nCada resultado «No conforme» da lugar a una desviación con su acción correctiva.\n\n\n<table>\n<caption>Tabla 4. Desviaciones abiertas.</caption>\n<tr>\n<th>ID</th>\n<th>Requisito</th>\n<th>Descripción</th>\n<th>Responsable</th>\n<th>Fecha comprometida</th>\n</tr>\n<tr>\n<td>DSV-MDR-02</td>\n<td>MDR-SEC-073</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>G. Rivas</td>\n<td>2026-07-16</td>\n</tr>\n<tr>\n<td>DSV-MDR-03</td>\n<td>MDR-SEC-013</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>H. Salcedo</td>\n<td>2026-08-28</td>\n</tr>\n</table>\n\n\n## 6. Conclusión\n\nTodos los requisitos de seguridad del subsistema MDR han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.\n\nFin del documento IVS-SEC-MDR v1.0.\n\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema MDR definidos en SRS-SEC-MDR. Cada requisito se ha verificado con el método que le asigna la especificación.\nEl plan de verificación se aprobó el 2026-04-10 y la campaña finalizó el 2026-06-09. Todas las actividades de verificación se realizaron entre ambas fechas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Entorno y equipo de verificación",
+      "level": 1,
+      "page": 2,
+      "text": "Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros se realizaron con personal de operación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen de resultados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Resultados por requisito",
+      "level": 1,
+      "page": 2,
+      "text": "IVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nIVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nIVS-SEC-MDR v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Desviaciones",
+      "level": 1,
+      "page": 6,
+      "text": "Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 6,
+      "text": "Todos los requisitos de seguridad del subsistema MDR han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.\nFin del documento IVS-SEC-MDR v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6201,
+        "y0": 1.514,
+        "x1": 11.0841,
+        "y1": 2.9131
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "IVS-SEC-MDR"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de verificación"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.625,
+        "y0": 4.1687,
+        "x1": 11.0731,
+        "y1": 4.8837
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-03-06",
+          "Autor": "G. Rivas",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-06-19",
+          "Autor": "T. Herrero",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6199,
+        "y0": 5.4018,
+        "x1": 11.0903,
+        "y1": 6.3534
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "T. Herrero",
+          "Fecha": "2026-06-19"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-06-22"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-06-25"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Equipo de verificación.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6301,
+        "y0": 1.7801,
+        "x1": 11.0847,
+        "y1": 2.7176
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Persona"
+      ],
+      "rows": [
+        {
+          "Función": "Responsable de verificación",
+          "Persona": "V. Jurado"
+        },
+        {
+          "Función": "Ingeniero de pruebas",
+          "Persona": "X. Montiel"
+        },
+        {
+          "Función": "Representante de seguridad",
+          "Persona": "M. Arroyo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Responsable de verificación»",
+        "Tabla 1 (§2), «Ingeniero de pruebas»",
+        "Tabla 1 (§2), «Representante de seguridad»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Persona": "persona"
+      },
+      "typed_rows": [
+        {
+          "Persona": "V. Jurado"
+        },
+        {
+          "Persona": "X. Montiel"
+        },
+        {
+          "Persona": "M. Arroyo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Resumen de resultados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6294,
+        "y0": 4.2133,
+        "x1": 11.0718,
+        "y1": 5.1584
+      },
+      "regions": [],
+      "columns": [
+        "Resultado",
+        "Número de requisitos"
+      ],
+      "rows": [
+        {
+          "Resultado": "Conforme",
+          "Número de requisitos": "99"
+        },
+        {
+          "Resultado": "No conforme",
+          "Número de requisitos": "0"
+        },
+        {
+          "Resultado": "Total verificados",
+          "Número de requisitos": "99"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Conforme»",
+        "Tabla 2 (§3), «No conforme»",
+        "Tabla 2 (§3), «Total verificados»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Resultado": "texto",
+        "Número de requisitos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número de requisitos": 99.0
+        },
+        {
+          "Número de requisitos": 0.0
+        },
+        {
+          "Número de requisitos": 99.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Resultados de la verificación.",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6211,
+        "y0": 6.1404,
+        "x1": 11.0811,
+        "y1": 7.5332
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fecha",
+        "Resultado",
+        "Evidencia",
+        "Observaciones"
+      ],
+      "rows": [
+        {
+          "Requisito": "MDR-SEC-001",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-834",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-002",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-486",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-003",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-509",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-004",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-005",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-596",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-006",
+          "Método": "Análisis",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-184",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-007",
+          "Método": "Análisis",
+          "Fecha": "2026-05-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-736",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-008",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-283",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-009",
+          "Método": "Inspección",
+          "Fecha": "2026-06-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-868",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-010",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-978",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-011",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-618",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-012",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-696",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-013",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-21",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-MDR-393",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "MDR-SEC-014",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-442",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-015",
+          "Método": "Inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-707",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-016",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-369",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-017",
+          "Método": "Inspección",
+          "Fecha": "2026-05-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-411",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-019",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-798",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-020",
+          "Método": "Inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-427",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-021",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-907",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-022",
+          "Método": "Inspección",
+          "Fecha": "2026-01-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-384",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-023",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-138",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-024",
+          "Método": "Inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-334",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-025",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-924",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-026",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-356",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-027",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-306",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-028",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-934",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-029",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-606",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-030",
+          "Método": "Inspección",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-836",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-031",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-260",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-032",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-408",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-033",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-460",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-034",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-244",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-035",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-119",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-036",
+          "Método": "Inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-540",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-037",
+          "Método": "Revisión documental",
+          "Fecha": "2026-06-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-981",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-038",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-652",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-039",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-305",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-040",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-870",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-041",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-862",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-042",
+          "Método": "Inspección",
+          "Fecha": "2026-06-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-536",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-983",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-234",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-043",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-01",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-756",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-044",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-MDR-539",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "MDR-SEC-045",
+          "Método": "Simulacro",
+          "Fecha": "2026-05-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-915",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-047",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-398",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-048",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-06-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-452",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-049",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-710",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-050",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-921",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-051",
+          "Método": "Simulacro",
+          "Fecha": "2026-05-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-223",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-053",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-579",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-054",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-911",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-055",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-399",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-056",
+          "Método": "Revisión documental",
+          "Fecha": "2026-06-01",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-451",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-057",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-467",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-058",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-343",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-059",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-881",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-060",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-201",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-061",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-529",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-062",
+          "Método": "Análisis",
+          "Fecha": "2026-05-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-760",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-063",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-601",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-064",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-695",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-065",
+          "Método": "Revisión documental",
+          "Fecha": "2026-06-01",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-219",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-066",
+          "Método": "Inspección",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-571",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-067",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-728",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-068",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-576",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-069",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-597",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-070",
+          "Método": "Inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-679",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-071",
+          "Método": "Inspección",
+          "Fecha": "2026-05-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-850",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-072",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-840",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-073",
+          "Método": "Inspección",
+          "Fecha": "2026-05-04",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-MDR-406",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "MDR-SEC-074",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-805",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-075",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-135",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-076",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-377",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-077",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-204",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-078",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-666",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-079",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-477",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-080",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-168",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-081",
+          "Método": "Inspección",
+          "Fecha": "2026-05-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-421",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-082",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-140",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-083",
+          "Método": "Inspección",
+          "Fecha": "2026-05-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-595",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-084",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-821",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-085",
+          "Método": "Inspección",
+          "Fecha": "2026-05-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-854",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-086",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-913",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-087",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-928",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-088",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-843",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-089",
+          "Método": "Inspección",
+          "Fecha": "2026-04-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-178",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-090",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-708",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-091",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-256",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-092",
+          "Método": "Inspección",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-925",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-093",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-977",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-095",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-333",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-096",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-11",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-097",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-338",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-098",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-591",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-099",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-209",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-100",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-762",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-101",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-179",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "MDR-SEC-102",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-MDR-336",
+          "Observaciones": "—"
+        }
+      ],
+      "row_ids": [
+        "MDR-SEC-001",
+        "MDR-SEC-002",
+        "MDR-SEC-003",
+        "MDR-SEC-004",
+        "MDR-SEC-005",
+        "MDR-SEC-006",
+        "MDR-SEC-007",
+        "MDR-SEC-008",
+        "MDR-SEC-009",
+        "MDR-SEC-010",
+        "MDR-SEC-011",
+        "MDR-SEC-012",
+        "MDR-SEC-013",
+        "MDR-SEC-014",
+        "MDR-SEC-015",
+        "MDR-SEC-016",
+        "MDR-SEC-017",
+        "MDR-SEC-019",
+        "MDR-SEC-020",
+        "MDR-SEC-021",
+        "MDR-SEC-022",
+        "MDR-SEC-023",
+        "MDR-SEC-024",
+        "MDR-SEC-025",
+        "MDR-SEC-026",
+        "MDR-SEC-027",
+        "MDR-SEC-028",
+        "MDR-SEC-029",
+        "MDR-SEC-030",
+        "MDR-SEC-031",
+        "MDR-SEC-032",
+        "MDR-SEC-033",
+        "MDR-SEC-034",
+        "MDR-SEC-035",
+        "MDR-SEC-036",
+        "MDR-SEC-037",
+        "MDR-SEC-038",
+        "MDR-SEC-039",
+        "MDR-SEC-040",
+        "MDR-SEC-041",
+        "MDR-SEC-042",
+        "MDR-SEC-983",
+        "MDR-SEC-043",
+        "MDR-SEC-044",
+        "MDR-SEC-045",
+        "MDR-SEC-047",
+        "MDR-SEC-048",
+        "MDR-SEC-049",
+        "MDR-SEC-050",
+        "MDR-SEC-051",
+        "MDR-SEC-053",
+        "MDR-SEC-054",
+        "MDR-SEC-055",
+        "MDR-SEC-056",
+        "MDR-SEC-057",
+        "MDR-SEC-058",
+        "MDR-SEC-059",
+        "MDR-SEC-060",
+        "MDR-SEC-061",
+        "MDR-SEC-062",
+        "MDR-SEC-063",
+        "MDR-SEC-064",
+        "MDR-SEC-065",
+        "MDR-SEC-066",
+        "MDR-SEC-067",
+        "MDR-SEC-068",
+        "MDR-SEC-069",
+        "MDR-SEC-070",
+        "MDR-SEC-071",
+        "MDR-SEC-072",
+        "MDR-SEC-073",
+        "MDR-SEC-074",
+        "MDR-SEC-075",
+        "MDR-SEC-076",
+        "MDR-SEC-077",
+        "MDR-SEC-078",
+        "MDR-SEC-079",
+        "MDR-SEC-080",
+        "MDR-SEC-081",
+        "MDR-SEC-082",
+        "MDR-SEC-083",
+        "MDR-SEC-084",
+        "MDR-SEC-085",
+        "MDR-SEC-086",
+        "MDR-SEC-087",
+        "MDR-SEC-088",
+        "MDR-SEC-089",
+        "MDR-SEC-090",
+        "MDR-SEC-091",
+        "MDR-SEC-092",
+        "MDR-SEC-093",
+        "MDR-SEC-095",
+        "MDR-SEC-096",
+        "MDR-SEC-097",
+        "MDR-SEC-098",
+        "MDR-SEC-099",
+        "MDR-SEC-100",
+        "MDR-SEC-101",
+        "MDR-SEC-102"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), MDR-SEC-001",
+        "Tabla 3 (§4), MDR-SEC-002",
+        "Tabla 3 (§4), MDR-SEC-003",
+        "Tabla 3 (§4), MDR-SEC-004",
+        "Tabla 3 (§4), MDR-SEC-005",
+        "Tabla 3 (§4), MDR-SEC-006",
+        "Tabla 3 (§4), MDR-SEC-007",
+        "Tabla 3 (§4), MDR-SEC-008",
+        "Tabla 3 (§4), MDR-SEC-009",
+        "Tabla 3 (§4), MDR-SEC-010",
+        "Tabla 3 (§4), MDR-SEC-011",
+        "Tabla 3 (§4), MDR-SEC-012",
+        "Tabla 3 (§4), MDR-SEC-013",
+        "Tabla 3 (§4), MDR-SEC-014",
+        "Tabla 3 (§4), MDR-SEC-015",
+        "Tabla 3 (§4), MDR-SEC-016",
+        "Tabla 3 (§4), MDR-SEC-017",
+        "Tabla 3 (§4), MDR-SEC-019",
+        "Tabla 3 (§4), MDR-SEC-020",
+        "Tabla 3 (§4), MDR-SEC-021",
+        "Tabla 3 (§4), MDR-SEC-022",
+        "Tabla 3 (§4), MDR-SEC-023",
+        "Tabla 3 (§4), MDR-SEC-024",
+        "Tabla 3 (§4), MDR-SEC-025",
+        "Tabla 3 (§4), MDR-SEC-026",
+        "Tabla 3 (§4), MDR-SEC-027",
+        "Tabla 3 (§4), MDR-SEC-028",
+        "Tabla 3 (§4), MDR-SEC-029",
+        "Tabla 3 (§4), MDR-SEC-030",
+        "Tabla 3 (§4), MDR-SEC-031",
+        "Tabla 3 (§4), MDR-SEC-032",
+        "Tabla 3 (§4), MDR-SEC-033",
+        "Tabla 3 (§4), MDR-SEC-034",
+        "Tabla 3 (§4), MDR-SEC-035",
+        "Tabla 3 (§4), MDR-SEC-036",
+        "Tabla 3 (§4), MDR-SEC-037",
+        "Tabla 3 (§4), MDR-SEC-038",
+        "Tabla 3 (§4), MDR-SEC-039",
+        "Tabla 3 (§4), MDR-SEC-040",
+        "Tabla 3 (§4), MDR-SEC-041",
+        "Tabla 3 (§4), MDR-SEC-042",
+        "Tabla 3 (§4), MDR-SEC-983",
+        "Tabla 3 (§4), MDR-SEC-043",
+        "Tabla 3 (§4), MDR-SEC-044",
+        "Tabla 3 (§4), MDR-SEC-045",
+        "Tabla 3 (§4), MDR-SEC-047",
+        "Tabla 3 (§4), MDR-SEC-048",
+        "Tabla 3 (§4), MDR-SEC-049",
+        "Tabla 3 (§4), MDR-SEC-050",
+        "Tabla 3 (§4), MDR-SEC-051",
+        "Tabla 3 (§4), MDR-SEC-053",
+        "Tabla 3 (§4), MDR-SEC-054",
+        "Tabla 3 (§4), MDR-SEC-055",
+        "Tabla 3 (§4), MDR-SEC-056",
+        "Tabla 3 (§4), MDR-SEC-057",
+        "Tabla 3 (§4), MDR-SEC-058",
+        "Tabla 3 (§4), MDR-SEC-059",
+        "Tabla 3 (§4), MDR-SEC-060",
+        "Tabla 3 (§4), MDR-SEC-061",
+        "Tabla 3 (§4), MDR-SEC-062",
+        "Tabla 3 (§4), MDR-SEC-063",
+        "Tabla 3 (§4), MDR-SEC-064",
+        "Tabla 3 (§4), MDR-SEC-065",
+        "Tabla 3 (§4), MDR-SEC-066",
+        "Tabla 3 (§4), MDR-SEC-067",
+        "Tabla 3 (§4), MDR-SEC-068",
+        "Tabla 3 (§4), MDR-SEC-069",
+        "Tabla 3 (§4), MDR-SEC-070",
+        "Tabla 3 (§4), MDR-SEC-071",
+        "Tabla 3 (§4), MDR-SEC-072",
+        "Tabla 3 (§4), MDR-SEC-073",
+        "Tabla 3 (§4), MDR-SEC-074",
+        "Tabla 3 (§4), MDR-SEC-075",
+        "Tabla 3 (§4), MDR-SEC-076",
+        "Tabla 3 (§4), MDR-SEC-077",
+        "Tabla 3 (§4), MDR-SEC-078",
+        "Tabla 3 (§4), MDR-SEC-079",
+        "Tabla 3 (§4), MDR-SEC-080",
+        "Tabla 3 (§4), MDR-SEC-081",
+        "Tabla 3 (§4), MDR-SEC-082",
+        "Tabla 3 (§4), MDR-SEC-083",
+        "Tabla 3 (§4), MDR-SEC-084",
+        "Tabla 3 (§4), MDR-SEC-085",
+        "Tabla 3 (§4), MDR-SEC-086",
+        "Tabla 3 (§4), MDR-SEC-087",
+        "Tabla 3 (§4), MDR-SEC-088",
+        "Tabla 3 (§4), MDR-SEC-089",
+        "Tabla 3 (§4), MDR-SEC-090",
+        "Tabla 3 (§4), MDR-SEC-091",
+        "Tabla 3 (§4), MDR-SEC-092",
+        "Tabla 3 (§4), MDR-SEC-093",
+        "Tabla 3 (§4), MDR-SEC-095",
+        "Tabla 3 (§4), MDR-SEC-096",
+        "Tabla 3 (§4), MDR-SEC-097",
+        "Tabla 3 (§4), MDR-SEC-098",
+        "Tabla 3 (§4), MDR-SEC-099",
+        "Tabla 3 (§4), MDR-SEC-100",
+        "Tabla 3 (§4), MDR-SEC-101",
+        "Tabla 3 (§4), MDR-SEC-102"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 5,
+      "row_check": "ok 99/99",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "enumerado",
+        "Fecha": "fecha",
+        "Resultado": "estado",
+        "Evidencia": "texto",
+        "Observaciones": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "MDR-SEC-001",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-002",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-003",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-004",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-005",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-006",
+          "Método": "análisis",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-007",
+          "Método": "análisis",
+          "Fecha": "2026-05-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-008",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-009",
+          "Método": "inspección",
+          "Fecha": "2026-06-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-010",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-011",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-012",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-013",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-21",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-014",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-015",
+          "Método": "inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-016",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-017",
+          "Método": "inspección",
+          "Fecha": "2026-05-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-019",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-020",
+          "Método": "inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-021",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-022",
+          "Método": "inspección",
+          "Fecha": "2026-01-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-023",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-024",
+          "Método": "inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-025",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-026",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-027",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-028",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-029",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-030",
+          "Método": "inspección",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-031",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-032",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-033",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-034",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-035",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-036",
+          "Método": "inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-037",
+          "Método": "revisión documental",
+          "Fecha": "2026-06-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-038",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-039",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-040",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-041",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-042",
+          "Método": "inspección",
+          "Fecha": "2026-06-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-983",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-043",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-01",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-044",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-045",
+          "Método": "simulacro",
+          "Fecha": "2026-05-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-047",
+          "Método": "simulacro",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-048",
+          "Método": "prueba técnica",
+          "Fecha": "2026-06-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-049",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-050",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-051",
+          "Método": "simulacro",
+          "Fecha": "2026-05-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-053",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-054",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-055",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-056",
+          "Método": "revisión documental",
+          "Fecha": "2026-06-01",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-057",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-058",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-059",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-060",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-061",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-062",
+          "Método": "análisis",
+          "Fecha": "2026-05-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-063",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-064",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-065",
+          "Método": "revisión documental",
+          "Fecha": "2026-06-01",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-066",
+          "Método": "inspección",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-067",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-068",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-069",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-070",
+          "Método": "inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-071",
+          "Método": "inspección",
+          "Fecha": "2026-05-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-072",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-073",
+          "Método": "inspección",
+          "Fecha": "2026-05-04",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-074",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-075",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-076",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-077",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-078",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-079",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-080",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-081",
+          "Método": "inspección",
+          "Fecha": "2026-05-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-082",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-083",
+          "Método": "inspección",
+          "Fecha": "2026-05-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-084",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-085",
+          "Método": "inspección",
+          "Fecha": "2026-05-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-086",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-087",
+          "Método": "simulacro",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-088",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-089",
+          "Método": "inspección",
+          "Fecha": "2026-04-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-090",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-091",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-092",
+          "Método": "inspección",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-093",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-095",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-096",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-097",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-098",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-099",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-100",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-101",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "MDR-SEC-102",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-09",
+          "Resultado": "conforme"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Desviaciones abiertas.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6193,
+        "y0": 3.0533,
+        "x1": 11.0742,
+        "y1": 3.7663
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Requisito",
+        "Descripción",
+        "Responsable",
+        "Fecha comprometida"
+      ],
+      "rows": [
+        {
+          "ID": "DSV-MDR-02",
+          "Requisito": "MDR-SEC-073",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "G. Rivas",
+          "Fecha comprometida": "2026-07-16"
+        },
+        {
+          "ID": "DSV-MDR-03",
+          "Requisito": "MDR-SEC-013",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "H. Salcedo",
+          "Fecha comprometida": "2026-08-28"
+        }
+      ],
+      "row_ids": [
+        "MDR-SEC-073",
+        "MDR-SEC-013"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), MDR-SEC-073",
+        "Tabla 4 (§5), MDR-SEC-013"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 2/6",
+      "column_types": {
+        "ID": "texto",
+        "Requisito": "id",
+        "Descripción": "texto",
+        "Responsable": "persona",
+        "Fecha comprometida": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "MDR-SEC-073",
+          "Responsable": "G. Rivas",
+          "Fecha comprometida": "2026-07-16"
+        },
+        {
+          "Requisito": "MDR-SEC-013",
+          "Responsable": "H. Salcedo",
+          "Fecha comprometida": "2026-08-28"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "SRS-SEC-MDR",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "IVS-SEC-MDR",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§6",
+      "destino": "IVS-SEC-MDR",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "SRS-SEC-MDR"
+  ],
+  "known_ids": [
+    "MDR-SEC-001",
+    "MDR-SEC-002",
+    "MDR-SEC-003",
+    "MDR-SEC-004",
+    "MDR-SEC-005",
+    "MDR-SEC-006",
+    "MDR-SEC-007",
+    "MDR-SEC-008",
+    "MDR-SEC-009",
+    "MDR-SEC-010",
+    "MDR-SEC-011",
+    "MDR-SEC-012",
+    "MDR-SEC-013",
+    "MDR-SEC-014",
+    "MDR-SEC-015",
+    "MDR-SEC-016",
+    "MDR-SEC-017",
+    "MDR-SEC-019",
+    "MDR-SEC-020",
+    "MDR-SEC-021",
+    "MDR-SEC-022",
+    "MDR-SEC-023",
+    "MDR-SEC-024",
+    "MDR-SEC-025",
+    "MDR-SEC-026",
+    "MDR-SEC-027",
+    "MDR-SEC-028",
+    "MDR-SEC-029",
+    "MDR-SEC-030",
+    "MDR-SEC-031",
+    "MDR-SEC-032",
+    "MDR-SEC-033",
+    "MDR-SEC-034",
+    "MDR-SEC-035",
+    "MDR-SEC-036",
+    "MDR-SEC-037",
+    "MDR-SEC-038",
+    "MDR-SEC-039",
+    "MDR-SEC-040",
+    "MDR-SEC-041",
+    "MDR-SEC-042",
+    "MDR-SEC-043",
+    "MDR-SEC-044",
+    "MDR-SEC-045",
+    "MDR-SEC-047",
+    "MDR-SEC-048",
+    "MDR-SEC-049",
+    "MDR-SEC-050",
+    "MDR-SEC-051",
+    "MDR-SEC-053",
+    "MDR-SEC-054",
+    "MDR-SEC-055",
+    "MDR-SEC-056",
+    "MDR-SEC-057",
+    "MDR-SEC-058",
+    "MDR-SEC-059",
+    "MDR-SEC-060",
+    "MDR-SEC-061",
+    "MDR-SEC-062",
+    "MDR-SEC-063",
+    "MDR-SEC-064",
+    "MDR-SEC-065",
+    "MDR-SEC-066",
+    "MDR-SEC-067",
+    "MDR-SEC-068",
+    "MDR-SEC-069",
+    "MDR-SEC-070",
+    "MDR-SEC-071",
+    "MDR-SEC-072",
+    "MDR-SEC-073",
+    "MDR-SEC-074",
+    "MDR-SEC-075",
+    "MDR-SEC-076",
+    "MDR-SEC-077",
+    "MDR-SEC-078",
+    "MDR-SEC-079",
+    "MDR-SEC-080",
+    "MDR-SEC-081",
+    "MDR-SEC-082",
+    "MDR-SEC-083",
+    "MDR-SEC-084",
+    "MDR-SEC-085",
+    "MDR-SEC-086",
+    "MDR-SEC-087",
+    "MDR-SEC-088",
+    "MDR-SEC-089",
+    "MDR-SEC-090",
+    "MDR-SEC-091",
+    "MDR-SEC-092",
+    "MDR-SEC-093",
+    "MDR-SEC-095",
+    "MDR-SEC-096",
+    "MDR-SEC-097",
+    "MDR-SEC-098",
+    "MDR-SEC-099",
+    "MDR-SEC-100",
+    "MDR-SEC-101",
+    "MDR-SEC-102",
+    "MDR-SEC-983"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "G. Rivas",
+    "H. Salcedo",
+    "M. Arroyo",
+    "T. Herrero",
+    "V. Jurado",
+    "X. Montiel"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

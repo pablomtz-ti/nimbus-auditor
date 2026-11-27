@@ -1,0 +1,7 @@
+Mapea cada cabecera de tabla a uno de estos roles canónicos o null:
+{roles}
+
+Tablas (doc_code, table_ref, cabeceras):
+{tables}
+
+Devuelve SOLO JSON: {"items": [{"table_key": "...", "mapping": {"<cabecera>": "<rol o null>"}}]}

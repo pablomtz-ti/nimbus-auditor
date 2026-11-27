@@ -1,0 +1,656 @@
+<<PAGE 1>>
+Informe de Evaluación de Riesgos de Seguridad
+Servicio de identidad y accesos (IAM)
+Documento
+EVR-IAM
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de evaluación de riesgos
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-11-02
+Q. Echeverría
+Borrador inicial
+1.0
+2026-02-10
+Y. Navarro
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+Y. Navarro
+2026-02-10
+Revisado
+M. Arroyo (RSI)
+2026-02-13
+Aprobado
+E. Pascual (Dirección)
+2026-02-16
+1. Objeto y alcance
+Este informe recoge la evaluación de riesgos de seguridad de la información de: Servicio de identidad y accesos (IAM). Se ha realizado conforme a PR-SEC-025.
+EVR-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+Fecha de esta evaluación: 2026-02-10. Fecha de la evaluación anterior: 2023-07-15.
+2. Metodología
+El nivel de riesgo es el producto de la probabilidad (P, de 1 a 5) por el impacto en la seguridad operacional (I, de 1 a 5). Un valor igual o superior a 15 es Alto, entre 8
+y 14 es Medio y por debajo de 8 es Bajo. Los riesgos altos no se aceptan sin tratamiento. El riesgo residual se calcula con la probabilidad y el impacto previstos tras el
+tratamiento y nunca supera al inherente. El riesgo residual lo acepta la dirección.
+Tabla 1. Escalas de valoración.
+Valor
+Probabilidad
+Impacto en la seguridad operacional
+1
+Muy improbable
+Sin efecto
+2
+Improbable
+Molestia operativa
+3
+Posible
+Reducción de márgenes
+4
+Probable
+Reducción significativa de márgenes
+5
+Muy probable
+Pérdida de control o de separación
+3. Interfaces con otras organizaciones
+En esta evaluación no se han considerado las interfaces con otras organizaciones, por entenderse que sus riesgos corresponden a cada una de ellas.
+4. Inventario de activos
+Tabla 2. Activos evaluados.
+ID
+Activo
+Propietario
+Criticidad
+A-01
+Interfaz con terceros
+L. Zabala
+Alta
+A-02
+Registros de auditoría
+Q. Echeverría
+Alta
+A-03
+Cuentas privilegiadas
+K. Vidal
+Alta
+A-04
+Módulo criptográfico
+O. Cifuentes
+Alta
+A-05
+Estaciones de trabajo
+U. Iglesias
+Alta
+A-06
+Software de aplicación
+Q. Echeverría
+Alta
+A-07
+Cortafuegos
+W. Lara
+Alta
+EVR-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+ID
+Activo
+Propietario
+Criticidad
+A-08
+Base de datos
+F. Quiroga
+Media
+A-09
+Enlace de comunicaciones
+E. Pascual
+Alta
+A-10
+Documentación de diseño
+P. Domingo
+Media
+5. Registro de riesgos
+Tabla 3. Registro de riesgos.
+ID
+Activo
+Amenaza
+P
+I
+Nivel
+Tratamiento
+Responsable
+Plazo
+Estado
+P
+res.
+I
+res.
+Residual
+R-01
+Enlace de
+comunicaciones
+Interceptación
+1
+4
+Bajo
+Cifrado
+X. Montiel
+2026-04-23
+Planificado
+1
+3
+Bajo
+R-02
+Interfaz con terceros
+Código malicioso
+2
+5
+Medio
+Segmentación de red
+L. Zabala
+2026-05-07
+En curso
+1
+4
+Bajo
+R-03
+Base de datos
+Acceso no autorizado
+3
+5
+Alto
+Ninguno (riesgo asumido)
+F. Quiroga
+—
+—
+3
+5
+Alto
+R-04
+Interfaz con terceros
+Fallo de un proveedor
+1
+2
+Alto
+Cláusulas contractuales y
+auditoría
+J. Uriarte
+2026-05-02
+Planificado
+1
+1
+Bajo
+R-05
+Cuentas privilegiadas
+Acceso no autorizado
+5
+4
+Alto
+MFA y revisión de accesos
+U. Iglesias
+2026-03-23
+Planificado
+3
+2
+Bajo
+R-06
+Cuentas privilegiadas
+Error humano
+2
+2
+Bajo
+Formación
+R. Ferrer
+2026-04-03
+Planificado
+1
+1
+Bajo
+R-07
+Estaciones de trabajo
+Código malicioso
+2
+3
+Bajo
+Segmentación de red
+P. Domingo
+2026-03-02
+Planificado
+1
+2
+Bajo
+R-08
+Enlace de
+comunicaciones
+Interceptación
+1
+2
+Bajo
+Cifrado
+A. Ibarra
+2026-07-02
+En curso
+1
+2
+Bajo
+R-09
+Módulo criptográfico
+Interceptación
+1
+4
+Bajo
+Cifrado
+B. Lozano
+2026-05-28
+Planificado
+1
+3
+Bajo
+R-10
+Cortafuegos
+Denegación de servicio
+1
+2
+Bajo
+Redundancia
+P. Domingo
+2026-03-03
+Planificado
+1
+2
+Bajo
+R-11
+Interfaz con terceros
+Fallo de un proveedor
+3
+4
+Medio
+Cláusulas contractuales y
+auditoría
+M. Arroyo
+2026-06-18
+Planificado
+1
+3
+Bajo
+R-12
+Interfaz con terceros
+Código malicioso
+2
+4
+Medio
+Segmentación de red
+I. Tejada
+2026-04-25
+En curso
+1
+3
+Bajo
+R-13
+Registros de auditoría
+Pérdida de datos
+3
+4
+Medio
+Copias y prueba de
+restauración
+Z. Olmedo
+2026-04-06
+En curso
+1
+4
+Bajo
+R-14
+Documentación de
+diseño
+Manipulación de datos
+3
+4
+Medio
+Firma e integridad
+Q. Echeverría
+2026-04-21
+Planificado
+1
+3
+Bajo
+R-15
+Interfaz con terceros
+Fallo de un proveedor
+3
+4
+Medio
+Cláusulas contractuales y
+auditoría
+Z. Olmedo
+2026-04-29
+Planificado
+2
+4
+Medio
+EVR-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+ID
+Activo
+Amenaza
+P
+I
+Nivel
+Tratamiento
+Responsable
+Plazo
+Estado
+P
+res.
+I
+res.
+Residual
+R-16
+Software de aplicación
+Fallo de un proveedor
+4
+3
+Medio
+Cláusulas contractuales y
+auditoría
+Q. Echeverría
+2026-06-08
+Planificado
+2
+2
+Bajo
+R-17
+Cortafuegos
+Explotación de
+vulnerabilidad
+3
+3
+Medio
+Parcheo en plazo
+W. Lara
+2025-07-19
+Planificado
+1
+3
+Bajo
+R-18
+Estaciones de trabajo
+Código malicioso
+1
+3
+Bajo
+Segmentación de red
+A. Ibarra
+2026-03-28
+Planificado
+1
+3
+Bajo
+R-19
+Interfaz con terceros
+Código malicioso
+4
+4
+Medio
+Segmentación de red
+Z. Olmedo
+2026-06-03
+Planificado
+2
+2
+Bajo
+R-20
+Enlace de
+comunicaciones
+Fallo de un proveedor
+1
+3
+Bajo
+Cláusulas contractuales y
+auditoría
+B. Lozano
+2026-04-05
+En curso
+1
+2
+Bajo
+R-21
+Enlace de
+comunicaciones
+Denegación de servicio
+2
+2
+Bajo
+Redundancia
+P. Domingo
+2026-04-21
+Planificado
+1
+1
+Bajo
+R-22
+Cortafuegos
+Error humano
+1
+2
+Bajo
+Formación
+X. Montiel
+2026-04-14
+En curso
+1
+1
+Bajo
+R-23
+Software de aplicación
+Fallo de un proveedor
+4
+5
+Alto
+Cláusulas contractuales y
+auditoría
+X. Montiel
+2026-05-11
+En curso
+2
+3
+Bajo
+R-24
+Registros de auditoría
+Pérdida de datos
+4
+3
+Medio
+Copias y prueba de
+restauración
+Y. Navarro
+2026-06-16
+Planificado
+3
+2
+Bajo
+R-25
+Software de aplicación
+Manipulación de datos
+3
+2
+Bajo
+Firma e integridad
+X. Montiel
+2026-03-19
+En curso
+1
+1
+Bajo
+R-26
+Software de aplicación
+Código malicioso
+4
+3
+Medio
+Segmentación de red
+K. Vidal
+2026-05-30
+En curso
+2
+3
+Bajo
+R-27
+Enlace de
+comunicaciones
+Interceptación
+3
+3
+Medio
+Cifrado
+I. Tejada
+2026-06-25
+En curso
+2
+2
+Bajo
+R-28
+Documentación de
+diseño
+Pérdida de datos
+2
+5
+Medio
+Copias y prueba de
+restauración
+C. Medrano
+2026-06-06
+Planificado
+1
+5
+Bajo
+R-29
+Base de datos
+Acceso no autorizado
+1
+3
+Bajo
+MFA y revisión de accesos
+U. Iglesias
+2026-05-13
+Planificado
+1
+2
+Bajo
+R-30
+Software de aplicación
+Explotación de
+vulnerabilidad
+3
+2
+Bajo
+Parcheo en plazo
+A. Ibarra
+2026-04-23
+En curso
+1
+1
+Bajo
+R-31
+Estaciones de trabajo
+Acceso no autorizado
+3
+2
+Bajo
+MFA y revisión de accesos
+E. Pascual
+2026-06-10
+Planificado
+1
+1
+Bajo
+R-32
+Cortafuegos
+Explotación de
+vulnerabilidad
+1
+3
+Bajo
+Parcheo en plazo
+D. Ochoa
+2026-07-05
+Planificado
+1
+3
+Bajo
+R-33
+Enlace de
+comunicaciones
+Interceptación
+2
+2
+Bajo
+Cifrado
+P. Domingo
+2026-06-22
+En curso
+1
+1
+Bajo
+R-34
+Cortafuegos
+Denegación de servicio
+2
+5
+Medio
+Redundancia
+J. Uriarte
+2026-03-03
+Planificado
+1
+4
+Bajo
+6. Distribución de los riesgos
+EVR-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Tabla 4. Riesgos por nivel.
+Nivel
+Número de riesgos
+Alto
+1
+Medio
+14
+Bajo
+19
+Total
+34
+7. Aceptación del riesgo residual
+Tabla 5. Aceptación del riesgo residual.
+Ámbito
+Aceptado por
+Fecha
+Riesgos residuales de nivel Medio y Bajo
+Propietario del sistema
+2026-02-20
+Riesgos residuales de nivel Alto
+No se aceptan: requieren tratamiento adicional
+—
+Fin del documento EVR-IAM v1.0.
+EVR-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

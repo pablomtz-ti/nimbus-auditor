@@ -1,0 +1,2189 @@
+{
+  "doc_code": "IVS-SEC-C2L",
+  "doc_code_source": "portada",
+  "title": "Informe de Verificación de Seguridad Subsistema C2L — Enlace de Mando y Control",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de verificación",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.210",
+  "clausulas_declaradas": [
+    "IS.I.OR.210"
+  ],
+  "family": "06_verificacion",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": "C2L",
+  "doc_date": "2026-05-31",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-02-11",
+      "autor": "H. Salcedo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-05-25",
+      "autor": "F. Quiroga",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "F. Quiroga",
+      "fecha": "2026-05-25"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-05-28"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-05-31"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/06_verificacion/Doc_056_IVS-SEC-C2L_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_056_IVS-SEC-C2L_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "sha256": "ba05919e6732cf5382326ddac5e98651be3a1d15932021d00efb69b038c00884",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:37+00:00",
+    "seconds": 2.84,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1368,
+      "cambiados": 2
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"IVS-SEC-C2L v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Informe de Verificación de Seguridad Subsistema C2L - Enlace de Mando y Control\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>IVS-SEC-C2L</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de verificación</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-02-11</td>\n<td>H. Salcedo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-05-25</td>\n<td>F. Quiroga</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<td>Rol</td>\n<td>Nombre</td>\n<td>Fecha</td>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>F. Quiroga</td>\n<td>2026-05-25</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-05-28</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-05-31</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema C2L definidos en SRS-SEC-C2L. Cada requisito se ha verificado con\nel método que le asigna la especificación.\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-C2L v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nEl plan de verificación se aprobó el 2026-03-16 y la campaña finalizó el 2026-05-15. Todas las actividades de verificación se realizaron entre ambas fechas.\n\n\n## 2. Entorno y equipo de verificación\n\n\n<table>\n<caption>Tabla 1. Equipo de verificación.</caption>\n<tr>\n<th>Función</th>\n<th>Persona</th>\n</tr>\n<tr>\n<td>Responsable de verificación</td>\n<td>F. Quiroga</td>\n</tr>\n<tr>\n<td>Ingeniero de pruebas</td>\n<td>T. Herrero</td>\n</tr>\n<tr>\n<td>Representante de seguridad</td>\n<td>M. Arroyo</td>\n</tr>\n</table>\n\n\nLas pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros\nse realizaron con personal de operación.\n\n\n## 3. Resumen de resultados\n\n\n<table>\n<caption>Tabla 2. Resumen de resultados.</caption>\n<tr>\n<td>Resultado</td>\n<td>Número de requisitos</td>\n</tr>\n<tr>\n<td>Conforme</td>\n<td>95</td>\n</tr>\n<tr>\n<td>No conforme</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Total verificados</td>\n<td>95</td>\n</tr>\n</table>\n\n\n## 4. Resultados por requisito\n\n\n<table>\n<caption>Tabla 3. Resultados de la verificación.</caption>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>C2L-SEC-001</td>\n<td>Revisión documental</td>\n<td>2026-03-19</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-002</td>\n<td>Revisión documental</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>EV-C2L-566</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-003</td>\n<td>Revisión documental</td>\n<td>2026-03-19</td>\n<td>Conforme</td>\n<td>EV-C2L-142</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-004</td>\n<td>Revisión documental</td>\n<td>2026-04-12</td>\n<td>Conforme</td>\n<td>EV-C2L-731</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-005</td>\n<td>Revisión documental</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-C2L-479</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-C2L v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>C2L-SEC-006</td>\n<td>Análisis</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-C2L-670</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-007</td>\n<td>Análisis</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-C2L-641</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-008</td>\n<td>Revisión documental</td>\n<td>2026-03-27</td>\n<td>Conforme</td>\n<td>EV-C2L-319</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-009</td>\n<td>Inspección</td>\n<td>2026-03-29</td>\n<td>Conforme</td>\n<td>EV-C2L-220</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-010</td>\n<td>Análisis</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-C2L-528</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-011</td>\n<td>Revisión documental</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-C2L-757</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-012</td>\n<td>Análisis</td>\n<td>2026-05-03</td>\n<td>Conforme</td>\n<td>EV-C2L-606</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-013</td>\n<td>Prueba técnica</td>\n<td>2026-04-11</td>\n<td>Conforme</td>\n<td>EV-C2L-596</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-014</td>\n<td>Prueba técnica</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-C2L-655</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-015</td>\n<td>Inspección</td>\n<td>2026-05-09</td>\n<td>Conforme</td>\n<td>EV-C2L-403</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-016</td>\n<td>Inspección</td>\n<td>2026-04-18</td>\n<td>Conforme</td>\n<td>EV-C2L-688</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-017</td>\n<td>Revisión documental</td>\n<td>2026-05-09</td>\n<td>Conforme</td>\n<td>EV-C2L-487</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-018</td>\n<td>Prueba técnica</td>\n<td>2026-04-05</td>\n<td>Conforme</td>\n<td>EV-C2L-645</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-019</td>\n<td>Inspección</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-C2L-589</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-020</td>\n<td>Prueba técnica</td>\n<td>2026-04-13</td>\n<td>Conforme</td>\n<td>EV-C2L-211</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-021</td>\n<td>Inspección</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-C2L-687</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-023</td>\n<td>Inspección</td>\n<td>2026-03-27</td>\n<td>Conforme</td>\n<td>EV-C2L-712</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-024</td>\n<td>Revisión documental</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-C2L-746</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-025</td>\n<td>Revisión documental</td>\n<td>2026-05-02</td>\n<td>Conforme</td>\n<td>EV-C2L-580</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-026</td>\n<td>Prueba técnica</td>\n<td>2026-04-07</td>\n<td>Conforme</td>\n<td>EV-C2L-368</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-027</td>\n<td>Revisión documental</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-C2L-252</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-028</td>\n<td>Inspección</td>\n<td>2026-03-27</td>\n<td>Conforme</td>\n<td>EV-C2L-694</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-029</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-C2L-979</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-030</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-C2L-511</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-031</td>\n<td>Prueba técnica</td>\n<td>2026-03-26</td>\n<td>Conforme</td>\n<td>EV-C2L-295</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-032</td>\n<td>Inspección</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-C2L-170</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-033</td>\n<td>Revisión documental</td>\n<td>2026-03-19</td>\n<td>Conforme</td>\n<td>EV-C2L-461</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-034</td>\n<td>Prueba técnica</td>\n<td>2026-04-30</td>\n<td>Conforme</td>\n<td>EV-C2L-717</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-035</td>\n<td>Revisión documental</td>\n<td>2026-04-07</td>\n<td>Conforme</td>\n<td>EV-C2L-172</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-036</td>\n<td>Inspección</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-C2L-634</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-C2L v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>C2L-SEC-037</td>\n<td>Prueba técnica</td>\n<td>2026-03-28</td>\n<td>Conforme</td>\n<td>EV-C2L-454</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-038</td>\n<td>Revisión documental</td>\n<td>2026-04-08</td>\n<td>Conforme</td>\n<td>EV-C2L-500</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-039</td>\n<td>Simulacro</td>\n<td>2026-03-28</td>\n<td>Conforme</td>\n<td>EV-C2L-418</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-040</td>\n<td>Simulacro</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-C2L-284</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-041</td>\n<td>Revisión documental</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-C2L-648</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-042</td>\n<td>Revisión documental</td>\n<td>2026-03-21</td>\n<td>Conforme</td>\n<td>EV-C2L-805</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-043</td>\n<td>Simulacro</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-C2L-359</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-044</td>\n<td>Prueba técnica</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-C2L-102</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-046</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-C2L-594</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-047</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-C2L-658</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-048</td>\n<td>Revisión documental</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-C2L-384</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-049</td>\n<td>Revisión documental</td>\n<td>2026-05-09</td>\n<td>Conforme</td>\n<td>EV-C2L-178</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-050</td>\n<td>Revisión documental</td>\n<td>2026-03-29</td>\n<td>Conforme</td>\n<td>EV-C2L-410</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-051</td>\n<td>Revisión documental</td>\n<td>2026-04-08</td>\n<td>Conforme</td>\n<td>EV-C2L-818</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-052</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-C2L-374</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-053</td>\n<td>Revisión documental</td>\n<td>2026-04-24</td>\n<td>Conforme</td>\n<td>EV-C2L-527</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-054</td>\n<td>Revisión documental</td>\n<td>2026-04-30</td>\n<td>Conforme</td>\n<td>EV-C2L-600</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-055</td>\n<td>Revisión documental</td>\n<td>2026-04-23</td>\n<td>Conforme</td>\n<td>EV-C2L-879</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-056</td>\n<td>Revisión documental</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-C2L-474</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-057</td>\n<td>Revisión documental</td>\n<td>2026-03-20</td>\n<td>No conforme</td>\n<td>EV-C2L-986</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>C2L-SEC-058</td>\n<td>Revisión documental</td>\n<td>2026-03-20</td>\n<td>Conforme</td>\n<td>EV-C2L-782</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-059</td>\n<td>Análisis</td>\n<td>2026-05-03</td>\n<td>Conforme</td>\n<td>EV-C2L-988</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-060</td>\n<td>Revisión documental</td>\n<td>2026-04-05</td>\n<td>Conforme</td>\n<td>EV-C2L-735</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-062</td>\n<td>Revisión documental</td>\n<td>2026-04-12</td>\n<td>Conforme</td>\n<td>EV-C2L-608</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-063</td>\n<td>Revisión documental</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-C2L-163</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-064</td>\n<td>Inspección</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-C2L-935</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-065</td>\n<td>Revisión documental</td>\n<td>2026-03-21</td>\n<td>Conforme</td>\n<td>EV-C2L-815</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-066</td>\n<td>Prueba técnica</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-C2L-961</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-067</td>\n<td>Inspección</td>\n<td>2026-03-25</td>\n<td>Conforme</td>\n<td>EV-C2L-759</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-068</td>\n<td>Inspección</td>\n<td>2026-04-02</td>\n<td>Conforme</td>\n<td>EV-C2L-441</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\nIVS-SEC-C2L v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>C2L-SEC-935</td>\n<td>Prueba técnica</td>\n<td>2026-04-05</td>\n<td>Conforme</td>\n<td>EV-C2L-484</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-069</td>\n<td>Prueba técnica</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-C2L-943</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-070</td>\n<td>Inspección</td>\n<td>2026-03-31</td>\n<td>Conforme</td>\n<td>EV-C2L-482</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-071</td>\n<td>Inspección</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-C2L-891</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-072</td>\n<td>Prueba técnica</td>\n<td>2026-04-29</td>\n<td>Conforme</td>\n<td>EV-C2L-467</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-073</td>\n<td>Prueba técnica</td>\n<td>2026-03-25</td>\n<td>Conforme</td>\n<td>EV-C2L-144</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-074</td>\n<td>Prueba técnica</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-C2L-753</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-075</td>\n<td>Revisión documental</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-077</td>\n<td>Prueba técnica</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-C2L-173</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-078</td>\n<td>Inspección</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-C2L-506</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-079</td>\n<td>Revisión documental</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-C2L-593</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-080</td>\n<td>Inspección</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-C2L-905</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-081</td>\n<td>Prueba técnica</td>\n<td>2026-05-06</td>\n<td>No conforme</td>\n<td>EV-C2L-161</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>C2L-SEC-082</td>\n<td>Prueba técnica</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-C2L-139</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-083</td>\n<td>Simulacro</td>\n<td>2026-03-23</td>\n<td>Conforme</td>\n<td>EV-C2L-632</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-085</td>\n<td>Revisión documental</td>\n<td>2026-04-12</td>\n<td>Conforme</td>\n<td>EV-C2L-152</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-086</td>\n<td>Inspección</td>\n<td>2026-04-07</td>\n<td>Conforme</td>\n<td>EV-C2L-478</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-087</td>\n<td>Inspección</td>\n<td>2026-04-11</td>\n<td>Conforme</td>\n<td>EV-C2L-874</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-088</td>\n<td>Prueba técnica</td>\n<td>2026-03-22</td>\n<td>Conforme</td>\n<td>EV-C2L-647</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-089</td>\n<td>Revisión documental</td>\n<td>2026-01-05</td>\n<td>Conforme</td>\n<td>EV-C2L-878</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-090</td>\n<td>Inspección</td>\n<td>2026-04-03</td>\n<td>Conforme</td>\n<td>EV-C2L-286</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-091</td>\n<td>Prueba técnica</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-C2L-526</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-092</td>\n<td>Revisión documental</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-C2L-485</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-093</td>\n<td>Revisión documental</td>\n<td>2026-05-02</td>\n<td>No conforme</td>\n<td>EV-C2L-107</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>C2L-SEC-094</td>\n<td>Prueba técnica</td>\n<td>2026-03-23</td>\n<td>Conforme</td>\n<td>EV-C2L-571</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-095</td>\n<td>Revisión documental</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-C2L-488</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-096</td>\n<td>Prueba técnica</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-C2L-611</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-097</td>\n<td>Prueba técnica</td>\n<td>2026-04-13</td>\n<td>Conforme</td>\n<td>EV-C2L-443</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-098</td>\n<td>Simulacro</td>\n<td>2026-04-21</td>\n<td>Conforme</td>\n<td>EV-C2L-519</td>\n<td>—</td>\n</tr>\n<tr>\n<td>C2L-SEC-099</td>\n<td>Revisión documental</td>\n<td>2026-04-03</td>\n<td>Conforme</td>\n<td>EV-C2L-396</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-C2L v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 5. Desviaciones\n\nCada resultado «No conforme» da lugar a una desviación con su acción correctiva.\n\n\n<table>\n<caption>Tabla 4. Desviaciones abiertas.</caption>\n<tr>\n<th>ID</th>\n<th>Requisito</th>\n<th>Descripción</th>\n<th>Responsable</th>\n<th>Fecha comprometida</th>\n</tr>\n<tr>\n<td>DSV-C2L-01</td>\n<td>C2L-SEC-081</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>Y. Navarro</td>\n<td>2026-06-21</td>\n</tr>\n<tr>\n<td>DSV-C2L-02</td>\n<td>C2L-SEC-057</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>F. Quiroga</td>\n<td>2026-06-20</td>\n</tr>\n<tr>\n<td>DSV-C2L-03</td>\n<td>C2L-SEC-093</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>W. Lara</td>\n<td>2026-07-14</td>\n</tr>\n</table>\n\n\n## 6. Conclusión\n\nLa verificación del subsistema C2L es conforme con desviaciones. La entrada en servicio queda condicionada al cierre de las desviaciones abiertas y a la aceptación\ndel riesgo residual por la dirección.\n\nFin del documento IVS-SEC-C2L v1.0.\n\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema C2L definidos en SRS-SEC-C2L. Cada requisito se ha verificado con el método que le asigna la especificación.\nEl plan de verificación se aprobó el 2026-03-16 y la campaña finalizó el 2026-05-15. Todas las actividades de verificación se realizaron entre ambas fechas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Entorno y equipo de verificación",
+      "level": 1,
+      "page": 2,
+      "text": "Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros se realizaron con personal de operación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen de resultados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Resultados por requisito",
+      "level": 1,
+      "page": 2,
+      "text": "IVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nIVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nIVS-SEC-C2L v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Desviaciones",
+      "level": 1,
+      "page": 6,
+      "text": "Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 6,
+      "text": "La verificación del subsistema C2L es conforme con desviaciones. La entrada en servicio queda condicionada al cierre de las desviaciones abiertas y a la aceptación del riesgo residual por la dirección.\nFin del documento IVS-SEC-C2L v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6192,
+        "y0": 1.5141,
+        "x1": 11.0835,
+        "y1": 2.913
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "IVS-SEC-C2L"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de verificación"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6248,
+        "y0": 4.1687,
+        "x1": 11.0729,
+        "y1": 4.8841
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-02-11",
+          "Autor": "H. Salcedo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-05-25",
+          "Autor": "F. Quiroga",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6205,
+        "y0": 5.402,
+        "x1": 11.0908,
+        "y1": 6.3535
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "F. Quiroga",
+          "Fecha": "2026-05-25"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-05-28"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-05-31"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Equipo de verificación.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.631,
+        "y0": 1.7801,
+        "x1": 11.0845,
+        "y1": 2.7176
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Persona"
+      ],
+      "rows": [
+        {
+          "Función": "Responsable de verificación",
+          "Persona": "F. Quiroga"
+        },
+        {
+          "Función": "Ingeniero de pruebas",
+          "Persona": "T. Herrero"
+        },
+        {
+          "Función": "Representante de seguridad",
+          "Persona": "M. Arroyo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Responsable de verificación»",
+        "Tabla 1 (§2), «Ingeniero de pruebas»",
+        "Tabla 1 (§2), «Representante de seguridad»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Persona": "persona"
+      },
+      "typed_rows": [
+        {
+          "Persona": "F. Quiroga"
+        },
+        {
+          "Persona": "T. Herrero"
+        },
+        {
+          "Persona": "M. Arroyo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Resumen de resultados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6302,
+        "y0": 4.2134,
+        "x1": 11.0719,
+        "y1": 5.1583
+      },
+      "regions": [],
+      "columns": [
+        "Resultado",
+        "Número de requisitos"
+      ],
+      "rows": [
+        {
+          "Resultado": "Conforme",
+          "Número de requisitos": "95"
+        },
+        {
+          "Resultado": "No conforme",
+          "Número de requisitos": "0"
+        },
+        {
+          "Resultado": "Total verificados",
+          "Número de requisitos": "95"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Conforme»",
+        "Tabla 2 (§3), «No conforme»",
+        "Tabla 2 (§3), «Total verificados»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Resultado": "texto",
+        "Número de requisitos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número de requisitos": 95.0
+        },
+        {
+          "Número de requisitos": 0.0
+        },
+        {
+          "Número de requisitos": 95.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Resultados de la verificación.",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.621,
+        "y0": 6.1401,
+        "x1": 11.0811,
+        "y1": 7.5335
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fecha",
+        "Resultado",
+        "Evidencia",
+        "Observaciones"
+      ],
+      "rows": [
+        {
+          "Requisito": "C2L-SEC-001",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-002",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-566",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-003",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-142",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-004",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-731",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-005",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-479",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-006",
+          "Método": "Análisis",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-670",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-007",
+          "Método": "Análisis",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-641",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-008",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-319",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-009",
+          "Método": "Inspección",
+          "Fecha": "2026-03-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-220",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-010",
+          "Método": "Análisis",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-528",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-011",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-757",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-012",
+          "Método": "Análisis",
+          "Fecha": "2026-05-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-606",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-013",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-596",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-014",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-655",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-015",
+          "Método": "Inspección",
+          "Fecha": "2026-05-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-403",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-016",
+          "Método": "Inspección",
+          "Fecha": "2026-04-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-688",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-017",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-487",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-018",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-645",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-019",
+          "Método": "Inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-589",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-020",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-211",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-021",
+          "Método": "Inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-687",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-023",
+          "Método": "Inspección",
+          "Fecha": "2026-03-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-712",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-024",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-746",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-025",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-580",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-026",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-368",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-027",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-252",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-028",
+          "Método": "Inspección",
+          "Fecha": "2026-03-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-694",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-029",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-979",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-030",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-511",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-031",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-295",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-032",
+          "Método": "Inspección",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-170",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-033",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-461",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-034",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-717",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-035",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-172",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-036",
+          "Método": "Inspección",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-634",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-037",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-454",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-038",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-500",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-039",
+          "Método": "Simulacro",
+          "Fecha": "2026-03-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-418",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-040",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-284",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-041",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-648",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-042",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-805",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-043",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-359",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-044",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-102",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-046",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-594",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-047",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-658",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-048",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-384",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-049",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-178",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-050",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-410",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-051",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-818",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-052",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-374",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-053",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-527",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-054",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-30",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-600",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-055",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-879",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-056",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-474",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-057",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-C2L-986",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "C2L-SEC-058",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-782",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-059",
+          "Método": "Análisis",
+          "Fecha": "2026-05-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-988",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-060",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-735",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-062",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-608",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-063",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-163",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-064",
+          "Método": "Inspección",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-935",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-065",
+          "Método": "Revisión documental",
+          "Fecha": "2026-03-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-815",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-066",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-961",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-067",
+          "Método": "Inspección",
+          "Fecha": "2026-03-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-759",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-068",
+          "Método": "Inspección",
+          "Fecha": "2026-04-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-441",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-935",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-484",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-069",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-943",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-070",
+          "Método": "Inspección",
+          "Fecha": "2026-03-31",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-482",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-071",
+          "Método": "Inspección",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-891",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-072",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-467",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-073",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-144",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-074",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-753",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-075",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-077",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-173",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-078",
+          "Método": "Inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-506",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-079",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-593",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-080",
+          "Método": "Inspección",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-905",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-081",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-06",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-C2L-161",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "C2L-SEC-082",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-139",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-083",
+          "Método": "Simulacro",
+          "Fecha": "2026-03-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-632",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-085",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-152",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-086",
+          "Método": "Inspección",
+          "Fecha": "2026-04-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-478",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-087",
+          "Método": "Inspección",
+          "Fecha": "2026-04-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-874",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-088",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-647",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-089",
+          "Método": "Revisión documental",
+          "Fecha": "2026-01-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-878",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-090",
+          "Método": "Inspección",
+          "Fecha": "2026-04-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-286",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-091",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-526",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-092",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-485",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-093",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-C2L-107",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "C2L-SEC-094",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-03-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-571",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-095",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-488",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-096",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-611",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-097",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-443",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-098",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-519",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "C2L-SEC-099",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-C2L-396",
+          "Observaciones": "—"
+        }
+      ],
+      "row_ids": [
+        "C2L-SEC-001",
+        "C2L-SEC-002",
+        "C2L-SEC-003",
+        "C2L-SEC-004",
+        "C2L-SEC-005",
+        "C2L-SEC-006",
+        "C2L-SEC-007",
+        "C2L-SEC-008",
+        "C2L-SEC-009",
+        "C2L-SEC-010",
+        "C2L-SEC-011",
+        "C2L-SEC-012",
+        "C2L-SEC-013",
+        "C2L-SEC-014",
+        "C2L-SEC-015",
+        "C2L-SEC-016",
+        "C2L-SEC-017",
+        "C2L-SEC-018",
+        "C2L-SEC-019",
+        "C2L-SEC-020",
+        "C2L-SEC-021",
+        "C2L-SEC-023",
+        "C2L-SEC-024",
+        "C2L-SEC-025",
+        "C2L-SEC-026",
+        "C2L-SEC-027",
+        "C2L-SEC-028",
+        "C2L-SEC-029",
+        "C2L-SEC-030",
+        "C2L-SEC-031",
+        "C2L-SEC-032",
+        "C2L-SEC-033",
+        "C2L-SEC-034",
+        "C2L-SEC-035",
+        "C2L-SEC-036",
+        "C2L-SEC-037",
+        "C2L-SEC-038",
+        "C2L-SEC-039",
+        "C2L-SEC-040",
+        "C2L-SEC-041",
+        "C2L-SEC-042",
+        "C2L-SEC-043",
+        "C2L-SEC-044",
+        "C2L-SEC-046",
+        "C2L-SEC-047",
+        "C2L-SEC-048",
+        "C2L-SEC-049",
+        "C2L-SEC-050",
+        "C2L-SEC-051",
+        "C2L-SEC-052",
+        "C2L-SEC-053",
+        "C2L-SEC-054",
+        "C2L-SEC-055",
+        "C2L-SEC-056",
+        "C2L-SEC-057",
+        "C2L-SEC-058",
+        "C2L-SEC-059",
+        "C2L-SEC-060",
+        "C2L-SEC-062",
+        "C2L-SEC-063",
+        "C2L-SEC-064",
+        "C2L-SEC-065",
+        "C2L-SEC-066",
+        "C2L-SEC-067",
+        "C2L-SEC-068",
+        "C2L-SEC-935",
+        "C2L-SEC-069",
+        "C2L-SEC-070",
+        "C2L-SEC-071",
+        "C2L-SEC-072",
+        "C2L-SEC-073",
+        "C2L-SEC-074",
+        "C2L-SEC-075",
+        "C2L-SEC-077",
+        "C2L-SEC-078",
+        "C2L-SEC-079",
+        "C2L-SEC-080",
+        "C2L-SEC-081",
+        "C2L-SEC-082",
+        "C2L-SEC-083",
+        "C2L-SEC-085",
+        "C2L-SEC-086",
+        "C2L-SEC-087",
+        "C2L-SEC-088",
+        "C2L-SEC-089",
+        "C2L-SEC-090",
+        "C2L-SEC-091",
+        "C2L-SEC-092",
+        "C2L-SEC-093",
+        "C2L-SEC-094",
+        "C2L-SEC-095",
+        "C2L-SEC-096",
+        "C2L-SEC-097",
+        "C2L-SEC-098",
+        "C2L-SEC-099"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), C2L-SEC-001",
+        "Tabla 3 (§4), C2L-SEC-002",
+        "Tabla 3 (§4), C2L-SEC-003",
+        "Tabla 3 (§4), C2L-SEC-004",
+        "Tabla 3 (§4), C2L-SEC-005",
+        "Tabla 3 (§4), C2L-SEC-006",
+        "Tabla 3 (§4), C2L-SEC-007",
+        "Tabla 3 (§4), C2L-SEC-008",
+        "Tabla 3 (§4), C2L-SEC-009",
+        "Tabla 3 (§4), C2L-SEC-010",
+        "Tabla 3 (§4), C2L-SEC-011",
+        "Tabla 3 (§4), C2L-SEC-012",
+        "Tabla 3 (§4), C2L-SEC-013",
+        "Tabla 3 (§4), C2L-SEC-014",
+        "Tabla 3 (§4), C2L-SEC-015",
+        "Tabla 3 (§4), C2L-SEC-016",
+        "Tabla 3 (§4), C2L-SEC-017",
+        "Tabla 3 (§4), C2L-SEC-018",
+        "Tabla 3 (§4), C2L-SEC-019",
+        "Tabla 3 (§4), C2L-SEC-020",
+        "Tabla 3 (§4), C2L-SEC-021",
+        "Tabla 3 (§4), C2L-SEC-023",
+        "Tabla 3 (§4), C2L-SEC-024",
+        "Tabla 3 (§4), C2L-SEC-025",
+        "Tabla 3 (§4), C2L-SEC-026",
+        "Tabla 3 (§4), C2L-SEC-027",
+        "Tabla 3 (§4), C2L-SEC-028",
+        "Tabla 3 (§4), C2L-SEC-029",
+        "Tabla 3 (§4), C2L-SEC-030",
+        "Tabla 3 (§4), C2L-SEC-031",
+        "Tabla 3 (§4), C2L-SEC-032",
+        "Tabla 3 (§4), C2L-SEC-033",
+        "Tabla 3 (§4), C2L-SEC-034",
+        "Tabla 3 (§4), C2L-SEC-035",
+        "Tabla 3 (§4), C2L-SEC-036",
+        "Tabla 3 (§4), C2L-SEC-037",
+        "Tabla 3 (§4), C2L-SEC-038",
+        "Tabla 3 (§4), C2L-SEC-039",
+        "Tabla 3 (§4), C2L-SEC-040",
+        "Tabla 3 (§4), C2L-SEC-041",
+        "Tabla 3 (§4), C2L-SEC-042",
+        "Tabla 3 (§4), C2L-SEC-043",
+        "Tabla 3 (§4), C2L-SEC-044",
+        "Tabla 3 (§4), C2L-SEC-046",
+        "Tabla 3 (§4), C2L-SEC-047",
+        "Tabla 3 (§4), C2L-SEC-048",
+        "Tabla 3 (§4), C2L-SEC-049",
+        "Tabla 3 (§4), C2L-SEC-050",
+        "Tabla 3 (§4), C2L-SEC-051",
+        "Tabla 3 (§4), C2L-SEC-052",
+        "Tabla 3 (§4), C2L-SEC-053",
+        "Tabla 3 (§4), C2L-SEC-054",
+        "Tabla 3 (§4), C2L-SEC-055",
+        "Tabla 3 (§4), C2L-SEC-056",
+        "Tabla 3 (§4), C2L-SEC-057",
+        "Tabla 3 (§4), C2L-SEC-058",
+        "Tabla 3 (§4), C2L-SEC-059",
+        "Tabla 3 (§4), C2L-SEC-060",
+        "Tabla 3 (§4), C2L-SEC-062",
+        "Tabla 3 (§4), C2L-SEC-063",
+        "Tabla 3 (§4), C2L-SEC-064",
+        "Tabla 3 (§4), C2L-SEC-065",
+        "Tabla 3 (§4), C2L-SEC-066",
+        "Tabla 3 (§4), C2L-SEC-067",
+        "Tabla 3 (§4), C2L-SEC-068",
+        "Tabla 3 (§4), C2L-SEC-935",
+        "Tabla 3 (§4), C2L-SEC-069",
+        "Tabla 3 (§4), C2L-SEC-070",
+        "Tabla 3 (§4), C2L-SEC-071",
+        "Tabla 3 (§4), C2L-SEC-072",
+        "Tabla 3 (§4), C2L-SEC-073",
+        "Tabla 3 (§4), C2L-SEC-074",
+        "Tabla 3 (§4), C2L-SEC-075",
+        "Tabla 3 (§4), C2L-SEC-077",
+        "Tabla 3 (§4), C2L-SEC-078",
+        "Tabla 3 (§4), C2L-SEC-079",
+        "Tabla 3 (§4), C2L-SEC-080",
+        "Tabla 3 (§4), C2L-SEC-081",
+        "Tabla 3 (§4), C2L-SEC-082",
+        "Tabla 3 (§4), C2L-SEC-083",
+        "Tabla 3 (§4), C2L-SEC-085",
+        "Tabla 3 (§4), C2L-SEC-086",
+        "Tabla 3 (§4), C2L-SEC-087",
+        "Tabla 3 (§4), C2L-SEC-088",
+        "Tabla 3 (§4), C2L-SEC-089",
+        "Tabla 3 (§4), C2L-SEC-090",
+        "Tabla 3 (§4), C2L-SEC-091",
+        "Tabla 3 (§4), C2L-SEC-092",
+        "Tabla 3 (§4), C2L-SEC-093",
+        "Tabla 3 (§4), C2L-SEC-094",
+        "Tabla 3 (§4), C2L-SEC-095",
+        "Tabla 3 (§4), C2L-SEC-096",
+        "Tabla 3 (§4), C2L-SEC-097",
+        "Tabla 3 (§4), C2L-SEC-098",
+        "Tabla 3 (§4), C2L-SEC-099"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 4,
+      "row_check": "ok 95/95",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "enumerado",
+        "Fecha": "fecha",
+        "Resultado": "estado",
+        "Evidencia": "texto",
+        "Observaciones": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "C2L-SEC-001",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-002",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-003",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-004",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-005",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-006",
+          "Método": "análisis",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-007",
+          "Método": "análisis",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-008",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-009",
+          "Método": "inspección",
+          "Fecha": "2026-03-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-010",
+          "Método": "análisis",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-011",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-012",
+          "Método": "análisis",
+          "Fecha": "2026-05-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-013",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-014",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-015",
+          "Método": "inspección",
+          "Fecha": "2026-05-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-016",
+          "Método": "inspección",
+          "Fecha": "2026-04-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-017",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-018",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-019",
+          "Método": "inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-020",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-021",
+          "Método": "inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-023",
+          "Método": "inspección",
+          "Fecha": "2026-03-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-024",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-025",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-026",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-027",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-028",
+          "Método": "inspección",
+          "Fecha": "2026-03-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-029",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-030",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-031",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-032",
+          "Método": "inspección",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-033",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-034",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-035",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-036",
+          "Método": "inspección",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-037",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-038",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-039",
+          "Método": "simulacro",
+          "Fecha": "2026-03-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-040",
+          "Método": "simulacro",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-041",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-042",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-043",
+          "Método": "simulacro",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-044",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-046",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-047",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-048",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-049",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-050",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-051",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-052",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-053",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-054",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-30",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-055",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-056",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-057",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-058",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-059",
+          "Método": "análisis",
+          "Fecha": "2026-05-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-060",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-062",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-063",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-064",
+          "Método": "inspección",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-065",
+          "Método": "revisión documental",
+          "Fecha": "2026-03-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-066",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-067",
+          "Método": "inspección",
+          "Fecha": "2026-03-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-068",
+          "Método": "inspección",
+          "Fecha": "2026-04-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-935",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-069",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-070",
+          "Método": "inspección",
+          "Fecha": "2026-03-31",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-071",
+          "Método": "inspección",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-072",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-29",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-073",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-074",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-075",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-077",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-078",
+          "Método": "inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-079",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-080",
+          "Método": "inspección",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-081",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-06",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-082",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-083",
+          "Método": "simulacro",
+          "Fecha": "2026-03-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-085",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-086",
+          "Método": "inspección",
+          "Fecha": "2026-04-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-087",
+          "Método": "inspección",
+          "Fecha": "2026-04-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-088",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-089",
+          "Método": "revisión documental",
+          "Fecha": "2026-01-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-090",
+          "Método": "inspección",
+          "Fecha": "2026-04-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-091",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-092",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-093",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-094",
+          "Método": "prueba técnica",
+          "Fecha": "2026-03-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-095",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-096",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-097",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-098",
+          "Método": "simulacro",
+          "Fecha": "2026-04-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "C2L-SEC-099",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-03",
+          "Resultado": "conforme"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Desviaciones abiertas.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6221,
+        "y0": 1.6577,
+        "x1": 11.0778,
+        "y1": 2.5987
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Requisito",
+        "Descripción",
+        "Responsable",
+        "Fecha comprometida"
+      ],
+      "rows": [
+        {
+          "ID": "DSV-C2L-01",
+          "Requisito": "C2L-SEC-081",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "Y. Navarro",
+          "Fecha comprometida": "2026-06-21"
+        },
+        {
+          "ID": "DSV-C2L-02",
+          "Requisito": "C2L-SEC-057",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "F. Quiroga",
+          "Fecha comprometida": "2026-06-20"
+        },
+        {
+          "ID": "DSV-C2L-03",
+          "Requisito": "C2L-SEC-093",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "W. Lara",
+          "Fecha comprometida": "2026-07-14"
+        }
+      ],
+      "row_ids": [
+        "C2L-SEC-081",
+        "C2L-SEC-057",
+        "C2L-SEC-093"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), C2L-SEC-081",
+        "Tabla 4 (§5), C2L-SEC-057",
+        "Tabla 4 (§5), C2L-SEC-093"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 3/3",
+      "column_types": {
+        "ID": "texto",
+        "Requisito": "id",
+        "Descripción": "texto",
+        "Responsable": "persona",
+        "Fecha comprometida": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "C2L-SEC-081",
+          "Responsable": "Y. Navarro",
+          "Fecha comprometida": "2026-06-21"
+        },
+        {
+          "Requisito": "C2L-SEC-057",
+          "Responsable": "F. Quiroga",
+          "Fecha comprometida": "2026-06-20"
+        },
+        {
+          "Requisito": "C2L-SEC-093",
+          "Responsable": "W. Lara",
+          "Fecha comprometida": "2026-07-14"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "SRS-SEC-C2L",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "IVS-SEC-C2L",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§6",
+      "destino": "IVS-SEC-C2L",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "SRS-SEC-C2L"
+  ],
+  "known_ids": [
+    "C2L-SEC-001",
+    "C2L-SEC-002",
+    "C2L-SEC-003",
+    "C2L-SEC-004",
+    "C2L-SEC-005",
+    "C2L-SEC-006",
+    "C2L-SEC-007",
+    "C2L-SEC-008",
+    "C2L-SEC-009",
+    "C2L-SEC-010",
+    "C2L-SEC-011",
+    "C2L-SEC-012",
+    "C2L-SEC-013",
+    "C2L-SEC-014",
+    "C2L-SEC-015",
+    "C2L-SEC-016",
+    "C2L-SEC-017",
+    "C2L-SEC-018",
+    "C2L-SEC-019",
+    "C2L-SEC-020",
+    "C2L-SEC-021",
+    "C2L-SEC-023",
+    "C2L-SEC-024",
+    "C2L-SEC-025",
+    "C2L-SEC-026",
+    "C2L-SEC-027",
+    "C2L-SEC-028",
+    "C2L-SEC-029",
+    "C2L-SEC-030",
+    "C2L-SEC-031",
+    "C2L-SEC-032",
+    "C2L-SEC-033",
+    "C2L-SEC-034",
+    "C2L-SEC-035",
+    "C2L-SEC-036",
+    "C2L-SEC-037",
+    "C2L-SEC-038",
+    "C2L-SEC-039",
+    "C2L-SEC-040",
+    "C2L-SEC-041",
+    "C2L-SEC-042",
+    "C2L-SEC-043",
+    "C2L-SEC-044",
+    "C2L-SEC-046",
+    "C2L-SEC-047",
+    "C2L-SEC-048",
+    "C2L-SEC-049",
+    "C2L-SEC-050",
+    "C2L-SEC-051",
+    "C2L-SEC-052",
+    "C2L-SEC-053",
+    "C2L-SEC-054",
+    "C2L-SEC-055",
+    "C2L-SEC-056",
+    "C2L-SEC-057",
+    "C2L-SEC-058",
+    "C2L-SEC-059",
+    "C2L-SEC-060",
+    "C2L-SEC-062",
+    "C2L-SEC-063",
+    "C2L-SEC-064",
+    "C2L-SEC-065",
+    "C2L-SEC-066",
+    "C2L-SEC-067",
+    "C2L-SEC-068",
+    "C2L-SEC-069",
+    "C2L-SEC-070",
+    "C2L-SEC-071",
+    "C2L-SEC-072",
+    "C2L-SEC-073",
+    "C2L-SEC-074",
+    "C2L-SEC-075",
+    "C2L-SEC-077",
+    "C2L-SEC-078",
+    "C2L-SEC-079",
+    "C2L-SEC-080",
+    "C2L-SEC-081",
+    "C2L-SEC-082",
+    "C2L-SEC-083",
+    "C2L-SEC-085",
+    "C2L-SEC-086",
+    "C2L-SEC-087",
+    "C2L-SEC-088",
+    "C2L-SEC-089",
+    "C2L-SEC-090",
+    "C2L-SEC-091",
+    "C2L-SEC-092",
+    "C2L-SEC-093",
+    "C2L-SEC-094",
+    "C2L-SEC-095",
+    "C2L-SEC-096",
+    "C2L-SEC-097",
+    "C2L-SEC-098",
+    "C2L-SEC-099",
+    "C2L-SEC-935"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "F. Quiroga",
+    "H. Salcedo",
+    "M. Arroyo",
+    "T. Herrero",
+    "W. Lara",
+    "Y. Navarro"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

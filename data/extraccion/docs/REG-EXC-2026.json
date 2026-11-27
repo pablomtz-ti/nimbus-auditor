@@ -1,0 +1,1772 @@
+{
+  "doc_code": "REG-EXC-2026",
+  "doc_code_source": "portada",
+  "title": "Registro de Excepciones de Seguridad Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro operativo",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .210",
+  "clausulas_declaradas": [
+    "IS.I.OR.200",
+    "IS.I.OR.210"
+  ],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-18",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-07-03",
+      "autor": "W. Lara",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-12",
+      "autor": "O. Cifuentes",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "O. Cifuentes",
+      "fecha": "2026-10-12"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-10-15"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-10-18"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/05_registros_operativos/Doc_050_REG-EXC-2026_registro_de_excepciones_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_050_REG-EXC-2026_registro_de_excepciones_de_seguridad_SINTETICO.pdf",
+  "sha256": "3bb42234a3fab212950f1036d8b70a3f5aff7b5f393b85c98d55d9df47832a61",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:34+00:00",
+    "seconds": 2.76,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1296,
+      "cambiados": 2,
+      "columnas_separadas": 3
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"REG-EXC-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Registro de Excepciones de Seguridad Segmento terrestre NIMBUS-GCS - ejercicio 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>REG-EXC-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro operativo</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-07-03</td>\n<td>W. Lara</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-12</td>\n<td>O. Cifuentes</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<td colspan=\"2\">Rol Nombre</td>\n<td>Fecha</td>\n</tr>\n<tr>\n<td colspan=\"2\">Elaborado O. Cifuentes</td>\n<td>2026-10-12</td>\n</tr>\n<tr>\n<td colspan=\"2\">Revisado M. Arroyo (RSI)</td>\n<td>2026-10-15</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-10-18</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento es el registro de excepciones a los requisitos de seguridad de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029.\nFecha de corte del registro: 2026-09-30.\n\n<!-- PageNumber=\"Página 1 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-EXC-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nEl RSI en el periodo es M. Arroyo.\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Registro de excepciones.</caption>\n<tr>\n<th>ID</th>\n<th>Sistema</th>\n<th>Requisito exceptuado</th>\n<th>Solicitante</th>\n<th>Aprobador</th>\n<th>Aprobación</th>\n<th>Vigente hasta</th>\n<th>Medida compensatoria</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>EXC- 001</td>\n<td>C2L</td>\n<td>Bloqueo de sesión</td>\n<td>N. Zamora</td>\n<td>M. Arroyo</td>\n<td>2025-08-11</td>\n<td>2025-12-07</td>\n<td>Revisión semanal de registros</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 002</td>\n<td>MDR</td>\n<td>Registro centralizado</td>\n<td>E. Hidalgo</td>\n<td>M. Arroyo</td>\n<td>2025-08-22</td>\n<td>2026-02-11</td>\n<td>Monitorización adicional</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 003</td>\n<td>TLM</td>\n<td>Rotación de claves</td>\n<td>C. Izquierdo</td>\n<td>M. Arroyo</td>\n<td>2025-09-01</td>\n<td>2026-02-18</td>\n<td>Monitorización adicional</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 004</td>\n<td>OPC</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>O. Soler</td>\n<td>M. Arroyo</td>\n<td>2025-09-18</td>\n<td>2026-09-02</td>\n<td>Revisión semanal de registros</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 005</td>\n<td>XIG</td>\n<td>Componente sin soporte</td>\n<td>V. Lozano</td>\n<td>M. Arroyo</td>\n<td>2025-09-22</td>\n<td>2026-05-16</td>\n<td>Aislamiento de red reforzado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 006</td>\n<td>SUS</td>\n<td>Cifrado en reposo</td>\n<td>S. Rubio</td>\n<td>M. Arroyo</td>\n<td>2025-09-24</td>\n<td>2026-05-09</td>\n<td>Restricción horaria</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 007</td>\n<td>XIG</td>\n<td>Parcheo en plazo</td>\n<td>V. Esteban</td>\n<td>M. Arroyo</td>\n<td>2025-09-27</td>\n<td>2026-06-29</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 008</td>\n<td>SLM</td>\n<td>Bloqueo de sesión</td>\n<td>O. Pardo</td>\n<td>M. Arroyo</td>\n<td>2025-10-03</td>\n<td>2026-05-03</td>\n<td>Aislamiento de red reforzado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 009</td>\n<td>OPC</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>E. Hidalgo</td>\n<td>M. Arroyo</td>\n<td>2025-10-11</td>\n<td>2026-09-02</td>\n<td>Revisión semanal de registros</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 010</td>\n<td>C2L</td>\n<td>Componente sin soporte</td>\n<td>V. Valle</td>\n<td>M. Arroyo</td>\n<td>2025-10-20</td>\n<td>2026-03-26</td>\n<td>Restricción horaria</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 011</td>\n<td>C2L</td>\n<td>Componente sin soporte</td>\n<td>V. Navas</td>\n<td>M. Arroyo</td>\n<td>2025-10-29</td>\n<td>2026-03-22</td>\n<td>Aislamiento de red reforzado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 012</td>\n<td>MDR</td>\n<td>Cifrado en reposo</td>\n<td>O. Vega</td>\n<td>M. Arroyo</td>\n<td>2025-11-08</td>\n<td>2026-08-11</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 013</td>\n<td>TLM</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>I. Lozano</td>\n<td>M. Arroyo</td>\n<td>2025-11-13</td>\n<td>2026-06-12</td>\n<td>Revisión semanal de registros</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 014</td>\n<td>C2L</td>\n<td>Parcheo en plazo</td>\n<td>E. Arias</td>\n<td>M. Arroyo</td>\n<td>2025-11-15</td>\n<td>2026-05-04</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 015</td>\n<td>C2L</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>N. Vega</td>\n<td>N. Vega</td>\n<td>2025-11-16</td>\n<td>2026-10-12</td>\n<td>Revisión semanal de registros</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 5\" -->\n<!-- PageBreak -->\n\nREG-EXC-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Sistema</th>\n<th>Requisito exceptuado</th>\n<th>Solicitante</th>\n<th>Aprobador</th>\n<th>Aprobación</th>\n<th>Vigente hasta</th>\n<th>Medida compensatoria</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>EXC- 016</td>\n<td>SLM</td>\n<td>Bloqueo de sesión</td>\n<td>R. Cano</td>\n<td>M. Arroyo</td>\n<td>2025-11-28</td>\n<td>2026-11-23</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 017</td>\n<td>RMG</td>\n<td>Cifrado en reposo</td>\n<td>I. Jaén</td>\n<td>M. Arroyo</td>\n<td>2025-12-10</td>\n<td>2026-05-08</td>\n<td>Revisión semanal de registros</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 018</td>\n<td>MPS</td>\n<td>Bloqueo de sesión</td>\n<td>V. Delgado</td>\n<td>M. Arroyo</td>\n<td>2025-12-17</td>\n<td>2026-09-15</td>\n<td>Aislamiento de red reforzado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 019</td>\n<td>TLM</td>\n<td>Registro centralizado</td>\n<td>H. Campos</td>\n<td>M. Arroyo</td>\n<td>2025-12-21</td>\n<td>2026-08-29</td>\n<td>Monitorización adicional</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 020</td>\n<td>OPC</td>\n<td>Cifrado en reposo</td>\n<td>N. Franco</td>\n<td>M. Arroyo</td>\n<td>2025-12-24</td>\n<td>2026-05-29</td>\n<td>Restricción horaria</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 021</td>\n<td>SUS</td>\n<td>Bloqueo de sesión</td>\n<td>J. Otero</td>\n<td>M. Arroyo</td>\n<td>2025-12-28</td>\n<td>2026-04-29</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 022</td>\n<td>MPS</td>\n<td>Copia fuera de línea</td>\n<td>F. Lozano</td>\n<td>M. Arroyo</td>\n<td>2026-01-02</td>\n<td>Indefinida</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 023</td>\n<td>MPS</td>\n<td>Componente sin soporte</td>\n<td>E. Bravo</td>\n<td>M. Arroyo</td>\n<td>2026-01-08</td>\n<td>2026-09-06</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 024</td>\n<td>SLM</td>\n<td>Parcheo en plazo</td>\n<td>E. Hidalgo</td>\n<td>M. Arroyo</td>\n<td>2026-01-24</td>\n<td>2026-11-08</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 025</td>\n<td>SLM</td>\n<td>Rotación de claves</td>\n<td>T. Arias</td>\n<td>M. Arroyo</td>\n<td>2026-01-26</td>\n<td>2026-08-28</td>\n<td>Monitorización adicional</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 026</td>\n<td>MPS</td>\n<td>Rotación de claves</td>\n<td>B. Valle</td>\n<td>M. Arroyo</td>\n<td>2026-01-27</td>\n<td>2026-08-12</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 027</td>\n<td>MPS</td>\n<td>Segmentación de red</td>\n<td>I. Abad</td>\n<td>M. Arroyo</td>\n<td>2026-01-30</td>\n<td>2026-12-26</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 028</td>\n<td>C2L</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>V. Sanz</td>\n<td>M. Arroyo</td>\n<td>2026-02-05</td>\n<td>2026-08-09</td>\n<td>Revisión semanal de registros</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 029</td>\n<td>C2L</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>B. Mora</td>\n<td>M. Arroyo</td>\n<td>2026-02-24</td>\n<td>2026-11-18</td>\n<td>Revisión semanal de registros</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 030</td>\n<td>OPC</td>\n<td>Copia fuera de línea</td>\n<td>J. Ortega</td>\n<td>M. Arroyo</td>\n<td>2026-02-26</td>\n<td>2026-12-12</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 031</td>\n<td>TLM</td>\n<td>Registro centralizado</td>\n<td>G. Mora</td>\n<td>M. Arroyo</td>\n<td>2026-02-27</td>\n<td>2026-11-22</td>\n<td>Monitorización adicional</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 032</td>\n<td>XIG</td>\n<td>Registro centralizado</td>\n<td>A. Prieto</td>\n<td>M. Arroyo</td>\n<td>2026-03-05</td>\n<td>2029-09-16</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 033</td>\n<td>MDR</td>\n<td>Registro centralizado</td>\n<td>V. Luna</td>\n<td>M. Arroyo</td>\n<td>2026-03-11</td>\n<td>2027-01-19</td>\n<td>Monitorización adicional</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 5\" -->\n<!-- PageBreak -->\n\nREG-EXC-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Sistema</th>\n<th>Requisito exceptuado</th>\n<th>Solicitante</th>\n<th>Aprobador</th>\n<th>Aprobación</th>\n<th>Vigente hasta</th>\n<th>Medida compensatoria</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>EXC- 034</td>\n<td>RMG</td>\n<td>Segmentación de red</td>\n<td>N. Franco</td>\n<td>M. Arroyo</td>\n<td>2026-03-20</td>\n<td>2027-03-07</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 035</td>\n<td>MPS</td>\n<td>Copia fuera de línea</td>\n<td>E. Gallego</td>\n<td>M. Arroyo</td>\n<td>2026-03-21</td>\n<td>2026-11-22</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 036</td>\n<td>OPC</td>\n<td>Componente sin soporte</td>\n<td>B. Quintana</td>\n<td>M. Arroyo</td>\n<td>2026-03-30</td>\n<td>2026-09-03</td>\n<td>Restricción horaria</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 037</td>\n<td>IAM</td>\n<td>Copia fuera de línea</td>\n<td>E. Gallego</td>\n<td>M. Arroyo</td>\n<td>2026-04-01</td>\n<td>2026-07-26</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 038</td>\n<td>OPC</td>\n<td>Parcheo en plazo</td>\n<td>B. Aguirre</td>\n<td>M. Arroyo</td>\n<td>2026-04-08</td>\n<td>2026-11-26</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 039</td>\n<td>SUS</td>\n<td>Componente sin soporte</td>\n<td>I. Lozano</td>\n<td>M. Arroyo</td>\n<td>2026-04-11</td>\n<td>2026-08-20</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 040</td>\n<td>MDR</td>\n<td>Rotación de claves</td>\n<td>T. Trujillo</td>\n<td>M. Arroyo</td>\n<td>2026-04-16</td>\n<td>2027-02-06</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 041</td>\n<td>SLM</td>\n<td>Bloqueo de sesión</td>\n<td>S. Rubio</td>\n<td>M. Arroyo</td>\n<td>2026-04-16</td>\n<td>2026-09-30</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 042</td>\n<td>SLM</td>\n<td>Parcheo en plazo</td>\n<td>D. Trujillo</td>\n<td>M. Arroyo</td>\n<td>2026-04-17</td>\n<td>2026-09-10</td>\n<td>Monitorización adicional</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 043</td>\n<td>SLM</td>\n<td>Bloqueo de sesión</td>\n<td>I. Soler</td>\n<td>M. Arroyo</td>\n<td>2026-04-23</td>\n<td>2026-08-05</td>\n<td>Monitorización adicional</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 044</td>\n<td>OPC</td>\n<td>Cifrado en reposo</td>\n<td>I. Flores</td>\n<td>M. Arroyo</td>\n<td>2026-04-25</td>\n<td>2026-08-29</td>\n<td>Acceso supervisado</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>EXC- 045</td>\n<td>SUS</td>\n<td>Copia fuera de línea</td>\n<td>N. Bravo</td>\n<td>M. Arroyo</td>\n<td>2026-05-16</td>\n<td>2029-08-02</td>\n<td>Revisión semanal de registros</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 046</td>\n<td>IAM</td>\n<td>Registro centralizado</td>\n<td>T. Urbano</td>\n<td>M. Arroyo</td>\n<td>2026-05-18</td>\n<td>2027-01-10</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 047</td>\n<td>C2L</td>\n<td>Componente sin soporte</td>\n<td>G. Franco</td>\n<td>T. Díez</td>\n<td>2026-05-19</td>\n<td>2026-10-21</td>\n<td>Revisión semanal de registros</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 048</td>\n<td>SLM</td>\n<td>Copia fuera de línea</td>\n<td>S. Luna</td>\n<td>M. Arroyo</td>\n<td>2026-05-27</td>\n<td>2026-12-13</td>\n<td>Monitorización adicional</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 049</td>\n<td>MPS</td>\n<td>Parcheo en plazo</td>\n<td>B. Cano</td>\n<td>M. Arroyo</td>\n<td>2026-06-26</td>\n<td>2026-12-30</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 050</td>\n<td>SUS</td>\n<td>Parcheo en plazo</td>\n<td>D. Gil</td>\n<td>M. Arroyo</td>\n<td>2026-06-29</td>\n<td>2027-01-11</td>\n<td>Restricción horaria</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 051</td>\n<td>IAM</td>\n<td>Parcheo en plazo</td>\n<td>B. Mora</td>\n<td>M. Arroyo</td>\n<td>2026-07-03</td>\n<td>2027-06-26</td>\n<td>Monitorización adicional</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-EXC-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Sistema</th>\n<th>Requisito exceptuado</th>\n<th>Solicitante</th>\n<th>Aprobador</th>\n<th>Aprobación</th>\n<th>Vigente hasta</th>\n<th>Medida compensatoria</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>EXC- 052</td>\n<td>IAM</td>\n<td>MFA en acceso de mantenimiento</td>\n<td>P. Guerrero</td>\n<td>M. Arroyo</td>\n<td>2026-07-03</td>\n<td>2027-04-11</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 053</td>\n<td>RMG</td>\n<td>Parcheo en plazo</td>\n<td>A. Esteban</td>\n<td>A. Esteban</td>\n<td>2026-07-15</td>\n<td>2027-03-16</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 054</td>\n<td>IAM</td>\n<td>Segmentación de red</td>\n<td>F. Delgado</td>\n<td>M. Arroyo</td>\n<td>2026-07-24</td>\n<td>2026-12-16</td>\n<td>Monitorización adicional</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 055</td>\n<td>MPS</td>\n<td>Rotación de claves</td>\n<td>P. Yáñez</td>\n<td>M. Arroyo</td>\n<td>2026-07-27</td>\n<td>2027-05-21</td>\n<td>Restricción horaria</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 056</td>\n<td>SLM</td>\n<td>Segmentación de red</td>\n<td>D. Herrera</td>\n<td>M. Arroyo</td>\n<td>2026-07-30</td>\n<td>2027-06-02</td>\n<td>Monitorización adicional</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 057</td>\n<td>SUS</td>\n<td>Copia fuera de línea</td>\n<td>E. Hidalgo</td>\n<td>M. Arroyo</td>\n<td>2026-08-03</td>\n<td>2027-05-04</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 058</td>\n<td>SLM</td>\n<td>Cifrado en reposo</td>\n<td>R. Arias</td>\n<td>R. Cano</td>\n<td>2026-08-04</td>\n<td>2027-07-27</td>\n<td>Revisión semanal de registros</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 059</td>\n<td>RMG</td>\n<td>Segmentación de red</td>\n<td>A. Hidalgo</td>\n<td>M. Arroyo</td>\n<td>2026-08-15</td>\n<td>2027-07-16</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 060</td>\n<td>SUS</td>\n<td>Parcheo en plazo</td>\n<td>D. Luna</td>\n<td>M. Arroyo</td>\n<td>2026-08-16</td>\n<td>2026-11-09</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 061</td>\n<td>IAM</td>\n<td>Segmentación de red</td>\n<td>O. Izquierdo</td>\n<td>M. Arroyo</td>\n<td>2026-08-26</td>\n<td>2027-04-18</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 062</td>\n<td>C2L</td>\n<td>Bloqueo de sesión</td>\n<td>E. Arias</td>\n<td>M. Arroyo</td>\n<td>2026-08-29</td>\n<td>2027-03-24</td>\n<td>Acceso supervisado</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>EXC- 063</td>\n<td>OPC</td>\n<td>Segmentación de red</td>\n<td>M. Prieto</td>\n<td>M. Arroyo</td>\n<td>2026-09-07</td>\n<td>2027-02-03</td>\n<td>Aislamiento de red reforzado</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\nFin del documento REG-EXC-2026 v1.0.\n\n<!-- PageNumber=\"Página 5 de 5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento es el registro de excepciones a los requisitos de seguridad de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029. Fecha de corte del registro: 2026-09-30.\nEl RSI en el periodo es M. Arroyo.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "REG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-EXC-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nFin del documento REG-EXC-2026 v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6196,
+        "y0": 1.5131,
+        "x1": 11.084,
+        "y1": 2.913
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-EXC-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro operativo"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6242,
+        "y0": 4.1685,
+        "x1": 11.073,
+        "y1": 4.8847
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-07-03",
+          "Autor": "W. Lara",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Autor": "O. Cifuentes",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6191,
+        "y0": 5.4026,
+        "x1": 11.0899,
+        "y1": 6.3539
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "O. Cifuentes",
+          "Fecha": "2026-10-12"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-10-15"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-10-18"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Registro de excepciones.",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6147,
+        "y0": 1.7835,
+        "x1": 11.0801,
+        "y1": 7.6034
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Sistema",
+        "Requisito exceptuado",
+        "Solicitante",
+        "Aprobador",
+        "Aprobación",
+        "Vigente hasta",
+        "Medida compensatoria",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "EXC-001",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "N. Zamora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-08-11",
+          "Vigente hasta": "2025-12-07",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-002",
+          "Sistema": "MDR",
+          "Requisito exceptuado": "Registro centralizado",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-08-22",
+          "Vigente hasta": "2026-02-11",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-003",
+          "Sistema": "TLM",
+          "Requisito exceptuado": "Rotación de claves",
+          "Solicitante": "C. Izquierdo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-01",
+          "Vigente hasta": "2026-02-18",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-004",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "O. Soler",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-18",
+          "Vigente hasta": "2026-09-02",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-005",
+          "Sistema": "XIG",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "V. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-22",
+          "Vigente hasta": "2026-05-16",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-006",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Cifrado en reposo",
+          "Solicitante": "S. Rubio",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-24",
+          "Vigente hasta": "2026-05-09",
+          "Medida compensatoria": "Restricción horaria",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-007",
+          "Sistema": "XIG",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "V. Esteban",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-27",
+          "Vigente hasta": "2026-06-29",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-008",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "O. Pardo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-03",
+          "Vigente hasta": "2026-05-03",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-009",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-11",
+          "Vigente hasta": "2026-09-02",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-010",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "V. Valle",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-20",
+          "Vigente hasta": "2026-03-26",
+          "Medida compensatoria": "Restricción horaria",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-011",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "V. Navas",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-29",
+          "Vigente hasta": "2026-03-22",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-012",
+          "Sistema": "MDR",
+          "Requisito exceptuado": "Cifrado en reposo",
+          "Solicitante": "O. Vega",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-08",
+          "Vigente hasta": "2026-08-11",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-013",
+          "Sistema": "TLM",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "I. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-13",
+          "Vigente hasta": "2026-06-12",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-014",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "E. Arias",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-15",
+          "Vigente hasta": "2026-05-04",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-015",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "N. Vega",
+          "Aprobador": "N. Vega",
+          "Aprobación": "2025-11-16",
+          "Vigente hasta": "2026-10-12",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-016",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "R. Cano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-28",
+          "Vigente hasta": "2026-11-23",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-017",
+          "Sistema": "RMG",
+          "Requisito exceptuado": "Cifrado en reposo",
+          "Solicitante": "I. Jaén",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-10",
+          "Vigente hasta": "2026-05-08",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-018",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "V. Delgado",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-17",
+          "Vigente hasta": "2026-09-15",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-019",
+          "Sistema": "TLM",
+          "Requisito exceptuado": "Registro centralizado",
+          "Solicitante": "H. Campos",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-21",
+          "Vigente hasta": "2026-08-29",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-020",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "Cifrado en reposo",
+          "Solicitante": "N. Franco",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-24",
+          "Vigente hasta": "2026-05-29",
+          "Medida compensatoria": "Restricción horaria",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-021",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "J. Otero",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-28",
+          "Vigente hasta": "2026-04-29",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-022",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "F. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-02",
+          "Vigente hasta": "Indefinida",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-023",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "E. Bravo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-08",
+          "Vigente hasta": "2026-09-06",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-024",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-24",
+          "Vigente hasta": "2026-11-08",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-025",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Rotación de claves",
+          "Solicitante": "T. Arias",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-26",
+          "Vigente hasta": "2026-08-28",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-026",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Rotación de claves",
+          "Solicitante": "B. Valle",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-27",
+          "Vigente hasta": "2026-08-12",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-027",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "I. Abad",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-30",
+          "Vigente hasta": "2026-12-26",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-028",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "V. Sanz",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-05",
+          "Vigente hasta": "2026-08-09",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-029",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "B. Mora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-24",
+          "Vigente hasta": "2026-11-18",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-030",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "J. Ortega",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-26",
+          "Vigente hasta": "2026-12-12",
+          "Medida compensatoria": "—",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-031",
+          "Sistema": "TLM",
+          "Requisito exceptuado": "Registro centralizado",
+          "Solicitante": "G. Mora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-27",
+          "Vigente hasta": "2026-11-22",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-032",
+          "Sistema": "XIG",
+          "Requisito exceptuado": "Registro centralizado",
+          "Solicitante": "A. Prieto",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-05",
+          "Vigente hasta": "2029-09-16",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-033",
+          "Sistema": "MDR",
+          "Requisito exceptuado": "Registro centralizado",
+          "Solicitante": "V. Luna",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-11",
+          "Vigente hasta": "2027-01-19",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-034",
+          "Sistema": "RMG",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "N. Franco",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-20",
+          "Vigente hasta": "2027-03-07",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-035",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "E. Gallego",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-21",
+          "Vigente hasta": "2026-11-22",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-036",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "B. Quintana",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-30",
+          "Vigente hasta": "2026-09-03",
+          "Medida compensatoria": "Restricción horaria",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-037",
+          "Sistema": "IAM",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "E. Gallego",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-01",
+          "Vigente hasta": "2026-07-26",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-038",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "B. Aguirre",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-08",
+          "Vigente hasta": "2026-11-26",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-039",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "I. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-11",
+          "Vigente hasta": "2026-08-20",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-040",
+          "Sistema": "MDR",
+          "Requisito exceptuado": "Rotación de claves",
+          "Solicitante": "T. Trujillo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-16",
+          "Vigente hasta": "2027-02-06",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-041",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "S. Rubio",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-16",
+          "Vigente hasta": "2026-09-30",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-042",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "D. Trujillo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-17",
+          "Vigente hasta": "2026-09-10",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-043",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "I. Soler",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-23",
+          "Vigente hasta": "2026-08-05",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-044",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "Cifrado en reposo",
+          "Solicitante": "I. Flores",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-25",
+          "Vigente hasta": "2026-08-29",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "EXC-045",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "N. Bravo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-05-16",
+          "Vigente hasta": "2029-08-02",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-046",
+          "Sistema": "IAM",
+          "Requisito exceptuado": "Registro centralizado",
+          "Solicitante": "T. Urbano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-05-18",
+          "Vigente hasta": "2027-01-10",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-047",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "Componente sin soporte",
+          "Solicitante": "G. Franco",
+          "Aprobador": "T. Díez",
+          "Aprobación": "2026-05-19",
+          "Vigente hasta": "2026-10-21",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-048",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "S. Luna",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-05-27",
+          "Vigente hasta": "2026-12-13",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-049",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "B. Cano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-06-26",
+          "Vigente hasta": "2026-12-30",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-050",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "D. Gil",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-06-29",
+          "Vigente hasta": "2027-01-11",
+          "Medida compensatoria": "Restricción horaria",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-051",
+          "Sistema": "IAM",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "B. Mora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-03",
+          "Vigente hasta": "2027-06-26",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-052",
+          "Sistema": "IAM",
+          "Requisito exceptuado": "MFA en acceso de mantenimiento",
+          "Solicitante": "P. Guerrero",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-03",
+          "Vigente hasta": "2027-04-11",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-053",
+          "Sistema": "RMG",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "A. Esteban",
+          "Aprobador": "A. Esteban",
+          "Aprobación": "2026-07-15",
+          "Vigente hasta": "2027-03-16",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-054",
+          "Sistema": "IAM",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "F. Delgado",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-24",
+          "Vigente hasta": "2026-12-16",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-055",
+          "Sistema": "MPS",
+          "Requisito exceptuado": "Rotación de claves",
+          "Solicitante": "P. Yáñez",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-27",
+          "Vigente hasta": "2027-05-21",
+          "Medida compensatoria": "Restricción horaria",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-056",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "D. Herrera",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-30",
+          "Vigente hasta": "2027-06-02",
+          "Medida compensatoria": "Monitorización adicional",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-057",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Copia fuera de línea",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-03",
+          "Vigente hasta": "2027-05-04",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-058",
+          "Sistema": "SLM",
+          "Requisito exceptuado": "Cifrado en reposo",
+          "Solicitante": "R. Arias",
+          "Aprobador": "R. Cano",
+          "Aprobación": "2026-08-04",
+          "Vigente hasta": "2027-07-27",
+          "Medida compensatoria": "Revisión semanal de registros",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-059",
+          "Sistema": "RMG",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "A. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-15",
+          "Vigente hasta": "2027-07-16",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-060",
+          "Sistema": "SUS",
+          "Requisito exceptuado": "Parcheo en plazo",
+          "Solicitante": "D. Luna",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-16",
+          "Vigente hasta": "2026-11-09",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-061",
+          "Sistema": "IAM",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "O. Izquierdo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-26",
+          "Vigente hasta": "2027-04-18",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-062",
+          "Sistema": "C2L",
+          "Requisito exceptuado": "Bloqueo de sesión",
+          "Solicitante": "E. Arias",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-29",
+          "Vigente hasta": "2027-03-24",
+          "Medida compensatoria": "Acceso supervisado",
+          "Estado": "Activa"
+        },
+        {
+          "ID": "EXC-063",
+          "Sistema": "OPC",
+          "Requisito exceptuado": "Segmentación de red",
+          "Solicitante": "M. Prieto",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-09-07",
+          "Vigente hasta": "2027-02-03",
+          "Medida compensatoria": "Aislamiento de red reforzado",
+          "Estado": "Activa"
+        }
+      ],
+      "row_ids": [
+        "EXC-001",
+        "EXC-002",
+        "EXC-003",
+        "EXC-004",
+        "EXC-005",
+        "EXC-006",
+        "EXC-007",
+        "EXC-008",
+        "EXC-009",
+        "EXC-010",
+        "EXC-011",
+        "EXC-012",
+        "EXC-013",
+        "EXC-014",
+        "EXC-015",
+        "EXC-016",
+        "EXC-017",
+        "EXC-018",
+        "EXC-019",
+        "EXC-020",
+        "EXC-021",
+        "EXC-022",
+        "EXC-023",
+        "EXC-024",
+        "EXC-025",
+        "EXC-026",
+        "EXC-027",
+        "EXC-028",
+        "EXC-029",
+        "EXC-030",
+        "EXC-031",
+        "EXC-032",
+        "EXC-033",
+        "EXC-034",
+        "EXC-035",
+        "EXC-036",
+        "EXC-037",
+        "EXC-038",
+        "EXC-039",
+        "EXC-040",
+        "EXC-041",
+        "EXC-042",
+        "EXC-043",
+        "EXC-044",
+        "EXC-045",
+        "EXC-046",
+        "EXC-047",
+        "EXC-048",
+        "EXC-049",
+        "EXC-050",
+        "EXC-051",
+        "EXC-052",
+        "EXC-053",
+        "EXC-054",
+        "EXC-055",
+        "EXC-056",
+        "EXC-057",
+        "EXC-058",
+        "EXC-059",
+        "EXC-060",
+        "EXC-061",
+        "EXC-062",
+        "EXC-063"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1, EXC-001",
+        "Tabla 1, EXC-002",
+        "Tabla 1, EXC-003",
+        "Tabla 1, EXC-004",
+        "Tabla 1, EXC-005",
+        "Tabla 1, EXC-006",
+        "Tabla 1, EXC-007",
+        "Tabla 1, EXC-008",
+        "Tabla 1, EXC-009",
+        "Tabla 1, EXC-010",
+        "Tabla 1, EXC-011",
+        "Tabla 1, EXC-012",
+        "Tabla 1, EXC-013",
+        "Tabla 1, EXC-014",
+        "Tabla 1, EXC-015",
+        "Tabla 1, EXC-016",
+        "Tabla 1, EXC-017",
+        "Tabla 1, EXC-018",
+        "Tabla 1, EXC-019",
+        "Tabla 1, EXC-020",
+        "Tabla 1, EXC-021",
+        "Tabla 1, EXC-022",
+        "Tabla 1, EXC-023",
+        "Tabla 1, EXC-024",
+        "Tabla 1, EXC-025",
+        "Tabla 1, EXC-026",
+        "Tabla 1, EXC-027",
+        "Tabla 1, EXC-028",
+        "Tabla 1, EXC-029",
+        "Tabla 1, EXC-030",
+        "Tabla 1, EXC-031",
+        "Tabla 1, EXC-032",
+        "Tabla 1, EXC-033",
+        "Tabla 1, EXC-034",
+        "Tabla 1, EXC-035",
+        "Tabla 1, EXC-036",
+        "Tabla 1, EXC-037",
+        "Tabla 1, EXC-038",
+        "Tabla 1, EXC-039",
+        "Tabla 1, EXC-040",
+        "Tabla 1, EXC-041",
+        "Tabla 1, EXC-042",
+        "Tabla 1, EXC-043",
+        "Tabla 1, EXC-044",
+        "Tabla 1, EXC-045",
+        "Tabla 1, EXC-046",
+        "Tabla 1, EXC-047",
+        "Tabla 1, EXC-048",
+        "Tabla 1, EXC-049",
+        "Tabla 1, EXC-050",
+        "Tabla 1, EXC-051",
+        "Tabla 1, EXC-052",
+        "Tabla 1, EXC-053",
+        "Tabla 1, EXC-054",
+        "Tabla 1, EXC-055",
+        "Tabla 1, EXC-056",
+        "Tabla 1, EXC-057",
+        "Tabla 1, EXC-058",
+        "Tabla 1, EXC-059",
+        "Tabla 1, EXC-060",
+        "Tabla 1, EXC-061",
+        "Tabla 1, EXC-062",
+        "Tabla 1, EXC-063"
+      ],
+      "id_column": "ID",
+      "merged_from": 4,
+      "row_check": "ok 63/63",
+      "column_types": {
+        "ID": "id",
+        "Sistema": "texto",
+        "Requisito exceptuado": "texto",
+        "Solicitante": "persona",
+        "Aprobador": "persona",
+        "Aprobación": "fecha",
+        "Vigente hasta": "fecha",
+        "Medida compensatoria": "texto",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "ID": "EXC-001",
+          "Solicitante": "N. Zamora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-08-11",
+          "Vigente hasta": "2025-12-07",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-002",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-08-22",
+          "Vigente hasta": "2026-02-11",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-003",
+          "Solicitante": "C. Izquierdo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-01",
+          "Vigente hasta": "2026-02-18",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-004",
+          "Solicitante": "O. Soler",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-18",
+          "Vigente hasta": "2026-09-02",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-005",
+          "Solicitante": "V. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-22",
+          "Vigente hasta": "2026-05-16",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-006",
+          "Solicitante": "S. Rubio",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-24",
+          "Vigente hasta": "2026-05-09",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-007",
+          "Solicitante": "V. Esteban",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-09-27",
+          "Vigente hasta": "2026-06-29",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-008",
+          "Solicitante": "O. Pardo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-03",
+          "Vigente hasta": "2026-05-03",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-009",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-11",
+          "Vigente hasta": "2026-09-02",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-010",
+          "Solicitante": "V. Valle",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-20",
+          "Vigente hasta": "2026-03-26",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-011",
+          "Solicitante": "V. Navas",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-10-29",
+          "Vigente hasta": "2026-03-22",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-012",
+          "Solicitante": "O. Vega",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-08",
+          "Vigente hasta": "2026-08-11",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-013",
+          "Solicitante": "I. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-13",
+          "Vigente hasta": "2026-06-12",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-014",
+          "Solicitante": "E. Arias",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-15",
+          "Vigente hasta": "2026-05-04",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-015",
+          "Solicitante": "N. Vega",
+          "Aprobador": "N. Vega",
+          "Aprobación": "2025-11-16",
+          "Vigente hasta": "2026-10-12",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-016",
+          "Solicitante": "R. Cano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-11-28",
+          "Vigente hasta": "2026-11-23",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-017",
+          "Solicitante": "I. Jaén",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-10",
+          "Vigente hasta": "2026-05-08",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-018",
+          "Solicitante": "V. Delgado",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-17",
+          "Vigente hasta": "2026-09-15",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-019",
+          "Solicitante": "H. Campos",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-21",
+          "Vigente hasta": "2026-08-29",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-020",
+          "Solicitante": "N. Franco",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-24",
+          "Vigente hasta": "2026-05-29",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-021",
+          "Solicitante": "J. Otero",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2025-12-28",
+          "Vigente hasta": "2026-04-29",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-022",
+          "Solicitante": "F. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-02",
+          "Vigente hasta": "indefinida",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-023",
+          "Solicitante": "E. Bravo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-08",
+          "Vigente hasta": "2026-09-06",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-024",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-24",
+          "Vigente hasta": "2026-11-08",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-025",
+          "Solicitante": "T. Arias",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-26",
+          "Vigente hasta": "2026-08-28",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-026",
+          "Solicitante": "B. Valle",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-27",
+          "Vigente hasta": "2026-08-12",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-027",
+          "Solicitante": "I. Abad",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-01-30",
+          "Vigente hasta": "2026-12-26",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-028",
+          "Solicitante": "V. Sanz",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-05",
+          "Vigente hasta": "2026-08-09",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-029",
+          "Solicitante": "B. Mora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-24",
+          "Vigente hasta": "2026-11-18",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-030",
+          "Solicitante": "J. Ortega",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-26",
+          "Vigente hasta": "2026-12-12",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-031",
+          "Solicitante": "G. Mora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-02-27",
+          "Vigente hasta": "2026-11-22",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-032",
+          "Solicitante": "A. Prieto",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-05",
+          "Vigente hasta": "2029-09-16",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-033",
+          "Solicitante": "V. Luna",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-11",
+          "Vigente hasta": "2027-01-19",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-034",
+          "Solicitante": "N. Franco",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-20",
+          "Vigente hasta": "2027-03-07",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-035",
+          "Solicitante": "E. Gallego",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-21",
+          "Vigente hasta": "2026-11-22",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-036",
+          "Solicitante": "B. Quintana",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-03-30",
+          "Vigente hasta": "2026-09-03",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-037",
+          "Solicitante": "E. Gallego",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-01",
+          "Vigente hasta": "2026-07-26",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-038",
+          "Solicitante": "B. Aguirre",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-08",
+          "Vigente hasta": "2026-11-26",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-039",
+          "Solicitante": "I. Lozano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-11",
+          "Vigente hasta": "2026-08-20",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-040",
+          "Solicitante": "T. Trujillo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-16",
+          "Vigente hasta": "2027-02-06",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-041",
+          "Solicitante": "S. Rubio",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-16",
+          "Vigente hasta": "2026-09-30",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-042",
+          "Solicitante": "D. Trujillo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-17",
+          "Vigente hasta": "2026-09-10",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-043",
+          "Solicitante": "I. Soler",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-23",
+          "Vigente hasta": "2026-08-05",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-044",
+          "Solicitante": "I. Flores",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-04-25",
+          "Vigente hasta": "2026-08-29",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "EXC-045",
+          "Solicitante": "N. Bravo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-05-16",
+          "Vigente hasta": "2029-08-02",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-046",
+          "Solicitante": "T. Urbano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-05-18",
+          "Vigente hasta": "2027-01-10",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-047",
+          "Solicitante": "G. Franco",
+          "Aprobador": "T. Díez",
+          "Aprobación": "2026-05-19",
+          "Vigente hasta": "2026-10-21",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-048",
+          "Solicitante": "S. Luna",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-05-27",
+          "Vigente hasta": "2026-12-13",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-049",
+          "Solicitante": "B. Cano",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-06-26",
+          "Vigente hasta": "2026-12-30",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-050",
+          "Solicitante": "D. Gil",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-06-29",
+          "Vigente hasta": "2027-01-11",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-051",
+          "Solicitante": "B. Mora",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-03",
+          "Vigente hasta": "2027-06-26",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-052",
+          "Solicitante": "P. Guerrero",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-03",
+          "Vigente hasta": "2027-04-11",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-053",
+          "Solicitante": "A. Esteban",
+          "Aprobador": "A. Esteban",
+          "Aprobación": "2026-07-15",
+          "Vigente hasta": "2027-03-16",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-054",
+          "Solicitante": "F. Delgado",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-24",
+          "Vigente hasta": "2026-12-16",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-055",
+          "Solicitante": "P. Yáñez",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-27",
+          "Vigente hasta": "2027-05-21",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-056",
+          "Solicitante": "D. Herrera",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-07-30",
+          "Vigente hasta": "2027-06-02",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-057",
+          "Solicitante": "E. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-03",
+          "Vigente hasta": "2027-05-04",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-058",
+          "Solicitante": "R. Arias",
+          "Aprobador": "R. Cano",
+          "Aprobación": "2026-08-04",
+          "Vigente hasta": "2027-07-27",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-059",
+          "Solicitante": "A. Hidalgo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-15",
+          "Vigente hasta": "2027-07-16",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-060",
+          "Solicitante": "D. Luna",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-16",
+          "Vigente hasta": "2026-11-09",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-061",
+          "Solicitante": "O. Izquierdo",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-26",
+          "Vigente hasta": "2027-04-18",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-062",
+          "Solicitante": "E. Arias",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-08-29",
+          "Vigente hasta": "2027-03-24",
+          "Estado": "activa"
+        },
+        {
+          "ID": "EXC-063",
+          "Solicitante": "M. Prieto",
+          "Aprobador": "M. Arroyo",
+          "Aprobación": "2026-09-07",
+          "Vigente hasta": "2027-02-03",
+          "Estado": "activa"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-029",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "REG-EXC-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "PR-SEC-029"
+  ],
+  "known_ids": [
+    "EXC-001",
+    "EXC-002",
+    "EXC-003",
+    "EXC-004",
+    "EXC-005",
+    "EXC-006",
+    "EXC-007",
+    "EXC-008",
+    "EXC-009",
+    "EXC-010",
+    "EXC-011",
+    "EXC-012",
+    "EXC-013",
+    "EXC-014",
+    "EXC-015",
+    "EXC-016",
+    "EXC-017",
+    "EXC-018",
+    "EXC-019",
+    "EXC-020",
+    "EXC-021",
+    "EXC-022",
+    "EXC-023",
+    "EXC-024",
+    "EXC-025",
+    "EXC-026",
+    "EXC-027",
+    "EXC-028",
+    "EXC-029",
+    "EXC-030",
+    "EXC-031",
+    "EXC-032",
+    "EXC-033",
+    "EXC-034",
+    "EXC-035",
+    "EXC-036",
+    "EXC-037",
+    "EXC-038",
+    "EXC-039",
+    "EXC-040",
+    "EXC-041",
+    "EXC-042",
+    "EXC-043",
+    "EXC-044",
+    "EXC-045",
+    "EXC-046",
+    "EXC-047",
+    "EXC-048",
+    "EXC-049",
+    "EXC-050",
+    "EXC-051",
+    "EXC-052",
+    "EXC-053",
+    "EXC-054",
+    "EXC-055",
+    "EXC-056",
+    "EXC-057",
+    "EXC-058",
+    "EXC-059",
+    "EXC-060",
+    "EXC-061",
+    "EXC-062",
+    "EXC-063",
+    "EXC-202",
+    "PR-SEC-029"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Esteban",
+    "A. Hidalgo",
+    "A. Prieto",
+    "B. Aguirre",
+    "B. Cano",
+    "B. Mora",
+    "B. Quintana",
+    "B. Valle",
+    "C. Izquierdo",
+    "D. Gil",
+    "D. Herrera",
+    "D. Luna",
+    "D. Trujillo",
+    "E. Arias",
+    "E. Bravo",
+    "E. Gallego",
+    "E. Hidalgo",
+    "E. Pascual",
+    "F. Delgado",
+    "F. Lozano",
+    "G. Franco",
+    "G. Mora",
+    "H. Campos",
+    "I. Abad",
+    "I. Flores",
+    "I. Jaén",
+    "I. Lozano",
+    "I. Soler",
+    "J. Ortega",
+    "J. Otero",
+    "M. Arroyo",
+    "M. Prieto",
+    "N. Bravo",
+    "N. Franco",
+    "N. Vega",
+    "N. Zamora",
+    "O. Cifuentes",
+    "O. Izquierdo",
+    "O. Pardo",
+    "O. Soler",
+    "O. Vega",
+    "P. Guerrero",
+    "P. Yáñez",
+    "R. Arias",
+    "R. Cano",
+    "S. Luna",
+    "S. Rubio",
+    "T. Arias",
+    "T. Díez",
+    "T. Trujillo",
+    "T. Urbano",
+    "V. Delgado",
+    "V. Esteban",
+    "V. Lozano",
+    "V. Luna",
+    "V. Navas",
+    "V. Sanz",
+    "V. Valle",
+    "W. Lara"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

@@ -1,0 +1,1848 @@
+{
+  "doc_code": "ICD-C2L-OPC",
+  "doc_code_source": "portada",
+  "title": "Documento de Control de Interfaz Enlace C2L ↔︎ Consolas de operador",
+  "subtitle": "",
+  "version": "2.1",
+  "tipo_documento": "Documento de control de interfaz (ICD)",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210",
+  "clausulas_declaradas": [
+    "IS.I.OR.205",
+    "IS.I.OR.210"
+  ],
+  "family": "07_interfaces",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": "C2L",
+  "doc_date": "2026-01-21",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-06-27",
+      "autor": "A. Ibarra",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-10-05",
+      "autor": "A. Ibarra",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.1",
+      "fecha": "2026-01-15",
+      "autor": "F. Quiroga",
+      "cambios": "Revisión tras auditoría interna"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "F. Quiroga",
+      "fecha": "2026-01-15"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-01-18"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-01-21"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.1",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/07_interfaces/Doc_061_ICD-C2L-OPC_documento_de_control_de_interfaz_SINTETICO.pdf",
+  "file_name": "Doc_061_ICD-C2L-OPC_documento_de_control_de_interfaz_SINTETICO.pdf",
+  "sha256": "e529d1220960c0552550f354bea212c7ba5fd5550acf81c499ae08696940b0a9",
+  "url_visor": null,
+  "n_pages": 7,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:41+00:00",
+    "seconds": 3.96,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 952,
+      "cambiados": 2,
+      "sin_palabras": 5
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"ICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Documento de Control de Interfaz Enlace C2L - Consolas de operador\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>ICD-C2L-OPC</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.1</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Documento de control de interfaz (ICD)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n# Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-06-27</td>\n<td>A. Ibarra</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-10-05</td>\n<td>A. Ibarra</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.1</td>\n<td>2026-01-15</td>\n<td>F. Quiroga</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>F. Quiroga</td>\n<td>2026-01-15</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-01-18</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-01-21</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento define la interfaz entre los extremos «Subsistema C2L» y «Subsistema OPC»: los\nmensajes que se intercambian, las medidas de seguridad del canal y las responsabilidades de cada\nparte. Es de obligado cumplimiento para ambos extremos.\n\nLa interfaz se ha considerado en la evaluación de riesgos de ambos extremos. Los parámetros de\nseguridad se ajustan a STD-SEC-001 y a POL-SEC-003.\n\n\n## 2. Descripción funcional\n\nLa interfaz permite a los extremos «Subsistema C2L» y «Subsistema OPC» intercambiar la\ninformación necesaria para la operación. Toda sesión se inicia con la autenticación mutua de los\nextremos, continúa con el intercambio de mensajes sobre un canal cifrado y termina con un cierre\nde sesión explícito. Los mensajes que transportan información Confidencial o Restringida van\nfirmados.\n\n<!-- PageNumber=\"Página 1 de 7\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 3. Seguridad del canal\n\n\n<table>\n<caption>Tabla 1. Parámetros de seguridad del canal.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n</tr>\n<tr>\n<td>Protocolo de transporte</td>\n<td>TLS 1.0 o superior</td>\n</tr>\n<tr>\n<td>Autenticación</td>\n<td>Mutua, mediante certificados de la PKI corporativa</td>\n</tr>\n<tr>\n<td>Cifrado</td>\n<td>AES-256</td>\n</tr>\n<tr>\n<td>Integridad de mensajes</td>\n<td>Firma digital en los mensajes Confidencial y Restringido</td>\n</tr>\n<tr>\n<td>Renovación de certificados</td>\n<td>Cada 12 meses</td>\n</tr>\n<tr>\n<td>Registro</td>\n<td>Todas las sesiones se registran en el SLM</td>\n</tr>\n<tr>\n<td>Revocación</td>\n<td>Verificación de revocación en cada inicio de sesión</td>\n</tr>\n</table>\n\n\n## 4. Mensajes\n\n\n<table>\n<caption>Tabla 2. Catálogo de mensajes (A = Subsistema C2L; B = Subsistema OPC).</caption>\n<tr>\n<th>ID</th>\n<th>Mensaje</th>\n<th>Sentido</th>\n<th>Clasificación</th>\n<th>Firmado</th>\n<th>Cifrado</th>\n</tr>\n<tr>\n<td>MSG- 01</td>\n<td>Orden de mando</td>\n<td>A -&gt; B</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 02</td>\n<td>Confirmación de orden</td>\n<td>B -&gt; A</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 03</td>\n<td>Estado del enlace</td>\n<td>A -&gt; B</td>\n<td>Interno</td>\n<td>No requerida</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 04</td>\n<td>Alarma de interferencia</td>\n<td>B -&gt; A</td>\n<td>Restringido</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 05</td>\n<td>Conmutación de enlace</td>\n<td>A -&gt; B</td>\n<td>Interno</td>\n<td>No requerida</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 06</td>\n<td>Telemetría resumida</td>\n<td>B -&gt; A</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 07</td>\n<td>Orden crítica con doble confirmación</td>\n<td>B -&gt; A</td>\n<td>Confidencial</td>\n<td>No</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 08</td>\n<td>Rechazo de orden</td>\n<td>A -&gt; B</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 09</td>\n<td>Sincronización de sesión</td>\n<td>B -&gt; A</td>\n<td>Interno</td>\n<td>No requerida</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 10</td>\n<td>Latido de enlace</td>\n<td>A -&gt; B</td>\n<td>Restringido</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 11</td>\n<td>Petición de contingencia</td>\n<td>B -&gt; A</td>\n<td>Interno</td>\n<td>No requerida</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 12</td>\n<td>Cierre de sesión</td>\n<td>A -&gt; B</td>\n<td>Confidencial</td>\n<td>Sí</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n## 5. Contenido de los mensajes\n\nLa tabla siguiente detalla los campos del cuerpo de cada mensaje. Todos los campos marcados\ncomo obligatorios deben estar presentes; un mensaje incompleto se rechaza con el código E03.\n\nTabla 3. Campos del cuerpo de los mensajes.\n\n<!-- PageNumber=\"Página 2 de 7\" -->\n<!-- PageBreak -->\n\nICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Mensaje</th>\n<th>Campo</th>\n<th>Tipo</th>\n<th>Obligatorio</th>\n</tr>\n<tr>\n<td>MSG- 01</td>\n<td>Orden de mando</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 01</td>\n<td>Orden de mando</td>\n<td>solicitante</td>\n<td>Identidad del certificado</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 01</td>\n<td>Orden de mando</td>\n<td>contenido</td>\n<td>Binario</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 02</td>\n<td>Confirmación de orden</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 02</td>\n<td>Confirmación de orden</td>\n<td>referencia</td>\n<td>Cadena (32)</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 02</td>\n<td>Confirmación de orden</td>\n<td>prioridad</td>\n<td>Enumerado</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 03</td>\n<td>Estado del enlace</td>\n<td>vigencia</td>\n<td>Fecha y hora UTC</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 03</td>\n<td>Estado del enlace</td>\n<td>estado</td>\n<td>Enumerado</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 03</td>\n<td>Estado del enlace</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 04</td>\n<td>Alarma de interferencia</td>\n<td>vigencia</td>\n<td>Fecha y hora UTC</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 04</td>\n<td>Alarma de interferencia</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 04</td>\n<td>Alarma de interferencia</td>\n<td>solicitante</td>\n<td>Identidad del certificado</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 05</td>\n<td>Conmutación de enlace</td>\n<td>estado</td>\n<td>Enumerado</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 05</td>\n<td>Conmutación de enlace</td>\n<td>motivo</td>\n<td>Texto (255)</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 05</td>\n<td>Conmutación de enlace</td>\n<td>prioridad</td>\n<td>Enumerado</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 06</td>\n<td>Telemetría resumida</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 06</td>\n<td>Telemetría resumida</td>\n<td>vigencia</td>\n<td>Fecha y hora UTC</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 06</td>\n<td>Telemetría resumida</td>\n<td>prioridad</td>\n<td>Enumerado</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 07</td>\n<td>Orden crítica con doble confirmación</td>\n<td>motivo</td>\n<td>Texto (255)</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 07</td>\n<td>Orden crítica con doble confirmación</td>\n<td>referencia</td>\n<td>Cadena (32)</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 07</td>\n<td>Orden crítica con doble confirmación</td>\n<td>vigencia</td>\n<td>Fecha y hora UTC</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 08</td>\n<td>Rechazo de orden</td>\n<td>vigencia</td>\n<td>Fecha y hora UTC</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 08</td>\n<td>Rechazo de orden</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 08</td>\n<td>Rechazo de orden</td>\n<td>motivo</td>\n<td>Texto (255)</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 7\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Mensaje</th>\n<th>Campo</th>\n<th>Tipo</th>\n<th>Obligatorio</th>\n</tr>\n<tr>\n<td>MSG- 09</td>\n<td>Sincronización de sesión</td>\n<td>solicitante</td>\n<td>Identidad del certificado</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 09</td>\n<td>Sincronización de sesión</td>\n<td>motivo</td>\n<td>Texto (255)</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 09</td>\n<td>Sincronización de sesión</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 10</td>\n<td>Latido de enlace</td>\n<td>estado</td>\n<td>Enumerado</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 10</td>\n<td>Latido de enlace</td>\n<td>referencia</td>\n<td>Cadena (32)</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 10</td>\n<td>Latido de enlace</td>\n<td>prioridad</td>\n<td>Enumerado</td>\n<td>No</td>\n</tr>\n<tr>\n<td>MSG- 11</td>\n<td>Petición de contingencia</td>\n<td>motivo</td>\n<td>Texto (255)</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 11</td>\n<td>Petición de contingencia</td>\n<td>vigencia</td>\n<td>Fecha y hora UTC</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 11</td>\n<td>Petición de contingencia</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 12</td>\n<td>Cierre de sesión</td>\n<td>resumen_criptográfico</td>\n<td>SHA-256</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 12</td>\n<td>Cierre de sesión</td>\n<td>versión</td>\n<td>Entero</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>MSG- 12</td>\n<td>Cierre de sesión</td>\n<td>referencia</td>\n<td>Cadena (32)</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n# 6. Disponibilidad y rendimiento\n\nLa interfaz es necesaria para la operación, por lo que ambos extremos la supervisan de forma\ncontinua mediante el latido de enlace. La pérdida del enlace no debe dejar a ninguno de los\nextremos en un estado inseguro: cada parte dispone de un modo degradado que le permite\ncontinuar con la última información validada o detener de forma controlada la función que depende\nde la interfaz.\n\nLas medidas de seguridad del canal se han dimensionado para no añadir una latencia apreciable al\nintercambio. Ninguna de las partes puede desactivar una medida de seguridad para mejorar el\nrendimiento; si el rendimiento resulta insuficiente se tramita un cambio de la interfaz.\n\n\n<table>\n<caption>Tabla 4. Objetivos de servicio.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n</tr>\n<tr>\n<td>Disponibilidad mensual de la interfaz</td>\n<td>≥ 99,5%</td>\n</tr>\n<tr>\n<td>Latencia máxima de extremo a extremo</td>\n<td>500 ms</td>\n</tr>\n<tr>\n<td>Tiempo máximo de restablecimiento del enlace</td>\n<td>60 segundos</td>\n</tr>\n<tr>\n<td>Mensajes rechazados por error del emisor</td>\n<td>&lt; 0,1 %</td>\n</tr>\n</table>\n\n\n# 7. Secuencia de una sesión\n\nUna sesión sigue esta secuencia: establecimiento del canal, autenticación mutua, verificación de\nrevocación, intercambio de mensajes, cierre de sesión y registro. La figura siguiente la representa.\n\n<!-- PageNumber=\"Página 4 de 7\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<figure>\n<figcaption>Figura 1. Secuencia de una sesión.</figcaption>\n\nEstablecimiento\ndel canal\n\nVerificación\nde revocación\n\nIntercambio de\nmensajes\n\nCierre de\nsesión\n\nRegistro en\nSLM\n\n</figure>\n\n\n# 8. Parámetros de conexión\n\n\n<table>\n<caption>Tabla 5. Parámetros de conexión.</caption>\n<tr>\n<th>Parámetro</th>\n<th>Valor</th>\n</tr>\n<tr>\n<td>Puerto de servicio</td>\n<td>8407</td>\n</tr>\n<tr>\n<td>Tiempo máximo de inactividad</td>\n<td>120 segundos</td>\n</tr>\n<tr>\n<td>Periodo del latido de enlace</td>\n<td>15 segundos</td>\n</tr>\n<tr>\n<td>Reintentos antes de declarar el enlace caído</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Tamaño máximo de mensaje</td>\n<td>2 MB</td>\n</tr>\n<tr>\n<td>Límite de peticiones por contraparte</td>\n<td>60 por minuto</td>\n</tr>\n<tr>\n<td>Zona horaria de las marcas de tiempo</td>\n<td>UTC</td>\n</tr>\n</table>\n\n\n# 9. Estructura común de los mensajes\n\nTodos los mensajes comparten la cabecera de la tabla siguiente, seguida del cuerpo específico de\ncada mensaje.\n\n\n<table>\n<caption>Tabla 6. Cabecera común.</caption>\n<tr>\n<th>Campo</th>\n<th>Tipo</th>\n<th>Descripción</th>\n</tr>\n<tr>\n<td>id_mensaje</td>\n<td>UUID</td>\n<td>Identificador único del mensaje</td>\n</tr>\n<tr>\n<td>tipo</td>\n<td>Código MSG-nn</td>\n<td>Tipo de mensaje según el catálogo</td>\n</tr>\n<tr>\n<td>emisor</td>\n<td>Cadena</td>\n<td>Identidad del extremo emisor, tomada de su certificado</td>\n</tr>\n<tr>\n<td>marca_tiempo</td>\n<td>Fecha y hora UTC</td>\n<td>Momento de emisión</td>\n</tr>\n<tr>\n<td>secuencia</td>\n<td>Entero</td>\n<td>Número de secuencia dentro de la sesión; los mensajes repetidos o fuera de orden se rechazan</td>\n</tr>\n<tr>\n<td>clasificación</td>\n<td>Enumerado</td>\n<td>Nivel de clasificación del contenido</td>\n</tr>\n<tr>\n<td>firma</td>\n<td>Binario</td>\n<td>Firma digital, cuando el mensaje la requiere</td>\n</tr>\n</table>\n\n\n## 10. Gestión de errores\n\n\n<table>\n<caption>Tabla 7. Códigos de error.</caption>\n<tr>\n<th>Código</th>\n<th>Significado</th>\n<th>Acción del receptor</th>\n</tr>\n<tr>\n<td>E01</td>\n<td>Fallo de autenticación</td>\n<td>Cierra la sesión y alerta al SLM</td>\n</tr>\n<tr>\n<td>E02</td>\n<td>Certificado revocado o caducado</td>\n<td>Cierra la sesión y alerta al SLM</td>\n</tr>\n<tr>\n<td>E03</td>\n<td>Fallo de validación de esquema</td>\n<td>Rechaza el mensaje y lo pone en cuarentena</td>\n</tr>\n<tr>\n<td>E04</td>\n<td>Firma inválida</td>\n<td>Rechaza el mensaje y alerta al SLM</td>\n</tr>\n<tr>\n<td>E05</td>\n<td>Mensaje repetido o fuera de secuencia</td>\n<td>Rechaza el mensaje</td>\n</tr>\n<tr>\n<td>E06</td>\n<td>Límite de peticiones superado</td>\n<td>Rechaza el mensaje temporalmente</td>\n</tr>\n<tr>\n<td>E07</td>\n<td>Clasificación no autorizada para la contraparte</td>\n<td>Rechaza el mensaje y alerta al SLM</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 7\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nUn fallo de autenticación, de validación de esquema o de verificación de firma provoca el rechazo\ndel mensaje, el cierre de la sesión y una alerta en el SLM. Tres fallos consecutivos bloquean la\ncontraparte hasta su revisión manual.\n\n\n## 11. Alta y baja de la interfaz\n\nLa interfaz se da de alta mediante un cambio aprobado por ambas partes, una vez superados los\ncasos de prueba y emitidos los certificados. Mientras la interfaz está activa, cada parte mantiene\nactualizados los datos de contacto de su responsable de seguridad.\n\nLa baja de la interfaz, o de una de las partes, conlleva la revocación inmediata de los certificados y\ncredenciales asociados y la retirada de las reglas de cortafuegos que la permitían. La baja queda\nregistrada y se comunica a la otra parte.\n\n\n## 12. Responsabilidades de seguridad\n\n\n<table>\n<caption>Tabla 8. Responsabilidades de seguridad.</caption>\n<tr>\n<th>Responsabilidad</th>\n<th>Parte</th>\n</tr>\n<tr>\n<td>Custodia de sus claves y certificados</td>\n<td>Subsistema C2L y Subsistema OPC</td>\n</tr>\n<tr>\n<td>Aplicación de parches en su extremo</td>\n<td>Subsistema C2L y Subsistema OPC</td>\n</tr>\n<tr>\n<td>Notificación de incidentes a la otra parte</td>\n<td>No definido</td>\n</tr>\n<tr>\n<td>Evaluación de los riesgos de la interfaz</td>\n<td>Ambas partes, al menos cada 12 meses</td>\n</tr>\n<tr>\n<td>Revocación de credenciales al finalizar la relación</td>\n<td>Subsistema C2L</td>\n</tr>\n</table>\n\n\n## 13. Pruebas de la interfaz\n\nAntes de la puesta en servicio, y tras cada cambio, la interfaz se prueba con los casos de la tabla\nsiguiente.\n\n\n<table>\n<caption>Tabla 9. Casos de prueba de la interfaz.</caption>\n<tr>\n<th>Caso</th>\n<th>Descripción</th>\n<th>Resultado esperado</th>\n</tr>\n<tr>\n<td>TC-01</td>\n<td>Sesión con certificados válidos en ambos extremos</td>\n<td>Sesión establecida</td>\n</tr>\n<tr>\n<td>TC-02</td>\n<td>Certificado de cliente caducado</td>\n<td>Sesión rechazada (E02)</td>\n</tr>\n<tr>\n<td>TC-03</td>\n<td>Certificado revocado</td>\n<td>Sesión rechazada (E02)</td>\n</tr>\n<tr>\n<td>TC-04</td>\n<td>Mensaje con firma alterada</td>\n<td>Mensaje rechazado (E04)</td>\n</tr>\n<tr>\n<td>TC-05</td>\n<td>Mensaje repetido</td>\n<td>Mensaje rechazado (E05)</td>\n</tr>\n<tr>\n<td>TC-06</td>\n<td>Mensaje que no cumple el esquema</td>\n<td>Mensaje en cuarentena (E03)</td>\n</tr>\n<tr>\n<td>TC-07</td>\n<td>Versión de protocolo inferior a la mínima</td>\n<td>Sesión rechazada</td>\n</tr>\n<tr>\n<td>TC-08</td>\n<td>Pérdida del latido de enlace</td>\n<td>Enlace declarado caído y alerta</td>\n</tr>\n<tr>\n<td>TC-09</td>\n<td>Superación del límite de peticiones</td>\n<td>Mensajes rechazados (E06)</td>\n</tr>\n<tr>\n<td>TC-10</td>\n<td>Tres fallos de autenticación consecutivos</td>\n<td>Contraparte bloqueada</td>\n</tr>\n</table>\n\n\n## 14. Control de cambios de la interfaz\n\nLos cambios en la interfaz se acuerdan entre los responsables técnicos de ambos extremos por el\nmedio más ágil y se implantan a continuación; este documento se actualiza cuando hay\n\n<!-- PageNumber=\"Página 6 de 7\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ICD-C2L-OPC v2.1- DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\ndisponibilidad.\n\nFin del documento ICD-C2L-OPC v2.1.\n\n<!-- PageNumber=\"Página 7 de 7\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento define la interfaz entre los extremos «Subsistema C2L» y «Subsistema OPC»: los mensajes que se intercambian, las medidas de seguridad del canal y las responsabilidades de cada parte. Es de obligado cumplimiento para ambos extremos.\nLa interfaz se ha considerado en la evaluación de riesgos de ambos extremos. Los parámetros de seguridad se ajustan a STD-SEC-001 y a POL-SEC-003.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Descripción funcional",
+      "level": 1,
+      "page": 1,
+      "text": "La interfaz permite a los extremos «Subsistema C2L» y «Subsistema OPC» intercambiar la información necesaria para la operación. Toda sesión se inicia con la autenticación mutua de los extremos, continúa con el intercambio de mensajes sobre un canal cifrado y termina con un cierre de sesión explícito. Los mensajes que transportan información Confidencial o Restringida van firmados.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Seguridad del canal",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Mensajes",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Contenido de los mensajes",
+      "level": 1,
+      "page": 2,
+      "text": "La tabla siguiente detalla los campos del cuerpo de cada mensaje. Todos los campos marcados como obligatorios deben estar presentes; un mensaje incompleto se rechaza con el código E03.\nICD-C2L-OPC v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Disponibilidad y rendimiento",
+      "level": 1,
+      "page": 4,
+      "text": "La interfaz es necesaria para la operación, por lo que ambos extremos la supervisan de forma continua mediante el latido de enlace. La pérdida del enlace no debe dejar a ninguno de los extremos en un estado inseguro: cada parte dispone de un modo degradado que le permite continuar con la última información validada o detener de forma controlada la función que depende de la interfaz.\nLas medidas de seguridad del canal se han dimensionado para no añadir una latencia apreciable al intercambio. Ninguna de las partes puede desactivar una medida de seguridad para mejorar el rendimiento; si el rendimiento resulta insuficiente se tramita un cambio de la interfaz.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Secuencia de una sesión",
+      "level": 1,
+      "page": 4,
+      "text": "Una sesión sigue esta secuencia: establecimiento del canal, autenticación mutua, verificación de revocación, intercambio de mensajes, cierre de sesión y registro. La figura siguiente la representa.",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Parámetros de conexión",
+      "level": 1,
+      "page": 5,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Estructura común de los mensajes",
+      "level": 1,
+      "page": 5,
+      "text": "Todos los mensajes comparten la cabecera de la tabla siguiente, seguida del cuerpo específico de cada mensaje.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Gestión de errores",
+      "level": 1,
+      "page": 5,
+      "text": "Un fallo de autenticación, de validación de esquema o de verificación de firma provoca el rechazo del mensaje, el cierre de la sesión y una alerta en el SLM. Tres fallos consecutivos bloquean la contraparte hasta su revisión manual.",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Alta y baja de la interfaz",
+      "level": 1,
+      "page": 6,
+      "text": "La interfaz se da de alta mediante un cambio aprobado por ambas partes, una vez superados los casos de prueba y emitidos los certificados. Mientras la interfaz está activa, cada parte mantiene actualizados los datos de contacto de su responsable de seguridad.\nLa baja de la interfaz, o de una de las partes, conlleva la revocación inmediata de los certificados y credenciales asociados y la retirada de las reglas de cortafuegos que la permitían. La baja queda registrada y se comunica a la otra parte.",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Responsabilidades de seguridad",
+      "level": 1,
+      "page": 6,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§13",
+      "title": "Pruebas de la interfaz",
+      "level": 1,
+      "page": 6,
+      "text": "Antes de la puesta en servicio, y tras cada cambio, la interfaz se prueba con los casos de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§14",
+      "title": "Control de cambios de la interfaz",
+      "level": 1,
+      "page": 6,
+      "text": "Los cambios en la interfaz se acuerdan entre los responsables técnicos de ambos extremos por el medio más ágil y se implantan a continuación; este documento se actualiza cuando hay\ndisponibilidad.\nFin del documento ICD-C2L-OPC v2.1.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.627,
+        "y0": 1.5285,
+        "x1": 7.6451,
+        "y1": 3.019
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "ICD-C2L-OPC"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.1"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Documento de control de interfaz (ICD)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6306,
+        "y0": 4.4591,
+        "x1": 7.6347,
+        "y1": 5.4591
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-06-27",
+          "Autor": "A. Ibarra",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-10-05",
+          "Autor": "A. Ibarra",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.1",
+          "Fecha": "2026-01-15",
+          "Autor": "F. Quiroga",
+          "Cambios": "Revisión tras auditoría interna"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6225,
+        "y0": 5.9919,
+        "x1": 7.6429,
+        "y1": 7.1045
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "F. Quiroga",
+          "Fecha": "2026-01-15"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-01-18"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-01-21"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Parámetros de seguridad del canal.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6252,
+        "y0": 1.3929,
+        "x1": 7.648,
+        "y1": 3.3851
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Protocolo de transporte",
+          "Valor": "TLS 1.0 o superior"
+        },
+        {
+          "Parámetro": "Autenticación",
+          "Valor": "Mutua, mediante certificados de la PKI corporativa"
+        },
+        {
+          "Parámetro": "Cifrado",
+          "Valor": "AES-256"
+        },
+        {
+          "Parámetro": "Integridad de mensajes",
+          "Valor": "Firma digital en los mensajes Confidencial y Restringido"
+        },
+        {
+          "Parámetro": "Renovación de certificados",
+          "Valor": "Cada 12 meses"
+        },
+        {
+          "Parámetro": "Registro",
+          "Valor": "Todas las sesiones se registran en el SLM"
+        },
+        {
+          "Parámetro": "Revocación",
+          "Valor": "Verificación de revocación en cada inicio de sesión"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «Protocolo de transporte»",
+        "Tabla 1 (§3), «Autenticación»",
+        "Tabla 1 (§3), «Cifrado»",
+        "Tabla 1 (§3), «Integridad de mensajes»",
+        "Tabla 1 (§3), «Renovación de certificados»",
+        "Tabla 1 (§3), «Registro»",
+        "Tabla 1 (§3), «Revocación»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Catálogo de mensajes (A = Subsistema C2L; B = Subsistema OPC).",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.621,
+        "y0": 4.4005,
+        "x1": 7.6366,
+        "y1": 9.5955
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Mensaje",
+        "Sentido",
+        "Clasificación",
+        "Firmado",
+        "Cifrado"
+      ],
+      "rows": [
+        {
+          "ID": "MSG-01",
+          "Mensaje": "Orden de mando",
+          "Sentido": "A → B",
+          "Clasificación": "Confidencial",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-02",
+          "Mensaje": "Confirmación de orden",
+          "Sentido": "B → A",
+          "Clasificación": "Confidencial",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-03",
+          "Mensaje": "Estado del enlace",
+          "Sentido": "A → B",
+          "Clasificación": "Interno",
+          "Firmado": "No requerida",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-04",
+          "Mensaje": "Alarma de interferencia",
+          "Sentido": "B → A",
+          "Clasificación": "Restringido",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-05",
+          "Mensaje": "Conmutación de enlace",
+          "Sentido": "A → B",
+          "Clasificación": "Interno",
+          "Firmado": "No requerida",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-06",
+          "Mensaje": "Telemetría resumida",
+          "Sentido": "B → A",
+          "Clasificación": "Confidencial",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-07",
+          "Mensaje": "Orden crítica con doble confirmación",
+          "Sentido": "B → A",
+          "Clasificación": "Confidencial",
+          "Firmado": "No",
+          "Cifrado": "No"
+        },
+        {
+          "ID": "MSG-08",
+          "Mensaje": "Rechazo de orden",
+          "Sentido": "A → B",
+          "Clasificación": "Confidencial",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-09",
+          "Mensaje": "Sincronización de sesión",
+          "Sentido": "B → A",
+          "Clasificación": "Interno",
+          "Firmado": "No requerida",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-10",
+          "Mensaje": "Latido de enlace",
+          "Sentido": "A → B",
+          "Clasificación": "Restringido",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-11",
+          "Mensaje": "Petición de contingencia",
+          "Sentido": "B → A",
+          "Clasificación": "Interno",
+          "Firmado": "No requerida",
+          "Cifrado": "Sí"
+        },
+        {
+          "ID": "MSG-12",
+          "Mensaje": "Cierre de sesión",
+          "Sentido": "A → B",
+          "Clasificación": "Confidencial",
+          "Firmado": "Sí",
+          "Cifrado": "Sí"
+        }
+      ],
+      "row_ids": [
+        "MSG-01",
+        "MSG-02",
+        "MSG-03",
+        "MSG-04",
+        "MSG-05",
+        "MSG-06",
+        "MSG-07",
+        "MSG-08",
+        "MSG-09",
+        "MSG-10",
+        "MSG-11",
+        "MSG-12"
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), MSG-01",
+        "Tabla 2 (§4), MSG-02",
+        "Tabla 2 (§4), MSG-03",
+        "Tabla 2 (§4), MSG-04",
+        "Tabla 2 (§4), MSG-05",
+        "Tabla 2 (§4), MSG-06",
+        "Tabla 2 (§4), MSG-07",
+        "Tabla 2 (§4), MSG-08",
+        "Tabla 2 (§4), MSG-09",
+        "Tabla 2 (§4), MSG-10",
+        "Tabla 2 (§4), MSG-11",
+        "Tabla 2 (§4), MSG-12"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "ok 12/12",
+      "column_types": {
+        "ID": "id",
+        "Mensaje": "texto",
+        "Sentido": "enumerado",
+        "Clasificación": "enumerado",
+        "Firmado": "enumerado",
+        "Cifrado": "booleano"
+      },
+      "typed_rows": [
+        {
+          "ID": "MSG-01",
+          "Sentido": "a → b",
+          "Clasificación": "confidencial",
+          "Firmado": "sí",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-02",
+          "Sentido": "b → a",
+          "Clasificación": "confidencial",
+          "Firmado": "sí",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-03",
+          "Sentido": "a → b",
+          "Clasificación": "interno",
+          "Firmado": "no requerida",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-04",
+          "Sentido": "b → a",
+          "Clasificación": "restringido",
+          "Firmado": "sí",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-05",
+          "Sentido": "a → b",
+          "Clasificación": "interno",
+          "Firmado": "no requerida",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-06",
+          "Sentido": "b → a",
+          "Clasificación": "confidencial",
+          "Firmado": "sí",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-07",
+          "Sentido": "b → a",
+          "Clasificación": "confidencial",
+          "Firmado": "no",
+          "Cifrado": false
+        },
+        {
+          "ID": "MSG-08",
+          "Sentido": "a → b",
+          "Clasificación": "confidencial",
+          "Firmado": "sí",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-09",
+          "Sentido": "b → a",
+          "Clasificación": "interno",
+          "Firmado": "no requerida",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-10",
+          "Sentido": "a → b",
+          "Clasificación": "restringido",
+          "Firmado": "sí",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-11",
+          "Sentido": "b → a",
+          "Clasificación": "interno",
+          "Firmado": "no requerida",
+          "Cifrado": true
+        },
+        {
+          "ID": "MSG-12",
+          "Sentido": "a → b",
+          "Clasificación": "confidencial",
+          "Firmado": "sí",
+          "Cifrado": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 3. Campos del cuerpo de los mensajes.",
+      "pages": [
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6198,
+        "y0": 0.6085,
+        "x1": 7.6431,
+        "y1": 10.7017
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Mensaje",
+        "Campo",
+        "Tipo",
+        "Obligatorio"
+      ],
+      "rows": [
+        {
+          "ID": "MSG-01",
+          "Mensaje": "Orden de mando",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-01",
+          "Mensaje": "Orden de mando",
+          "Campo": "solicitante",
+          "Tipo": "Identidad del certificado",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-01",
+          "Mensaje": "Orden de mando",
+          "Campo": "contenido",
+          "Tipo": "Binario",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-02",
+          "Mensaje": "Confirmación de orden",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-02",
+          "Mensaje": "Confirmación de orden",
+          "Campo": "referencia",
+          "Tipo": "Cadena (32)",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-02",
+          "Mensaje": "Confirmación de orden",
+          "Campo": "prioridad",
+          "Tipo": "Enumerado",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-03",
+          "Mensaje": "Estado del enlace",
+          "Campo": "vigencia",
+          "Tipo": "Fecha y hora UTC",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-03",
+          "Mensaje": "Estado del enlace",
+          "Campo": "estado",
+          "Tipo": "Enumerado",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-03",
+          "Mensaje": "Estado del enlace",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-04",
+          "Mensaje": "Alarma de interferencia",
+          "Campo": "vigencia",
+          "Tipo": "Fecha y hora UTC",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-04",
+          "Mensaje": "Alarma de interferencia",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-04",
+          "Mensaje": "Alarma de interferencia",
+          "Campo": "solicitante",
+          "Tipo": "Identidad del certificado",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-05",
+          "Mensaje": "Conmutación de enlace",
+          "Campo": "estado",
+          "Tipo": "Enumerado",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-05",
+          "Mensaje": "Conmutación de enlace",
+          "Campo": "motivo",
+          "Tipo": "Texto (255)",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-05",
+          "Mensaje": "Conmutación de enlace",
+          "Campo": "prioridad",
+          "Tipo": "Enumerado",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-06",
+          "Mensaje": "Telemetría resumida",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-06",
+          "Mensaje": "Telemetría resumida",
+          "Campo": "vigencia",
+          "Tipo": "Fecha y hora UTC",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-06",
+          "Mensaje": "Telemetría resumida",
+          "Campo": "prioridad",
+          "Tipo": "Enumerado",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-07",
+          "Mensaje": "Orden crítica con doble confirmación",
+          "Campo": "motivo",
+          "Tipo": "Texto (255)",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-07",
+          "Mensaje": "Orden crítica con doble confirmación",
+          "Campo": "referencia",
+          "Tipo": "Cadena (32)",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-07",
+          "Mensaje": "Orden crítica con doble confirmación",
+          "Campo": "vigencia",
+          "Tipo": "Fecha y hora UTC",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-08",
+          "Mensaje": "Rechazo de orden",
+          "Campo": "vigencia",
+          "Tipo": "Fecha y hora UTC",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-08",
+          "Mensaje": "Rechazo de orden",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-08",
+          "Mensaje": "Rechazo de orden",
+          "Campo": "motivo",
+          "Tipo": "Texto (255)",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-09",
+          "Mensaje": "Sincronización de sesión",
+          "Campo": "solicitante",
+          "Tipo": "Identidad del certificado",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-09",
+          "Mensaje": "Sincronización de sesión",
+          "Campo": "motivo",
+          "Tipo": "Texto (255)",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-09",
+          "Mensaje": "Sincronización de sesión",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-10",
+          "Mensaje": "Latido de enlace",
+          "Campo": "estado",
+          "Tipo": "Enumerado",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-10",
+          "Mensaje": "Latido de enlace",
+          "Campo": "referencia",
+          "Tipo": "Cadena (32)",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-10",
+          "Mensaje": "Latido de enlace",
+          "Campo": "prioridad",
+          "Tipo": "Enumerado",
+          "Obligatorio": "No"
+        },
+        {
+          "ID": "MSG-11",
+          "Mensaje": "Petición de contingencia",
+          "Campo": "motivo",
+          "Tipo": "Texto (255)",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-11",
+          "Mensaje": "Petición de contingencia",
+          "Campo": "vigencia",
+          "Tipo": "Fecha y hora UTC",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-11",
+          "Mensaje": "Petición de contingencia",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-12",
+          "Mensaje": "Cierre de sesión",
+          "Campo": "resumen_criptográfico",
+          "Tipo": "SHA-256",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-12",
+          "Mensaje": "Cierre de sesión",
+          "Campo": "versión",
+          "Tipo": "Entero",
+          "Obligatorio": "Sí"
+        },
+        {
+          "ID": "MSG-12",
+          "Mensaje": "Cierre de sesión",
+          "Campo": "referencia",
+          "Tipo": "Cadena (32)",
+          "Obligatorio": "Sí"
+        }
+      ],
+      "row_ids": [
+        "MSG-01",
+        "MSG-01",
+        "MSG-01",
+        "MSG-02",
+        "MSG-02",
+        "MSG-02",
+        "MSG-03",
+        "MSG-03",
+        "MSG-03",
+        "MSG-04",
+        "MSG-04",
+        "MSG-04",
+        "MSG-05",
+        "MSG-05",
+        "MSG-05",
+        "MSG-06",
+        "MSG-06",
+        "MSG-06",
+        "MSG-07",
+        "MSG-07",
+        "MSG-07",
+        "MSG-08",
+        "MSG-08",
+        "MSG-08",
+        "MSG-09",
+        "MSG-09",
+        "MSG-09",
+        "MSG-10",
+        "MSG-10",
+        "MSG-10",
+        "MSG-11",
+        "MSG-11",
+        "MSG-11",
+        "MSG-12",
+        "MSG-12",
+        "MSG-12"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§5), MSG-01",
+        "Tabla 3 (§5), MSG-01",
+        "Tabla 3 (§5), MSG-01",
+        "Tabla 3 (§5), MSG-02",
+        "Tabla 3 (§5), MSG-02",
+        "Tabla 3 (§5), MSG-02",
+        "Tabla 3 (§5), MSG-03",
+        "Tabla 3 (§5), MSG-03",
+        "Tabla 3 (§5), MSG-03",
+        "Tabla 3 (§5), MSG-04",
+        "Tabla 3 (§5), MSG-04",
+        "Tabla 3 (§5), MSG-04",
+        "Tabla 3 (§5), MSG-05",
+        "Tabla 3 (§5), MSG-05",
+        "Tabla 3 (§5), MSG-05",
+        "Tabla 3 (§5), MSG-06",
+        "Tabla 3 (§5), MSG-06",
+        "Tabla 3 (§5), MSG-06",
+        "Tabla 3 (§5), MSG-07",
+        "Tabla 3 (§5), MSG-07",
+        "Tabla 3 (§5), MSG-07",
+        "Tabla 3 (§5), MSG-08",
+        "Tabla 3 (§5), MSG-08",
+        "Tabla 3 (§5), MSG-08",
+        "Tabla 3 (§5), MSG-09",
+        "Tabla 3 (§5), MSG-09",
+        "Tabla 3 (§5), MSG-09",
+        "Tabla 3 (§5), MSG-10",
+        "Tabla 3 (§5), MSG-10",
+        "Tabla 3 (§5), MSG-10",
+        "Tabla 3 (§5), MSG-11",
+        "Tabla 3 (§5), MSG-11",
+        "Tabla 3 (§5), MSG-11",
+        "Tabla 3 (§5), MSG-12",
+        "Tabla 3 (§5), MSG-12",
+        "Tabla 3 (§5), MSG-12"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "ok 12/12",
+      "column_types": {
+        "ID": "id",
+        "Mensaje": "texto",
+        "Campo": "texto",
+        "Tipo": "enumerado",
+        "Obligatorio": "booleano"
+      },
+      "typed_rows": [
+        {
+          "ID": "MSG-01",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-01",
+          "Tipo": "identidad del certificado",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-01",
+          "Tipo": "binario",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-02",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-02",
+          "Tipo": "cadena (32)",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-02",
+          "Tipo": "enumerado",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-03",
+          "Tipo": "fecha y hora utc",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-03",
+          "Tipo": "enumerado",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-03",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-04",
+          "Tipo": "fecha y hora utc",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-04",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-04",
+          "Tipo": "identidad del certificado",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-05",
+          "Tipo": "enumerado",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-05",
+          "Tipo": "texto (255)",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-05",
+          "Tipo": "enumerado",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-06",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-06",
+          "Tipo": "fecha y hora utc",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-06",
+          "Tipo": "enumerado",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-07",
+          "Tipo": "texto (255)",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-07",
+          "Tipo": "cadena (32)",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-07",
+          "Tipo": "fecha y hora utc",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-08",
+          "Tipo": "fecha y hora utc",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-08",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-08",
+          "Tipo": "texto (255)",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-09",
+          "Tipo": "identidad del certificado",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-09",
+          "Tipo": "texto (255)",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-09",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-10",
+          "Tipo": "enumerado",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-10",
+          "Tipo": "cadena (32)",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-10",
+          "Tipo": "enumerado",
+          "Obligatorio": false
+        },
+        {
+          "ID": "MSG-11",
+          "Tipo": "texto (255)",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-11",
+          "Tipo": "fecha y hora utc",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-11",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-12",
+          "Tipo": "sha-256",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-12",
+          "Tipo": "entero",
+          "Obligatorio": true
+        },
+        {
+          "ID": "MSG-12",
+          "Tipo": "cadena (32)",
+          "Obligatorio": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 4. Objetivos de servicio.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.6314,
+        "y0": 8.6254,
+        "x1": 7.639,
+        "y1": 9.8936
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo"
+      ],
+      "rows": [
+        {
+          "Indicador": "Disponibilidad mensual de la interfaz",
+          "Objetivo": "≥ 99,5 %"
+        },
+        {
+          "Indicador": "Latencia máxima de extremo a extremo",
+          "Objetivo": "500 ms"
+        },
+        {
+          "Indicador": "Tiempo máximo de restablecimiento del enlace",
+          "Objetivo": "60 segundos"
+        },
+        {
+          "Indicador": "Mensajes rechazados por error del emisor",
+          "Objetivo": "< 0,1 %"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§6), «Disponibilidad mensual de la interfaz»",
+        "Tabla 4 (§6), «Latencia máxima de extremo a extremo»",
+        "Tabla 4 (§6), «Tiempo máximo de restablecimiento del enlace»",
+        "Tabla 4 (§6), «Mensajes rechazados por error del emisor»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§8",
+      "caption": "Tabla 5. Parámetros de conexión.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6314,
+        "y0": 2.2775,
+        "x1": 7.6413,
+        "y1": 4.2827
+      },
+      "regions": [],
+      "columns": [
+        "Parámetro",
+        "Valor"
+      ],
+      "rows": [
+        {
+          "Parámetro": "Puerto de servicio",
+          "Valor": "8407"
+        },
+        {
+          "Parámetro": "Tiempo máximo de inactividad",
+          "Valor": "120 segundos"
+        },
+        {
+          "Parámetro": "Periodo del latido de enlace",
+          "Valor": "15 segundos"
+        },
+        {
+          "Parámetro": "Reintentos antes de declarar el enlace caído",
+          "Valor": "3"
+        },
+        {
+          "Parámetro": "Tamaño máximo de mensaje",
+          "Valor": "2 MB"
+        },
+        {
+          "Parámetro": "Límite de peticiones por contraparte",
+          "Valor": "60 por minuto"
+        },
+        {
+          "Parámetro": "Zona horaria de las marcas de tiempo",
+          "Valor": "UTC"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§8), «Puerto de servicio»",
+        "Tabla 5 (§8), «Tiempo máximo de inactividad»",
+        "Tabla 5 (§8), «Periodo del latido de enlace»",
+        "Tabla 5 (§8), «Reintentos antes de declarar el enlace caído»",
+        "Tabla 5 (§8), «Tamaño máximo de mensaje»",
+        "Tabla 5 (§8), «Límite de peticiones por contraparte»",
+        "Tabla 5 (§8), «Zona horaria de las marcas de tiempo»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Parámetro": "texto",
+        "Valor": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 6",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 6. Cabecera común.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6274,
+        "y0": 5.8304,
+        "x1": 7.6363,
+        "y1": 7.9732
+      },
+      "regions": [],
+      "columns": [
+        "Campo",
+        "Tipo",
+        "Descripción"
+      ],
+      "rows": [
+        {
+          "Campo": "id_mensaje",
+          "Tipo": "UUID",
+          "Descripción": "Identificador único del mensaje"
+        },
+        {
+          "Campo": "tipo",
+          "Tipo": "Código MSG-nn",
+          "Descripción": "Tipo de mensaje según el catálogo"
+        },
+        {
+          "Campo": "emisor",
+          "Tipo": "Cadena",
+          "Descripción": "Identidad del extremo emisor, tomada de su certificado"
+        },
+        {
+          "Campo": "marca_tiempo",
+          "Tipo": "Fecha y hora UTC",
+          "Descripción": "Momento de emisión"
+        },
+        {
+          "Campo": "secuencia",
+          "Tipo": "Entero",
+          "Descripción": "Número de secuencia dentro de la sesión; los mensajes repetidos o fuera de orden se rechazan"
+        },
+        {
+          "Campo": "clasificación",
+          "Tipo": "Enumerado",
+          "Descripción": "Nivel de clasificación del contenido"
+        },
+        {
+          "Campo": "firma",
+          "Tipo": "Binario",
+          "Descripción": "Firma digital, cuando el mensaje la requiere"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 6 (§9), «id_mensaje»",
+        "Tabla 6 (§9), «tipo»",
+        "Tabla 6 (§9), «emisor»",
+        "Tabla 6 (§9), «marca_tiempo»",
+        "Tabla 6 (§9), «secuencia»",
+        "Tabla 6 (§9), «clasificación»",
+        "Tabla 6 (§9), «firma»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Campo": "texto",
+        "Tipo": "texto",
+        "Descripción": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 7",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§10",
+      "caption": "Tabla 7. Códigos de error.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6245,
+        "y0": 9.0022,
+        "x1": 7.638,
+        "y1": 10.9931
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Significado",
+        "Acción del receptor"
+      ],
+      "rows": [
+        {
+          "Código": "E01",
+          "Significado": "Fallo de autenticación",
+          "Acción del receptor": "Cierra la sesión y alerta al SLM"
+        },
+        {
+          "Código": "E02",
+          "Significado": "Certificado revocado o caducado",
+          "Acción del receptor": "Cierra la sesión y alerta al SLM"
+        },
+        {
+          "Código": "E03",
+          "Significado": "Fallo de validación de esquema",
+          "Acción del receptor": "Rechaza el mensaje y lo pone en cuarentena"
+        },
+        {
+          "Código": "E04",
+          "Significado": "Firma inválida",
+          "Acción del receptor": "Rechaza el mensaje y alerta al SLM"
+        },
+        {
+          "Código": "E05",
+          "Significado": "Mensaje repetido o fuera de secuencia",
+          "Acción del receptor": "Rechaza el mensaje"
+        },
+        {
+          "Código": "E06",
+          "Significado": "Límite de peticiones superado",
+          "Acción del receptor": "Rechaza el mensaje temporalmente"
+        },
+        {
+          "Código": "E07",
+          "Significado": "Clasificación no autorizada para la contraparte",
+          "Acción del receptor": "Rechaza el mensaje y alerta al SLM"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 7 (§10), «E01»",
+        "Tabla 7 (§10), «E02»",
+        "Tabla 7 (§10), «E03»",
+        "Tabla 7 (§10), «E04»",
+        "Tabla 7 (§10), «E05»",
+        "Tabla 7 (§10), «E06»",
+        "Tabla 7 (§10), «E07»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Código": "texto",
+        "Significado": "texto",
+        "Acción del receptor": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 8",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 8. Responsabilidades de seguridad.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6329,
+        "y0": 4.2001,
+        "x1": 7.635,
+        "y1": 5.7087
+      },
+      "regions": [],
+      "columns": [
+        "Responsabilidad",
+        "Parte"
+      ],
+      "rows": [
+        {
+          "Responsabilidad": "Custodia de sus claves y certificados",
+          "Parte": "Subsistema C2L y Subsistema OPC"
+        },
+        {
+          "Responsabilidad": "Aplicación de parches en su extremo",
+          "Parte": "Subsistema C2L y Subsistema OPC"
+        },
+        {
+          "Responsabilidad": "Notificación de incidentes a la otra parte",
+          "Parte": "No definido"
+        },
+        {
+          "Responsabilidad": "Evaluación de los riesgos de la interfaz",
+          "Parte": "Ambas partes, al menos cada 12 meses"
+        },
+        {
+          "Responsabilidad": "Revocación de credenciales al finalizar la relación",
+          "Parte": "Subsistema C2L"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 8 (§12), «Custodia de sus claves y certificados»",
+        "Tabla 8 (§12), «Aplicación de parches en su extremo»",
+        "Tabla 8 (§12), «Notificación de incidentes a la otra parte»",
+        "Tabla 8 (§12), «Evaluación de los riesgos de la interfaz»",
+        "Tabla 8 (§12), «Revocación de credenciales al finalizar la relación»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Responsabilidad": "texto",
+        "Parte": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 9",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§13",
+      "caption": "Tabla 9. Casos de prueba de la interfaz.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6219,
+        "y0": 7.2517,
+        "x1": 7.6448,
+        "y1": 9.9779
+      },
+      "regions": [],
+      "columns": [
+        "Caso",
+        "Descripción",
+        "Resultado esperado"
+      ],
+      "rows": [
+        {
+          "Caso": "TC-01",
+          "Descripción": "Sesión con certificados válidos en ambos extremos",
+          "Resultado esperado": "Sesión establecida"
+        },
+        {
+          "Caso": "TC-02",
+          "Descripción": "Certificado de cliente caducado",
+          "Resultado esperado": "Sesión rechazada (E02)"
+        },
+        {
+          "Caso": "TC-03",
+          "Descripción": "Certificado revocado",
+          "Resultado esperado": "Sesión rechazada (E02)"
+        },
+        {
+          "Caso": "TC-04",
+          "Descripción": "Mensaje con firma alterada",
+          "Resultado esperado": "Mensaje rechazado (E04)"
+        },
+        {
+          "Caso": "TC-05",
+          "Descripción": "Mensaje repetido",
+          "Resultado esperado": "Mensaje rechazado (E05)"
+        },
+        {
+          "Caso": "TC-06",
+          "Descripción": "Mensaje que no cumple el esquema",
+          "Resultado esperado": "Mensaje en cuarentena (E03)"
+        },
+        {
+          "Caso": "TC-07",
+          "Descripción": "Versión de protocolo inferior a la mínima",
+          "Resultado esperado": "Sesión rechazada"
+        },
+        {
+          "Caso": "TC-08",
+          "Descripción": "Pérdida del latido de enlace",
+          "Resultado esperado": "Enlace declarado caído y alerta"
+        },
+        {
+          "Caso": "TC-09",
+          "Descripción": "Superación del límite de peticiones",
+          "Resultado esperado": "Mensajes rechazados (E06)"
+        },
+        {
+          "Caso": "TC-10",
+          "Descripción": "Tres fallos de autenticación consecutivos",
+          "Resultado esperado": "Contraparte bloqueada"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 9 (§13), «TC-01»",
+        "Tabla 9 (§13), «TC-02»",
+        "Tabla 9 (§13), «TC-03»",
+        "Tabla 9 (§13), «TC-04»",
+        "Tabla 9 (§13), «TC-05»",
+        "Tabla 9 (§13), «TC-06»",
+        "Tabla 9 (§13), «TC-07»",
+        "Tabla 9 (§13), «TC-08»",
+        "Tabla 9 (§13), «TC-09»",
+        "Tabla 9 (§13), «TC-10»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Caso": "texto",
+        "Descripción": "texto",
+        "Resultado esperado": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§7)",
+      "section_ref": "§7",
+      "caption": "Figura 1. Secuencia de una sesión.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.0706,
+        "y0": 0.6248,
+        "x1": 7.1905,
+        "y1": 1.0668
+      },
+      "png_path": "figuras/ICD-C2L-OPC/Figura_1.png",
+      "ocr_labels": [
+        "Establecimiento del canal",
+        "Verificación de revocación",
+        "Intercambio de mensajes",
+        "Cierre de sesión",
+        "Registro en SLM"
+      ],
+      "nearby_text": "Una sesión sigue esta secuencia: establecimiento del canal, autenticación mutua, verificación de revocación, intercambio de mensajes, cierre de sesión y registro. La figura siguiente la representa.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "POL-SEC-003",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§5",
+      "destino": "ICD-C2L-OPC",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§14",
+      "destino": "ICD-C2L-OPC",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "POL-SEC-003",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "MSG-01",
+    "MSG-02",
+    "MSG-03",
+    "MSG-04",
+    "MSG-05",
+    "MSG-06",
+    "MSG-07",
+    "MSG-08",
+    "MSG-09",
+    "MSG-10",
+    "MSG-11",
+    "MSG-12",
+    "POL-SEC-003",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Ibarra",
+    "E. Pascual",
+    "F. Quiroga",
+    "M. Arroyo"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

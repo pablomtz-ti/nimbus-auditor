@@ -1,0 +1,644 @@
+{
+  "doc_code": "MCM-PARTIS-AVS",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Matriz de cumplimiento normativo",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "10_cumplimiento_normativo",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-07-08",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2026-07-08",
+      "autor": "N. Iturbe",
+      "cambios": "Primera edición"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "R. Calvo",
+      "fecha": "2026-07-01"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-07-06"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-07-08"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth3/pdfs/MCM-PARTIS-AVS_prueba_SINTETICO.pdf",
+  "file_name": "MCM-PARTIS-AVS_prueba_SINTETICO.pdf",
+  "sha256": "478aed994b756c96eff102ace9dc93a6381b42c5e2afcaf9e9cdab901e455f36",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:42:59+00:00",
+    "seconds": 10.69,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 278
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>MCM-PARTIS-AVS</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Matriz de cumplimiento normativo</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Matriz de Cumplimiento de Part-IS.I.OR Subsistema AVS\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-07-08</td>\n<td>N. Iturbe</td>\n<td>Primera edición</td>\n</tr>\n</table>\n\n\n### Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>R. Calvo</td>\n<td>2026-07-01</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-07-06</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-07-08</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"MCM-PARTIS-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/4\" -->\n<!-- PageBreak -->\n\n\n# 1. Objeto\n\nEsta matriz demuestra cómo el subsistema AVS satisface cada requisito aplicable de Part-IS.I.OR y qué\ndocumento vigente lo evidencia.\n\n\n# 2. Criterio\n\nCada punto se marca «Cumple» solo si existe un documento vigente que lo evidencia. La matriz cubre todos los\nrequisitos IS.I.OR.200 a IS.I.OR.260 aplicables al subsistema.\n\n\n# 3. Matriz\n\n\n<table>\n<caption>Tabla 1. Matriz de cumplimiento de Part-IS.I.OR.</caption>\n<tr>\n<th>ID</th>\n<th>Punto</th>\n<th>Obligación</th>\n<th>Documento</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>MC-01</td>\n<td>IS.I.OR.200(a) (1)</td>\n<td>Política de seguridad de la información aprobada por la dirección</td>\n<td>ISMS-POL- NIMBUS</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-02</td>\n<td>IS.I.OR.200(a) (2)</td>\n<td>Identificación y revisión de los riesgos de seguridad de la información</td>\n<td>EVR-AVS</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-03</td>\n<td>IS.I.OR.205(a)</td>\n<td>Identificación de los elementos de la organización expuestos a riesgos</td>\n<td>EVR-AVS</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-04</td>\n<td>IS.I.OR.210(a)</td>\n<td>Medidas de tratamiento de los riesgos inaceptables</td>\n<td>SRS-SEC-AVS</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-05</td>\n<td>IS.I.OR.215(a)</td>\n<td>Notificación a la autoridad competente de los incidentes con impacto significativo</td>\n<td>PR-SEC-012</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-06</td>\n<td>IS.I.OR.215(a)</td>\n<td>Esquema de reporte interno de sucesos de seguridad</td>\n<td>PR-SEC-012</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-07</td>\n<td>IS.I.OR.220(a)</td>\n<td>Detección de incidentes y respuesta ante ellos</td>\n<td>PR-SEC-012</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-08</td>\n<td>IS.I.OR.220(b)</td>\n<td>Recuperación tras un incidente</td>\n<td>REG-BKP-CPD2</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-09</td>\n<td>IS.I.OR.225(a)</td>\n<td>Respuesta a las constataciones de la autoridad competente</td>\n<td>PR-SEC-077</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-10</td>\n<td>IS.I.OR.240(a)</td>\n<td>Personal competente y formado en seguridad</td>\n<td>REG-FOR-2026</td>\n<td>Cumple</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"MCM-PARTIS-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/4\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Punto</th>\n<th>Obligación</th>\n<th>Documento</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>MC-11</td>\n<td>IS.I.OR.240(b)</td>\n<td>Verificación de la idoneidad del personal con acceso</td>\n<td>PR-SEC-020</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-12</td>\n<td>IS.I.OR.210(a)</td>\n<td>Parámetros técnicos de seguridad de los sistemas</td>\n<td>STD-SEC-001-V2</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-13</td>\n<td>IS.I.OR.245(a)</td>\n<td>Conservación de registros de la gestión de la seguridad</td>\n<td>REG-SES-2026</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-14</td>\n<td>IS.I.OR.250(a)</td>\n<td>Manual de gestión de la seguridad de la información</td>\n<td>MAN-ISMS-001</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-15</td>\n<td>IS.I.OR.255(a)</td>\n<td>Gestión de los cambios que afecten a la seguridad</td>\n<td>—</td>\n<td>Cumple</td>\n</tr>\n<tr>\n<td>MC-16</td>\n<td>IS.I.OR.260(a)</td>\n<td>Mejora continua mediante auditorías internas</td>\n<td>AUD-2026-04</td>\n<td>Parcial</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"MCM-PARTIS-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/4\" -->\n<!-- PageBreak -->\n\n\n# 4. Resumen\n\n\n<table>\n<caption>Tabla 2. Resumen por estado.</caption>\n<tr>\n<th>Estado</th>\n<th>Puntos</th>\n</tr>\n<tr>\n<td>Cumple</td>\n<td>16</td>\n</tr>\n<tr>\n<td>Parcial</td>\n<td>0</td>\n</tr>\n<tr>\n<td>No cumple</td>\n<td>0</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"MCM-PARTIS-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/4\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Esta matriz demuestra cómo el subsistema AVS satisface cada requisito aplicable de Part-IS.I.OR y qué documento vigente lo evidencia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Criterio",
+      "level": 1,
+      "page": 2,
+      "text": "Cada punto se marca «Cumple» solo si existe un documento vigente que lo evidencia. La matriz cubre todos los requisitos IS.I.OR.200 a IS.I.OR.260 aplicables al subsistema.",
+      "clausulas": [
+        "IS.I.OR.200",
+        "IS.I.OR.260"
+      ]
+    },
+    {
+      "ref": "§3",
+      "title": "Matriz",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Resumen",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8201,
+        "y0": 0.8068,
+        "x1": 7.4432,
+        "y1": 2.1194
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "MCM-PARTIS-AVS"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Matriz de cumplimiento normativo"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8104,
+        "y0": 3.5428,
+        "x1": 7.4414,
+        "y1": 3.9881
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-07-08",
+          "Autor": "N. Iturbe",
+          "Cambios": "Primera edición"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8141,
+        "y0": 4.4922,
+        "x1": 7.4386,
+        "y1": 5.3648
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "R. Calvo",
+          "Fecha": "2026-07-01"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-07-06"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-07-08"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Matriz de cumplimiento de Part-IS.I.OR.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8023,
+        "y0": 3.1492,
+        "x1": 7.4466,
+        "y1": 5.97
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Punto",
+        "Obligación",
+        "Documento",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "MC-01",
+          "Punto": "IS.I.OR.200(a) (1)",
+          "Obligación": "Política de seguridad de la información aprobada por la dirección",
+          "Documento": "ISMS-POL-NIMBUS",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-02",
+          "Punto": "IS.I.OR.200(a) (2)",
+          "Obligación": "Identiﬁcación y revisión de los riesgos de seguridad de la información",
+          "Documento": "EVR-AVS",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-03",
+          "Punto": "IS.I.OR.205(a)",
+          "Obligación": "Identiﬁcación de los elementos de la organización expuestos a riesgos",
+          "Documento": "EVR-AVS",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-04",
+          "Punto": "IS.I.OR.210(a)",
+          "Obligación": "Medidas de tratamiento de los riesgos inaceptables",
+          "Documento": "SRS-SEC-AVS",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-05",
+          "Punto": "IS.I.OR.215(a)",
+          "Obligación": "Notiﬁcación a la autoridad competente de los incidentes con impacto signiﬁcativo",
+          "Documento": "PR-SEC-012",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-06",
+          "Punto": "IS.I.OR.215(a)",
+          "Obligación": "Esquema de reporte interno de sucesos de seguridad",
+          "Documento": "PR-SEC-012",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-07",
+          "Punto": "IS.I.OR.220(a)",
+          "Obligación": "Detección de incidentes y respuesta ante ellos",
+          "Documento": "PR-SEC-012",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-08",
+          "Punto": "IS.I.OR.220(b)",
+          "Obligación": "Recuperación tras un incidente",
+          "Documento": "REG-BKP-CPD2",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-09",
+          "Punto": "IS.I.OR.225(a)",
+          "Obligación": "Respuesta a las constataciones de la autoridad competente",
+          "Documento": "PR-SEC-077",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-10",
+          "Punto": "IS.I.OR.240(a)",
+          "Obligación": "Personal competente y formado en seguridad",
+          "Documento": "REG-FOR-2026",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-11",
+          "Punto": "IS.I.OR.240(b)",
+          "Obligación": "Veriﬁcación de la idoneidad del personal con acceso",
+          "Documento": "PR-SEC-020",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-12",
+          "Punto": "IS.I.OR.210(a)",
+          "Obligación": "Parámetros técnicos de seguridad de los sistemas",
+          "Documento": "STD-SEC-001-V2",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-13",
+          "Punto": "IS.I.OR.245(a)",
+          "Obligación": "Conservación de registros de la gestión de la seguridad",
+          "Documento": "REG-SES-2026",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-14",
+          "Punto": "IS.I.OR.250(a)",
+          "Obligación": "Manual de gestión de la seguridad de la información",
+          "Documento": "MAN-ISMS-001",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-15",
+          "Punto": "IS.I.OR.255(a)",
+          "Obligación": "Gestión de los cambios que afecten a la seguridad",
+          "Documento": "—",
+          "Estado": "Cumple"
+        },
+        {
+          "ID": "MC-16",
+          "Punto": "IS.I.OR.260(a)",
+          "Obligación": "Mejora continua mediante auditorías internas",
+          "Documento": "AUD-2026-04",
+          "Estado": "Parcial"
+        }
+      ],
+      "row_ids": [
+        "MC-01",
+        "MC-02",
+        "MC-03",
+        "MC-04",
+        "MC-05",
+        "MC-06",
+        "MC-07",
+        "MC-08",
+        "MC-09",
+        "MC-10",
+        "MC-11",
+        "MC-12",
+        "MC-13",
+        "MC-14",
+        "MC-15",
+        "MC-16"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), MC-01",
+        "Tabla 1 (§3), MC-02",
+        "Tabla 1 (§3), MC-03",
+        "Tabla 1 (§3), MC-04",
+        "Tabla 1 (§3), MC-05",
+        "Tabla 1 (§3), MC-06",
+        "Tabla 1 (§3), MC-07",
+        "Tabla 1 (§3), MC-08",
+        "Tabla 1 (§3), MC-09",
+        "Tabla 1 (§3), MC-10",
+        "Tabla 1 (§3), MC-11",
+        "Tabla 1 (§3), MC-12",
+        "Tabla 1 (§3), MC-13",
+        "Tabla 1 (§3), MC-14",
+        "Tabla 1 (§3), MC-15",
+        "Tabla 1 (§3), MC-16"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "ok 16/16",
+      "column_types": {
+        "ID": "id",
+        "Punto": "clausula",
+        "Obligación": "texto",
+        "Documento": "texto",
+        "Estado": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "ID": "MC-01",
+          "Punto": "IS.I.OR.200",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-02",
+          "Punto": "IS.I.OR.200",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-03",
+          "Punto": "IS.I.OR.205",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-04",
+          "Punto": "IS.I.OR.210",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-05",
+          "Punto": "IS.I.OR.215",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-06",
+          "Punto": "IS.I.OR.215",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-07",
+          "Punto": "IS.I.OR.220",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-08",
+          "Punto": "IS.I.OR.220",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-09",
+          "Punto": "IS.I.OR.225",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-10",
+          "Punto": "IS.I.OR.240",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-11",
+          "Punto": "IS.I.OR.240",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-12",
+          "Punto": "IS.I.OR.210",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-13",
+          "Punto": "IS.I.OR.245",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-14",
+          "Punto": "IS.I.OR.250",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-15",
+          "Punto": "IS.I.OR.255",
+          "Estado": "cumple"
+        },
+        {
+          "ID": "MC-16",
+          "Punto": "IS.I.OR.260",
+          "Estado": "parcial"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Resumen por estado.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.8163,
+        "y0": 1.3873,
+        "x1": 7.4427,
+        "y1": 2.268
+      },
+      "regions": [],
+      "columns": [
+        "Estado",
+        "Puntos"
+      ],
+      "rows": [
+        {
+          "Estado": "Cumple",
+          "Puntos": "16"
+        },
+        {
+          "Estado": "Parcial",
+          "Puntos": "0"
+        },
+        {
+          "Estado": "No cumple",
+          "Puntos": "0"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «Cumple»",
+        "Tabla 2 (§4), «Parcial»",
+        "Tabla 2 (§4), «No cumple»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Estado": "texto",
+        "Puntos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Puntos": 16.0
+        },
+        {
+          "Puntos": 0.0
+        },
+        {
+          "Puntos": 0.0
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [],
+  "docs_referenciados": [
+    "AUD-2026-04",
+    "EVR-AVS",
+    "ISMS-POL",
+    "ISMS-POL-NIMBUS",
+    "MAN-ISMS-001",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-077",
+    "REG-BKP-CPD2",
+    "REG-FOR-2026",
+    "REG-SES-2026",
+    "SRS-SEC-AVS",
+    "STD-SEC-001-V2"
+  ],
+  "known_ids": [
+    "IS.I.OR.200(a)",
+    "IS.I.OR.205(a)",
+    "IS.I.OR.210(a)",
+    "IS.I.OR.215(a)",
+    "IS.I.OR.220(a)",
+    "IS.I.OR.220(b)",
+    "IS.I.OR.225(a)",
+    "IS.I.OR.240(a)",
+    "IS.I.OR.240(b)",
+    "IS.I.OR.245(a)",
+    "IS.I.OR.250(a)",
+    "IS.I.OR.255(a)",
+    "IS.I.OR.260(a)",
+    "MC-01",
+    "MC-02",
+    "MC-03",
+    "MC-04",
+    "MC-05",
+    "MC-06",
+    "MC-07",
+    "MC-08",
+    "MC-09",
+    "MC-10",
+    "MC-11",
+    "MC-12",
+    "MC-13",
+    "MC-14",
+    "MC-15",
+    "MC-16",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-077",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "N. Iturbe",
+    "R. Calvo",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

@@ -1,0 +1,650 @@
+<<PAGE 1>>
+Informe de Evaluación de Riesgos de Seguridad
+Servicios prestados por proveedores
+Documento
+EVR-PRV
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de evaluación de riesgos
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.205 / .210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-11-10
+Z. Olmedo
+Borrador inicial
+1.0
+2026-02-24
+D. Ochoa
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+D. Ochoa
+2026-02-24
+Revisado
+M. Arroyo (RSI)
+2026-02-27
+Aprobado
+E. Pascual (Dirección)
+2026-03-02
+1. Objeto y alcance
+Este informe recoge la evaluación de riesgos de seguridad de la información de: Servicios prestados por proveedores. Se ha realizado conforme a PR-SEC-025.
+EVR-PRV v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+Fecha de esta evaluación: 2026-02-24. Fecha de la evaluación anterior: 2024-03-24.
+2. Metodología
+El nivel de riesgo es el producto de la probabilidad (P, de 1 a 5) por el impacto en la seguridad operacional (I, de 1 a 5). Un valor igual o superior a 15 es Alto, entre 8
+y 14 es Medio y por debajo de 8 es Bajo. Los riesgos altos no se aceptan sin tratamiento. El riesgo residual se calcula con la probabilidad y el impacto previstos tras el
+tratamiento y nunca supera al inherente. El riesgo residual lo acepta la dirección.
+Tabla 1. Escalas de valoración.
+Valor
+Probabilidad
+Impacto en la seguridad operacional
+1
+Muy improbable
+Sin efecto
+2
+Improbable
+Molestia operativa
+3
+Posible
+Reducción de márgenes
+4
+Probable
+Reducción significativa de márgenes
+5
+Muy probable
+Pérdida de control o de separación
+3. Interfaces con otras organizaciones
+La evaluación incluye las interfaces con otras organizaciones que pueden dar lugar a una exposición mutua a riesgos; los riesgos compartidos se han comunicado a
+cada organización afectada.
+4. Inventario de activos
+Tabla 2. Activos evaluados.
+ID
+Activo
+Propietario
+Criticidad
+A-01
+Estaciones de trabajo
+Z. Olmedo
+Media
+A-02
+Cortafuegos
+B. Lozano
+Media
+A-03
+Software de aplicación
+B. Lozano
+Alta
+A-04
+Módulo criptográfico
+G. Rivas
+Alta
+A-05
+Interfaz con terceros
+E. Pascual
+Alta
+A-06
+Registros de auditoría
+L. Zabala
+Media
+EVR-PRV v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+ID
+Activo
+Propietario
+Criticidad
+A-07
+Documentación de diseño
+K. Vidal
+Media
+A-08
+Cuentas privilegiadas
+X. Montiel
+Alta
+A-09
+Servidor principal
+I. Tejada
+Media
+A-10
+Copias de seguridad
+D. Ochoa
+Media
+5. Registro de riesgos
+Tabla 3. Registro de riesgos.
+ID
+Activo
+Amenaza
+P
+I
+Nivel
+Tratamiento
+Responsable
+Plazo
+Estado
+P
+res.
+I
+res.
+Residual
+R-01
+Copias de seguridad
+Pérdida de datos
+5
+3
+Alto
+Copias y prueba de
+restauración
+Z. Olmedo
+2026-05-22
+En curso
+3
+1
+Bajo
+R-02
+Copias de seguridad
+Error humano
+3
+4
+Medio
+Formación
+E. Pascual
+2026-04-24
+Planificado
+2
+3
+Bajo
+R-03
+Servidor principal
+Denegación de servicio
+4
+3
+Medio
+Redundancia
+W. Lara
+2026-06-25
+En curso
+3
+2
+Bajo
+R-04
+Cuentas privilegiadas
+Suplantación
+2
+3
+Bajo
+Autenticación mutua
+R. Ferrer
+2026-04-26
+Planificado
+1
+2
+Bajo
+R-05
+Estaciones de trabajo
+Error humano
+1
+4
+Bajo
+Formación
+W. Lara
+2026-06-03
+Planificado
+1
+3
+Bajo
+R-06
+Estaciones de trabajo
+Código malicioso
+1
+5
+Bajo
+Segmentación de red
+F. Quiroga
+2026-07-24
+Planificado
+1
+4
+Bajo
+R-07
+Interfaz con terceros
+Interceptación
+4
+4
+Alto
+Cifrado
+J. Uriarte
+2026-04-27
+Planificado
+2
+2
+Bajo
+R-08
+Registros de auditoría
+Pérdida de datos
+3
+3
+Medio
+Copias y prueba de
+restauración
+M. Arroyo
+2026-06-23
+En curso
+2
+3
+Bajo
+R-09
+Servidor principal
+Acceso no autorizado
+3
+5
+Alto
+MFA y revisión de accesos
+Z. Olmedo
+2026-07-03
+En curso
+1
+3
+Bajo
+R-10
+Registros de auditoría
+Pérdida de datos
+3
+2
+Bajo
+Copias y prueba de
+restauración
+V. Jurado
+2026-04-08
+Planificado
+2
+1
+Bajo
+R-11
+Software de aplicación
+Fallo de un proveedor
+3
+2
+Bajo
+Cláusulas contractuales y
+auditoría
+Z. Olmedo
+2026-05-04
+Planificado
+2
+2
+Bajo
+R-12
+Copias de seguridad
+Manipulación de datos
+3
+5
+Alto
+Firma e integridad
+G. Rivas
+2026-04-26
+Planificado
+1
+3
+Bajo
+R-13
+Copias de seguridad
+Error humano
+2
+2
+Bajo
+Formación
+I. Tejada
+2026-03-27
+Planificado
+1
+1
+Bajo
+R-14
+Sistema de climatización
+de sala
+Código malicioso
+1
+4
+Bajo
+Segmentación de red
+Q. Echeverría
+2026-07-07
+En curso
+1
+3
+Bajo
+R-15
+Módulo criptográfico
+Interceptación
+1
+4
+Bajo
+Cifrado
+G. Rivas
+2026-03-27
+En curso
+1
+3
+Bajo
+R-16
+Módulo criptográfico
+Suplantación
+5
+2
+Medio
+Autenticación mutua
+P. Domingo
+2026-05-28
+Planificado
+4
+2
+Medio
+EVR-PRV v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+ID
+Activo
+Amenaza
+P
+I
+Nivel
+Tratamiento
+Responsable
+Plazo
+Estado
+P
+res.
+I
+res.
+Residual
+R-17
+Registros de auditoría
+Pérdida de datos
+3
+2
+Bajo
+Copias y prueba de
+restauración
+D. Ochoa
+2026-03-19
+En curso
+1
+2
+Bajo
+R-18
+Copias de seguridad
+Pérdida de datos
+3
+3
+Medio
+Copias y prueba de
+restauración
+V. Jurado
+2026-04-22
+Planificado
+1
+2
+Bajo
+R-19
+Estaciones de trabajo
+Error humano
+4
+5
+Alto
+Formación
+Q. Echeverría
+2026-05-27
+En curso
+2
+3
+Bajo
+R-20
+Copias de seguridad
+Fallo de un proveedor
+1
+4
+Bajo
+Cláusulas contractuales y
+auditoría
+M. Arroyo
+2026-07-11
+Planificado
+1
+4
+Bajo
+R-21
+Cuentas privilegiadas
+Error humano
+2
+2
+Bajo
+Formación
+Y. Navarro
+2026-07-22
+En curso
+1
+2
+Bajo
+R-22
+Documentación de
+diseño
+Acceso no autorizado
+4
+5
+Alto
+Ninguno (riesgo asumido)
+C. Medrano
+—
+—
+4
+5
+Alto
+R-23
+Copias de seguridad
+Código malicioso
+4
+4
+Alto
+Segmentación de red
+Q. Echeverría
+2026-05-10
+Planificado
+2
+2
+Bajo
+R-24
+Módulo criptográfico
+Suplantación
+2
+4
+Medio
+Autenticación mutua
+R. Ferrer
+2026-03-31
+Planificado
+1
+3
+Bajo
+R-25
+Registros de auditoría
+Manipulación de datos
+1
+5
+Bajo
+Firma e integridad
+U. Iglesias
+2026-06-13
+En curso
+1
+5
+Bajo
+R-26
+Interfaz con terceros
+Fallo de un proveedor
+2
+4
+Medio
+Cláusulas contractuales y
+auditoría
+S. Gallardo
+2026-04-03
+Planificado
+1
+4
+Bajo
+R-27
+Cuentas privilegiadas
+Suplantación
+1
+3
+Bajo
+Autenticación mutua
+M. Arroyo
+2026-07-19
+En curso
+1
+3
+Bajo
+R-28
+Software de aplicación
+Explotación de
+vulnerabilidad
+2
+4
+Medio
+Parcheo en plazo
+Z. Olmedo
+2026-07-03
+Planificado
+4
+5
+Alto
+R-29
+Interfaz con terceros
+Interceptación
+5
+5
+Alto
+Cifrado
+E. Pascual
+2026-07-24
+En curso
+3
+3
+Medio
+R-30
+Registros de auditoría
+Acceso no autorizado
+4
+4
+Alto
+MFA y revisión de accesos
+L. Zabala
+2026-05-23
+Planificado
+2
+2
+Bajo
+R-31
+Módulo criptográfico
+Interceptación
+2
+2
+Bajo
+Cifrado
+G. Rivas
+2026-03-22
+En curso
+1
+1
+Bajo
+R-32
+Cortafuegos
+Explotación de
+vulnerabilidad
+5
+3
+Alto
+Parcheo en plazo
+D. Ochoa
+2026-04-27
+En curso
+3
+1
+Bajo
+R-33
+Interfaz con terceros
+Código malicioso
+2
+5
+Medio
+Segmentación de red
+U. Iglesias
+2026-06-18
+Planificado
+1
+5
+Bajo
+R-34
+Software de aplicación
+Explotación de
+vulnerabilidad
+2
+3
+Bajo
+Parcheo en plazo
+B. Lozano
+2025-12-25
+Planificado
+1
+2
+Bajo
+6. Distribución de los riesgos
+Tabla 4. Riesgos por nivel.
+EVR-PRV v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Nivel
+Número de riesgos
+Alto
+7
+Medio
+9
+Bajo
+18
+Total
+34
+7. Aceptación del riesgo residual
+Tabla 5. Aceptación del riesgo residual.
+Ámbito
+Aceptado por
+Fecha
+Riesgos residuales de nivel Medio y Bajo
+Propietario del sistema
+2026-03-06
+Riesgos residuales de nivel Alto
+No se aceptan: requieren tratamiento adicional
+—
+Fin del documento EVR-PRV v1.0.
+EVR-PRV v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

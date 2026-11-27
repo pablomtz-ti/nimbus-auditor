@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Copia generada de ../data (scripts/sync-reference.mjs)
+public/reference/
+/public/pdfjs/
+
+# Secreto local de las sesiones de demostración (lib/auth.ts)
+.auth-secret
+
+# Base de datos SQLite de la plataforma (lib/server/db.ts)
+.data/

@@ -1,0 +1,10 @@
+Extrae de los requisitos/celdas siguientes cada mención a un parámetro numérico que corresponda a alguno de estos parámetros del estándar STD-SEC-001:
+{param_catalog}
+
+Para cada mención devuelve ubicacion (ID del requisito o "Tabla N (§X), fila"), param_key (de la lista), value, unit (min|h|d|mes|año|%|caracteres|version|otro) y quote (cita literal).
+No compares ni juzgues: solo extrae. Si no hay menciones, devuelve una lista vacía.
+
+Texto:
+{text}
+
+Devuelve SOLO JSON: {"items": [...]}

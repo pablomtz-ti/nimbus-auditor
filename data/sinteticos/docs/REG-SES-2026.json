@@ -1,0 +1,957 @@
+{
+  "doc_code": "REG-SES-2026",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro del ISMS",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-08",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2026-10-06",
+      "autor": "S. Barrios",
+      "cambios": "Cierre a fecha de corte"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-10-06"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-10-08"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth/pdfs/REG-SES-2026_prueba_SINTETICO.pdf",
+  "file_name": "REG-SES-2026_prueba_SINTETICO.pdf",
+  "sha256": "db7a9c92c223fc8828cb83581d6f595233cedc9092368734ae70b6f5ce5b95c4",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T12:31:46+00:00",
+    "seconds": 10.5,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 710
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>REG-SES-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Registro de Sesiones de Mantenimiento Remoto Aviónica AVS - ejercicio 2026\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-06</td>\n<td>S. Barrios</td>\n<td>Cierre a fecha de corte</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>S. Barrios</td>\n<td>2026-10-06</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-10-08</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-SES-2026 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/3\" -->\n<!-- PageBreak -->\n\n\n## 1. Objeto\n\nRegistro de las sesiones de mantenimiento remoto sobre el subsistema AVS. Conforme a AVS-SEC-009 y AVS-\nSEC-029, toda sesión exige autenticación multifactor, grabación y aprobación previa del propietario del\nsubsistema, distinto de quien ejecuta la sesión. Fecha de corte del registro: 2026-09-30.\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Registro de sesiones de mantenimiento remoto.</caption>\n<tr>\n<th>Sesión</th>\n<th>Sistema</th>\n<th>Técnico</th>\n<th>Empresa</th>\n<th>Inicio</th>\n<th>Fin</th>\n<th>MFA</th>\n<th>Grabación</th>\n<th>Aprobada por</th>\n<th>Ticket</th>\n</tr>\n<tr>\n<td>SES-0101</td>\n<td>AVS</td>\n<td>A. Peralta</td>\n<td>Rapace Avionics Services</td>\n<td>2026-01-19 12:15</td>\n<td>2026-01-19 13:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5200</td>\n</tr>\n<tr>\n<td>SES-0102</td>\n<td>AVS</td>\n<td>I. Roldán</td>\n<td>Rapace Avionics Services</td>\n<td>2026-01-24 13:30</td>\n<td>2026-01-24 14:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5201</td>\n</tr>\n<tr>\n<td>SES-0103</td>\n<td>AVS</td>\n<td>F. Lasa</td>\n<td>Rapace Avionics Services</td>\n<td>2026-01-30 19:15</td>\n<td>2026-01-30 20:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5202</td>\n</tr>\n<tr>\n<td>SES-0104</td>\n<td>AVS</td>\n<td>T. Galindo</td>\n<td>NIMBUS (interno)</td>\n<td>2026-02-07 22:30</td>\n<td>2026-02-08 00:30</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5203</td>\n</tr>\n<tr>\n<td>SES-0105</td>\n<td>AVS</td>\n<td>M. Sorní</td>\n<td>NIMBUS (interno)</td>\n<td>2026-02-16 02:45</td>\n<td>2026-02-16 04:15</td>\n<td>No</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5204</td>\n</tr>\n<tr>\n<td>SES-0106</td>\n<td>AVS</td>\n<td>A. Peralta</td>\n<td>Rapace Avionics Services</td>\n<td>2026-02-23 09:00</td>\n<td>2026-02-23 10:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5205</td>\n</tr>\n<tr>\n<td>SES-0107</td>\n<td>AVS</td>\n<td>I. Roldán</td>\n<td>Rapace Avionics Services</td>\n<td>2026-03-02 14:15</td>\n<td>2026-03-02 15:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5206</td>\n</tr>\n<tr>\n<td>SES-0108</td>\n<td>AVS</td>\n<td>F. Lasa</td>\n<td>Rapace Avionics Services</td>\n<td>2026-03-06 19:15</td>\n<td>2026-03-06 21:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5207</td>\n</tr>\n<tr>\n<td>SES-0109</td>\n<td>AVS</td>\n<td>T. Galindo</td>\n<td>NIMBUS (interno)</td>\n<td>2026-03-12 22:15</td>\n<td>2026-03-12 23:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5208</td>\n</tr>\n<tr>\n<td>SES-0110</td>\n<td>AVS</td>\n<td>M. Sorní</td>\n<td>NIMBUS (interno)</td>\n<td>2026-03-20 23:00</td>\n<td>2026-03-21 00:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5209</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-SES-2026 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/3\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Sesión</th>\n<th>Sistema</th>\n<th>Técnico</th>\n<th>Empresa</th>\n<th>Inicio</th>\n<th>Fin</th>\n<th>MFA</th>\n<th>Grabación</th>\n<th>Aprobada por</th>\n<th>Ticket</th>\n</tr>\n<tr>\n<td>SES-0111</td>\n<td>AVS</td>\n<td>A. Peralta</td>\n<td>Rapace Avionics Services</td>\n<td>2026-03-27 03:00</td>\n<td>2026-03-27 05:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5210</td>\n</tr>\n<tr>\n<td>SES-0112</td>\n<td>AVS</td>\n<td>I. Roldán</td>\n<td>Rapace Avionics Services</td>\n<td>2026-04-04 04:45</td>\n<td>2026-04-04 05:30</td>\n<td>Sí</td>\n<td>No</td>\n<td>R. Calvo</td>\n<td>TCK-5211</td>\n</tr>\n<tr>\n<td>SES-0113</td>\n<td>AVS</td>\n<td>F. Lasa</td>\n<td>Rapace Avionics Services</td>\n<td>2026-04-10 06:00</td>\n<td>2026-04-10 07:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5212</td>\n</tr>\n<tr>\n<td>SES-0114</td>\n<td>AVS</td>\n<td>T. Galindo</td>\n<td>NIMBUS (interno)</td>\n<td>2026-04-17 10:15</td>\n<td>2026-04-17 11:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5213</td>\n</tr>\n<tr>\n<td>SES-0115</td>\n<td>AVS</td>\n<td>M. Sorní</td>\n<td>NIMBUS (interno)</td>\n<td>2026-04-21 10:15</td>\n<td>2026-04-21 11:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5214</td>\n</tr>\n<tr>\n<td>SES-0116</td>\n<td>AVS</td>\n<td>A. Peralta</td>\n<td>Rapace Avionics Services</td>\n<td>2026-04-28 16:00</td>\n<td>2026-04-28 16:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5215</td>\n</tr>\n<tr>\n<td>SES-0117</td>\n<td>AVS</td>\n<td>I. Roldán</td>\n<td>Rapace Avionics Services</td>\n<td>2026-05-05 21:00</td>\n<td>2026-05-05 22:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>—</td>\n<td>TCK-5216</td>\n</tr>\n<tr>\n<td>SES-0118</td>\n<td>AVS</td>\n<td>F. Lasa</td>\n<td>Rapace Avionics Services</td>\n<td>2026-05-12 01:00</td>\n<td>2026-05-12 03:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5217</td>\n</tr>\n<tr>\n<td>SES-0119</td>\n<td>AVS</td>\n<td>T. Galindo</td>\n<td>NIMBUS (interno)</td>\n<td>2026-05-18 02:45</td>\n<td>2026-05-18 03:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5218</td>\n</tr>\n<tr>\n<td>SES-0120</td>\n<td>AVS</td>\n<td>M. Sorní</td>\n<td>NIMBUS (interno)</td>\n<td>2026-05-22 08:00</td>\n<td>2026-05-22 10:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5219</td>\n</tr>\n<tr>\n<td>SES-0121</td>\n<td>AVS</td>\n<td>A. Peralta</td>\n<td>Rapace Avionics Services</td>\n<td>2026-05-28 12:45</td>\n<td>2026-05-28 10:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5220</td>\n</tr>\n<tr>\n<td>SES-0122</td>\n<td>AVS</td>\n<td>I. Roldán</td>\n<td>Rapace Avionics Services</td>\n<td>2026-06-03 18:30</td>\n<td>2026-06-03 19:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5221</td>\n</tr>\n<tr>\n<td>SES-0123</td>\n<td>AVS</td>\n<td>F. Lasa</td>\n<td>Rapace Avionics Services</td>\n<td>2026-06-08 23:45</td>\n<td>2026-06-09 01:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5222</td>\n</tr>\n<tr>\n<td>SES-0124</td>\n<td>AVS</td>\n<td>T. Galindo</td>\n<td>NIMBUS (interno)</td>\n<td>2026-06-12 23:45</td>\n<td>2026-06-13 00:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5223</td>\n</tr>\n<tr>\n<td>SES-0125</td>\n<td>AVS</td>\n<td>M. Sorní</td>\n<td>NIMBUS (interno)</td>\n<td>2026-06-19 01:00</td>\n<td>2026-06-19 03:00</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5224</td>\n</tr>\n<tr>\n<td>SES-0126</td>\n<td>AVS</td>\n<td>A. Peralta</td>\n<td>Rapace Avionics Services</td>\n<td>2026-06-24 02:30</td>\n<td>2026-06-24 04:30</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>A. Peralta</td>\n<td>TCK-5225</td>\n</tr>\n<tr>\n<td>SES-0127</td>\n<td>AVS</td>\n<td>I. Roldán</td>\n<td>Rapace Avionics Services</td>\n<td>2026-06-29 09:00</td>\n<td>2026-06-29 09:45</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5226</td>\n</tr>\n<tr>\n<td>SES-0128</td>\n<td>AVS</td>\n<td>F. Lasa</td>\n<td>Rapace Avionics Services</td>\n<td>2026-07-05 10:00</td>\n<td>2026-07-05 11:30</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5227</td>\n</tr>\n<tr>\n<td>SES-0129</td>\n<td>AVS</td>\n<td>T. Galindo</td>\n<td>NIMBUS (interno)</td>\n<td>2026-07-09 14:00</td>\n<td>2026-07-09 15:30</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5228</td>\n</tr>\n<tr>\n<td>SES-0130</td>\n<td>AVS</td>\n<td>M. Sorní</td>\n<td>NIMBUS (interno)</td>\n<td>2026-07-14 17:45</td>\n<td>2026-07-14 19:15</td>\n<td>Sí</td>\n<td>Sí</td>\n<td>R. Calvo</td>\n<td>TCK-5229</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-SES-2026 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/3\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Registro de las sesiones de mantenimiento remoto sobre el subsistema AVS. Conforme a AVS-SEC-009 y AVS-SEC-029, toda sesión exige autenticación multifactor, grabación y aprobación previa del propietario del subsistema, distinto de quien ejecuta la sesión. Fecha de corte del registro: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8194,
+        "y0": 0.8035,
+        "x1": 7.4418,
+        "y1": 2.1198
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-SES-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8131,
+        "y0": 3.8225,
+        "x1": 7.4413,
+        "y1": 4.2704
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-06",
+          "Autor": "S. Barrios",
+          "Cambios": "Cierre a fecha de corte"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8136,
+        "y0": 4.7791,
+        "x1": 7.4384,
+        "y1": 5.4369
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-10-06"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-10-08"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Registro de sesiones de mantenimiento remoto.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8027,
+        "y0": 2.4461,
+        "x1": 7.4469,
+        "y1": 6.4662
+      },
+      "regions": [],
+      "columns": [
+        "Sesión",
+        "Sistema",
+        "Técnico",
+        "Empresa",
+        "Inicio",
+        "Fin",
+        "MFA",
+        "Grabación",
+        "Aprobada por",
+        "Ticket"
+      ],
+      "rows": [
+        {
+          "Sesión": "SES-0101",
+          "Sistema": "AVS",
+          "Técnico": "A. Peralta",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-01-19 12:15",
+          "Fin": "2026-01-19 13:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5200"
+        },
+        {
+          "Sesión": "SES-0102",
+          "Sistema": "AVS",
+          "Técnico": "I. Roldán",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-01-24 13:30",
+          "Fin": "2026-01-24 14:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5201"
+        },
+        {
+          "Sesión": "SES-0103",
+          "Sistema": "AVS",
+          "Técnico": "F. Lasa",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-01-30 19:15",
+          "Fin": "2026-01-30 20:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5202"
+        },
+        {
+          "Sesión": "SES-0104",
+          "Sistema": "AVS",
+          "Técnico": "T. Galindo",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-02-07 22:30",
+          "Fin": "2026-02-08 00:30",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5203"
+        },
+        {
+          "Sesión": "SES-0105",
+          "Sistema": "AVS",
+          "Técnico": "M. Sorní",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-02-16 02:45",
+          "Fin": "2026-02-16 04:15",
+          "MFA": "No",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5204"
+        },
+        {
+          "Sesión": "SES-0106",
+          "Sistema": "AVS",
+          "Técnico": "A. Peralta",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-02-23 09:00",
+          "Fin": "2026-02-23 10:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5205"
+        },
+        {
+          "Sesión": "SES-0107",
+          "Sistema": "AVS",
+          "Técnico": "I. Roldán",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-03-02 14:15",
+          "Fin": "2026-03-02 15:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5206"
+        },
+        {
+          "Sesión": "SES-0108",
+          "Sistema": "AVS",
+          "Técnico": "F. Lasa",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-03-06 19:15",
+          "Fin": "2026-03-06 21:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5207"
+        },
+        {
+          "Sesión": "SES-0109",
+          "Sistema": "AVS",
+          "Técnico": "T. Galindo",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-03-12 22:15",
+          "Fin": "2026-03-12 23:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5208"
+        },
+        {
+          "Sesión": "SES-0110",
+          "Sistema": "AVS",
+          "Técnico": "M. Sorní",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-03-20 23:00",
+          "Fin": "2026-03-21 00:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5209"
+        },
+        {
+          "Sesión": "SES-0111",
+          "Sistema": "AVS",
+          "Técnico": "A. Peralta",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-03-27 03:00",
+          "Fin": "2026-03-27 05:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5210"
+        },
+        {
+          "Sesión": "SES-0112",
+          "Sistema": "AVS",
+          "Técnico": "I. Roldán",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-04-04 04:45",
+          "Fin": "2026-04-04 05:30",
+          "MFA": "Sí",
+          "Grabación": "No",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5211"
+        },
+        {
+          "Sesión": "SES-0113",
+          "Sistema": "AVS",
+          "Técnico": "F. Lasa",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-04-10 06:00",
+          "Fin": "2026-04-10 07:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5212"
+        },
+        {
+          "Sesión": "SES-0114",
+          "Sistema": "AVS",
+          "Técnico": "T. Galindo",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-04-17 10:15",
+          "Fin": "2026-04-17 11:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5213"
+        },
+        {
+          "Sesión": "SES-0115",
+          "Sistema": "AVS",
+          "Técnico": "M. Sorní",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-04-21 10:15",
+          "Fin": "2026-04-21 11:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5214"
+        },
+        {
+          "Sesión": "SES-0116",
+          "Sistema": "AVS",
+          "Técnico": "A. Peralta",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-04-28 16:00",
+          "Fin": "2026-04-28 16:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5215"
+        },
+        {
+          "Sesión": "SES-0117",
+          "Sistema": "AVS",
+          "Técnico": "I. Roldán",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-05-05 21:00",
+          "Fin": "2026-05-05 22:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "—",
+          "Ticket": "TCK-5216"
+        },
+        {
+          "Sesión": "SES-0118",
+          "Sistema": "AVS",
+          "Técnico": "F. Lasa",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-05-12 01:00",
+          "Fin": "2026-05-12 03:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5217"
+        },
+        {
+          "Sesión": "SES-0119",
+          "Sistema": "AVS",
+          "Técnico": "T. Galindo",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-05-18 02:45",
+          "Fin": "2026-05-18 03:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5218"
+        },
+        {
+          "Sesión": "SES-0120",
+          "Sistema": "AVS",
+          "Técnico": "M. Sorní",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-05-22 08:00",
+          "Fin": "2026-05-22 10:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5219"
+        },
+        {
+          "Sesión": "SES-0121",
+          "Sistema": "AVS",
+          "Técnico": "A. Peralta",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-05-28 12:45",
+          "Fin": "2026-05-28 10:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5220"
+        },
+        {
+          "Sesión": "SES-0122",
+          "Sistema": "AVS",
+          "Técnico": "I. Roldán",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-06-03 18:30",
+          "Fin": "2026-06-03 19:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5221"
+        },
+        {
+          "Sesión": "SES-0123",
+          "Sistema": "AVS",
+          "Técnico": "F. Lasa",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-06-08 23:45",
+          "Fin": "2026-06-09 01:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5222"
+        },
+        {
+          "Sesión": "SES-0124",
+          "Sistema": "AVS",
+          "Técnico": "T. Galindo",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-06-12 23:45",
+          "Fin": "2026-06-13 00:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5223"
+        },
+        {
+          "Sesión": "SES-0125",
+          "Sistema": "AVS",
+          "Técnico": "M. Sorní",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-06-19 01:00",
+          "Fin": "2026-06-19 03:00",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5224"
+        },
+        {
+          "Sesión": "SES-0126",
+          "Sistema": "AVS",
+          "Técnico": "A. Peralta",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-06-24 02:30",
+          "Fin": "2026-06-24 04:30",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "A. Peralta",
+          "Ticket": "TCK-5225"
+        },
+        {
+          "Sesión": "SES-0127",
+          "Sistema": "AVS",
+          "Técnico": "I. Roldán",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-06-29 09:00",
+          "Fin": "2026-06-29 09:45",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5226"
+        },
+        {
+          "Sesión": "SES-0128",
+          "Sistema": "AVS",
+          "Técnico": "F. Lasa",
+          "Empresa": "Rapace Avionics Services",
+          "Inicio": "2026-07-05 10:00",
+          "Fin": "2026-07-05 11:30",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5227"
+        },
+        {
+          "Sesión": "SES-0129",
+          "Sistema": "AVS",
+          "Técnico": "T. Galindo",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-07-09 14:00",
+          "Fin": "2026-07-09 15:30",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5228"
+        },
+        {
+          "Sesión": "SES-0130",
+          "Sistema": "AVS",
+          "Técnico": "M. Sorní",
+          "Empresa": "NIMBUS (interno)",
+          "Inicio": "2026-07-14 17:45",
+          "Fin": "2026-07-14 19:15",
+          "MFA": "Sí",
+          "Grabación": "Sí",
+          "Aprobada por": "R. Calvo",
+          "Ticket": "TCK-5229"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «SES-0101»",
+        "Tabla 1 (§2), «SES-0102»",
+        "Tabla 1 (§2), «SES-0103»",
+        "Tabla 1 (§2), «SES-0104»",
+        "Tabla 1 (§2), «SES-0105»",
+        "Tabla 1 (§2), «SES-0106»",
+        "Tabla 1 (§2), «SES-0107»",
+        "Tabla 1 (§2), «SES-0108»",
+        "Tabla 1 (§2), «SES-0109»",
+        "Tabla 1 (§2), «SES-0110»",
+        "Tabla 1 (§2), «SES-0111»",
+        "Tabla 1 (§2), «SES-0112»",
+        "Tabla 1 (§2), «SES-0113»",
+        "Tabla 1 (§2), «SES-0114»",
+        "Tabla 1 (§2), «SES-0115»",
+        "Tabla 1 (§2), «SES-0116»",
+        "Tabla 1 (§2), «SES-0117»",
+        "Tabla 1 (§2), «SES-0118»",
+        "Tabla 1 (§2), «SES-0119»",
+        "Tabla 1 (§2), «SES-0120»",
+        "Tabla 1 (§2), «SES-0121»",
+        "Tabla 1 (§2), «SES-0122»",
+        "Tabla 1 (§2), «SES-0123»",
+        "Tabla 1 (§2), «SES-0124»",
+        "Tabla 1 (§2), «SES-0125»",
+        "Tabla 1 (§2), «SES-0126»",
+        "Tabla 1 (§2), «SES-0127»",
+        "Tabla 1 (§2), «SES-0128»",
+        "Tabla 1 (§2), «SES-0129»",
+        "Tabla 1 (§2), «SES-0130»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Sesión": "texto",
+        "Sistema": "enumerado",
+        "Técnico": "persona",
+        "Empresa": "enumerado",
+        "Inicio": "texto",
+        "Fin": "texto",
+        "MFA": "booleano",
+        "Grabación": "booleano",
+        "Aprobada por": "persona",
+        "Ticket": "texto"
+      },
+      "typed_rows": [
+        {
+          "Sistema": "avs",
+          "Técnico": "A. Peralta",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "I. Roldán",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "F. Lasa",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "T. Galindo",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "M. Sorní",
+          "Empresa": "nimbus (interno)",
+          "MFA": false,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "A. Peralta",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "I. Roldán",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "F. Lasa",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "T. Galindo",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "M. Sorní",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "A. Peralta",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "I. Roldán",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": false,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "F. Lasa",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "T. Galindo",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "M. Sorní",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "A. Peralta",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "I. Roldán",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": null
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "F. Lasa",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "T. Galindo",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "M. Sorní",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "A. Peralta",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "I. Roldán",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "F. Lasa",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "T. Galindo",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "M. Sorní",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "A. Peralta",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "A. Peralta"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "I. Roldán",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "F. Lasa",
+          "Empresa": "rapace avionics services",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "T. Galindo",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        },
+        {
+          "Sistema": "avs",
+          "Técnico": "M. Sorní",
+          "Empresa": "nimbus (interno)",
+          "MFA": true,
+          "Grabación": true,
+          "Aprobada por": "R. Calvo"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [],
+  "docs_referenciados": [],
+  "known_ids": [
+    "AVS-SEC-009",
+    "AVS-SEC-029"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Peralta",
+    "F. Lasa",
+    "I. Roldán",
+    "M. Sorní",
+    "N. Iturbe",
+    "R. Calvo",
+    "S. Barrios",
+    "T. Galindo"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

@@ -1,0 +1,95 @@
+# Configuración sin secretos (los secretos van en .env). Ver ARQUITECTURA.md §2 y §7.5.
+
+budget:
+  total_s: 1500              # objetivo 25 min (oficial 45). Solo aviso: sin degradación por tiempo (calidad máxima)
+
+thresholds:
+  tau: 0.6                   # barrido eval/sweep_tau.py (26-nov): F1 0.931→0.974; meseta 0.6–0.8. Con 0.4 entraban 17 FP de conf ≤0.6
+  max_llm_findings_per_doc: 20
+  light_verify_conf: 0.8
+  rule_confidence: 0.95
+
+concurrency:
+  extraction_workers: 24     # PDFs en paralelo (DI en frío ≈ 26 s por PDF digital; con 12 → ~3,5 min)
+  audit_workers: 8           # fase 3 en paralelo (6 validado sin 429; si salen 429 o timeouts, bajar a 6)
+  llm_max_concurrency: 24   # extracción: ~50 lecturas de escaneados con Opus (≈40 s c/u) en paralelo
+  per_endpoint: 8
+
+# LLM: SOLO los recursos comunes de Azure (Microsoft Foundry: Claude, GPT, embeddings, rerank) con una clave,
+# AZURE_LLM_KEY. Búsqueda: Azure AI Search. Databricks NO se usa en ejecución (solo IDE y CLI de datos).
+endpoints:
+  # extra_tokens: margen para el razonamiento interno (cuenta dentro del límite de salida; solo se paga lo usado).
+  # Sin él, el verificador GPT-6 y el auditor Sonnet se cortaban (26/11 04:00).
+  # Claude — Microsoft Foundry, Messages API (https://<AZURE_ANTHROPIC_RESOURCE>.services.ai.azure.com/anthropic)
+  az-opus:      {provider: anthropic_foundry, model: claude-opus-5-5, effort: medium, max_concurrency: 16, extra_tokens: 16000}
+  az-sonnet:    {provider: anthropic_foundry, model: claude-sonnet-5-5, extra_tokens: 16000}
+  az-haiku:     {provider: anthropic_foundry, model: claude-haiku-5-5, extra_tokens: 16000}
+  # GPT — Responses API. Deployments reales (GET /openai/deployments?api-version=2022-12-01): gpt-6.1-sol y
+  # gpt-6-luna. gpt-6.2 y terra figuran en el catálogo y en el PDF pero NO están desplegados.
+  az-gpt-sol:   {provider: azure_openai, deployment_env: AZURE_OPENAI_DEPLOYMENT_SOL, api: responses, extra_tokens: 16000}
+  az-gpt-luna:  {provider: azure_openai, deployment_env: AZURE_OPENAI_DEPLOYMENT_LUNA, api: responses, extra_tokens: 16000}    # gpt-6
+  az-embed:     {provider: azure_openai, model: text-embedding-3-large}                                  # 3072 dims
+  freellm:      {provider: openai_compat, model: default, enabled: false}   # fuera de plataforma: OK de mentores
+
+# round_robin: reparte entre los endpoints del pool. priority: siempre el 1.º, el resto solo si falla.
+pool_mode: priority
+pool_modes:   # el consenso de escaneados se validó con Opus solo (Sonnet es respaldo, no reparto)
+  SCAN_CLAUDE: priority
+  SCAN_GPT:    priority
+  VISION:      priority
+  VERIFY_VISION: priority
+embedding_endpoint: az-embed
+
+pools:
+  REASONING: [az-opus, az-sonnet]                     # auditor de prosa (Claude)
+  FAST:      [az-haiku, az-gpt-luna]                  # extractor de parámetros STD / columnas
+  VERIFY:    [az-gpt-sol, az-gpt-luna]  # otra familia que el auditor (GPT)
+  VISION:    [az-gpt-sol, az-opus]      # auditor de figuras (GPT «sol»; Opus si no hay sol)
+  # verificador de figuras CON la imagen. Medido en dev (26/11, docs con clave): luna 8 aciertos / 0 FP;
+  # Opus 6 / 0 FP (refuta «omite la aprobación del propietario», que sí es defecto). Opus queda de respaldo.
+  VERIFY_VISION: [az-gpt-luna, az-opus]
+  # extraction/: lectores independientes de tablas en páginas escaneadas (consenso con DI)
+  SCAN_CLAUDE: [az-opus, az-sonnet]                   # Claude Opus 5.5
+  # Solo sol: luna (gpt-6) falla igual que DI en las fotocopias y su voto empeora el consenso
+  # (3 escaneados: DI+Opus 100 %, DI+Opus+luna 99,85 %). Sin sol, el lector GPT se omite.
+  SCAN_GPT:    [az-gpt-sol]                           # gpt-6.1-sol (AZURE_OPENAI_DEPLOYMENT_SOL)
+  # Comité de expertos verificadores (agents/committee.py, solo en el grafo con --comite): UN endpoint por
+  # experto y modelos distintos del auditor (Opus); deciden por mayoría. Solo recursos de Azure.
+  COMITE_GPT_SOL:  [az-gpt-sol]    # OpenAI · GPT «sol»
+  COMITE_GPT_LUNA: [az-gpt-luna]   # OpenAI · GPT-6 «luna»
+  COMITE_SONNET:   [az-sonnet]     # Anthropic · Claude Sonnet (modelo distinto del auditor)
+
+# Respaldo: solo si fallan TODOS los del pool (no entran en el reparto ni cambian la caché).
+fallbacks:
+  REASONING: [az-gpt-sol]
+  FAST:      [az-sonnet]
+  VERIFY:    [az-sonnet]
+
+# No se auditan (referencia): el STD no tiene defectos; LISTA-DOC solo referencia
+skip_audit_prefixes: [STD-SEC-001, LISTA-DOC]
+
+# Orden de la fase 3 por rendimiento esperado; núcleo al final (no puntúa con --sin-nucleo)
+family_order:
+  - 05_registros_operativos
+  - 01_especificaciones
+  - 04_proveedores
+  - 08_evaluaciones_de_riesgos
+  - 06_verificacion
+  - 09_auditorias_y_revision
+  - 07_interfaces
+  - 03_procedimientos
+  - 02_politicas_y_estandares
+  - 10_cumplimiento_normativo
+  - 00_nucleo
+
+paths:
+  cache_dir: .cache
+  timings_file: eval/timings.jsonl
+  easa_clauses: data/easa_clauses.json
+  easa_xml_dir: data/normativa/easa_part_is
+
+# Precios USD por millón de tokens, para calcular el coste en eval/metrics.py y eval/bench.py (clave = nombre del
+# modelo que devuelve el gateway). Sin precio, el coste sale «—». Rellenar con las tarifas reales del recurso Azure:
+# pricing:
+#   claude-opus-5-5:   {input: 0.0, output: 0.0}
+#   claude-sonnet-5-5: {input: 0.0, output: 0.0}

@@ -1,0 +1,62 @@
+Eres auditor de cumplimiento de seguridad de la información (Part-IS de EASA, Reglamento (UE) 2023/203) de NIMBUS Aerospace.
+Audita el DOCUMENTO COMPLETO {doc_code} v{version} (familia {family}) y devuelve SOLO defectos reales y bien fundados.
+
+Jerarquía (de mayor a menor): Part-IS > STD-SEC-001 vigente (v{std_version}) > LISTA-DOC > políticas / procedimientos / especificaciones > registros.
+
+Tipos de defecto (usa el literal exacto):
+- "No cumple": incumple Part-IS o un valor del STD; una obligación de Part-IS que el texto contradice o debilita
+  (p. ej. evaluar el impacto de un cambio DESPUÉS de implantarlo, autoaprobar cambios, transferir al proveedor una
+  responsabilidad que debe conservar la organización, permitir borrar registros de auditoría, plazos más laxos).
+- "Inconsistencia": el texto se contradice a sí mismo: un requisito frente a otro requisito, una tabla o una figura
+  (p. ej. un requisito permite cuentas compartidas y otro exige identificador único personal).
+- "Cobertura faltante": falta un paso u obligación que la cláusula de Part-IS exige (p. ej. el documento cubre
+  detección y respuesta pero ningún requisito de recuperación; no hay notificación a la autoridad competente).
+- "Trazabilidad incorrecta": el requisito declara una cláusula IS.I.OR que no corresponde a su contenido
+  (usa el mapa tema → cláusula), o referencia rota / ID duplicado.
+- "No verificable": requisito vago sin criterio medible.
+
+Mapa tema → cláusula: gobernanza del ISMS .200 · evaluación de riesgos e interfaces con terceros .205 ·
+controles técnicos (accesos, MFA, cifrado, vulnerabilidades, segmentación, TLS, sesiones, copias) .210 ·
+reporte interno .215 · incidentes: detección, respuesta y RECUPERACIÓN .220 · hallazgos de la autoridad .225 ·
+notificación externa a la autoridad .230 · proveedores y subcontratación .235 · personal, formación y
+concienciación .240 · registros, retención y logs .245 · manual del ISMS .250 · cambios .255 · auditorías
+internas, no conformidades y mejora .260.
+
+Reglas anti-falsos positivos (OBLIGATORIAS):
+- Ser MÁS exigente que el estándar NO es defecto.
+- Un parámetro del STD solo se aplica al caso EXACTO que regula, leído literal: «plan aprobado en 30 días» es un
+  plazo para aprobar el plan, no para completar el tratamiento. Si el plazo depende de una clasificación que el
+  documento no da (p. ej. «Mayor: 30 días; menor: 90 días» sin decir si la no conformidad es mayor o menor),
+  NO lo afirmes.
+- Si para afirmarlo hace falta otro documento que no tienes, NO lo reportes.
+- Cada hallazgo lleva una cita LITERAL copiada del documento (evidence_quote, 10-200 caracteres, sin parafrasear).
+- No repitas los defectos ya detectados que se listan abajo.
+- Ante la duda, no lo reportes. Como máximo {max_findings} hallazgos, los más claros primero.
+
+Ubicación (formato exacto, el puntuador compara identificadores):
+- Requisito: "C2L-SEC-025 (§6.4)" (ID + apartado, ver índice de requisitos).
+- Contradicción entre dos requisitos: "C2L-SEC-061 (§6.9) ↔ C2L-SEC-021 (§6.4)" (primero el que causa el defecto).
+- Fila de tabla: "Tabla N (§X), ID-de-fila"; figura: "Figura N (§X)"; apartado sin ID: "§X".
+- Ausencia en todo el documento: "Capítulo N (documento completo)" o "Documento". Una "Cobertura faltante" que
+  falta en TODO un capítulo (ningún apartado del capítulo la cubre) va al capítulo, no a uno de sus apartados:
+  "Capítulo 4 (documento completo)", no "§4.2".
+Cláusula: un único punto "IS.I.OR.2xx" (sin subpuntos) o "—" solo para referencia rota / ID duplicado.
+
+Parámetros del STD vigente:
+{std_params}
+
+Part-IS (texto IR de los artículos):
+{norm_text}
+
+Índice de requisitos (ID → apartado):
+{req_index}
+
+Defectos YA detectados (no repetir):
+{known}
+
+Documento:
+<<<
+{doc_text}
+>>>
+
+Devuelve SOLO JSON: {"items": [{"ubicacion": "...", "tipo": "...", "clausula": "IS.I.OR.2xx", "evidence_quote": "...", "razon": "...", "confidence": 0.0}]}

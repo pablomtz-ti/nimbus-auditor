@@ -1,0 +1,1344 @@
+{
+  "doc_code": "REG-BKP-CPD2",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro del ISMS",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-09",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-07-03",
+      "autor": "G. Rivas",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-09",
+      "autor": "G. Rivas",
+      "cambios": "Cierre a fecha de corte"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "G. Rivas",
+      "fecha": "2026-10-07"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-10-08"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-10-09"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth2/pdfs/REG-BKP-CPD2_prueba_SINTETICO.pdf",
+  "file_name": "REG-BKP-CPD2_prueba_SINTETICO.pdf",
+  "sha256": "6c9a16980b9ccda42c0fcb5bf12d806fe0b450b7701ed7f81a45817419fca6b5",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:16:02+00:00",
+    "seconds": 12.92,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 767
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>REG-BKP-CPD2</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Registro de Copias de Seguridad y Pruebas de Restauración CPD secundario (CPD-2) - ejercicio 2026\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-07-03</td>\n<td>G. Rivas</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-09</td>\n<td>G. Rivas</td>\n<td>Cierre a fecha de corte</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>G. Rivas</td>\n<td>2026-10-07</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-10-08</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-10-09</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-BKP-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/6\" -->\n<!-- PageBreak -->\n\n\n## 1. Objeto\n\nRegistro de las copias de seguridad de los sistemas replicados en el CPD secundario. Conforme a STD-\nSEC-001: copia diaria, prueba de restauración al menos cada 6 meses dentro del RTO, una copia fallida se\nrepite y la incidencia se corrige en 24 horas, y cada sistema mantiene al menos una copia fuera de línea o\ninmutable. Fecha de corte del registro: 2026-09-30.\n\n\n## 2. Pruebas de restauración\n\n\n<table>\n<caption>Tabla 1. Pruebas de restauración.</caption>\n<tr>\n<th>Sistema</th>\n<th>Fecha de la prueba</th>\n<th>RTO objetivo (h)</th>\n<th>Tiempo real (h)</th>\n<th>Resultado</th>\n<th>Acción correctiva</th>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2025-11-03</td>\n<td>4</td>\n<td>2.1</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2025-11-06</td>\n<td>4</td>\n<td>2.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2025-11-09</td>\n<td>4</td>\n<td>2.5</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2025-11-12</td>\n<td>4</td>\n<td>2.7</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2025-11-15</td>\n<td>4</td>\n<td>2.9</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2025-11-18</td>\n<td>4</td>\n<td>3.1</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2025-11-21</td>\n<td>4</td>\n<td>3.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2025-11-24</td>\n<td>4</td>\n<td>3.5</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2026-02-02</td>\n<td>4</td>\n<td>2.1</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-02-05</td>\n<td>4</td>\n<td>2.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-BKP-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/6\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Sistema</th>\n<th>Fecha de la prueba</th>\n<th>RTO objetivo (h)</th>\n<th>Tiempo real (h)</th>\n<th>Resultado</th>\n<th>Acción correctiva</th>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-02-08</td>\n<td>4</td>\n<td>2.5</td>\n<td>Satisfactoria</td>\n<td>-</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2026-02-11</td>\n<td>4</td>\n<td>2.7</td>\n<td>Satisfactoria</td>\n<td>-</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-02-14</td>\n<td>4</td>\n<td>2.9</td>\n<td>Satisfactoria</td>\n<td>-</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2026-02-17</td>\n<td>4</td>\n<td>3.1</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2026-02-20</td>\n<td>4</td>\n<td>3.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2026-02-23</td>\n<td>4</td>\n<td>3.5</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2026-05-04</td>\n<td>4</td>\n<td>2.1</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-05-07</td>\n<td>4</td>\n<td>2.3</td>\n<td>Satisfactoria</td>\n<td>-</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-05-10</td>\n<td>4</td>\n<td>—</td>\n<td>Fallida</td>\n<td>—</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2026-05-13</td>\n<td>4</td>\n<td>2.7</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-05-16</td>\n<td>4</td>\n<td>9.5</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2026-05-22</td>\n<td>4</td>\n<td>3.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2026-05-25</td>\n<td>4</td>\n<td>3.5</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2026-08-03</td>\n<td>4</td>\n<td>2.1</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-08-06</td>\n<td>4</td>\n<td>2.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-08-09</td>\n<td>4</td>\n<td>2.5</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2026-08-12</td>\n<td>4</td>\n<td>2.7</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-08-15</td>\n<td>4</td>\n<td>2.9</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2026-08-21</td>\n<td>4</td>\n<td>3.3</td>\n<td>Satisfactoria</td>\n<td></td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>2026-08-24</td>\n<td>4</td>\n<td>3.5</td>\n<td>Satisfactoria</td>\n<td>-</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-BKP-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/6\" -->\n<!-- PageBreak -->\n\n\n## 3. Incidencias de copia\n\n\n<table>\n<caption>Tabla 2. Incidencias de copia.</caption>\n<tr>\n<th>Fecha</th>\n<th>Sistema</th>\n<th>Incidencia</th>\n<th>Corregida</th>\n<th>Copia repetida</th>\n</tr>\n<tr>\n<td>2026-01-18 23:47</td>\n<td>C2L</td>\n<td>Fallo de verificación</td>\n<td>2026-01-19 05:47</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-01-30 00:24</td>\n<td>MPS</td>\n<td>Espacio insuficiente</td>\n<td>2026-01-30 07:24</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-02-10 01:01</td>\n<td>MDR</td>\n<td>Timeout de red</td>\n<td>2026-02-10 09:01</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-02-21 01:38</td>\n<td>OPC</td>\n<td>Fallo de verificación</td>\n<td>2026-02-21 10:38</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-03-04 02:15</td>\n<td>RMG</td>\n<td>Espacio insuficiente</td>\n<td>2026-03-04 12:15</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-03-15 02:52</td>\n<td>TLM</td>\n<td>Timeout de red</td>\n<td>2026-03-21 02:52</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-03-26 03:29</td>\n<td>SLM</td>\n<td>Fallo de verificación</td>\n<td>2026-03-26 10:29</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-04-06 04:06</td>\n<td>IAM</td>\n<td>Espacio insuficiente</td>\n<td>2026-04-06 12:06</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-04-17 04:43</td>\n<td>C2L</td>\n<td>Timeout de red</td>\n<td>2026-04-17 13:43</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-04-28 05:20</td>\n<td>MPS</td>\n<td>Fallo de verificación</td>\n<td>2026-04-28 15:20</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-BKP-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/6\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Fecha</th>\n<th>Sistema</th>\n<th>Incidencia</th>\n<th>Corregida</th>\n<th>Copia repetida</th>\n</tr>\n<tr>\n<td>2026-05-09 05:57</td>\n<td>MDR</td>\n<td>Espacio insuficiente</td>\n<td>2026-05-09 11:57</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-05-20 06:34</td>\n<td>OPC</td>\n<td>Timeout de red</td>\n<td>2026-05-20 13:34</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-05-31 07:11</td>\n<td>RMG</td>\n<td>Fallo de verificación</td>\n<td>2026-05-31 15:11</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-06-11 07:48</td>\n<td>TLM</td>\n<td>Espacio insuficiente</td>\n<td>2026-06-11 16:48</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-06-22 08:25</td>\n<td>SLM</td>\n<td>Timeout de red</td>\n<td>2026-06-22 18:25</td>\n<td>No</td>\n</tr>\n<tr>\n<td>2026-07-03 09:02</td>\n<td>IAM</td>\n<td>Fallo de verificación</td>\n<td>2026-07-03 15:02</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-07-14 09:39</td>\n<td>C2L</td>\n<td>Espacio insuficiente</td>\n<td>2026-07-14 16:39</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-07-25 10:16</td>\n<td>MPS</td>\n<td>Timeout de red</td>\n<td>2026-07-25 18:16</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-08-05 10:53</td>\n<td>MDR</td>\n<td>Fallo de verificación</td>\n<td>2026-08-05 19:53</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-08-16 11:30</td>\n<td>OPC</td>\n<td>Espacio insuficiente</td>\n<td>2026-08-16 21:30</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-08-27 12:07</td>\n<td>RMG</td>\n<td>Timeout de red</td>\n<td>2026-08-27 18:07</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-09-07 12:44</td>\n<td>TLM</td>\n<td>Fallo de verificación</td>\n<td>2026-09-07 19:44</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-09-18 13:21</td>\n<td>SLM</td>\n<td>Espacio insuficiente</td>\n<td>2026-09-18 21:21</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>2026-09-29 13:58</td>\n<td>IAM</td>\n<td>Timeout de red</td>\n<td>2026-09-29 22:58</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-BKP-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 5/6\" -->\n<!-- PageBreak -->\n\n\n## 4. Copias fuera de línea\n\n\n<table>\n<caption>Tabla 3. Copias fuera de línea.</caption>\n<tr>\n<th>Sistema</th>\n<th>Última copia fuera de línea</th>\n<th>Soporte</th>\n</tr>\n<tr>\n<td>C2L</td>\n<td>2026-09-28</td>\n<td>Cinta en custodia externa</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>2026-09-27</td>\n<td>Almacenamiento inmutable</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>2026-09-26</td>\n<td>Cinta en custodia externa</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>2026-09-25</td>\n<td>Almacenamiento inmutable</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>2026-09-28</td>\n<td>Cinta en custodia externa</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>2026-09-27</td>\n<td>Almacenamiento inmutable</td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>2026-06-02</td>\n<td>Cinta en custodia externa</td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>—</td>\n<td>No se realiza</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-BKP-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 6/6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Registro de las copias de seguridad de los sistemas replicados en el CPD secundario. Conforme a STD-SEC-001: copia diaria, prueba de restauración al menos cada 6 meses dentro del RTO, una copia fallida se repite y la incidencia se corrige en 24 horas, y cada sistema mantiene al menos una copia fuera de línea o inmutable. Fecha de corte del registro: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Pruebas de restauración",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Incidencias de copia",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Copias fuera de línea",
+      "level": 1,
+      "page": 6,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8186,
+        "y0": 0.804,
+        "x1": 7.4437,
+        "y1": 2.1226
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-BKP-CPD2"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.819,
+        "y0": 3.8227,
+        "x1": 7.4414,
+        "y1": 4.4825
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-07-03",
+          "Autor": "G. Rivas",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-09",
+          "Autor": "G. Rivas",
+          "Cambios": "Cierre a fecha de corte"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8207,
+        "y0": 4.9904,
+        "x1": 7.4412,
+        "y1": 5.8652
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "G. Rivas",
+          "Fecha": "2026-10-07"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-10-08"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-10-09"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Pruebas de restauración.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.803,
+        "y0": 2.6283,
+        "x1": 7.4468,
+        "y1": 5.0077
+      },
+      "regions": [],
+      "columns": [
+        "Sistema",
+        "Fecha de la prueba",
+        "RTO objetivo (h)",
+        "Tiempo real (h)",
+        "Resultado",
+        "Acción correctiva"
+      ],
+      "rows": [
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2025-11-03",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2025-11-06",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2025-11-09",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2025-11-12",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.7",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2025-11-15",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.9",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "TLM",
+          "Fecha de la prueba": "2025-11-18",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2025-11-21",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2025-11-24",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2026-02-02",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2026-02-05",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2026-02-08",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2026-02-11",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.7",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2026-02-14",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.9",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "TLM",
+          "Fecha de la prueba": "2026-02-17",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2026-02-20",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2026-02-23",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2026-05-04",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2026-05-07",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2026-05-10",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "—",
+          "Resultado": "Fallida",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2026-05-13",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.7",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2026-05-16",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "9.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2026-05-22",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2026-05-25",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "C2L",
+          "Fecha de la prueba": "2026-08-03",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.1",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MPS",
+          "Fecha de la prueba": "2026-08-06",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "MDR",
+          "Fecha de la prueba": "2026-08-09",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "OPC",
+          "Fecha de la prueba": "2026-08-12",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.7",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "RMG",
+          "Fecha de la prueba": "2026-08-15",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "2.9",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "SLM",
+          "Fecha de la prueba": "2026-08-21",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.3",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        },
+        {
+          "Sistema": "IAM",
+          "Fecha de la prueba": "2026-08-24",
+          "RTO objetivo (h)": "4",
+          "Tiempo real (h)": "3.5",
+          "Resultado": "Satisfactoria",
+          "Acción correctiva": "—"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), C2L (2025-11-03)",
+        "Tabla 1 (§2), MPS (2025-11-06)",
+        "Tabla 1 (§2), MDR (2025-11-09)",
+        "Tabla 1 (§2), OPC (2025-11-12)",
+        "Tabla 1 (§2), RMG (2025-11-15)",
+        "Tabla 1 (§2), TLM (2025-11-18)",
+        "Tabla 1 (§2), SLM (2025-11-21)",
+        "Tabla 1 (§2), IAM (2025-11-24)",
+        "Tabla 1 (§2), C2L (2026-02-02)",
+        "Tabla 1 (§2), MPS (2026-02-05)",
+        "Tabla 1 (§2), MDR (2026-02-08)",
+        "Tabla 1 (§2), OPC (2026-02-11)",
+        "Tabla 1 (§2), RMG (2026-02-14)",
+        "Tabla 1 (§2), TLM (2026-02-17)",
+        "Tabla 1 (§2), SLM (2026-02-20)",
+        "Tabla 1 (§2), IAM (2026-02-23)",
+        "Tabla 1 (§2), C2L (2026-05-04)",
+        "Tabla 1 (§2), MPS (2026-05-07)",
+        "Tabla 1 (§2), MDR (2026-05-10)",
+        "Tabla 1 (§2), OPC (2026-05-13)",
+        "Tabla 1 (§2), RMG (2026-05-16)",
+        "Tabla 1 (§2), SLM (2026-05-22)",
+        "Tabla 1 (§2), IAM (2026-05-25)",
+        "Tabla 1 (§2), C2L (2026-08-03)",
+        "Tabla 1 (§2), MPS (2026-08-06)",
+        "Tabla 1 (§2), MDR (2026-08-09)",
+        "Tabla 1 (§2), OPC (2026-08-12)",
+        "Tabla 1 (§2), RMG (2026-08-15)",
+        "Tabla 1 (§2), SLM (2026-08-21)",
+        "Tabla 1 (§2), IAM (2026-08-24)"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Sistema": "enumerado",
+        "Fecha de la prueba": "fecha",
+        "RTO objetivo (h)": "numero",
+        "Tiempo real (h)": "numero",
+        "Resultado": "enumerado",
+        "Acción correctiva": "texto"
+      },
+      "typed_rows": [
+        {
+          "Sistema": "c2l",
+          "Fecha de la prueba": "2025-11-03",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mps",
+          "Fecha de la prueba": "2025-11-06",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mdr",
+          "Fecha de la prueba": "2025-11-09",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "opc",
+          "Fecha de la prueba": "2025-11-12",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.7,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "rmg",
+          "Fecha de la prueba": "2025-11-15",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.9,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "tlm",
+          "Fecha de la prueba": "2025-11-18",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "slm",
+          "Fecha de la prueba": "2025-11-21",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "iam",
+          "Fecha de la prueba": "2025-11-24",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "c2l",
+          "Fecha de la prueba": "2026-02-02",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mps",
+          "Fecha de la prueba": "2026-02-05",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mdr",
+          "Fecha de la prueba": "2026-02-08",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "opc",
+          "Fecha de la prueba": "2026-02-11",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.7,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "rmg",
+          "Fecha de la prueba": "2026-02-14",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.9,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "tlm",
+          "Fecha de la prueba": "2026-02-17",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "slm",
+          "Fecha de la prueba": "2026-02-20",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "iam",
+          "Fecha de la prueba": "2026-02-23",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "c2l",
+          "Fecha de la prueba": "2026-05-04",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mps",
+          "Fecha de la prueba": "2026-05-07",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mdr",
+          "Fecha de la prueba": "2026-05-10",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": null,
+          "Resultado": "fallida"
+        },
+        {
+          "Sistema": "opc",
+          "Fecha de la prueba": "2026-05-13",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.7,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "rmg",
+          "Fecha de la prueba": "2026-05-16",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 9.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "slm",
+          "Fecha de la prueba": "2026-05-22",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "iam",
+          "Fecha de la prueba": "2026-05-25",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "c2l",
+          "Fecha de la prueba": "2026-08-03",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.1,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mps",
+          "Fecha de la prueba": "2026-08-06",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "mdr",
+          "Fecha de la prueba": "2026-08-09",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.5,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "opc",
+          "Fecha de la prueba": "2026-08-12",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.7,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "rmg",
+          "Fecha de la prueba": "2026-08-15",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 2.9,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "slm",
+          "Fecha de la prueba": "2026-08-21",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.3,
+          "Resultado": "satisfactoria"
+        },
+        {
+          "Sistema": "iam",
+          "Fecha de la prueba": "2026-08-24",
+          "RTO objetivo (h)": 4.0,
+          "Tiempo real (h)": 3.5,
+          "Resultado": "satisfactoria"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Incidencias de copia.",
+      "pages": [
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.807,
+        "y0": 1.3841,
+        "x1": 7.4476,
+        "y1": 3.7644
+      },
+      "regions": [],
+      "columns": [
+        "Fecha",
+        "Sistema",
+        "Incidencia",
+        "Corregida",
+        "Copia repetida"
+      ],
+      "rows": [
+        {
+          "Fecha": "2026-01-18 23:47",
+          "Sistema": "C2L",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-01-19 05:47",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-01-30 00:24",
+          "Sistema": "MPS",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-01-30 07:24",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-10 01:01",
+          "Sistema": "MDR",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-02-10 09:01",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-02-21 01:38",
+          "Sistema": "OPC",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-02-21 10:38",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-04 02:15",
+          "Sistema": "RMG",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-03-04 12:15",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-15 02:52",
+          "Sistema": "TLM",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-03-21 02:52",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-03-26 03:29",
+          "Sistema": "SLM",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-03-26 10:29",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-06 04:06",
+          "Sistema": "IAM",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-04-06 12:06",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-17 04:43",
+          "Sistema": "C2L",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-04-17 13:43",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-04-28 05:20",
+          "Sistema": "MPS",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-04-28 15:20",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-09 05:57",
+          "Sistema": "MDR",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-05-09 11:57",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-20 06:34",
+          "Sistema": "OPC",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-05-20 13:34",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-05-31 07:11",
+          "Sistema": "RMG",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-05-31 15:11",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-11 07:48",
+          "Sistema": "TLM",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-06-11 16:48",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-06-22 08:25",
+          "Sistema": "SLM",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-06-22 18:25",
+          "Copia repetida": "No"
+        },
+        {
+          "Fecha": "2026-07-03 09:02",
+          "Sistema": "IAM",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-07-03 15:02",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-14 09:39",
+          "Sistema": "C2L",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-07-14 16:39",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-07-25 10:16",
+          "Sistema": "MPS",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-07-25 18:16",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-05 10:53",
+          "Sistema": "MDR",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-08-05 19:53",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-16 11:30",
+          "Sistema": "OPC",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-08-16 21:30",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-08-27 12:07",
+          "Sistema": "RMG",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-08-27 18:07",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-07 12:44",
+          "Sistema": "TLM",
+          "Incidencia": "Fallo de veriﬁcación",
+          "Corregida": "2026-09-07 19:44",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-18 13:21",
+          "Sistema": "SLM",
+          "Incidencia": "Espacio insuﬁciente",
+          "Corregida": "2026-09-18 21:21",
+          "Copia repetida": "Sí"
+        },
+        {
+          "Fecha": "2026-09-29 13:58",
+          "Sistema": "IAM",
+          "Incidencia": "Timeout de red",
+          "Corregida": "2026-09-29 22:58",
+          "Copia repetida": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), C2L (2026-01-18 23:47)",
+        "Tabla 2 (§3), MPS (2026-01-30 00:24)",
+        "Tabla 2 (§3), MDR (2026-02-10 01:01)",
+        "Tabla 2 (§3), OPC (2026-02-21 01:38)",
+        "Tabla 2 (§3), RMG (2026-03-04 02:15)",
+        "Tabla 2 (§3), TLM (2026-03-15 02:52)",
+        "Tabla 2 (§3), SLM (2026-03-26 03:29)",
+        "Tabla 2 (§3), IAM (2026-04-06 04:06)",
+        "Tabla 2 (§3), C2L (2026-04-17 04:43)",
+        "Tabla 2 (§3), MPS (2026-04-28 05:20)",
+        "Tabla 2 (§3), MDR (2026-05-09 05:57)",
+        "Tabla 2 (§3), OPC (2026-05-20 06:34)",
+        "Tabla 2 (§3), RMG (2026-05-31 07:11)",
+        "Tabla 2 (§3), TLM (2026-06-11 07:48)",
+        "Tabla 2 (§3), SLM (2026-06-22 08:25)",
+        "Tabla 2 (§3), IAM (2026-07-03 09:02)",
+        "Tabla 2 (§3), C2L (2026-07-14 09:39)",
+        "Tabla 2 (§3), MPS (2026-07-25 10:16)",
+        "Tabla 2 (§3), MDR (2026-08-05 10:53)",
+        "Tabla 2 (§3), OPC (2026-08-16 11:30)",
+        "Tabla 2 (§3), RMG (2026-08-27 12:07)",
+        "Tabla 2 (§3), TLM (2026-09-07 12:44)",
+        "Tabla 2 (§3), SLM (2026-09-18 13:21)",
+        "Tabla 2 (§3), IAM (2026-09-29 13:58)"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Fecha": "texto",
+        "Sistema": "enumerado",
+        "Incidencia": "enumerado",
+        "Corregida": "texto",
+        "Copia repetida": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Sistema": "c2l",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "mps",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "mdr",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "opc",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "rmg",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "tlm",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "slm",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "iam",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "c2l",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "mps",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "mdr",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "opc",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "rmg",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "tlm",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "slm",
+          "Incidencia": "timeout de red",
+          "Copia repetida": false
+        },
+        {
+          "Sistema": "iam",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "c2l",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "mps",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "mdr",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "opc",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "rmg",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "tlm",
+          "Incidencia": "fallo de veriﬁcación",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "slm",
+          "Incidencia": "espacio insuﬁciente",
+          "Copia repetida": true
+        },
+        {
+          "Sistema": "iam",
+          "Incidencia": "timeout de red",
+          "Copia repetida": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Copias fuera de línea.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.8062,
+        "y0": 1.3843,
+        "x1": 7.4484,
+        "y1": 3.3403
+      },
+      "regions": [],
+      "columns": [
+        "Sistema",
+        "Última copia fuera de línea",
+        "Soporte"
+      ],
+      "rows": [
+        {
+          "Sistema": "C2L",
+          "Última copia fuera de línea": "2026-09-28",
+          "Soporte": "Cinta en custodia externa"
+        },
+        {
+          "Sistema": "MPS",
+          "Última copia fuera de línea": "2026-09-27",
+          "Soporte": "Almacenamiento inmutable"
+        },
+        {
+          "Sistema": "MDR",
+          "Última copia fuera de línea": "2026-09-26",
+          "Soporte": "Cinta en custodia externa"
+        },
+        {
+          "Sistema": "OPC",
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "Almacenamiento inmutable"
+        },
+        {
+          "Sistema": "RMG",
+          "Última copia fuera de línea": "2026-09-28",
+          "Soporte": "Cinta en custodia externa"
+        },
+        {
+          "Sistema": "TLM",
+          "Última copia fuera de línea": "2026-09-27",
+          "Soporte": "Almacenamiento inmutable"
+        },
+        {
+          "Sistema": "SLM",
+          "Última copia fuera de línea": "2026-06-02",
+          "Soporte": "Cinta en custodia externa"
+        },
+        {
+          "Sistema": "IAM",
+          "Última copia fuera de línea": "—",
+          "Soporte": "No se realiza"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), C2L (2026-09-28)",
+        "Tabla 3 (§4), MPS (2026-09-27)",
+        "Tabla 3 (§4), MDR (2026-09-26)",
+        "Tabla 3 (§4), OPC (2026-09-25)",
+        "Tabla 3 (§4), RMG (2026-09-28)",
+        "Tabla 3 (§4), TLM (2026-09-27)",
+        "Tabla 3 (§4), SLM (2026-06-02)",
+        "Tabla 3 (§4), «IAM»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Sistema": "texto",
+        "Última copia fuera de línea": "fecha",
+        "Soporte": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Última copia fuera de línea": "2026-09-28",
+          "Soporte": "cinta en custodia externa"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-27",
+          "Soporte": "almacenamiento inmutable"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-26",
+          "Soporte": "cinta en custodia externa"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-25",
+          "Soporte": "almacenamiento inmutable"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-28",
+          "Soporte": "cinta en custodia externa"
+        },
+        {
+          "Última copia fuera de línea": "2026-09-27",
+          "Soporte": "almacenamiento inmutable"
+        },
+        {
+          "Última copia fuera de línea": "2026-06-02",
+          "Soporte": "cinta en custodia externa"
+        },
+        {
+          "Última copia fuera de línea": null,
+          "Soporte": "no se realiza"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [],
+  "known_ids": [
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "G. Rivas",
+    "N. Iturbe",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

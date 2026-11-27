@@ -1,0 +1,663 @@
+<<PAGE 1>>
+Lista Maestra de Documentos del ISMS
+NIMBUS Aerospace
+Documento
+LISTA-DOC
+Versión
+7.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Lista maestra (documento de referencia)
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.245 / .250
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-01-03
+P. Domingo
+Borrador inicial
+1.0
+2025-04-05
+A. Ibarra
+Primera emisión aprobada
+2.0
+2025-07-08
+O. Cifuentes
+Revisión tras auditoría interna
+3.0
+2025-10-07
+H. Salcedo
+Actualización por cambios en el sistema
+4.0
+2026-01-14
+L. Zabala
+Alineación con STD-SEC-001
+5.0
+2026-04-15
+D. Ochoa
+Revisión periódica
+6.0
+2026-07-26
+Q. Echeverría
+Revisión periódica
+7.0
+2026-11-02
+H. Salcedo
+Revisión periódica
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+H. Salcedo
+2026-11-02
+Revisado
+M. Arroyo (RSI)
+2026-11-05
+Aprobado
+E. Pascual (Dirección)
+2026-11-08
+1. Objeto
+Esta lista identifica todos los documentos del ISMS de NIMBUS Aerospace y la versión en vigor de
+cada uno. Solo la versión indicada como vigente tiene validez; las versiones sustituidas se
+conservan únicamente como registro y no deben aplicarse ni referenciarse. Todo documento que
+cite otro debe citar su versión vigente.
+2. Documentos
+Tabla 1. Lista maestra de documentos.
+LISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+Código
+Título
+Versión
+Fecha
+Estado
+SRS-SEC-
+NIMBUS-GCS
+Especificación de requisitos de seguridad
+del GCS
+3.0
+2026-
+07-08
+Vigente
+ISMS-POL-
+NIMBUS
+Política del ISMS
+4.0
+2026-
+07-08
+Vigente
+PR-SEC-012
+Procedimiento de respuesta a incidentes
+2.0
+—
+Vigente
+SUP-SEC-ACME
+Declaración de seguridad del proveedor
+ACME
+1.0
+—
+Vigente
+LOG-INC-2026
+Registro de incidentes 2026 (extracto)
+1.0
+—
+Vigente
+SRS-SEC-C2L
+Especificación de Requisitos de Seguridad
+— Subsistema C2L — Enlace de Mando y
+Control
+2.0
+2026-
+04-29
+Vigente
+SRS-SEC-MPS
+Especificación de Requisitos de Seguridad
+— Subsistema MPS — Sistema de
+Planificación de Misión
+3.0
+2026-
+02-25
+Vigente
+SRS-SEC-MDR
+Especificación de Requisitos de Seguridad
+— Subsistema MDR — Repositorio de Datos
+de Misión
+4.0
+2026-
+06-10
+Vigente
+SRS-SEC-OPC
+Especificación de Requisitos de Seguridad
+— Subsistema OPC — Consolas de Operador
+2.0
+2026-
+02-06
+Vigente
+SRS-SEC-RMG
+Especificación de Requisitos de Seguridad
+— Subsistema RMG — Pasarela de
+Mantenimiento Remoto
+3.0
+2026-
+04-25
+Vigente
+SRS-SEC-TLM
+Especificación de Requisitos de Seguridad
+— Subsistema TLM — Procesado de
+Telemetría
+4.0
+2026-
+06-03
+Vigente
+SRS-SEC-XIG
+Especificación de Requisitos de Seguridad
+— Subsistema XIG — Pasarela de Interfaces
+Externas
+2.0
+2026-
+03-02
+Vigente
+SRS-SEC-IAM
+Especificación de Requisitos de Seguridad
+— Subsistema IAM — Servicio de Identidad
+y Accesos
+3.0
+2026-
+04-20
+Vigente
+SRS-SEC-SLM
+Especificación de Requisitos de Seguridad
+— Subsistema SLM — Registro y
+Monitorización de Seguridad
+4.0
+2026-
+02-04
+Vigente
+SRS-SEC-SUS
+Especificación de Requisitos de Seguridad
+— Subsistema SUS — Servicio de
+Actualización de Software
+2.0
+2026-
+04-04
+Vigente
+STD-SEC-001
+Estándar Corporativo de Parámetros de
+Seguridad
+3.0
+2026-
+04-08
+Vigente
+STD-SEC-001
+Estándar Corporativo de Parámetros de
+Seguridad
+2.0
+2024-
+05-20
+Sustituido por la versión
+3.0
+MAN-ISMS-001
+Manual de Gestión de Seguridad de la
+Información
+2.1
+2026-
+02-22
+Vigente
+POL-SEC-002
+Política de Control de Accesos
+1.0
+2026-
+02-22
+Vigente
+POL-SEC-003
+Política Criptográfica y de Gestión de Claves
+2.1
+2026-
+03-30
+Vigente
+POL-SEC-004
+Política de Seguridad en la Relación con
+Proveedores
+3.0
+2026-
+04-21
+Vigente
+POL-SEC-005
+Política de Registro y Monitorización
+1.1
+2026-
+03-12
+Vigente
+LISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+Código
+Título
+Versión
+Fecha
+Estado
+POL-SEC-006
+Política de Continuidad y Copias de
+Seguridad
+2.0
+2026-
+03-10
+Vigente
+PR-SEC-020
+Procedimiento de Gestión de Accesos
+1.0
+2026-
+03-29
+Vigente
+PR-SEC-021
+Procedimiento de Gestión de Cambios
+2.0
+2026-
+02-17
+Vigente
+PR-SEC-022
+Procedimiento de Gestión de
+Vulnerabilidades y Parches
+3.0
+2026-
+02-04
+Vigente
+PR-SEC-023
+Procedimiento de Copias de Seguridad y
+Recuperación
+4.0
+2026-
+04-20
+Vigente
+PR-SEC-024
+Procedimiento de Gestión de Claves
+Criptográficas
+1.0
+2026-
+04-02
+Vigente
+PR-SEC-025
+Procedimiento de Evaluación y Tratamiento
+de Riesgos
+2.0
+2026-
+05-26
+Vigente
+PR-SEC-026
+Procedimiento de Reporte Externo a la
+Autoridad Competente
+3.0
+2026-
+02-15
+Vigente
+PR-SEC-027
+Procedimiento de Supervisión de
+Proveedores
+4.0
+2026-
+03-19
+Vigente
+PR-SEC-028
+Procedimiento de Formación y
+Concienciación
+1.0
+2026-
+04-23
+Vigente
+PR-SEC-029
+Procedimiento de Control de Registros
+2.0
+2026-
+05-16
+Vigente
+PR-SEC-030
+Procedimiento de Auditoría Interna del ISMS
+3.0
+2026-
+03-11
+Vigente
+PR-SEC-031
+Procedimiento de Respuesta a Hallazgos de
+la Autoridad Competente
+4.0
+2026-
+02-04
+Vigente
+ANX-SEC-SUP
+Anexo de Seguridad para Contratos con
+Proveedores
+2.0
+2026-
+06-06
+Vigente
+SUP-SEC-HAL
+Declaración de Seguridad de la Información
+del Proveedor — Halcón Software Services
+(proveedor ficticio)
+1.0
+2026-
+02-22
+Vigente
+SUP-SEC-BOR
+Declaración de Seguridad de la Información
+del Proveedor — Boreal SatCom (proveedor
+ficticio)
+1.0
+2026-
+03-28
+Vigente
+SUP-SEC-TEC
+Declaración de Seguridad de la Información
+del Proveedor — Tecnored Integración
+(proveedor ficticio)
+1.0
+2026-
+06-27
+Vigente
+SUP-SEC-VIG
+Declaración de Seguridad de la Información
+del Proveedor — Vigía SOC (proveedor
+ficticio)
+1.0
+2026-
+05-19
+Vigente
+SUP-SEC-DAT
+Declaración de Seguridad de la Información
+del Proveedor — Datacustodia (proveedor
+ficticio)
+1.0
+2026-
+06-22
+Vigente
+SUP-SEC-AER
+Declaración de Seguridad de la Información
+del Proveedor — Aerocarta (proveedor
+ficticio)
+1.0
+2026-
+05-28
+Vigente
+SUP-SEC-KES
+Declaración de Seguridad de la Información
+del Proveedor — Kestrel Radio Support
+(proveedor ficticio)
+1.0
+2026-
+06-12
+Vigente
+LISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+Código
+Título
+Versión
+Fecha
+Estado
+SUP-SEC-FOR
+Declaración de Seguridad de la Información
+del Proveedor — Formasegur (proveedor
+ficticio)
+1.0
+2026-
+03-21
+Vigente
+REG-PER-2026
+Registro de Personal con Acceso — Altas,
+bajas y cambios de función — ejercicio 2026
+1.0
+2026-
+10-12
+Vigente
+REG-ACC-2026
+Registro de Cuentas y Revisiones de Acceso
+— Cuentas, revocaciones y revisiones
+periódicas — ejercicio 2026
+1.0
+2026-
+10-12
+Vigente
+REG-FOR-2026
+Registro de Formación en Seguridad —
+Personal con acceso a sistemas del ISMS —
+ejercicio 2026
+1.0
+2026-
+10-12
+Vigente
+REG-VUL-2026
+Registro de Vulnerabilidades — Segmento
+terrestre NIMBUS-GCS — ejercicio 2026
+1.0
+2026-
+10-12
+Vigente
+REG-CAM-2026
+Registro de Cambios — Segmento terrestre
+NIMBUS-GCS — ejercicio 2026
+1.0
+2026-
+10-12
+Vigente
+REG-EXC-2026
+Registro de Excepciones de Seguridad —
+Segmento terrestre NIMBUS-GCS — ejercicio
+2026
+1.0
+2026-
+10-12
+Vigente
+LOG-INC-2025-
+S2
+Registro de Incidentes de Seguridad de la
+Información — Segundo semestre de 2025
+1.0
+2026-
+01-12
+Vigente
+LOG-INC-2026-
+S1
+Registro de Incidentes de Seguridad de la
+Información — Primer semestre de 2026
+1.0
+2026-
+07-12
+Vigente
+REG-NOT-2026
+Registro de Notificaciones a la Autoridad
+Competente — Julio de 2025 a junio de
+2026
+1.0
+2026-
+07-14
+Vigente
+REG-BKP-2026
+Registro de Copias de Seguridad y Pruebas
+de Restauración — Segmento terrestre
+NIMBUS-GCS — ejercicio 2026
+1.0
+2026-
+10-12
+Vigente
+REG-KEY-2026
+Inventario de Claves y Certificados —
+Segmento terrestre NIMBUS-GCS — ejercicio
+2026
+1.0
+2026-
+10-12
+Vigente
+IVS-SEC-C2L
+Informe de Verificación de Seguridad —
+Subsistema C2L — Enlace de Mando y
+Control
+1.0
+2026-
+05-25
+Vigente
+IVS-SEC-MDR
+Informe de Verificación de Seguridad —
+Subsistema MDR — Repositorio de Datos de
+Misión
+1.0
+2026-
+06-19
+Vigente
+IVS-SEC-RMG
+Informe de Verificación de Seguridad —
+Subsistema RMG — Pasarela de
+Mantenimiento Remoto
+1.0
+2026-
+05-15
+Vigente
+IVS-SEC-IAM
+Informe de Verificación de Seguridad —
+Subsistema IAM — Servicio de Identidad y
+Accesos
+1.0
+2026-
+06-11
+Vigente
+ICD-XIG-EXT
+Documento de Control de Interfaz —
+Pasarela XIG ↔︎ Sistema de planificación
+externo
+1.0
+2026-
+03-23
+Vigente
+ICD-C2L-OPC
+Documento de Control de Interfaz — Enlace
+C2L ↔︎ Consolas de operador
+2.1
+2026-
+01-15
+Vigente
+ICD-RMG-PRV
+Documento de Control de Interfaz —
+Pasarela RMG ↔︎ Proveedores de
+mantenimiento
+1.2
+2026-
+06-05
+Vigente
+LISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Código
+Título
+Versión
+Fecha
+Estado
+ICD-MPS-MDR
+Documento de Control de Interfaz —
+Planificación MPS ↔︎ Repositorio MDR
+2.3
+2026-
+01-16
+Vigente
+EVR-C2L
+Informe de Evaluación de Riesgos de
+Seguridad — Enlace de mando y control
+(C2L)
+1.0
+2026-
+05-02
+Vigente
+EVR-MDR
+Informe de Evaluación de Riesgos de
+Seguridad — Repositorio de datos de misión
+(MDR)
+1.0
+2026-
+05-28
+Vigente
+EVR-XIG
+Informe de Evaluación de Riesgos de
+Seguridad — Pasarela de interfaces
+externas (XIG)
+1.0
+2026-
+01-23
+Vigente
+EVR-IAM
+Informe de Evaluación de Riesgos de
+Seguridad — Servicio de identidad y
+accesos (IAM)
+1.0
+2026-
+02-10
+Vigente
+EVR-PRV
+Informe de Evaluación de Riesgos de
+Seguridad — Servicios prestados por
+proveedores
+1.0
+2026-
+02-24
+Vigente
+AUD-2026-01
+Informe de Auditoría Interna del ISMS —
+Auditoría 1 del programa 2026
+1.0
+2026-
+01-26
+Vigente
+AUD-2026-02
+Informe de Auditoría Interna del ISMS —
+Auditoría 2 del programa 2026
+1.0
+2026-
+03-23
+Vigente
+AUD-2026-03
+Informe de Auditoría Interna del ISMS —
+Auditoría 3 del programa 2026
+1.0
+2026-
+05-18
+Vigente
+ACT-RD-2025
+Acta de Revisión del ISMS por la Dirección —
+Revisión del ejercicio 2025
+1.0
+2025-
+11-27
+Vigente
+ACT-RD-2026
+Acta de Revisión del ISMS por la Dirección —
+Revisión del ejercicio 2026
+1.0
+2026-
+10-22
+Vigente
+MCM-PARTIS-
+001
+Matriz de Cumplimiento de Part-IS
+2.0
+2026-
+03-31
+Vigente
+3. Reglas de vigencia
+En caso de discrepancia entre documentos internos prevalece STD-SEC-001 en su versión
+vigente.
+Un documento sustituido no puede invocarse para justificar un parámetro.
+Los registros operativos se auditan con los parámetros vigentes en la fecha de corte de cada
+registro.
+Fin del documento LISTA-DOC v7.0.
+LISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

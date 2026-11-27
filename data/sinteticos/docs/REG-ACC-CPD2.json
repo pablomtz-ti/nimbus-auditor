@@ -1,0 +1,1435 @@
+{
+  "doc_code": "REG-ACC-CPD2",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro del ISMS",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-08",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2026-10-08",
+      "autor": "G. Rivas",
+      "cambios": "Cierre a fecha de corte"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "G. Rivas",
+      "fecha": "2026-10-05"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-10-07"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-10-08"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth3/pdfs/REG-ACC-CPD2_prueba_SINTETICO.pdf",
+  "file_name": "REG-ACC-CPD2_prueba_SINTETICO.pdf",
+  "sha256": "ead7e1d1007d113fb2cf410620274b5051058c5c2df939550eeda5083b86dc99",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:43:04+00:00",
+    "seconds": 15.4,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 887
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>REG-ACC-CPD2</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Registro de Cuentas y Revisiones de Acceso CPD secundario (CPD-2) - ejercicio 2026\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-08</td>\n<td>G. Rivas</td>\n<td>Cierre a fecha de corte</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>G. Rivas</td>\n<td>2026-10-05</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-10-07</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-10-08</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-ACC-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/5\" -->\n<!-- PageBreak -->\n\n\n## 1. Objeto\n\nRegistro de las cuentas de los sistemas replicados en el CPD secundario y de sus revisiones periódicas.\nConforme a STD-SEC-001: cuentas individuales, MFA en toda cuenta privilegiada, revisión de accesos al menos\ncada 6 meses firmada por el propietario del sistema. Fecha de corte: 2026-09-30.\n\n\n## 2. Cuentas\n\n\n<table>\n<caption>Tabla 1. Cuentas de usuario.</caption>\n<tr>\n<th>Cuenta</th>\n<th>Empleado</th>\n<th>Sistema</th>\n<th>Tipo</th>\n<th>MFA</th>\n<th>Alta de la cuenta</th>\n<th>Revocación</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>adm3001</td>\n<td>E-3001</td>\n<td>C2L</td>\n<td>Privilegiada</td>\n<td>Sí</td>\n<td>2025-09-01</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3002</td>\n<td>E-3002</td>\n<td>MPS</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-09-10</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3003</td>\n<td>E-3003</td>\n<td>MDR</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-09-19</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3004</td>\n<td>E-3004</td>\n<td>OPC</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-09-28</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3005</td>\n<td>E-3005</td>\n<td>RMG</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-10-07</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3006</td>\n<td>E-3006</td>\n<td>TLM</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-10-16</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>adm3007</td>\n<td>E-3007</td>\n<td>C2L</td>\n<td>Privilegiada</td>\n<td>No</td>\n<td>2025-10-25</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3008</td>\n<td>E-3008</td>\n<td>MPS</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-11-03</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3009</td>\n<td>E-3009</td>\n<td>MDR</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-11-12</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3010</td>\n<td>E-3010</td>\n<td>OPC</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-11-21</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-ACC-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/5\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Cuenta</th>\n<th>Empleado</th>\n<th>Sistema</th>\n<th>Tipo</th>\n<th>MFA</th>\n<th>Alta de la cuenta</th>\n<th>Revocación</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>u3011</td>\n<td>- (cuenta compartida de turno)</td>\n<td>RMG</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-11-30</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3012</td>\n<td>E-3012</td>\n<td>TLM</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-12-09</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>adm3013</td>\n<td>E-3013</td>\n<td>C2L</td>\n<td>Privilegiada</td>\n<td>Sí</td>\n<td>2025-12-18</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3014</td>\n<td>E-3014</td>\n<td>MPS</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2025-12-27</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3015</td>\n<td>E-3015</td>\n<td>MDR</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-01-05</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3016</td>\n<td>E-3016</td>\n<td>OPC</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-01-14</td>\n<td>2026-05-02</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3017</td>\n<td>E-3017</td>\n<td>RMG</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-01-23</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3018</td>\n<td>E-3018</td>\n<td>TLM</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-02-01</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>adm3019</td>\n<td>E-3019</td>\n<td>C2L</td>\n<td>Privilegiada</td>\n<td>Sí</td>\n<td>2026-02-10</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3020</td>\n<td>E-3020</td>\n<td>MPS</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-02-19</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3021</td>\n<td>E-3021</td>\n<td>MDR</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-02-28</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3022</td>\n<td>E-3022</td>\n<td>OPC</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-06-10</td>\n<td>2026-03-01</td>\n<td>Revocada</td>\n</tr>\n<tr>\n<td>u3023</td>\n<td>E-3023</td>\n<td>RMG</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-03-18</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3024</td>\n<td>E-3024</td>\n<td>TLM</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-03-27</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>adm3025</td>\n<td>E-3025</td>\n<td>C2L</td>\n<td>Privilegiada</td>\n<td>Sí</td>\n<td>2026-04-05</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3026</td>\n<td>E-3026</td>\n<td>MPS</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-04-14</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3027</td>\n<td>E-3027</td>\n<td>MDR</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-04-23</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3028</td>\n<td>E-3028</td>\n<td>OPC</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-05-02</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3029</td>\n<td>E-3029</td>\n<td>RMG</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-05-11</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3030</td>\n<td>E-3030</td>\n<td>TLM</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-05-20</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>adm3031</td>\n<td>E-3031</td>\n<td>C2L</td>\n<td>Privilegiada</td>\n<td>Sí</td>\n<td>2026-05-29</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3032</td>\n<td>E-3032</td>\n<td>MPS</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-06-07</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-ACC-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/5\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Cuenta</th>\n<th>Empleado</th>\n<th>Sistema</th>\n<th>Tipo</th>\n<th>MFA</th>\n<th>Alta de la cuenta</th>\n<th>Revocación</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>u3033</td>\n<td>E-3033</td>\n<td>MDR</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-06-16</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3034</td>\n<td>E-3034</td>\n<td>OPC</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-06-25</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3035</td>\n<td>E-3035</td>\n<td>RMG</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-07-04</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n<tr>\n<td>u3036</td>\n<td>E-3036</td>\n<td>TLM</td>\n<td>Usuario</td>\n<td>Sí</td>\n<td>2026-07-13</td>\n<td>—</td>\n<td>Activa</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-ACC-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/5\" -->\n<!-- PageBreak -->\n\n\n## 3. Revisiones periódicas\n\n\n<table>\n<caption>Tabla 2. Revisiones periódicas de accesos.</caption>\n<tr>\n<th>Sistema</th>\n<th>Propietario</th>\n<th>Revisión anterior</th>\n<th>Revisión</th>\n<th>Accesos revisados</th>\n<th>Accesos revocados</th>\n<th>Firmada por</th>\n</tr>\n<tr>\n<td>C2L</td>\n<td>H. Pardo</td>\n<td>2025-04-07</td>\n<td>2025-10-06</td>\n<td>18</td>\n<td>2</td>\n<td>H. Pardo</td>\n</tr>\n<tr>\n<td>C2L</td>\n<td>H. Pardo</td>\n<td>2025-10-06</td>\n<td>2026-04-02</td>\n<td>18</td>\n<td>2</td>\n<td>H. Pardo</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>L. Vidal</td>\n<td>2025-04-07</td>\n<td>2025-10-06</td>\n<td>18</td>\n<td>2</td>\n<td>L. Vidal</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>L. Vidal</td>\n<td>2025-10-06</td>\n<td>2026-04-02</td>\n<td>18</td>\n<td>2</td>\n<td>E. Montes</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>R. Calvo</td>\n<td>2025-04-07</td>\n<td>2025-10-06</td>\n<td>18</td>\n<td>2</td>\n<td>R. Calvo</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>R. Calvo</td>\n<td>2025-10-06</td>\n<td>2026-04-02</td>\n<td>18</td>\n<td>2</td>\n<td>R. Calvo</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>C. Soler</td>\n<td>2025-04-07</td>\n<td>2025-10-06</td>\n<td>18</td>\n<td>2</td>\n<td>C. Soler</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>C. Soler</td>\n<td>2025-10-06</td>\n<td>2026-04-02</td>\n<td>12</td>\n<td>15</td>\n<td>C. Soler</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>A. Ferrán</td>\n<td>2025-04-07</td>\n<td>2025-10-06</td>\n<td>18</td>\n<td>2</td>\n<td>A. Ferrán</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>A. Ferrán</td>\n<td>2025-10-06</td>\n<td>2026-04-02</td>\n<td>18</td>\n<td>2</td>\n<td>A. Ferrán</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>J. Moya</td>\n<td>2025-04-07</td>\n<td>2025-10-06</td>\n<td>18</td>\n<td>2</td>\n<td>J. Moya</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>J. Moya</td>\n<td>2025-10-06</td>\n<td>2026-07-14</td>\n<td>18</td>\n<td>2</td>\n<td>J. Moya</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-ACC-CPD2 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 5/5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Registro de las cuentas de los sistemas replicados en el CPD secundario y de sus revisiones periódicas. Conforme a STD-SEC-001: cuentas individuales, MFA en toda cuenta privilegiada, revisión de accesos al menos cada 6 meses ﬁrmada por el propietario del sistema. Fecha de corte: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Cuentas",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Revisiones periódicas",
+      "level": 1,
+      "page": 5,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8203,
+        "y0": 0.8044,
+        "x1": 7.4429,
+        "y1": 2.1188
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-ACC-CPD2"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8122,
+        "y0": 3.8219,
+        "x1": 7.4417,
+        "y1": 4.2712
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-08",
+          "Autor": "G. Rivas",
+          "Cambios": "Cierre a fecha de corte"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8153,
+        "y0": 4.7774,
+        "x1": 7.4372,
+        "y1": 5.6575
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "G. Rivas",
+          "Fecha": "2026-10-05"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-10-07"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-10-08"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Cuentas de usuario.",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8034,
+        "y0": 2.4423,
+        "x1": 7.4469,
+        "y1": 4.8253
+      },
+      "regions": [],
+      "columns": [
+        "Cuenta",
+        "Empleado",
+        "Sistema",
+        "Tipo",
+        "MFA",
+        "Alta de la cuenta",
+        "Revocación",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "Cuenta": "adm3001",
+          "Empleado": "E-3001",
+          "Sistema": "C2L",
+          "Tipo": "Privilegiada",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-09-01",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3002",
+          "Empleado": "E-3002",
+          "Sistema": "MPS",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-09-10",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3003",
+          "Empleado": "E-3003",
+          "Sistema": "MDR",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-09-19",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3004",
+          "Empleado": "E-3004",
+          "Sistema": "OPC",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-09-28",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3005",
+          "Empleado": "E-3005",
+          "Sistema": "RMG",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-10-07",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3006",
+          "Empleado": "E-3006",
+          "Sistema": "TLM",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-10-16",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "adm3007",
+          "Empleado": "E-3007",
+          "Sistema": "C2L",
+          "Tipo": "Privilegiada",
+          "MFA": "No",
+          "Alta de la cuenta": "2025-10-25",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3008",
+          "Empleado": "E-3008",
+          "Sistema": "MPS",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-11-03",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3009",
+          "Empleado": "E-3009",
+          "Sistema": "MDR",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-11-12",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3010",
+          "Empleado": "E-3010",
+          "Sistema": "OPC",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-11-21",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3011",
+          "Empleado": "— (cuenta compartida de turno)",
+          "Sistema": "RMG",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-11-30",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3012",
+          "Empleado": "E-3012",
+          "Sistema": "TLM",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-12-09",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "adm3013",
+          "Empleado": "E-3013",
+          "Sistema": "C2L",
+          "Tipo": "Privilegiada",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-12-18",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3014",
+          "Empleado": "E-3014",
+          "Sistema": "MPS",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2025-12-27",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3015",
+          "Empleado": "E-3015",
+          "Sistema": "MDR",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-01-05",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3016",
+          "Empleado": "E-3016",
+          "Sistema": "OPC",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-01-14",
+          "Revocación": "2026-05-02",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3017",
+          "Empleado": "E-3017",
+          "Sistema": "RMG",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-01-23",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3018",
+          "Empleado": "E-3018",
+          "Sistema": "TLM",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-02-01",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "adm3019",
+          "Empleado": "E-3019",
+          "Sistema": "C2L",
+          "Tipo": "Privilegiada",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-02-10",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3020",
+          "Empleado": "E-3020",
+          "Sistema": "MPS",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-02-19",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3021",
+          "Empleado": "E-3021",
+          "Sistema": "MDR",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-02-28",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3022",
+          "Empleado": "E-3022",
+          "Sistema": "OPC",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-06-10",
+          "Revocación": "2026-03-01",
+          "Estado": "Revocada"
+        },
+        {
+          "Cuenta": "u3023",
+          "Empleado": "E-3023",
+          "Sistema": "RMG",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-03-18",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3024",
+          "Empleado": "E-3024",
+          "Sistema": "TLM",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-03-27",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "adm3025",
+          "Empleado": "E-3025",
+          "Sistema": "C2L",
+          "Tipo": "Privilegiada",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-04-05",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3026",
+          "Empleado": "E-3026",
+          "Sistema": "MPS",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-04-14",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3027",
+          "Empleado": "E-3027",
+          "Sistema": "MDR",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-04-23",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3028",
+          "Empleado": "E-3028",
+          "Sistema": "OPC",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-05-02",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3029",
+          "Empleado": "E-3029",
+          "Sistema": "RMG",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-05-11",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3030",
+          "Empleado": "E-3030",
+          "Sistema": "TLM",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-05-20",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "adm3031",
+          "Empleado": "E-3031",
+          "Sistema": "C2L",
+          "Tipo": "Privilegiada",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-05-29",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3032",
+          "Empleado": "E-3032",
+          "Sistema": "MPS",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-06-07",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3033",
+          "Empleado": "E-3033",
+          "Sistema": "MDR",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-06-16",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3034",
+          "Empleado": "E-3034",
+          "Sistema": "OPC",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-06-25",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3035",
+          "Empleado": "E-3035",
+          "Sistema": "RMG",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-07-04",
+          "Revocación": "—",
+          "Estado": "Activa"
+        },
+        {
+          "Cuenta": "u3036",
+          "Empleado": "E-3036",
+          "Sistema": "TLM",
+          "Tipo": "Usuario",
+          "MFA": "Sí",
+          "Alta de la cuenta": "2026-07-13",
+          "Revocación": "—",
+          "Estado": "Activa"
+        }
+      ],
+      "row_ids": [
+        "adm3001",
+        "u3002",
+        "u3003",
+        "u3004",
+        "u3005",
+        "u3006",
+        "adm3007",
+        "u3008",
+        "u3009",
+        "u3010",
+        "u3011",
+        "u3012",
+        "adm3013",
+        "u3014",
+        "u3015",
+        "u3016",
+        "u3017",
+        "u3018",
+        "adm3019",
+        "u3020",
+        "u3021",
+        "u3022",
+        "u3023",
+        "u3024",
+        "adm3025",
+        "u3026",
+        "u3027",
+        "u3028",
+        "u3029",
+        "u3030",
+        "adm3031",
+        "u3032",
+        "u3033",
+        "u3034",
+        "u3035",
+        "u3036"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), adm3001",
+        "Tabla 1 (§2), u3002",
+        "Tabla 1 (§2), u3003",
+        "Tabla 1 (§2), u3004",
+        "Tabla 1 (§2), u3005",
+        "Tabla 1 (§2), u3006",
+        "Tabla 1 (§2), adm3007",
+        "Tabla 1 (§2), u3008",
+        "Tabla 1 (§2), u3009",
+        "Tabla 1 (§2), u3010",
+        "Tabla 1 (§2), u3011",
+        "Tabla 1 (§2), u3012",
+        "Tabla 1 (§2), adm3013",
+        "Tabla 1 (§2), u3014",
+        "Tabla 1 (§2), u3015",
+        "Tabla 1 (§2), u3016",
+        "Tabla 1 (§2), u3017",
+        "Tabla 1 (§2), u3018",
+        "Tabla 1 (§2), adm3019",
+        "Tabla 1 (§2), u3020",
+        "Tabla 1 (§2), u3021",
+        "Tabla 1 (§2), u3022",
+        "Tabla 1 (§2), u3023",
+        "Tabla 1 (§2), u3024",
+        "Tabla 1 (§2), adm3025",
+        "Tabla 1 (§2), u3026",
+        "Tabla 1 (§2), u3027",
+        "Tabla 1 (§2), u3028",
+        "Tabla 1 (§2), u3029",
+        "Tabla 1 (§2), u3030",
+        "Tabla 1 (§2), adm3031",
+        "Tabla 1 (§2), u3032",
+        "Tabla 1 (§2), u3033",
+        "Tabla 1 (§2), u3034",
+        "Tabla 1 (§2), u3035",
+        "Tabla 1 (§2), u3036"
+      ],
+      "id_column": "Cuenta",
+      "merged_from": 3,
+      "row_check": "ok 36/36",
+      "column_types": {
+        "Cuenta": "id",
+        "Empleado": "texto",
+        "Sistema": "enumerado",
+        "Tipo": "enumerado",
+        "MFA": "booleano",
+        "Alta de la cuenta": "fecha",
+        "Revocación": "fecha",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "Cuenta": "adm3001",
+          "Sistema": "c2l",
+          "Tipo": "privilegiada",
+          "MFA": true,
+          "Alta de la cuenta": "2025-09-01",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3002",
+          "Sistema": "mps",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-09-10",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3003",
+          "Sistema": "mdr",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-09-19",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3004",
+          "Sistema": "opc",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-09-28",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3005",
+          "Sistema": "rmg",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-10-07",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3006",
+          "Sistema": "tlm",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-10-16",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "adm3007",
+          "Sistema": "c2l",
+          "Tipo": "privilegiada",
+          "MFA": false,
+          "Alta de la cuenta": "2025-10-25",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3008",
+          "Sistema": "mps",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-11-03",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3009",
+          "Sistema": "mdr",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-11-12",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3010",
+          "Sistema": "opc",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-11-21",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3011",
+          "Sistema": "rmg",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-11-30",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3012",
+          "Sistema": "tlm",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-12-09",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "adm3013",
+          "Sistema": "c2l",
+          "Tipo": "privilegiada",
+          "MFA": true,
+          "Alta de la cuenta": "2025-12-18",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3014",
+          "Sistema": "mps",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2025-12-27",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3015",
+          "Sistema": "mdr",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-01-05",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3016",
+          "Sistema": "opc",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-01-14",
+          "Revocación": "2026-05-02",
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3017",
+          "Sistema": "rmg",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-01-23",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3018",
+          "Sistema": "tlm",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-02-01",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "adm3019",
+          "Sistema": "c2l",
+          "Tipo": "privilegiada",
+          "MFA": true,
+          "Alta de la cuenta": "2026-02-10",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3020",
+          "Sistema": "mps",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-02-19",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3021",
+          "Sistema": "mdr",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-02-28",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3022",
+          "Sistema": "opc",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-06-10",
+          "Revocación": "2026-03-01",
+          "Estado": "revocada"
+        },
+        {
+          "Cuenta": "u3023",
+          "Sistema": "rmg",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-03-18",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3024",
+          "Sistema": "tlm",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-03-27",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "adm3025",
+          "Sistema": "c2l",
+          "Tipo": "privilegiada",
+          "MFA": true,
+          "Alta de la cuenta": "2026-04-05",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3026",
+          "Sistema": "mps",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-04-14",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3027",
+          "Sistema": "mdr",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-04-23",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3028",
+          "Sistema": "opc",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-05-02",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3029",
+          "Sistema": "rmg",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-05-11",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3030",
+          "Sistema": "tlm",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-05-20",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "adm3031",
+          "Sistema": "c2l",
+          "Tipo": "privilegiada",
+          "MFA": true,
+          "Alta de la cuenta": "2026-05-29",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3032",
+          "Sistema": "mps",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-06-07",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3033",
+          "Sistema": "mdr",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-06-16",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3034",
+          "Sistema": "opc",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-06-25",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3035",
+          "Sistema": "rmg",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-07-04",
+          "Revocación": null,
+          "Estado": "activa"
+        },
+        {
+          "Cuenta": "u3036",
+          "Sistema": "tlm",
+          "Tipo": "usuario",
+          "MFA": true,
+          "Alta de la cuenta": "2026-07-13",
+          "Revocación": null,
+          "Estado": "activa"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Revisiones periódicas de accesos.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.8054,
+        "y0": 1.3924,
+        "x1": 7.4454,
+        "y1": 4.1937
+      },
+      "regions": [],
+      "columns": [
+        "Sistema",
+        "Propietario",
+        "Revisión anterior",
+        "Revisión",
+        "Accesos revisados",
+        "Accesos revocados",
+        "Firmada por"
+      ],
+      "rows": [
+        {
+          "Sistema": "C2L",
+          "Propietario": "H. Pardo",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "H. Pardo"
+        },
+        {
+          "Sistema": "C2L",
+          "Propietario": "H. Pardo",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "H. Pardo"
+        },
+        {
+          "Sistema": "MPS",
+          "Propietario": "L. Vidal",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "L. Vidal"
+        },
+        {
+          "Sistema": "MPS",
+          "Propietario": "L. Vidal",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "E. Montes"
+        },
+        {
+          "Sistema": "MDR",
+          "Propietario": "R. Calvo",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "R. Calvo"
+        },
+        {
+          "Sistema": "MDR",
+          "Propietario": "R. Calvo",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "R. Calvo"
+        },
+        {
+          "Sistema": "OPC",
+          "Propietario": "C. Soler",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "C. Soler"
+        },
+        {
+          "Sistema": "OPC",
+          "Propietario": "C. Soler",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": "12",
+          "Accesos revocados": "15",
+          "Firmada por": "C. Soler"
+        },
+        {
+          "Sistema": "RMG",
+          "Propietario": "A. Ferrán",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "A. Ferrán"
+        },
+        {
+          "Sistema": "RMG",
+          "Propietario": "A. Ferrán",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "A. Ferrán"
+        },
+        {
+          "Sistema": "TLM",
+          "Propietario": "J. Moya",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "J. Moya"
+        },
+        {
+          "Sistema": "TLM",
+          "Propietario": "J. Moya",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-07-14",
+          "Accesos revisados": "18",
+          "Accesos revocados": "2",
+          "Firmada por": "J. Moya"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), C2L (2025-04-07)",
+        "Tabla 2 (§3), C2L (2025-10-06)",
+        "Tabla 2 (§3), MPS (2025-04-07)",
+        "Tabla 2 (§3), MPS (2025-10-06)",
+        "Tabla 2 (§3), MDR (2025-04-07)",
+        "Tabla 2 (§3), MDR (2025-10-06)",
+        "Tabla 2 (§3), OPC (2025-04-07)",
+        "Tabla 2 (§3), OPC (2025-10-06)",
+        "Tabla 2 (§3), RMG (2025-04-07)",
+        "Tabla 2 (§3), RMG (2025-10-06)",
+        "Tabla 2 (§3), TLM (2025-04-07)",
+        "Tabla 2 (§3), TLM (2025-10-06)"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Sistema": "enumerado",
+        "Propietario": "persona",
+        "Revisión anterior": "fecha",
+        "Revisión": "fecha",
+        "Accesos revisados": "numero",
+        "Accesos revocados": "numero",
+        "Firmada por": "persona"
+      },
+      "typed_rows": [
+        {
+          "Sistema": "c2l",
+          "Propietario": "H. Pardo",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "H. Pardo"
+        },
+        {
+          "Sistema": "c2l",
+          "Propietario": "H. Pardo",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "H. Pardo"
+        },
+        {
+          "Sistema": "mps",
+          "Propietario": "L. Vidal",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "L. Vidal"
+        },
+        {
+          "Sistema": "mps",
+          "Propietario": "L. Vidal",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "E. Montes"
+        },
+        {
+          "Sistema": "mdr",
+          "Propietario": "R. Calvo",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "R. Calvo"
+        },
+        {
+          "Sistema": "mdr",
+          "Propietario": "R. Calvo",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "R. Calvo"
+        },
+        {
+          "Sistema": "opc",
+          "Propietario": "C. Soler",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "C. Soler"
+        },
+        {
+          "Sistema": "opc",
+          "Propietario": "C. Soler",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": 12.0,
+          "Accesos revocados": 15.0,
+          "Firmada por": "C. Soler"
+        },
+        {
+          "Sistema": "rmg",
+          "Propietario": "A. Ferrán",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "A. Ferrán"
+        },
+        {
+          "Sistema": "rmg",
+          "Propietario": "A. Ferrán",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-04-02",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "A. Ferrán"
+        },
+        {
+          "Sistema": "tlm",
+          "Propietario": "J. Moya",
+          "Revisión anterior": "2025-04-07",
+          "Revisión": "2025-10-06",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "J. Moya"
+        },
+        {
+          "Sistema": "tlm",
+          "Propietario": "J. Moya",
+          "Revisión anterior": "2025-10-06",
+          "Revisión": "2026-07-14",
+          "Accesos revisados": 18.0,
+          "Accesos revocados": 2.0,
+          "Firmada por": "J. Moya"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "E-3001",
+    "E-3002",
+    "E-3003",
+    "E-3004",
+    "E-3005",
+    "E-3006",
+    "E-3007",
+    "E-3008",
+    "E-3009",
+    "E-3010",
+    "E-3012",
+    "E-3013",
+    "E-3014",
+    "E-3015",
+    "E-3016",
+    "E-3017",
+    "E-3018",
+    "E-3019",
+    "E-3020",
+    "E-3021",
+    "E-3022",
+    "E-3023",
+    "E-3024",
+    "E-3025",
+    "E-3026",
+    "E-3027",
+    "E-3028",
+    "E-3029",
+    "E-3030",
+    "E-3031",
+    "E-3032",
+    "E-3033",
+    "E-3034",
+    "E-3035",
+    "E-3036",
+    "STD-SEC-001",
+    "adm3001",
+    "adm3007",
+    "adm3013",
+    "adm3019",
+    "adm3025",
+    "adm3031",
+    "u3002",
+    "u3003",
+    "u3004",
+    "u3005",
+    "u3006",
+    "u3008",
+    "u3009",
+    "u3010",
+    "u3011",
+    "u3012",
+    "u3014",
+    "u3015",
+    "u3016",
+    "u3017",
+    "u3018",
+    "u3020",
+    "u3021",
+    "u3022",
+    "u3023",
+    "u3024",
+    "u3026",
+    "u3027",
+    "u3028",
+    "u3029",
+    "u3030",
+    "u3032",
+    "u3033",
+    "u3034",
+    "u3035",
+    "u3036"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Ferrán",
+    "C. Soler",
+    "E. Montes",
+    "G. Rivas",
+    "H. Pardo",
+    "J. Moya",
+    "L. Vidal",
+    "N. Iturbe",
+    "R. Calvo",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

@@ -1,0 +1,485 @@
+<<PAGE 1>>
+Procedimiento de Respuesta a Hallazgos de
+la Autoridad Competente
+NIMBUS Aerospace
+Documento
+PR-SEC-031
+Versión
+4.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Procedimiento
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.225
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-01-15
+N. Beltrán
+Borrador inicial
+1.0
+2025-04-15
+R. Ferrer
+Primera emisión aprobada
+2.0
+2025-07-19
+H. Salcedo
+Revisión tras auditoría interna
+3.0
+2025-10-24
+S. Gallardo
+Actualización por cambios en el sistema
+4.0
+2026-02-04
+L. Zabala
+Alineación con STD-SEC-001
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+L. Zabala
+2026-02-04
+Revisado
+M. Arroyo (RSI)
+2026-02-07
+Aprobado
+E. Pascual (Dirección)
+2026-02-10
+1. Objeto
+Este procedimiento define cómo NIMBUS Aerospace responde a los hallazgos que le notifica la
+autoridad competente.
+Tras recibir un hallazgo, la organización debe identificar su causa raíz, definir un plan de acciones
+correctivas y demostrar a satisfacción de la autoridad que las ha implantado dentro del plazo
+acordado con ella.
+2. Alcance
+Este procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS
+Aerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 8
+
+<<PAGE 2>>
+describe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en
+caso de discrepancia.
+3. Documentos de referencia
+Tabla 1. Documentos de referencia.
+Código
+Título
+Reglamento (UE) 2023/203
+Part-IS.I.OR.225
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad, versión 3.0
+LISTA-DOC
+Lista maestra de documentos del ISMS
+PR-SEC-029
+Procedimiento de control de registros
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Actividad
+Cada uno de los pasos numerados del capítulo de desarrollo
+Plazo
+Tiempo máximo para completar una actividad, contado desde el fin de la
+anterior salvo indicación expresa
+Registro
+Evidencia documental de que una actividad se ha realizado
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Autoridad competente
+Autoridad de supervisión designada conforme al Reglamento (UE)
+2023/203
+5. Criterios generales
+Todas las actividades se registran en la herramienta corporativa correspondiente; no se
+admiten registros en soportes personales.
+Los plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al
+RSI antes de su vencimiento.
+Las situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este
+procedimiento.
+Quien ejecuta una actividad no verifica ni aprueba su propio trabajo.
+Las desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.
+6. Roles
+Tabla 3. Roles que intervienen.
+Rol
+Actividades a su cargo
+RSI
+recepción y registro; plan de acciones correctivas; comunicación del
+plan a la autoridad; demostración ante la autoridad; cierre
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 8
+
+<<PAGE 3>>
+Rol
+Actividades a su cargo
+Dirección
+aprobación del plan
+Responsable del área afectada
+implantación
+Verificación del cumplimiento
+verificación de la eficacia
+7. Desarrollo
+La tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado.
+Cada actividad se describe a continuación de la tabla.
+Tabla 4. Actividades del procedimiento.
+N.º
+Actividad
+Responsable
+Plazo
+Registro
+1
+Recepción y registro
+RSI
+1 día laborable
+Registro del hallazgo
+2
+Plan de acciones correctivas
+RSI
+En un máximo de 12
+meses
+Plan de acciones
+correctivas
+3
+Aprobación del plan
+Dirección
+3 días laborables
+Plan aprobado
+4
+Comunicación del plan a la
+autoridad
+RSI
+En el plazo acordado
+con la autoridad
+Comunicación a la
+autoridad
+5
+Implantación
+Responsable del área
+afectada
+En el plazo acordado
+con la autoridad
+Evidencias de
+implantación
+6
+Demostración ante la
+autoridad
+RSI
+Antes de vencer el plazo
+Evidencias remitidas
+7
+Verificación de la eficacia
+Verificación del
+cumplimiento
+90 días tras el cierre
+Informe de eficacia
+8
+Cierre
+RSI
+—
+Hallazgo cerrado
+7.1 Recepción y registro
+El hallazgo se registra con su nivel, su plazo y el área afectada, y se informa a la dirección.
+La actividad se da por finalizada cuando el registro «Registro del hallazgo» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Registro del hallazgo.
+Evidencia: registro «Registro del hallazgo», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.2 Plan de acciones correctivas
+El plan define acciones, responsables y fechas, y se elabora en el plazo acordado con la autoridad.
+La actividad se da por finalizada cuando el registro «Plan de acciones correctivas» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Plan de acciones correctivas.
+Evidencia: registro «Plan de acciones correctivas», disponible para la actividad siguiente y
+para las auditorías.
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 8
+
+<<PAGE 4>>
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.3 Aprobación del plan
+El plan debe ser aprobado por la dirección, que asigna los recursos necesarios.
+La actividad se da por finalizada cuando el registro «Plan aprobado» está completo y archivado. Si
+no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del
+vencimiento y la desviación queda registrada.
+Responsable: Dirección. Registro: Plan aprobado.
+Evidencia: registro «Plan aprobado», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.4 Comunicación del plan a la autoridad
+El plan se remite a la autoridad competente para su aceptación.
+La actividad se da por finalizada cuando el registro «Comunicación a la autoridad» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Comunicación a la autoridad.
+Evidencia: registro «Comunicación a la autoridad», disponible para la actividad siguiente y
+para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.5 Implantación
+Las acciones se implantan en el plazo acordado con la autoridad.
+La actividad se da por finalizada cuando el registro «Evidencias de implantación» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Responsable del área afectada. Registro: Evidencias de implantación.
+Evidencia: registro «Evidencias de implantación», disponible para la actividad siguiente y para
+las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.6 Demostración ante la autoridad
+Se demuestra a la autoridad, con evidencias, que las acciones se han implantado.
+La actividad se da por finalizada cuando el registro «Evidencias remitidas» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Evidencias remitidas.
+Evidencia: registro «Evidencias remitidas», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 8
+
+<<PAGE 5>>
+7.7 Verificación de la eficacia
+Se comprueba que el hallazgo no se repite.
+La actividad se da por finalizada cuando el registro «Informe de eficacia» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Verificación del cumplimiento. Registro: Informe de eficacia.
+Evidencia: registro «Informe de eficacia», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.8 Cierre
+El hallazgo se cierra con la aceptación de la autoridad.
+La actividad se da por finalizada cuando el registro «Hallazgo cerrado» está completo y archivado.
+Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del
+vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Hallazgo cerrado.
+Evidencia: registro «Hallazgo cerrado», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+8. Diagrama de flujo
+La figura siguiente representa la secuencia de actividades del procedimiento.
+Figura 1. Diagrama de flujo del procedimiento.
+9. Registros
+Los registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros
+del ISMS se conservan al menos 5 años.
+Tabla 5. Registros del procedimiento.
+Registro
+Responsable
+Conservación
+Registro del hallazgo
+RSI
+12 meses
+Plan de acciones correctivas
+RSI
+5 años
+Plan aprobado
+Dirección
+5 años
+Comunicación a la autoridad
+RSI
+5 años
+Evidencias de implantación
+Responsable del área afectada
+5 años
+Evidencias remitidas
+RSI
+5 años
+Informe de eficacia
+Verificación del cumplimiento
+5 años
+Hallazgo cerrado
+RSI
+5 años
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 8
+
+<<PAGE 6>>
+10. Entradas y salidas
+Tabla 6. Entradas y salidas del procedimiento.
+Tipo
+Elemento
+Origen o destino
+Entrada
+Evento o solicitud que inicia «Recepción y registro»
+RSI
+Entrada
+Parámetros y plazos de STD-SEC-001
+Estándar corporativo
+Salida
+Evidencias remitidas
+Archivo de registros del ISMS
+Salida
+Informe de eficacia
+Archivo de registros del ISMS
+Salida
+Hallazgo cerrado
+Archivo de registros del ISMS
+11. Indicadores
+Tabla 7. Indicadores del procedimiento.
+Indicador
+Objetivo
+Medición
+Actividades ejecutadas dentro de plazo
+≥ 95 %
+Trimestral
+Registros completos y archivados
+100 %
+Semestral
+Desviaciones detectadas en auditoría interna
+0 no conformidades mayores
+Anual
+12. Relación con otros procedimientos
+Tabla 8. Relación con otros procedimientos.
+Procedimiento
+Relación
+PR-SEC-020
+Gestión de Accesos
+PR-SEC-021
+Gestión de Cambios
+PR-SEC-022
+Gestión de Vulnerabilidades y Parches
+PR-SEC-023
+Copias de Seguridad y Recuperación
+PR-SEC-024
+Gestión de Claves Criptográficas
+PR-SEC-025
+Evaluación y Tratamiento de Riesgos
+PR-SEC-026
+Reporte Externo a la Autoridad Competente
+PR-SEC-027
+Supervisión de Proveedores
+PR-SEC-028
+Formación y Concienciación
+PR-SEC-029
+Control de Registros
+PR-SEC-030
+Auditoría Interna del ISMS
+PR-SEC-012
+Respuesta a incidentes
+Cuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el
+esquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como
+un cambio; y todos los registros que genera se conservan conforme al procedimiento de control de
+registros.
+13. Formulario de registro
+Cada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 8
+
+<<PAGE 7>>
+Tabla 9. Campos mínimos del registro.
+Campo
+Descripción
+Obligatorio
+Identificador
+Código único de la ejecución
+Sí
+Fecha y hora de inicio
+Momento en que se inicia la primera actividad
+Sí
+Sistema afectado
+Sistema o sistemas dentro del alcance
+Sí
+Responsable de cada actividad
+Persona que la ejecuta
+Sí
+Fecha y hora de cada actividad
+Permite comprobar el cumplimiento de los plazos
+Sí
+Evidencias
+Referencia a los registros generados
+Sí
+Desviaciones
+Plazos superados y su justificación
+Cuando
+existan
+Fecha de cierre
+Momento en que finaliza la última actividad
+Sí
+14. Lista de comprobación para auditoría
+La auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de
+la tabla siguiente.
+Tabla 10. Lista de comprobación.
+N.º
+Comprobación
+Evidencia esperada
+1
+¿Se ha realizado la actividad «recepción y registro» y existe su
+registro?
+Registro del hallazgo
+2
+¿Se ha realizado la actividad «plan de acciones correctivas» y
+existe su registro?
+Plan de acciones correctivas
+3
+¿Se ha realizado la actividad «aprobación del plan» y existe su
+registro?
+Plan aprobado
+4
+¿Se ha realizado la actividad «comunicación del plan a la
+autoridad» y existe su registro?
+Comunicación a la autoridad
+5
+¿Se ha realizado la actividad «implantación» y existe su
+registro?
+Evidencias de implantación
+6
+¿Se ha realizado la actividad «demostración ante la autoridad»
+y existe su registro?
+Evidencias remitidas
+7
+¿Se ha realizado la actividad «verificación de la eficacia» y
+existe su registro?
+Informe de eficacia
+8
+¿Se ha realizado la actividad «cierre» y existe su registro?
+Hallazgo cerrado
+9
+¿Constan la fecha y la hora de cada actividad, de modo que
+puedan comprobarse los plazos?
+Marcas de tiempo del registro
+10
+¿Se han comunicado al RSI las desviaciones de plazo antes de
+su vencimiento?
+Registro de desviaciones
+11
+¿Están archivados todos los registros conforme a PR-SEC-029?
+Archivo de registros del ISMS
+15. Preguntas frecuentes
+¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede
+justificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las
+aprobaciones previstas.
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 8
+
+<<PAGE 8>>
+¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la
+asume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo
+trabajo.
+¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la
+actividad indique expresamente otro origen.
+¿Quién decide ante una discrepancia entre este procedimiento y otro documento?
+Prevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve
+la corrección del documento que corresponda.
+¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS,
+con análisis de causa y acción correctiva.
+16. Revisión del procedimiento
+Este procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la
+organización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.
+Fin del documento PR-SEC-031 v4.0.
+PR-SEC-031 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 8

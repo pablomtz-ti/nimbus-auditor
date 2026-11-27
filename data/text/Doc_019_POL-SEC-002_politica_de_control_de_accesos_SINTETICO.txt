@@ -1,0 +1,313 @@
+<<PAGE 1>>
+Política de Control de Accesos
+NIMBUS Aerospace
+Documento
+POL-SEC-002
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Política temática
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210 / .240
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-11-07
+C. Medrano
+Borrador inicial
+1.0
+2026-02-22
+X. Montiel
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+X. Montiel
+2026-02-22
+Revisado
+M. Arroyo (RSI)
+2026-02-25
+Aprobado
+E. Pascual (Dirección)
+2026-02-28
+1. Objeto
+Esta política establece los principios y las directrices para la gestión de identidades y de accesos a
+los sistemas incluidos en el alcance del ISMS de NIMBUS Aerospace. Desarrolla la política ISMS-POL-
+NIMBUS en lo relativo al control de accesos y se aplica junto con el procedimiento PR-SEC-020.
+El control de accesos es una de las medidas de tratamiento de riesgos con mayor efecto sobre la
+seguridad operacional: un acceso indebido a un sistema de control o de planificación puede
+traducirse en una acción insegura sobre la aeronave. Por ello, las directrices de esta política son de
+obligado cumplimiento para todo el personal, propio o de terceros.
+2. Alcance
+Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS
+de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los
+parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece
+en caso de discrepancia.
+POL-SEC-002 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+3. Documentos relacionados
+Tabla 1. Documentos relacionados.
+Código
+Título
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Directriz
+Regla de obligado cumplimiento identificada como DIR-nn
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Excepción
+Autorización temporal y documentada para no aplicar una directriz
+Sistema
+Cualquier sistema de información incluido en el alcance del ISMS
+5. Principios
+Mínimo privilegio: cada persona dispone únicamente de los accesos necesarios para su
+función.
+Necesidad de conocer: el acceso a la información se concede por necesidad justificada.
+Segregación de funciones: quien solicita un acceso no lo aprueba ni lo ejecuta.
+Trazabilidad: toda acción debe poder atribuirse a una persona identificada.
+Revisión continua: los accesos se revisan de forma periódica y se revocan cuando dejan de
+ser necesarios.
+6. Obligaciones del personal
+Conocer y aplicar las directrices de esta política que afectan a su función.
+Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad
+que detecte.
+No desactivar ni eludir las medidas de seguridad implantadas.
+Colaborar en las auditorías y en las revisiones que afecten a su área.
+7. Directrices
+Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR
+que desarrolla.
+7.1 Identidad y control de accesos
+La mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales,
+autenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del
+acceso como su alcance, y permiten atribuir cada acción a una persona.
+POL-SEC-002 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+DIR-01 — Cada usuario del sistema debe disponer de un identificador único y personal; quedan
+prohibidas las cuentas compartidas. (IS.I.OR.210)
+DIR-02 — Todo acceso remoto y todo acceso privilegiado al sistema tendrá que requerir
+autenticación multifactor (MFA). (IS.I.OR.210)
+DIR-03 — El acceso a las funciones del sistema debe concederse mediante control de acceso
+basado en roles (RBAC) y según el principio de mínimo privilegio. (IS.I.OR.225)
+DIR-04 — Los derechos de acceso al sistema deben ser revisados por su propietario al menos cada
+12 meses. (IS.I.OR.210)
+DIR-05 — Los accesos al sistema deben revocarse en un máximo de 24 horas tras la baja o el
+cambio de función del personal. (IS.I.OR.210)
+DIR-06 — Las sesiones interactivas del sistema deberán bloquearse automáticamente tras 2 horas
+de inactividad. (IS.I.OR.210)
+DIR-07 — Las contraseñas del sistema tendrán que tener una longitud mínima de 14 caracteres y
+la cuenta tendrá que bloquearse tras 5 intentos fallidos consecutivos. (IS.I.OR.210)
+DIR-08 — Las cuentas privilegiadas del sistema tendrán que ser nominativas, estar separadas de
+las cuentas de uso ordinario y su uso tendrá que quedar registrado. (IS.I.OR.210)
+DIR-09 — Deberá aplicarse segregación de funciones: quien solicita un acceso al sistema no podrá
+aprobarlo. (IS.I.OR.210)
+DIR-10 — Las cuentas de servicio del sistema deberán estar inventariadas, tener un propietario y
+no permitir el inicio de sesión interactivo. (IS.I.OR.210)
+DIR-11 — Los accesos de terceros al sistema deben estar limitados en el tiempo, ser aprobados por
+el propietario y estar supervisados. (IS.I.OR.210)
+DIR-12 — Todo uso del acceso de emergencia al sistema deberá registrarse, justificarse y ser
+revisado por el RSI en un máximo de 5 días laborables. (IS.I.OR.210)
+DIR-13 — Toda alta o modificación de acceso al sistema tendrá que tramitarse mediante solicitud
+aprobada conforme a PR-SEC-020. (IS.I.OR.210)
+7.2 Arquitectura de red y bastionado
+La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.
+Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.
+DIR-14 — El mantenimiento remoto del sistema debe realizarse exclusivamente a través de la
+pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)
+7.3 Registro, auditoría y conservación
+Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de
+gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el
+periodo exigido.
+DIR-15 — Cada sistema debería registrar, en la medida de lo posible, los intentos de acceso.
+(IS.I.OR.245)
+DIR-16 — Cada sistema debe registrar todas las acciones privilegiadas y los cambios de
+configuración de seguridad. (IS.I.OR.245)
+POL-SEC-002 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+7.4 Personal y competencia
+Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular
+involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y
+mantenerse vigente.
+DIR-17 — El personal deberá recibir formación en seguridad de la información dentro de los 12
+meses siguientes a la concesión de acceso al sistema. (IS.I.OR.240)
+7.5 Protección de la información
+No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más
+exigentes donde el daño sería mayor y controlar su salida del sistema.
+DIR-18 — El acceso a los datos del sistema debe limitarse según la necesidad de conocer.
+(IS.I.OR.210)
+DIR-19 — Para tareas de mantenimiento urgente se permitirá el acceso remoto al sistema
+mediante usuario y contraseña. (IS.I.OR.210)
+8. Supuestos de aplicación
+Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No
+añaden obligaciones nuevas.
+Incorporación de una persona. Antes de crear ninguna cuenta se comprueba que la persona ha
+completado la formación de su rol. La solicitud la aprueba el propietario del sistema, que no puede
+ser quien la presenta, y la cuenta se crea con el rol mínimo necesario.
+Cambio de función. El cambio se trata como una baja del rol anterior seguida de un alta en el
+nuevo: los accesos anteriores se retiran dentro del plazo de revocación y los nuevos siguen el
+circuito ordinario de solicitud y aprobación.
+Acceso de un proveedor. El acceso se concede por una ventana de tiempo determinada, a través
+de la pasarela de mantenimiento y con autenticación multifactor. Al cerrarse la ventana el acceso
+caduca sin intervención manual.
+Uso del acceso de emergencia. Se utiliza solo cuando no hay otra vía para restablecer una
+función crítica. Su uso queda registrado y el RSI lo revisa después, contrastando la justificación con
+las acciones realizadas.
+9. Aplicación por subsistema
+La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para
+cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.
+Tabla 3. Aplicación por subsistema.
+Subsistema
+Especificación
+Activos de mayor relevancia
+C2L — Enlace de Mando y Control
+SRS-SEC-C2L
+Controlador de enlace; Módulo criptográfico del
+enlace; Módems RF y satelital
+MPS — Sistema de Planificación de Misión
+SRS-SEC-MPS
+Planes de misión aprobados; Servidor de
+validación de planes; Bases de datos
+cartográficas
+POL-SEC-002 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Subsistema
+Especificación
+Activos de mayor relevancia
+MDR — Repositorio de Datos de Misión
+SRS-SEC-MDR
+Clúster de almacenamiento; Catálogo de
+misiones; Servicio de exportación
+OPC — Consolas de Operador
+SRS-SEC-OPC
+Estaciones de trabajo de operador; Servidor de
+sesiones; Dispositivos de autenticación
+RMG — Pasarela de Mantenimiento Remoto
+SRS-SEC-RMG
+Servidor de salto; Grabaciones de sesiones;
+Gestor de accesos temporales
+TLM — Procesado de Telemetría
+SRS-SEC-TLM
+Decodificadores de telemetría; Motor de
+procesado; Bus de distribución
+XIG — Pasarela de Interfaces Externas
+SRS-SEC-XIG
+Proxy de interfaces; Motor de validación de
+esquemas; Zona de cuarentena
+IAM — Servicio de Identidad y Accesos
+SRS-SEC-IAM
+Directorio de identidades; Proveedor de
+identidad; Servicio de MFA
+SLM — Registro y Monitorización de
+Seguridad
+SRS-SEC-SLM
+Recolectores de registros; Almacén de
+registros; Motor de correlación
+SUS — Servicio de Actualización de Software
+SRS-SEC-SUS
+Repositorio de paquetes; Servicio y claves de
+firma; Orquestador de despliegues
+10. Proceso
+El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en
+este orden: solicitud; aprobación del propietario; alta en IAM; revisión periódica; revocación. La
+figura siguiente lo resume.
+Figura 1. Etapas del proceso que desarrolla la política.
+11. Roles y responsabilidades
+Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde
+cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.
+Tabla 4. Matriz RACI.
+Actividad
+Dirección
+RSI
+Propietario del sistema
+Personal
+Aprobación de solicitudes de acceso
+I
+A
+R
+I
+Alta y modificación de cuentas
+I
+I
+R
+C
+Revisión periódica de accesos
+A
+R
+C
+I
+Revocación por baja o cambio de función
+I
+A
+R
+I
+Gestión de cuentas privilegiadas
+I
+A
+R
+I
+Autorización de accesos de terceros
+C
+A
+R
+I
+12. Indicadores
+El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices
+de esta política.
+POL-SEC-002 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+Tabla 5. Indicadores de cumplimiento.
+Indicador
+Objetivo
+Medición
+Directriz
+Accesos remotos y privilegiados con MFA
+100 %
+Trimestral
+DIR-02
+Bajas revocadas en menos de 15 días
+100 %
+Trimestral
+DIR-05
+13. Excepciones
+Toda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el
+RSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una
+vigencia máxima de 12 meses y se registran en el registro de excepciones.
+14. Cumplimiento y revisión
+El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización
+y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.
+Esta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos
+en la organización, en los sistemas o en el entorno de amenazas.
+Fin del documento POL-SEC-002 v1.0.
+POL-SEC-002 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

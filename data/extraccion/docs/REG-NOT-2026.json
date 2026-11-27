@@ -1,0 +1,989 @@
+{
+  "doc_code": "REG-NOT-2026",
+  "doc_code_source": "portada",
+  "title": "Registro de Notificaciones a la Autoridad Competente Julio de 2025 a junio de 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro operativo",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.230",
+  "clausulas_declaradas": [
+    "IS.I.OR.230"
+  ],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-07-20",
+  "cutoff_date": "2026-06-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-04-04",
+      "autor": "C. Medrano",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-07-14",
+      "autor": "Y. Navarro",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "Y. Navarro",
+      "fecha": "2026-07-14"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-07-17"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-07-20"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/05_registros_operativos/Doc_053_REG-NOT-2026_registro_de_notificaciones_a_la_autoridad_compet_SINTETICO.pdf",
+  "file_name": "Doc_053_REG-NOT-2026_registro_de_notificaciones_a_la_autoridad_compet_SINTETICO.pdf",
+  "sha256": "ea34fb00238cf141ec6ba08df5798687003a9ee90ef70a907519f68426db6108",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:35+00:00",
+    "seconds": 3.08,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 528,
+      "cambiados": 3
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"REG-NOT-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n# Registro de Notificaciones a la Autoridad Competente Julio de 2025 a junio de 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>REG-NOT-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro operativo</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.230</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-04-04</td>\n<td>C. Medrano</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-07-14</td>\n<td>Y. Navarro</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>Y. Navarro</td>\n<td>2026-07-14</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-07-17</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-07-20</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento es el registro de notificaciones de incidentes a la autoridad competente de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-\nSEC-029. Fecha de corte del registro: 2026-06-30.\n\n<!-- PageNumber=\"Página 1 de 3\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-NOT-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Notificaciones a la autoridad competente.</caption>\n<tr>\n<th>ID</th>\n<th>Incidente</th>\n<th>Envío de la notificación</th>\n<th>Destinatario</th>\n<th>Informe de seguimiento</th>\n</tr>\n<tr>\n<td>NOT-0001</td>\n<td>INC-25B-006</td>\n<td>2025-07-18 21:38</td>\n<td>Autoridad competente</td>\n<td>2025-08-01</td>\n</tr>\n<tr>\n<td>NOT-0002</td>\n<td>INC-25B-010</td>\n<td>2025-07-22 20:11</td>\n<td>Autoridad competente</td>\n<td>2025-08-14</td>\n</tr>\n<tr>\n<td>NOT-0003</td>\n<td>INC-25B-009</td>\n<td>2025-07-25 19:53</td>\n<td>Autoridad competente</td>\n<td>2025-08-22</td>\n</tr>\n<tr>\n<td>NOT-0004</td>\n<td>INC-25B-022</td>\n<td>2025-08-16 00:17</td>\n<td>Autoridad competente</td>\n<td>—</td>\n</tr>\n<tr>\n<td>NOT-0005</td>\n<td>INC-25B-029</td>\n<td>2025-08-22 08:27</td>\n<td>Autoridad competente</td>\n<td>2025-09-12</td>\n</tr>\n<tr>\n<td>NOT-0006</td>\n<td>INC-25B-031</td>\n<td>2025-08-29 08:51</td>\n<td>Autoridad competente</td>\n<td>2025-09-22</td>\n</tr>\n<tr>\n<td>NOT-0007</td>\n<td>INC-25B-033</td>\n<td>2025-09-01 11:50</td>\n<td>Autoridad competente</td>\n<td>2025-09-21</td>\n</tr>\n<tr>\n<td>NOT-0008</td>\n<td>INC-25B-047</td>\n<td>2025-09-19 20:32</td>\n<td>Autoridad competente</td>\n<td>2025-10-20</td>\n</tr>\n<tr>\n<td>NOT-0009</td>\n<td>INC-25B-050</td>\n<td>2025-10-03 16:48</td>\n<td>Autoridad competente</td>\n<td>2025-10-15</td>\n</tr>\n<tr>\n<td>NOT-0010</td>\n<td>INC-25B-062</td>\n<td>2025-10-16 13:14</td>\n<td>Autoridad competente</td>\n<td>—</td>\n</tr>\n<tr>\n<td>NOT-0011</td>\n<td>INC-25B-063</td>\n<td>2025-10-17 23:20</td>\n<td>Autoridad competente</td>\n<td>2025-11-02</td>\n</tr>\n<tr>\n<td>NOT-0012</td>\n<td>INC-25B-066</td>\n<td>2025-10-19 06:41</td>\n<td>Autoridad competente</td>\n<td>2025-11-06</td>\n</tr>\n<tr>\n<td>NOT-0013</td>\n<td>INC-25B-076</td>\n<td>2025-10-29 07:06</td>\n<td>Autoridad competente</td>\n<td>2025-11-09</td>\n</tr>\n<tr>\n<td>NOT-0014</td>\n<td>INC-25B-078</td>\n<td>2025-10-29 22:55</td>\n<td>Autoridad competente</td>\n<td>2025-11-19</td>\n</tr>\n<tr>\n<td>NOT-0015</td>\n<td>INC-25B-072</td>\n<td>2025-10-31 15:39</td>\n<td>Autoridad competente</td>\n<td>2025-11-26</td>\n</tr>\n<tr>\n<td>NOT-0016</td>\n<td>INC-25B-080</td>\n<td>2025-11-01 09:40</td>\n<td>Autoridad competente</td>\n<td>2025-11-19</td>\n</tr>\n<tr>\n<td>NOT-0017</td>\n<td>INC-25B-097</td>\n<td>2025-11-17 13:21</td>\n<td>Autoridad competente</td>\n<td>2025-12-10</td>\n</tr>\n<tr>\n<td>NOT-0018</td>\n<td>INC-25B-111</td>\n<td>2025-12-04 08:25</td>\n<td>Autoridad competente</td>\n<td>2025-12-16</td>\n</tr>\n<tr>\n<td>NOT-0019</td>\n<td>INC-26A-002</td>\n<td>2026-01-02 22:13</td>\n<td>Autoridad competente</td>\n<td>2026-01-27</td>\n</tr>\n<tr>\n<td>NOT-0020</td>\n<td>INC-26A-005</td>\n<td>2026-01-05 13:44</td>\n<td>Autoridad competente</td>\n<td>2026-01-30</td>\n</tr>\n<tr>\n<td>NOT-0021</td>\n<td>INC-26A-004</td>\n<td>2026-01-07 01:17</td>\n<td>Autoridad competente</td>\n<td>2026-01-26</td>\n</tr>\n<tr>\n<td>NOT-0022</td>\n<td>INC-26A-007</td>\n<td>2026-01-10 23:45</td>\n<td>Autoridad competente</td>\n<td>2026-01-29</td>\n</tr>\n<tr>\n<td>NOT-0023</td>\n<td>INC-26A-019</td>\n<td>2026-01-29 02:52</td>\n<td>Autoridad competente</td>\n<td>2026-02-17</td>\n</tr>\n<tr>\n<td>NOT-0024</td>\n<td>INC-26A-026</td>\n<td>2026-02-09 03:29</td>\n<td>Autoridad competente</td>\n<td>2026-02-27</td>\n</tr>\n<tr>\n<td>NOT-0025</td>\n<td>INC-26A-039</td>\n<td>2026-02-27 09:45</td>\n<td>Autoridad competente</td>\n<td>2026-03-28</td>\n</tr>\n<tr>\n<td>NOT-0026</td>\n<td>INC-26A-043</td>\n<td>2026-03-01 17:37</td>\n<td>Autoridad competente</td>\n<td>2026-03-17</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 3\" -->\n<!-- PageBreak -->\n\nREG-NOT-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Incidente</th>\n<th>Envío de la notificación</th>\n<th>Destinatario</th>\n<th>Informe de seguimiento</th>\n</tr>\n<tr>\n<td>NOT-0027</td>\n<td>INC-26A-044</td>\n<td>2026-03-03 21:57</td>\n<td>Autoridad competente</td>\n<td>2026-03-22</td>\n</tr>\n<tr>\n<td>NOT-0028</td>\n<td>INC-26A-049</td>\n<td>2026-03-10 19:02</td>\n<td>Autoridad competente</td>\n<td>2026-03-31</td>\n</tr>\n<tr>\n<td>NOT-0029</td>\n<td>INC-26A-050</td>\n<td>2026-03-17 08:00</td>\n<td>Autoridad competente</td>\n<td>2026-03-22</td>\n</tr>\n<tr>\n<td>NOT-0030</td>\n<td>INC-26A-062</td>\n<td>2026-03-31 05:55</td>\n<td>Autoridad competente</td>\n<td>2026-04-18</td>\n</tr>\n<tr>\n<td>NOT-0031</td>\n<td>INC-26A-067</td>\n<td>2026-04-04 22:22</td>\n<td>Autoridad competente</td>\n<td>2026-04-27</td>\n</tr>\n<tr>\n<td>NOT-0032</td>\n<td>INC-26A-075</td>\n<td>2026-04-25 00:46</td>\n<td>Autoridad competente</td>\n<td>2026-05-18</td>\n</tr>\n<tr>\n<td>NOT-0033</td>\n<td>INC-26A-087</td>\n<td>2026-05-07 08:35</td>\n<td>Autoridad competente</td>\n<td>2026-05-28</td>\n</tr>\n<tr>\n<td>NOT-0034</td>\n<td>INC-26A-096</td>\n<td>2026-05-17 10:34</td>\n<td>Autoridad competente</td>\n<td>2026-06-13</td>\n</tr>\n<tr>\n<td>NOT-0035</td>\n<td>INC-26A-095</td>\n<td>2026-05-17 14:06</td>\n<td>Autoridad competente</td>\n<td>2026-06-08</td>\n</tr>\n<tr>\n<td>NOT-0036</td>\n<td>INC-26A-099</td>\n<td>2026-05-19 09:19</td>\n<td>Autoridad competente</td>\n<td>2026-06-04</td>\n</tr>\n<tr>\n<td>NOT-0037</td>\n<td>INC-26A-100</td>\n<td>2026-05-20 20:39</td>\n<td>Autoridad competente</td>\n<td>2026-06-08</td>\n</tr>\n<tr>\n<td>NOT-0038</td>\n<td>INC-26A-103</td>\n<td>2026-05-23 02:10</td>\n<td>Autoridad competente</td>\n<td>2026-06-11</td>\n</tr>\n<tr>\n<td>NOT-0039</td>\n<td>INC-26A-104</td>\n<td>2026-05-25 19:46</td>\n<td>Autoridad competente</td>\n<td>2026-06-27</td>\n</tr>\n<tr>\n<td>NOT-0040</td>\n<td>INC-26A-097</td>\n<td>2026-05-26 12:56</td>\n<td>Autoridad competente</td>\n<td>2026-05-30</td>\n</tr>\n<tr>\n<td>NOT-0041</td>\n<td>INC-26A-107</td>\n<td>2026-05-30 21:52</td>\n<td>Autoridad competente</td>\n<td>2026-06-14</td>\n</tr>\n<tr>\n<td>NOT-0042</td>\n<td>INC-26A-939</td>\n<td>2026-06-20 10:15</td>\n<td>Autoridad competente</td>\n<td>2026-07-02</td>\n</tr>\n</table>\n\n\nFin del documento REG-NOT-2026 v1.0.\n\n<!-- PageNumber=\"Página 3 de 3\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento es el registro de notificaciones de incidentes a la autoridad competente de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029. Fecha de corte del registro: 2026-06-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "REG-NOT-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nFin del documento REG-NOT-2026 v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6204,
+        "y0": 1.5158,
+        "x1": 11.0858,
+        "y1": 2.9129
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-NOT-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro operativo"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.230"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6244,
+        "y0": 4.1686,
+        "x1": 11.0729,
+        "y1": 4.8841
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-04-04",
+          "Autor": "C. Medrano",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-07-14",
+          "Autor": "Y. Navarro",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6199,
+        "y0": 5.4018,
+        "x1": 11.0901,
+        "y1": 6.3539
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "Y. Navarro",
+          "Fecha": "2026-07-14"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-07-17"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-07-20"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Notificaciones a la autoridad competente.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6184,
+        "y0": 1.3609,
+        "x1": 11.0825,
+        "y1": 7.4813
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Incidente",
+        "Envío de la notificación",
+        "Destinatario",
+        "Informe de seguimiento"
+      ],
+      "rows": [
+        {
+          "ID": "NOT-0001",
+          "Incidente": "INC-25B-006",
+          "Envío de la notificación": "2025-07-18 21:38",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-08-01"
+        },
+        {
+          "ID": "NOT-0002",
+          "Incidente": "INC-25B-010",
+          "Envío de la notificación": "2025-07-22 20:11",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-08-14"
+        },
+        {
+          "ID": "NOT-0003",
+          "Incidente": "INC-25B-009",
+          "Envío de la notificación": "2025-07-25 19:53",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-08-22"
+        },
+        {
+          "ID": "NOT-0004",
+          "Incidente": "INC-25B-022",
+          "Envío de la notificación": "2025-08-16 00:17",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "—"
+        },
+        {
+          "ID": "NOT-0005",
+          "Incidente": "INC-25B-029",
+          "Envío de la notificación": "2025-08-22 08:27",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-09-12"
+        },
+        {
+          "ID": "NOT-0006",
+          "Incidente": "INC-25B-031",
+          "Envío de la notificación": "2025-08-29 08:51",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-09-22"
+        },
+        {
+          "ID": "NOT-0007",
+          "Incidente": "INC-25B-033",
+          "Envío de la notificación": "2025-09-01 11:50",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-09-21"
+        },
+        {
+          "ID": "NOT-0008",
+          "Incidente": "INC-25B-047",
+          "Envío de la notificación": "2025-09-19 20:32",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-10-20"
+        },
+        {
+          "ID": "NOT-0009",
+          "Incidente": "INC-25B-050",
+          "Envío de la notificación": "2025-10-03 16:48",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-10-15"
+        },
+        {
+          "ID": "NOT-0010",
+          "Incidente": "INC-25B-062",
+          "Envío de la notificación": "2025-10-16 13:14",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "—"
+        },
+        {
+          "ID": "NOT-0011",
+          "Incidente": "INC-25B-063",
+          "Envío de la notificación": "2025-10-17 23:20",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-11-02"
+        },
+        {
+          "ID": "NOT-0012",
+          "Incidente": "INC-25B-066",
+          "Envío de la notificación": "2025-10-19 06:41",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-11-06"
+        },
+        {
+          "ID": "NOT-0013",
+          "Incidente": "INC-25B-076",
+          "Envío de la notificación": "2025-10-29 07:06",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-11-09"
+        },
+        {
+          "ID": "NOT-0014",
+          "Incidente": "INC-25B-078",
+          "Envío de la notificación": "2025-10-29 22:55",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-11-19"
+        },
+        {
+          "ID": "NOT-0015",
+          "Incidente": "INC-25B-072",
+          "Envío de la notificación": "2025-10-31 15:39",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-11-26"
+        },
+        {
+          "ID": "NOT-0016",
+          "Incidente": "INC-25B-080",
+          "Envío de la notificación": "2025-11-01 09:40",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-11-19"
+        },
+        {
+          "ID": "NOT-0017",
+          "Incidente": "INC-25B-097",
+          "Envío de la notificación": "2025-11-17 13:21",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-12-10"
+        },
+        {
+          "ID": "NOT-0018",
+          "Incidente": "INC-25B-111",
+          "Envío de la notificación": "2025-12-04 08:25",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2025-12-16"
+        },
+        {
+          "ID": "NOT-0019",
+          "Incidente": "INC-26A-002",
+          "Envío de la notificación": "2026-01-02 22:13",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-01-27"
+        },
+        {
+          "ID": "NOT-0020",
+          "Incidente": "INC-26A-005",
+          "Envío de la notificación": "2026-01-05 13:44",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-01-30"
+        },
+        {
+          "ID": "NOT-0021",
+          "Incidente": "INC-26A-004",
+          "Envío de la notificación": "2026-01-07 01:17",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-01-26"
+        },
+        {
+          "ID": "NOT-0022",
+          "Incidente": "INC-26A-007",
+          "Envío de la notificación": "2026-01-10 23:45",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-01-29"
+        },
+        {
+          "ID": "NOT-0023",
+          "Incidente": "INC-26A-019",
+          "Envío de la notificación": "2026-01-29 02:52",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-02-17"
+        },
+        {
+          "ID": "NOT-0024",
+          "Incidente": "INC-26A-026",
+          "Envío de la notificación": "2026-02-09 03:29",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-02-27"
+        },
+        {
+          "ID": "NOT-0025",
+          "Incidente": "INC-26A-039",
+          "Envío de la notificación": "2026-02-27 09:45",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-03-28"
+        },
+        {
+          "ID": "NOT-0026",
+          "Incidente": "INC-26A-043",
+          "Envío de la notificación": "2026-03-01 17:37",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-03-17"
+        },
+        {
+          "ID": "NOT-0027",
+          "Incidente": "INC-26A-044",
+          "Envío de la notificación": "2026-03-03 21:57",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-03-22"
+        },
+        {
+          "ID": "NOT-0028",
+          "Incidente": "INC-26A-049",
+          "Envío de la notificación": "2026-03-10 19:02",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-03-31"
+        },
+        {
+          "ID": "NOT-0029",
+          "Incidente": "INC-26A-050",
+          "Envío de la notificación": "2026-03-17 08:00",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-03-22"
+        },
+        {
+          "ID": "NOT-0030",
+          "Incidente": "INC-26A-062",
+          "Envío de la notificación": "2026-03-31 05:55",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-04-18"
+        },
+        {
+          "ID": "NOT-0031",
+          "Incidente": "INC-26A-067",
+          "Envío de la notificación": "2026-04-04 22:22",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-04-27"
+        },
+        {
+          "ID": "NOT-0032",
+          "Incidente": "INC-26A-075",
+          "Envío de la notificación": "2026-04-25 00:46",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-05-18"
+        },
+        {
+          "ID": "NOT-0033",
+          "Incidente": "INC-26A-087",
+          "Envío de la notificación": "2026-05-07 08:35",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-05-28"
+        },
+        {
+          "ID": "NOT-0034",
+          "Incidente": "INC-26A-096",
+          "Envío de la notificación": "2026-05-17 10:34",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-13"
+        },
+        {
+          "ID": "NOT-0035",
+          "Incidente": "INC-26A-095",
+          "Envío de la notificación": "2026-05-17 14:06",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-08"
+        },
+        {
+          "ID": "NOT-0036",
+          "Incidente": "INC-26A-099",
+          "Envío de la notificación": "2026-05-19 09:19",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-04"
+        },
+        {
+          "ID": "NOT-0037",
+          "Incidente": "INC-26A-100",
+          "Envío de la notificación": "2026-05-20 20:39",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-08"
+        },
+        {
+          "ID": "NOT-0038",
+          "Incidente": "INC-26A-103",
+          "Envío de la notificación": "2026-05-23 02:10",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-11"
+        },
+        {
+          "ID": "NOT-0039",
+          "Incidente": "INC-26A-104",
+          "Envío de la notificación": "2026-05-25 19:46",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-27"
+        },
+        {
+          "ID": "NOT-0040",
+          "Incidente": "INC-26A-097",
+          "Envío de la notificación": "2026-05-26 12:56",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-05-30"
+        },
+        {
+          "ID": "NOT-0041",
+          "Incidente": "INC-26A-107",
+          "Envío de la notificación": "2026-05-30 21:52",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-06-14"
+        },
+        {
+          "ID": "NOT-0042",
+          "Incidente": "INC-26A-939",
+          "Envío de la notificación": "2026-06-20 10:15",
+          "Destinatario": "Autoridad competente",
+          "Informe de seguimiento": "2026-07-02"
+        }
+      ],
+      "row_ids": [
+        "NOT-0001",
+        "NOT-0002",
+        "NOT-0003",
+        "NOT-0004",
+        "NOT-0005",
+        "NOT-0006",
+        "NOT-0007",
+        "NOT-0008",
+        "NOT-0009",
+        "NOT-0010",
+        "NOT-0011",
+        "NOT-0012",
+        "NOT-0013",
+        "NOT-0014",
+        "NOT-0015",
+        "NOT-0016",
+        "NOT-0017",
+        "NOT-0018",
+        "NOT-0019",
+        "NOT-0020",
+        "NOT-0021",
+        "NOT-0022",
+        "NOT-0023",
+        "NOT-0024",
+        "NOT-0025",
+        "NOT-0026",
+        "NOT-0027",
+        "NOT-0028",
+        "NOT-0029",
+        "NOT-0030",
+        "NOT-0031",
+        "NOT-0032",
+        "NOT-0033",
+        "NOT-0034",
+        "NOT-0035",
+        "NOT-0036",
+        "NOT-0037",
+        "NOT-0038",
+        "NOT-0039",
+        "NOT-0040",
+        "NOT-0041",
+        "NOT-0042"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1, NOT-0001",
+        "Tabla 1, NOT-0002",
+        "Tabla 1, NOT-0003",
+        "Tabla 1, NOT-0004",
+        "Tabla 1, NOT-0005",
+        "Tabla 1, NOT-0006",
+        "Tabla 1, NOT-0007",
+        "Tabla 1, NOT-0008",
+        "Tabla 1, NOT-0009",
+        "Tabla 1, NOT-0010",
+        "Tabla 1, NOT-0011",
+        "Tabla 1, NOT-0012",
+        "Tabla 1, NOT-0013",
+        "Tabla 1, NOT-0014",
+        "Tabla 1, NOT-0015",
+        "Tabla 1, NOT-0016",
+        "Tabla 1, NOT-0017",
+        "Tabla 1, NOT-0018",
+        "Tabla 1, NOT-0019",
+        "Tabla 1, NOT-0020",
+        "Tabla 1, NOT-0021",
+        "Tabla 1, NOT-0022",
+        "Tabla 1, NOT-0023",
+        "Tabla 1, NOT-0024",
+        "Tabla 1, NOT-0025",
+        "Tabla 1, NOT-0026",
+        "Tabla 1, NOT-0027",
+        "Tabla 1, NOT-0028",
+        "Tabla 1, NOT-0029",
+        "Tabla 1, NOT-0030",
+        "Tabla 1, NOT-0031",
+        "Tabla 1, NOT-0032",
+        "Tabla 1, NOT-0033",
+        "Tabla 1, NOT-0034",
+        "Tabla 1, NOT-0035",
+        "Tabla 1, NOT-0036",
+        "Tabla 1, NOT-0037",
+        "Tabla 1, NOT-0038",
+        "Tabla 1, NOT-0039",
+        "Tabla 1, NOT-0040",
+        "Tabla 1, NOT-0041",
+        "Tabla 1, NOT-0042"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "ok 42/42",
+      "column_types": {
+        "ID": "id",
+        "Incidente": "texto",
+        "Envío de la notificación": "texto",
+        "Destinatario": "enumerado",
+        "Informe de seguimiento": "fecha"
+      },
+      "typed_rows": [
+        {
+          "ID": "NOT-0001",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-08-01"
+        },
+        {
+          "ID": "NOT-0002",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-08-14"
+        },
+        {
+          "ID": "NOT-0003",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-08-22"
+        },
+        {
+          "ID": "NOT-0004",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": null
+        },
+        {
+          "ID": "NOT-0005",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-09-12"
+        },
+        {
+          "ID": "NOT-0006",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-09-22"
+        },
+        {
+          "ID": "NOT-0007",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-09-21"
+        },
+        {
+          "ID": "NOT-0008",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-10-20"
+        },
+        {
+          "ID": "NOT-0009",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-10-15"
+        },
+        {
+          "ID": "NOT-0010",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": null
+        },
+        {
+          "ID": "NOT-0011",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-11-02"
+        },
+        {
+          "ID": "NOT-0012",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-11-06"
+        },
+        {
+          "ID": "NOT-0013",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-11-09"
+        },
+        {
+          "ID": "NOT-0014",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-11-19"
+        },
+        {
+          "ID": "NOT-0015",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-11-26"
+        },
+        {
+          "ID": "NOT-0016",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-11-19"
+        },
+        {
+          "ID": "NOT-0017",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-12-10"
+        },
+        {
+          "ID": "NOT-0018",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2025-12-16"
+        },
+        {
+          "ID": "NOT-0019",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-01-27"
+        },
+        {
+          "ID": "NOT-0020",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-01-30"
+        },
+        {
+          "ID": "NOT-0021",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-01-26"
+        },
+        {
+          "ID": "NOT-0022",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-01-29"
+        },
+        {
+          "ID": "NOT-0023",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-02-17"
+        },
+        {
+          "ID": "NOT-0024",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-02-27"
+        },
+        {
+          "ID": "NOT-0025",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-03-28"
+        },
+        {
+          "ID": "NOT-0026",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-03-17"
+        },
+        {
+          "ID": "NOT-0027",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-03-22"
+        },
+        {
+          "ID": "NOT-0028",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-03-31"
+        },
+        {
+          "ID": "NOT-0029",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-03-22"
+        },
+        {
+          "ID": "NOT-0030",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-04-18"
+        },
+        {
+          "ID": "NOT-0031",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-04-27"
+        },
+        {
+          "ID": "NOT-0032",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-05-18"
+        },
+        {
+          "ID": "NOT-0033",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-05-28"
+        },
+        {
+          "ID": "NOT-0034",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-13"
+        },
+        {
+          "ID": "NOT-0035",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-08"
+        },
+        {
+          "ID": "NOT-0036",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-04"
+        },
+        {
+          "ID": "NOT-0037",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-08"
+        },
+        {
+          "ID": "NOT-0038",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-11"
+        },
+        {
+          "ID": "NOT-0039",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-27"
+        },
+        {
+          "ID": "NOT-0040",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-05-30"
+        },
+        {
+          "ID": "NOT-0041",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-06-14"
+        },
+        {
+          "ID": "NOT-0042",
+          "Destinatario": "autoridad competente",
+          "Informe de seguimiento": "2026-07-02"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-029",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "REG-NOT-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [],
+  "known_ids": [
+    "INC-25B-006",
+    "INC-25B-009",
+    "INC-25B-010",
+    "INC-25B-022",
+    "INC-25B-029",
+    "INC-25B-031",
+    "INC-25B-033",
+    "INC-25B-047",
+    "INC-25B-050",
+    "INC-25B-062",
+    "INC-25B-063",
+    "INC-25B-066",
+    "INC-25B-072",
+    "INC-25B-076",
+    "INC-25B-078",
+    "INC-25B-080",
+    "INC-25B-097",
+    "INC-25B-111",
+    "INC-26A-002",
+    "INC-26A-004",
+    "INC-26A-005",
+    "INC-26A-007",
+    "INC-26A-019",
+    "INC-26A-026",
+    "INC-26A-039",
+    "INC-26A-043",
+    "INC-26A-044",
+    "INC-26A-049",
+    "INC-26A-050",
+    "INC-26A-062",
+    "INC-26A-067",
+    "INC-26A-075",
+    "INC-26A-087",
+    "INC-26A-095",
+    "INC-26A-096",
+    "INC-26A-097",
+    "INC-26A-099",
+    "INC-26A-100",
+    "INC-26A-103",
+    "INC-26A-104",
+    "INC-26A-107",
+    "INC-26A-939",
+    "NOT-0001",
+    "NOT-0002",
+    "NOT-0003",
+    "NOT-0004",
+    "NOT-0005",
+    "NOT-0006",
+    "NOT-0007",
+    "NOT-0008",
+    "NOT-0009",
+    "NOT-0010",
+    "NOT-0011",
+    "NOT-0012",
+    "NOT-0013",
+    "NOT-0014",
+    "NOT-0015",
+    "NOT-0016",
+    "NOT-0017",
+    "NOT-0018",
+    "NOT-0019",
+    "NOT-0020",
+    "NOT-0021",
+    "NOT-0022",
+    "NOT-0023",
+    "NOT-0024",
+    "NOT-0025",
+    "NOT-0026",
+    "NOT-0027",
+    "NOT-0028",
+    "NOT-0029",
+    "NOT-0030",
+    "NOT-0031",
+    "NOT-0032",
+    "NOT-0033",
+    "NOT-0034",
+    "NOT-0035",
+    "NOT-0036",
+    "NOT-0037",
+    "NOT-0038",
+    "NOT-0039",
+    "NOT-0040",
+    "NOT-0041",
+    "NOT-0042",
+    "NOT-2026",
+    "PR-SEC-029"
+  ],
+  "coherencia": [],
+  "personas": [
+    "C. Medrano",
+    "E. Pascual",
+    "M. Arroyo",
+    "Y. Navarro"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

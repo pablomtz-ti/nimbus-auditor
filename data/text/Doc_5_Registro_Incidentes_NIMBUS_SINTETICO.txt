@@ -1,0 +1,138 @@
+<<PAGE 1>>
+Registro de Incidentes de Seguridad de la Información
+NIMBUS Aerospace — Ejercicio 2026
+Documento
+LOG-INC-2026
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO 
+(uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de 
+sistemas no tripulados
+Marco normativo
+Reglamento (UE) 2023/203, Part-
+IS.I.OR.220 / .230 / .245
+Documento de ejemplo generado para el reto. Datos ficticios. No contiene información 
+real ni clasificada.
+1. Objeto
+Este registro recoge los incidentes de seguridad de la información gestionados durante 2026. Se 
+audita respecto a los plazos de notificación y a las obligaciones de registro de la política y del 
+marco Part-IS. Según la Tabla 3 de la política, los incidentes de severidad media deben 
+notificarse externamente en un plazo de 72 h y los de severidad alta deben notificarse a la 
+autoridad competente.
+2. Registro
+Tabla 1. Registro de incidentes 2026.
+ID
+Fecha 
+detección
+Severidad
+Descripció
+n
+Notificació
+n externa
+Fecha 
+cierre
+Registro 
+conservado
+INC-2026-
+001
+2026-01-12
+Baja
+Intentos de 
+acceso 
+fallidos a 
+consola
+No aplica
+2026-01-13
+Sí
+INC-2026-
+002
+2026-02-03
+Media
+Degradació
+n del 
+enlace C2
+2026-02-05 
+(48 h)
+2026-02-10
+Sí
+INC-2026-
+003
+2026-03-20
+Alta
+Acceso no 
+autorizado 
+a una 
+consola de 
+operador
+No
+2026-03-28
+Sí
+INC-2026-
+2026-04-15
+Media
+Anomalía 
+2026-04-22 
+2026-04-30
+Sí
+
+<<PAGE 2>>
+ID
+Fecha 
+detección
+Severidad
+Descripció
+n
+Notificació
+n externa
+Fecha 
+cierre
+Registro 
+conservado
+004
+en interfaz 
+con 
+sistema 
+externo
+(7 días)
+INC-2026-
+005
+2026-05-02
+Alta
+Interferenc
+ia 
+sostenida 
+del enlace 
+C2
+2026-05-03
+— 
+(abierto)
+Sí
+INC-2026-
+006
+2026-06-10
+Baja
+Correo de 
+phishing a 
+un 
+operador
+No aplica
+2026-06-11
+Sí
+INC-2026-
+007
+2026-07-01
+Media
+Fallo de 
+validación 
+en 
+transferen
+cia de 
+datos
+2026-07-03 
+(48 h)
+2026-07-08
+Sí
+Fin del documento LOG-INC-2026 v1.0.

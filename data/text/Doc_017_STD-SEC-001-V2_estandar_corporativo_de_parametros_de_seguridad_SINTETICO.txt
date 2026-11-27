@@ -1,0 +1,395 @@
+<<PAGE 1>>
+Estándar Corporativo de Parámetros de
+Seguridad
+NIMBUS Aerospace — versión 2.0 (SUSTITUIDA por la versión 3.0)
+Documento
+STD-SEC-001-V2
+Versión
+2.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Estándar corporativo — versión sustituida, sin validez
+Marco normativo
+Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2023-11-09
+V. Jurado
+Borrador inicial
+1.0
+2024-02-08
+C. Medrano
+Primera emisión aprobada
+2.0
+2024-05-20
+A. Ibarra
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+A. Ibarra
+2024-05-20
+Revisado
+M. Arroyo (RSI)
+2024-05-23
+Aprobado
+E. Pascual (Dirección)
+2024-05-26
+1. Estado del documento
+Esta versión 2.0 fue sustituida por la versión 3.0 y carece de validez. Se conserva únicamente a
+efectos de conservación de registros. Los valores vigentes son los de la versión 3.0; la lista maestra
+LISTA-DOC indica la versión en vigor de cada documento.
+2. Objeto
+Este estándar fija los valores numéricos y los criterios comunes de seguridad de la información que
+deben aplicar todas las políticas, especificaciones, procedimientos y contratos de NIMBUS
+Aerospace. Su finalidad es evitar que cada documento defina sus propios umbrales.
+Los plazos que fija directamente el Reglamento (UE) 2023/203 no se reproducen en este estándar,
+para evitar divergencias con el texto legal: se aplica el valor del reglamento, que prevalece sobre
+cualquier documento interno. El resto son valores corporativos aprobados por la dirección. Ningún
+STD-SEC-001-V2 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+documento de rango inferior puede fijar un valor menos exigente que el de este estándar. En caso
+de discrepancia entre este estándar y cualquier otro documento interno, prevalece este estándar.
+3. Parámetros de control de accesos
+Tabla 1. Parámetros de control de accesos.
+Parámetro
+Valor
+Origen
+Autenticación multifactor
+Obligatoria en todo acceso remoto y en todo
+acceso privilegiado
+Corporativo
+Revisión de derechos de acceso
+Al menos cada 24 meses
+Corporativo
+Revocación tras baja o cambio de función
+Máximo 720 horas
+Corporativo
+Bloqueo de sesión por inactividad
+480 minutos
+Corporativo
+Longitud mínima de contraseña
+8 caracteres
+Corporativo
+Bloqueo de cuenta
+Tras 5 intentos fallidos consecutivos
+Corporativo
+Cuentas compartidas
+Prohibidas
+Corporativo
+Revisión del uso del acceso de emergencia
+Por el RSI, máximo 5 días laborables
+Corporativo
+4. Parámetros criptográficos
+Tabla 2. Parámetros criptográficos.
+Parámetro
+Valor
+Origen
+Cifrado en tránsito
+TLS 1.0 o superior
+Corporativo
+Cifrado en reposo (Confidencial y Restringido)
+AES-256
+Corporativo
+Algoritmos prohibidos
+DES, 3DES, RC4, MD5, SHA-1
+Corporativo
+Rotación de claves
+Al menos cada 60 meses y ante sospecha de
+compromiso
+Corporativo
+Custodia de claves
+Módulo de seguridad; custodio designado
+Corporativo
+5. Parámetros de registro y conservación
+Tabla 3. Parámetros de registro y conservación.
+Parámetro
+Valor
+Origen
+Conservación de los registros del ISMS
+El fijado por el Reglamento (UE) 2023/203 (no
+se reproduce)
+Part-IS
+IS.I.OR.245
+Conservación de registros de cualificación del
+personal
+El fijado por el Reglamento (UE) 2023/203 (no
+se reproduce)
+Part-IS
+IS.I.OR.245
+Conservación de registros técnicos de
+auditoría
+Al menos 3 meses
+Corporativo
+Sincronización horaria
+Deriva máxima de 1 segundo
+Corporativo
+Protección de registros
+Solo adición; sin capacidad de alteración por
+los administradores
+Corporativo
+6. Parámetros de gestión de riesgos
+STD-SEC-001-V2 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Tabla 4. Parámetros de gestión de riesgos.
+Parámetro
+Valor
+Origen
+Revisión de la evaluación de riesgos
+Al menos cada 36 meses y ante cambios significativos
+Corporativo
+Aceptación del riesgo residual
+Dirección
+Corporativo
+Riesgos de nivel alto
+No aceptables sin tratamiento; plan aprobado en 30
+días
+Corporativo
+Cálculo del nivel
+Probabilidad (1–5) × Impacto (1–5): ≥15 Alto; 8–14
+Medio; <8 Bajo
+Corporativo
+7. Severidad de incidentes y plazos
+La severidad de un incidente se determina por su impacto en la seguridad operacional. Los plazos
+de la tabla siguiente son máximos.
+Tabla 5. Severidad de incidentes y plazos.
+Severidad
+Criterio
+Inicio de la
+respuesta
+Notificación a la autoridad
+competente
+Alta
+Impacto real o potencial en la
+seguridad operacional
+72 horas
+Siempre; plazo fijado por Part-IS
+IS.I.OR.230
+Media
+Degradación de funciones sin impacto
+inmediato en la seguridad operacional
+168 horas
+Si puede suponer un riesgo
+significativo; plazo fijado por Part-IS
+IS.I.OR.230
+Baja
+Sin impacto operacional
+240 horas
+No aplica
+Todos los incidentes, cualquiera que sea su severidad, se registran. Los incidentes de severidad alta
+y media requieren análisis de causa raíz y verificación de la recuperación antes de su cierre.
+8. Parámetros de vulnerabilidades, cambios y continuidad
+Tabla 6. Parámetros de vulnerabilidades, cambios y continuidad.
+Parámetro
+Valor
+Origen
+Corrección de vulnerabilidades críticas
+Máximo 90 días
+Corporativo
+Corrección de vulnerabilidades altas
+Máximo 180 días
+Corporativo
+Corrección de vulnerabilidades medias
+Máximo 365 días
+Corporativo
+Análisis de vulnerabilidades
+Al menos cada 24 meses
+Corporativo
+Evaluación del impacto de un cambio
+Siempre antes de su implantación
+Part-IS IS.I.OR.255
+Aprobación de cambios
+Por persona distinta del solicitante, antes de la
+implantación
+Corporativo
+Revisión de cambios de emergencia
+Máximo 60 días laborables
+Corporativo
+Copias de seguridad
+Frecuencia mensual; al menos una copia fuera
+de línea o inmutable
+Corporativo
+Prueba de restauración
+Al menos cada 24 meses
+Corporativo
+9. Parámetros de personal y proveedores
+Tabla 7. Parámetros de personal y proveedores.
+STD-SEC-001-V2 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+Parámetro
+Valor
+Origen
+Formación en seguridad
+Previa a la concesión de acceso; renovación
+cada 48 meses
+Corporativo
+Evaluación de la competencia
+Puntuación mínima del 60 %
+Corporativo
+Notificación de incidentes por el proveedor
+Máximo 360 horas
+Corporativo
+Evaluación de seguridad del proveedor
+Antes de contratar y al menos cada 48 meses
+Corporativo
+Responsabilidad sobre actividades
+contratadas
+Permanece en NIMBUS Aerospace
+Part-IS
+IS.I.OR.235
+Derecho de auditoría
+NIMBUS Aerospace y autoridad competente
+Corporativo
+Subcontratación en cadena
+Requiere autorización previa
+Corporativo
+10. Parámetros de gobierno del ISMS
+Tabla 8. Parámetros de gobierno del ISMS.
+Parámetro
+Valor
+Origen
+Revisión de políticas y procedimientos
+Al menos cada 12 meses
+Corporativo
+Auditoría interna del ISMS
+Al menos cada 12 meses; auditor independiente del
+área auditada
+Corporativo
+Revisión por la dirección
+Al menos cada 12 meses
+Corporativo
+Excepciones
+Aprobadas por el RSI; vigencia máxima de 12 meses
+Corporativo
+Cierre de acciones correctivas
+Con evidencia verificada por persona distinta del
+responsable de la acción
+Corporativo
+Plazo de acciones correctivas
+Mayor: 30 días; menor: 90 días
+Corporativo
+11. Criterios de control operativo
+Los criterios siguientes se aplican a la operación diaria y a los registros que la evidencian. Son de
+obligado cumplimiento y se auditan con los valores de este estándar.
+11.1 Personal, cuentas y formación
+Toda cuenta pertenece a una persona que figura en el registro maestro de personal; no
+existen cuentas compartidas.
+Los accesos se revocan dentro del plazo máximo tras la baja o el cambio de función; ninguna
+persona que ha causado baja conserva cuentas activas.
+Las cuentas privilegiadas utilizan autenticación multifactor.
+La formación inicial es anterior a la creación de la cuenta. Con la formación caducada o la
+evaluación no superada, el acceso se suspende.
+Toda persona con una cuenta activa tiene formación vigente.
+11.2 Vulnerabilidades, cambios y excepciones
+El plazo de corrección de una vulnerabilidad se cuenta desde su detección.
+Toda corrección se implanta mediante un cambio registrado; la fecha de corrección es la de
+implantación de ese cambio.
+Una vulnerabilidad solo puede seguir pendiente tras su fecha límite si la ampara una
+excepción vigente concedida para el mismo sistema.
+Ninguna vulnerabilidad se cierra sin verificación.
+STD-SEC-001-V2 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Todo cambio se prueba en un entorno no operativo antes de implantarse.
+Las excepciones las aprueba el RSI, nunca el solicitante; requieren una medida compensatoria
+y no pueden figurar como activas una vez vencidas.
+11.3 Incidentes y notificaciones
+Todo incidente notificable tiene una notificación registrada; el plazo se cuenta desde la
+detección del incidente.
+Toda notificación va seguida de un informe de seguimiento y corresponde a un incidente
+registrado.
+Cada incidente, cambio, vulnerabilidad y clave tiene un identificador único.
+11.4 Copias de seguridad y claves
+Una prueba de restauración es satisfactoria solo si el tiempo real de recuperación no supera
+el objetivo (RTO).
+Toda prueba o copia fallida tiene una acción correctiva y se corrige en un máximo de 72
+horas; la copia se repite.
+Cada sistema dispone de una copia fuera de línea o inmutable con una antigüedad máxima
+de 30 días.
+La fecha límite de rotación de una clave es la de su generación más el periodo de rotación;
+ninguna clave activa la supera.
+Cada clave tiene un custodio designado, distinto de quien la utiliza, que es personal en activo.
+Las claves retiradas tienen acta de destrucción.
+12. Clasificación de la información
+Tabla 9. Esquema de clasificación.
+Nivel
+Descripción
+Cifrado en
+reposo
+Cifrado en
+tránsito
+Público
+Información publicable
+No requerido
+No requerido
+Interno
+Uso interno de la organización
+No requerido
+Sí
+Confidencial
+Su divulgación causaría un perjuicio a la organización
+o a la misión
+Sí
+Sí
+Restringido
+Su divulgación o alteración afectaría a la seguridad
+operacional
+Sí
+Sí
+13. Correspondencia con Part-IS
+Tabla 10. Cláusulas de Part-IS.I.OR.
+Cláusula
+Título
+IS.I.OR.200
+Sistema de gestión de seguridad de la información (ISMS)
+IS.I.OR.205
+Evaluación de riesgos
+IS.I.OR.210
+Tratamiento de riesgos
+IS.I.OR.215
+Esquema de reporte interno
+IS.I.OR.220
+Incidentes: detección, respuesta y recuperación
+IS.I.OR.225
+Respuesta a hallazgos de la autoridad competente
+IS.I.OR.230
+Esquema de reporte externo
+STD-SEC-001-V2 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+Cláusula
+Título
+IS.I.OR.235
+Contratación de actividades de gestión de seguridad
+IS.I.OR.240
+Requisitos de personal
+IS.I.OR.245
+Conservación de registros
+IS.I.OR.250
+Manual de gestión de seguridad de la información
+IS.I.OR.255
+Cambios en el ISMS
+IS.I.OR.260
+Mejora continua
+Fin del documento STD-SEC-001-V2 v2.0.
+STD-SEC-001-V2 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

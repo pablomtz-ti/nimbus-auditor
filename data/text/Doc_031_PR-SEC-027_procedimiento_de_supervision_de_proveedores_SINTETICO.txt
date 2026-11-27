@@ -1,0 +1,498 @@
+<<PAGE 1>>
+Procedimiento de Supervisión de
+Proveedores
+NIMBUS Aerospace
+Documento
+PR-SEC-027
+Versión
+4.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Procedimiento
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.235
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-02-21
+O. Cifuentes
+Borrador inicial
+1.0
+2025-05-28
+O. Cifuentes
+Primera emisión aprobada
+2.0
+2025-09-01
+A. Ibarra
+Revisión tras auditoría interna
+3.0
+2025-12-07
+Z. Olmedo
+Actualización por cambios en el sistema
+4.0
+2026-03-19
+H. Salcedo
+Alineación con STD-SEC-001
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+H. Salcedo
+2026-03-19
+Revisado
+M. Arroyo (RSI)
+2026-03-22
+Aprobado
+E. Pascual (Dirección)
+2026-03-25
+1. Objeto
+Este procedimiento define cómo se evalúa, contrata, supervisa y finaliza la relación con los
+proveedores que realizan actividades de seguridad o acceden a información o sistemas dentro del
+alcance del ISMS. Desarrolla la política POL-SEC-004.
+NIMBUS Aerospace conserva la responsabilidad sobre las actividades que contrata. La supervisión
+no termina con la firma del contrato: se mantiene durante toda la relación y concluye con la
+retirada efectiva de los accesos y de la información.
+2. Alcance
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 8
+
+<<PAGE 2>>
+Este procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS
+Aerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que
+describe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en
+caso de discrepancia.
+3. Documentos de referencia
+Tabla 1. Documentos de referencia.
+Código
+Título
+Reglamento (UE) 2023/203
+Part-IS.I.OR.235
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad, versión 3.0
+LISTA-DOC
+Lista maestra de documentos del ISMS
+PR-SEC-029
+Procedimiento de control de registros
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Actividad
+Cada uno de los pasos numerados del capítulo de desarrollo
+Plazo
+Tiempo máximo para completar una actividad, contado desde el fin de la
+anterior salvo indicación expresa
+Registro
+Evidencia documental de que una actividad se ha realizado
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Autoridad competente
+Autoridad de supervisión designada conforme al Reglamento (UE)
+2023/203
+5. Criterios generales
+Todas las actividades se registran en la herramienta corporativa correspondiente; no se
+admiten registros en soportes personales.
+Los plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al
+RSI antes de su vencimiento.
+Las situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este
+procedimiento.
+Quien ejecuta una actividad no verifica ni aprueba su propio trabajo.
+Las desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.
+6. Roles
+Tabla 3. Roles que intervienen.
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 8
+
+<<PAGE 3>>
+Rol
+Actividades a su cargo
+Compras
+inclusión del anexo de seguridad
+Propietario del sistema
+concesión de accesos; seguimiento del servicio; finalización de la relación
+RSI
+recepción de incidentes del proveedor; reevaluación periódica; gestión de
+no conformidades
+Auditor interno
+auditoría
+7. Desarrollo
+La tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado.
+Cada actividad se describe a continuación de la tabla.
+Tabla 4. Actividades del procedimiento.
+N.º
+Actividad
+Responsable
+Plazo
+Registro
+1
+Inclusión del anexo de
+seguridad
+Compras
+En la firma
+Contrato con ANX-SEC-
+SUP
+2
+Concesión de accesos
+Propietario del
+sistema
+Conforme a PR-SEC-020
+Solicitud de acceso de
+tercero
+3
+Seguimiento del servicio
+Propietario del
+sistema
+Trimestral
+Informe de seguimiento
+4
+Recepción de incidentes del
+proveedor
+RSI
+15 días
+Notificación del
+proveedor
+5
+Reevaluación periódica
+RSI
+Cada 36 meses
+Cuestionario actualizado
+6
+Auditoría
+Auditor interno
+Según el programa
+anual
+Informe de auditoría de
+proveedor
+7
+Gestión de no conformidades
+RSI
+30 días (mayor) / 90
+días (menor)
+Plan de acciones del
+proveedor
+8
+Finalización de la relación
+Propietario del
+sistema
+24 horas
+Acta de finalización
+7.1 Inclusión del anexo de seguridad
+El contrato incorpora el anexo de seguridad ANX-SEC-SUP sin modificaciones no aprobadas por el
+RSI.
+La actividad se da por finalizada cuando el registro «Contrato con ANX-SEC-SUP» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Compras. Registro: Contrato con ANX-SEC-SUP.
+Evidencia: registro «Contrato con ANX-SEC-SUP», disponible para la actividad siguiente y para
+las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.2 Concesión de accesos
+Los accesos del proveedor se conceden conforme a PR-SEC-020, limitados en el tiempo y a través
+de la pasarela RMG.
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 8
+
+<<PAGE 4>>
+La actividad se da por finalizada cuando el registro «Solicitud de acceso de tercero» está completo
+y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Propietario del sistema. Registro: Solicitud de acceso de tercero.
+Evidencia: registro «Solicitud de acceso de tercero», disponible para la actividad siguiente y
+para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.3 Seguimiento del servicio
+Se revisan los niveles de servicio de seguridad, los accesos utilizados y las incidencias.
+La actividad se da por finalizada cuando el registro «Informe de seguimiento» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Propietario del sistema. Registro: Informe de seguimiento.
+Evidencia: registro «Informe de seguimiento», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.4 Recepción de incidentes del proveedor
+El proveedor está obligado a notificar sus incidentes en un máximo de 15 días; el RSI los incorpora
+al esquema de reporte interno.
+La actividad se da por finalizada cuando el registro «Notificación del proveedor» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Notificación del proveedor.
+Evidencia: registro «Notificación del proveedor», disponible para la actividad siguiente y para
+las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.5 Reevaluación periódica
+La seguridad del proveedor se reevalúa con la periodicidad indicada (cada 12 meses).
+La actividad se da por finalizada cuando el registro «Cuestionario actualizado» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Cuestionario actualizado.
+Evidencia: registro «Cuestionario actualizado», disponible para la actividad siguiente y para
+las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.6 Auditoría
+Los proveedores críticos se auditan conforme al programa anual, ejerciendo el derecho de auditoría
+del contrato.
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 8
+
+<<PAGE 5>>
+La actividad se da por finalizada cuando el registro «Informe de auditoría de proveedor» está
+completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo
+comunica al RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Auditor interno. Registro: Informe de auditoría de proveedor.
+Evidencia: registro «Informe de auditoría de proveedor», disponible para la actividad siguiente
+y para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.7 Gestión de no conformidades
+Las no conformidades se trasladan al proveedor con un plazo de corrección y se verifican.
+La actividad se da por finalizada cuando el registro «Plan de acciones del proveedor» está completo
+y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: RSI. Registro: Plan de acciones del proveedor.
+Evidencia: registro «Plan de acciones del proveedor», disponible para la actividad siguiente y
+para las auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+7.8 Finalización de la relación
+Al finalizar el contrato se revocan los accesos en un máximo de 24 horas y el proveedor devuelve o
+destruye la información, dejando constancia.
+La actividad se da por finalizada cuando el registro «Acta de finalización» está completo y
+archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al
+RSI antes del vencimiento y la desviación queda registrada.
+Responsable: Propietario del sistema. Registro: Acta de finalización.
+Evidencia: registro «Acta de finalización», disponible para la actividad siguiente y para las
+auditorías.
+Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.
+8. Diagrama de flujo
+La figura siguiente representa la secuencia de actividades del procedimiento.
+Figura 1. Diagrama de flujo del procedimiento.
+9. Registros
+Los registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros
+del ISMS se conservan al menos 5 años.
+Tabla 5. Registros del procedimiento.
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 8
+
+<<PAGE 6>>
+Registro
+Responsable
+Conservación
+Contrato con ANX-SEC-SUP
+Compras
+5 años
+Solicitud de acceso de tercero
+Propietario del sistema
+5 años
+Informe de seguimiento
+Propietario del sistema
+5 años
+Notificación del proveedor
+RSI
+5 años
+Cuestionario actualizado
+RSI
+5 años
+Informe de auditoría de proveedor
+Auditor interno
+5 años
+Plan de acciones del proveedor
+RSI
+5 años
+Acta de finalización
+Propietario del sistema
+5 años
+10. Entradas y salidas
+Tabla 6. Entradas y salidas del procedimiento.
+Tipo
+Elemento
+Origen o destino
+Entrada
+Evento o solicitud que inicia «Inclusión del anexo de
+seguridad»
+Compras
+Entrada
+Parámetros y plazos de STD-SEC-001
+Estándar corporativo
+Salida
+Informe de auditoría de proveedor
+Archivo de registros del ISMS
+Salida
+Plan de acciones del proveedor
+Archivo de registros del ISMS
+Salida
+Acta de finalización
+Archivo de registros del ISMS
+11. Indicadores
+Tabla 7. Indicadores del procedimiento.
+Indicador
+Objetivo
+Medición
+Actividades ejecutadas dentro de plazo
+≥ 95 %
+Trimestral
+Registros completos y archivados
+100 %
+Semestral
+Desviaciones detectadas en auditoría interna
+0 no conformidades mayores
+Anual
+12. Relación con otros procedimientos
+Tabla 8. Relación con otros procedimientos.
+Procedimiento
+Relación
+PR-SEC-020
+Gestión de Accesos
+PR-SEC-021
+Gestión de Cambios
+PR-SEC-022
+Gestión de Vulnerabilidades y Parches
+PR-SEC-023
+Copias de Seguridad y Recuperación
+PR-SEC-024
+Gestión de Claves Criptográficas
+PR-SEC-025
+Evaluación y Tratamiento de Riesgos
+PR-SEC-026
+Reporte Externo a la Autoridad Competente
+PR-SEC-028
+Formación y Concienciación
+PR-SEC-029
+Control de Registros
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 8
+
+<<PAGE 7>>
+Procedimiento
+Relación
+PR-SEC-030
+Auditoría Interna del ISMS
+PR-SEC-031
+Respuesta a Hallazgos de la Autoridad Competente
+PR-SEC-012
+Respuesta a incidentes
+Cuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el
+esquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como
+un cambio; y todos los registros que genera se conservan conforme al procedimiento de control de
+registros.
+13. Formulario de registro
+Cada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.
+Tabla 9. Campos mínimos del registro.
+Campo
+Descripción
+Obligatorio
+Identificador
+Código único de la ejecución
+Sí
+Fecha y hora de inicio
+Momento en que se inicia la primera actividad
+Sí
+Sistema afectado
+Sistema o sistemas dentro del alcance
+Sí
+Responsable de cada actividad
+Persona que la ejecuta
+Sí
+Fecha y hora de cada actividad
+Permite comprobar el cumplimiento de los plazos
+Sí
+Evidencias
+Referencia a los registros generados
+Sí
+Desviaciones
+Plazos superados y su justificación
+Cuando
+existan
+Fecha de cierre
+Momento en que finaliza la última actividad
+Sí
+14. Lista de comprobación para auditoría
+La auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de
+la tabla siguiente.
+Tabla 10. Lista de comprobación.
+N.º
+Comprobación
+Evidencia esperada
+1
+¿Se ha realizado la actividad «inclusión del anexo de
+seguridad» y existe su registro?
+Contrato con ANX-SEC-SUP
+2
+¿Se ha realizado la actividad «concesión de accesos» y
+existe su registro?
+Solicitud de acceso de tercero
+3
+¿Se ha realizado la actividad «seguimiento del servicio» y
+existe su registro?
+Informe de seguimiento
+4
+¿Se ha realizado la actividad «recepción de incidentes del
+proveedor» y existe su registro?
+Notificación del proveedor
+5
+¿Se ha realizado la actividad «reevaluación periódica» y
+existe su registro?
+Cuestionario actualizado
+6
+¿Se ha realizado la actividad «auditoría» y existe su registro?
+Informe de auditoría de proveedor
+7
+¿Se ha realizado la actividad «gestión de no conformidades»
+y existe su registro?
+Plan de acciones del proveedor
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 7 de 8
+
+<<PAGE 8>>
+N.º
+Comprobación
+Evidencia esperada
+8
+¿Se ha realizado la actividad «finalización de la relación» y
+existe su registro?
+Acta de finalización
+9
+¿Constan la fecha y la hora de cada actividad, de modo que
+puedan comprobarse los plazos?
+Marcas de tiempo del registro
+10
+¿Se han comunicado al RSI las desviaciones de plazo antes
+de su vencimiento?
+Registro de desviaciones
+11
+¿Están archivados todos los registros conforme a PR-SEC-
+029?
+Archivo de registros del ISMS
+15. Preguntas frecuentes
+¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede
+justificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las
+aprobaciones previstas.
+¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la
+asume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo
+trabajo.
+¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la
+actividad indique expresamente otro origen.
+¿Quién decide ante una discrepancia entre este procedimiento y otro documento?
+Prevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve
+la corrección del documento que corresponda.
+¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS,
+con análisis de causa y acción correctiva.
+16. Revisión del procedimiento
+Este procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la
+organización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.
+Fin del documento PR-SEC-027 v4.0.
+PR-SEC-027 v4.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 8 de 8

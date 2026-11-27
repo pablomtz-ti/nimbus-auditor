@@ -1,0 +1,327 @@
+@import "tailwindcss";
+
+/*
+ * Línea visual
+ * ─────────────
+ * Colores con origen verificado en brand.airbus.com/en/asset-library/colours (paleta publicada como imagen,
+ * hex y RGB coinciden):
+ *   Airbus blue  #00205B  («main colour», Pantone 281 C)
+ *   #081B3C (289 C) · #005587 (7692 C) · #0085AD (7704 C) · #6399AE (7696 C) · #B7C9D3 (5445 C)
+ *   Highlight: #84BD00 (376 C) · #FE5000 (021 C) · #E4002B (185 C)
+ * Decisiones propias (no oficiales):
+ *   - Grises neutros de interfaz.
+ *   - Los highlight verde / naranja / rojo solo como INDICADOR de estado (icono, punto, borde); el texto de
+ *     estado usa tonos oscuros derivados para cumplir WCAG AA (≥ 4,5:1), ya que #84BD00 y #FE5000 no llegan.
+ * Tipografía: Inter (indicada para webs y aplicaciones). Sin cursivas; mayúsculas solo en etiquetas de ≤ 3 palabras.
+ */
+@theme {
+  --color-background: #f4f6f9;
+  --color-foreground: #14181f;
+  --color-card: #ffffff;
+  --color-card-foreground: #14181f;
+  --color-muted: #eef1f5;
+  --color-muted-foreground: #556070;
+  --color-subtle: #5f6a7a;
+  --color-border: #e2e7ee;
+  --color-border-strong: #c9d1dc;
+
+  --color-primary: #00205b; /* Airbus blue */
+  --color-primary-deep: #081b3c; /* Pantone 289 C */
+  --color-primary-foreground: #ffffff;
+  --color-accent: #005587; /* Pantone 7692 C: enlaces (7,9:1) */
+  --color-accent-soft: #eaf1f7;
+  --color-ring: #0085ad; /* Pantone 7704 C: foco y progreso */
+  --color-steel: #6399ae; /* Pantone 7696 C */
+  --color-mist: #b7c9d3; /* Pantone 5445 C */
+
+  /* Indicadores de estado (highlight colours oficiales) */
+  --color-ind-ok: #84bd00;
+  --color-ind-warn: #fe5000;
+  --color-ind-bad: #e4002b;
+  /* Texto de estado (derivados oscuros, AA sobre blanco) */
+  --color-ok: #3f6600;
+  --color-warn: #a33400;
+  --color-bad: #c4001f;
+  --color-ok-bg: #f3f8e6;
+  --color-warn-bg: #fff3ec;
+  --color-bad-bg: #fdeef0;
+
+  /* NIMBUS: superficie clara derivada de 5445 C */
+  --color-surface: #eef3f6;
+
+  --font-sans: var(--font-ui, var(--font-inter)), "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, "SFMono-Regular", monospace;
+}
+
+html,
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-size: 16px;
+  font-feature-settings: "cv11", "ss01"; /* Inter: «1» y «l» más legibles en tablas */
+}
+
+::selection {
+  background: #b7c9d3;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tablas de datos (una sola definición para toda la aplicación) */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.data-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-muted-foreground);
+  font-weight: 600;
+  font-size: 12.5px;
+  text-align: left;
+  white-space: nowrap;
+  padding: 9px 14px;
+}
+.data-table tbody td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 10px 14px;
+  vertical-align: top;
+}
+.data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.data-table tbody tr[data-interactive] {
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+.data-table tbody tr[data-interactive]:hover {
+  background: #f6f8fb;
+}
+.data-table tbody tr[aria-selected="true"] {
+  background: var(--color-accent-soft);
+  box-shadow: inset 3px 0 0 var(--color-primary);
+}
+.data-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Animación sutil solo en paneles que aparecen; se desactiva con reduced-motion */
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-in {
+    animation: sheet-in 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .fade-in {
+    animation: fade-in 160ms ease-out;
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+}
+
+/* ------------------------------------------------------------------ NIMBUS · interfaz de operario
+ * Colores de marca: Airbus blue #00205B y azules de la paleta principal. Sin highlight decorativo:
+ * rojo / naranja solo para estados. Fotografía NASA (ver public/images/CREDITS.md).
+ */
+.font-display {
+  font-family: var(--font-head, var(--font-inter-tight)), var(--font-inter), system-ui, sans-serif;
+}
+/* PRUEBA DE TIPOGRAFÍA (temporal, selector en el pie) */
+html[data-font="plex"] {
+  --font-ui: var(--font-plex);
+  --font-head: var(--font-plex);
+}
+html[data-font="archivo"] {
+  --font-ui: var(--font-archivo);
+  --font-head: var(--font-archivo);
+}
+html[data-font="public"] {
+  --font-ui: var(--font-public);
+  --font-head: var(--font-public);
+}
+html[data-font="source"] {
+  --font-ui: var(--font-source);
+  --font-head: var(--font-source);
+}
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.glass-strong {
+  background: rgba(8, 27, 60, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+/* Barra de navegación flotante: más oscura que la banda azul de detrás y con borde luminoso, para que no se funda con ella
+   (y siga legible al pasar sobre contenido claro). */
+.nav-glass {
+  background: rgba(3, 12, 30, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 0 0 1px rgba(3, 12, 30, 0.5),
+    0 14px 34px -10px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+/* Rótulo pequeño sobre un título (fecha, sección…): tipografía normal, sin versalitas ni espaciado de máquina */
+.eyebrow {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+/* ------------------------------------------------------------------ Transiciones (se anulan con reduced-motion) */
+@media (prefers-reduced-motion: no-preference) {
+  .page-in > :not(:first-child) {
+    animation: page-fade 320ms ease-out both;
+  }
+  .norm-line {
+    animation: page-rise 480ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+  }
+  .nav-pill {
+    transition:
+      transform 380ms cubic-bezier(0.22, 0.8, 0.24, 1),
+      width 380ms cubic-bezier(0.22, 0.8, 0.24, 1);
+  }
+  .workspace-in {
+    animation: workspace-in 320ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+  }
+  .pane-flash {
+    animation: pane-flash 1.2s ease-out;
+  }
+  /* Visor: cambio de pestaña PDF ⇄ Texto extraído (entra desde el lado de su pestaña) */
+  .tab-in-left {
+    animation: tab-in-left 280ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+  }
+  .tab-in-right {
+    animation: tab-in-right 280ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+  }
+  /* Inicio: tarjetas que entran escalonadas (--d = retraso) y anillo de progreso que se rellena */
+  .rise {
+    animation: page-rise 560ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+    animation-delay: var(--d, 0ms);
+  }
+  .ring-progress {
+    transition: stroke-dashoffset 1100ms cubic-bezier(0.22, 0.8, 0.24, 1);
+  }
+  /* Login → aplicación: el contenido se desvanece hacia arriba sobre el mismo fondo */
+  .login-stage {
+    transition:
+      opacity 380ms ease,
+      transform 420ms cubic-bezier(0.22, 0.8, 0.24, 1),
+      filter 380ms ease;
+  }
+  .login-out {
+    opacity: 0;
+    transform: translateY(-12px) scale(0.985);
+    filter: blur(4px);
+  }
+  .bar-fill {
+    transition: width 900ms cubic-bezier(0.22, 0.8, 0.24, 1);
+  }
+  .pdf-hit {
+    animation: pdf-hit 1.6s ease-out 2;
+  }
+  polygon.pdf-hit {
+    animation-name: pdf-hit-svg;
+  }
+}
+/* Entrada de página: solo opacidad (sin desplazar ni escalar) y solo en lo que va bajo la banda. La banda
+   —foto y degradado— se pinta al instante: animarla provocaba el destello. Es CSS puro: nunca bloquea los clics. */
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes page-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes tab-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+}
+@keyframes tab-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+}
+@keyframes workspace-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+}
+@keyframes pane-flash {
+  0%,
+  40% {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.85);
+  }
+  100% {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0);
+  }
+}
+@keyframes pdf-hit-svg {
+  0% {
+    filter: drop-shadow(0 0 0 rgba(228, 0, 43, 0.8));
+    stroke-width: 6;
+  }
+  100% {
+    filter: drop-shadow(0 0 0 rgba(228, 0, 43, 0));
+    stroke-width: 2;
+  }
+}
+@keyframes pdf-hit {
+  0% {
+    box-shadow: 0 0 0 0 rgba(228, 0, 43, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 14px rgba(228, 0, 43, 0);
+  }
+}
+
+/* Barra de desplazamiento fina (modal de hallazgo y lo que contenga) */
+.thin-scroll,
+.thin-scroll * {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-muted-foreground) transparent;
+}
+.thin-scroll ::-webkit-scrollbar,
+.thin-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.thin-scroll ::-webkit-scrollbar-thumb,
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-muted-foreground);
+  border-radius: 9999px;
+}
+.thin-scroll ::-webkit-scrollbar-track,
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}

@@ -1,0 +1,677 @@
+<<PAGE 1>>
+Informe de Verificación de Seguridad
+Subsistema IAM — Servicio de Identidad y Accesos
+Documento
+IVS-SEC-IAM
+Versión
+1.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Informe de verificación
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2026-03-02
+S. Gallardo
+Borrador inicial
+1.0
+2026-06-11
+X. Montiel
+Primera emisión aprobada
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+X. Montiel
+2026-06-11
+Revisado
+M. Arroyo (RSI)
+2026-06-14
+Aprobado
+E. Pascual (Dirección)
+2026-06-17
+1. Objeto
+Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema IAM definidos en SRS-SEC-IAM. Cada requisito se ha verificado con
+el método que le asigna la especificación.
+IVS-SEC-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 6
+
+<<PAGE 2>>
+El plan de verificación se aprobó el 2026-04-02 y la campaña finalizó el 2026-06-01. Todas las actividades de verificación se realizaron entre ambas fechas.
+2. Entorno y equipo de verificación
+Tabla 1. Equipo de verificación.
+Función
+Persona
+Responsable de verificación
+D. Ochoa
+Ingeniero de pruebas
+W. Lara
+Representante de seguridad
+M. Arroyo
+Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros
+se realizaron con personal de operación.
+3. Resumen de resultados
+Tabla 2. Resumen de resultados.
+Resultado
+Número de requisitos
+Conforme
+90
+No conforme
+0
+Total verificados
+90
+4. Resultados por requisito
+Tabla 3. Resultados de la verificación.
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+IAM-SEC-001
+Revisión documental
+2026-04-26
+Conforme
+EV-IAM-495
+—
+IAM-SEC-002
+Revisión documental
+2026-05-04
+Conforme
+EV-IAM-107
+—
+IAM-SEC-003
+Revisión documental
+2026-05-04
+Conforme
+EV-IAM-487
+—
+IAM-SEC-004
+Revisión documental
+2026-04-26
+Conforme
+EV-IAM-528
+—
+IAM-SEC-005
+Revisión documental
+2026-05-24
+Conforme
+EV-IAM-767
+—
+IVS-SEC-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 6
+
+<<PAGE 3>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+IAM-SEC-006
+Análisis
+2026-04-10
+Conforme
+EV-IAM-218
+—
+IAM-SEC-007
+Análisis
+2026-04-09
+Conforme
+—
+—
+IAM-SEC-008
+Inspección
+2026-04-06
+Conforme
+EV-IAM-739
+—
+IAM-SEC-010
+Revisión documental
+2026-04-16
+Conforme
+EV-IAM-428
+—
+IAM-SEC-011
+Revisión documental
+2026-05-19
+Conforme
+EV-IAM-178
+—
+IAM-SEC-012
+Revisión documental
+2026-05-03
+Conforme
+EV-IAM-896
+—
+IAM-SEC-013
+Análisis
+2026-05-05
+Conforme
+EV-IAM-898
+—
+IAM-SEC-014
+Prueba técnica
+2026-04-28
+Conforme
+EV-IAM-558
+—
+IAM-SEC-015
+Prueba técnica
+2026-04-25
+Conforme
+EV-IAM-256
+—
+IAM-SEC-016
+Inspección
+2026-04-15
+Conforme
+EV-IAM-673
+—
+IAM-SEC-017
+Revisión documental
+2026-04-19
+Conforme
+EV-IAM-301
+—
+IAM-SEC-018
+Inspección
+2026-05-19
+Conforme
+EV-IAM-368
+—
+IAM-SEC-019
+Prueba técnica
+2026-05-12
+Conforme
+EV-IAM-841
+—
+IAM-SEC-020
+Inspección
+2026-05-24
+Conforme
+EV-IAM-598
+—
+IAM-SEC-021
+Inspección
+2026-05-17
+Conforme
+EV-IAM-463
+—
+IAM-SEC-022
+Prueba técnica
+2026-04-22
+Conforme
+EV-IAM-595
+—
+IAM-SEC-023
+Inspección
+2026-05-18
+Conforme
+EV-IAM-701
+—
+IAM-SEC-024
+Revisión documental
+2026-05-10
+Conforme
+EV-IAM-692
+—
+IAM-SEC-025
+Revisión documental
+2026-05-27
+Conforme
+EV-IAM-743
+—
+IAM-SEC-026
+Prueba técnica
+2026-05-26
+Conforme
+EV-IAM-300
+—
+IAM-SEC-027
+Revisión documental
+2026-04-18
+Conforme
+EV-IAM-281
+—
+IAM-SEC-028
+Inspección
+2026-05-25
+Conforme
+EV-IAM-748
+—
+IAM-SEC-029
+Revisión documental
+2026-05-05
+Conforme
+EV-IAM-468
+—
+IAM-SEC-030
+Prueba técnica
+2026-05-11
+Conforme
+EV-IAM-251
+—
+IAM-SEC-031
+Prueba técnica
+2026-05-09
+Conforme
+EV-IAM-519
+—
+IAM-SEC-032
+Inspección
+2026-04-28
+Conforme
+EV-IAM-611
+—
+IAM-SEC-034
+Prueba técnica
+2026-04-10
+Conforme
+EV-IAM-807
+—
+IAM-SEC-921
+Prueba técnica
+2026-04-22
+Conforme
+EV-IAM-167
+—
+IAM-SEC-035
+Revisión documental
+2026-05-19
+Conforme
+EV-IAM-467
+—
+IAM-SEC-036
+Prueba técnica
+2026-05-22
+Conforme
+—
+—
+IVS-SEC-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 6
+
+<<PAGE 4>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+IAM-SEC-037
+Revisión documental
+2026-04-15
+Conforme
+EV-IAM-319
+—
+IAM-SEC-038
+Simulacro
+2026-05-17
+Conforme
+EV-IAM-199
+—
+IAM-SEC-039
+Simulacro
+2026-04-16
+Conforme
+EV-IAM-729
+—
+IAM-SEC-040
+Prueba técnica
+2026-04-11
+Conforme
+EV-IAM-250
+—
+IAM-SEC-041
+Revisión documental
+2026-04-27
+Conforme
+EV-IAM-809
+—
+IAM-SEC-042
+Revisión documental
+2026-05-16
+Conforme
+EV-IAM-421
+—
+IAM-SEC-043
+Prueba técnica
+2026-05-03
+Conforme
+EV-IAM-308
+—
+IAM-SEC-044
+Revisión documental
+2026-05-17
+Conforme
+EV-IAM-249
+—
+IAM-SEC-045
+Revisión documental
+2026-05-23
+Conforme
+EV-IAM-145
+—
+IAM-SEC-046
+Revisión documental
+2026-05-23
+Conforme
+EV-IAM-294
+—
+IAM-SEC-047
+Revisión documental
+2026-05-15
+Conforme
+EV-IAM-541
+—
+IAM-SEC-048
+Revisión documental
+2026-05-19
+Conforme
+EV-IAM-313
+—
+IAM-SEC-049
+Revisión documental
+2026-04-15
+Conforme
+EV-IAM-725
+—
+IAM-SEC-050
+Revisión documental
+2026-05-20
+Conforme
+EV-IAM-262
+—
+IAM-SEC-051
+Revisión documental
+2026-05-27
+Conforme
+EV-IAM-688
+—
+IAM-SEC-052
+Análisis
+2026-04-17
+Conforme
+EV-IAM-695
+—
+IAM-SEC-053
+Revisión documental
+2026-05-06
+Conforme
+EV-IAM-660
+—
+IAM-SEC-054
+Revisión documental
+2026-05-24
+No conforme
+EV-IAM-504
+Véase la tabla de desviaciones
+IAM-SEC-055
+Revisión documental
+2026-05-18
+Conforme
+EV-IAM-372
+—
+IAM-SEC-056
+Inspección
+2026-05-14
+Conforme
+EV-IAM-449
+—
+IAM-SEC-057
+Revisión documental
+2026-05-21
+Conforme
+EV-IAM-810
+—
+IAM-SEC-058
+Revisión documental
+2026-05-12
+Conforme
+EV-IAM-606
+—
+IAM-SEC-059
+Inspección
+2026-05-08
+Conforme
+EV-IAM-502
+—
+IAM-SEC-051
+Inspección
+2026-05-20
+No conforme
+EV-IAM-509
+Véase la tabla de desviaciones
+IAM-SEC-061
+Prueba técnica
+2026-05-07
+Conforme
+EV-IAM-498
+—
+IAM-SEC-062
+Inspección
+2026-05-07
+Conforme
+EV-IAM-649
+—
+IAM-SEC-063
+Prueba técnica
+2026-05-22
+Conforme
+EV-IAM-473
+—
+IAM-SEC-064
+Prueba técnica
+2026-05-07
+Conforme
+EV-IAM-353
+—
+IAM-SEC-065
+Prueba técnica
+2026-04-25
+Conforme
+EV-IAM-257
+—
+IAM-SEC-066
+Revisión documental
+2026-05-13
+Conforme
+EV-IAM-492
+—
+IVS-SEC-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 6
+
+<<PAGE 5>>
+Requisito
+Método
+Fecha
+Resultado
+Evidencia
+Observaciones
+IAM-SEC-067
+Prueba técnica
+2026-04-23
+Conforme
+EV-IAM-316
+—
+IAM-SEC-068
+Revisión documental
+2026-05-01
+Conforme
+EV-IAM-893
+—
+IAM-SEC-070
+Prueba técnica
+2026-05-15
+Conforme
+EV-IAM-280
+—
+IAM-SEC-071
+Inspección
+2026-05-10
+Conforme
+EV-IAM-182
+—
+IAM-SEC-072
+Revisión documental
+2026-05-04
+Conforme
+EV-IAM-614
+—
+IAM-SEC-073
+Revisión documental
+2026-05-25
+Conforme
+EV-IAM-401
+—
+IAM-SEC-074
+Inspección
+2026-05-21
+Conforme
+EV-IAM-876
+—
+IAM-SEC-075
+Prueba técnica
+2026-04-10
+Conforme
+EV-IAM-126
+—
+IAM-SEC-076
+Inspección
+2026-04-25
+Conforme
+EV-IAM-760
+—
+IAM-SEC-077
+Revisión documental
+2026-05-08
+Conforme
+EV-IAM-604
+—
+IAM-SEC-078
+Inspección
+2026-04-12
+Conforme
+EV-IAM-761
+—
+IAM-SEC-079
+Inspección
+2026-04-06
+Conforme
+EV-IAM-164
+—
+IAM-SEC-080
+Prueba técnica
+2026-04-14
+Conforme
+EV-IAM-377
+—
+IAM-SEC-081
+Revisión documental
+2026-04-07
+Conforme
+EV-IAM-489
+—
+IAM-SEC-082
+Inspección
+2026-04-20
+Conforme
+EV-IAM-586
+—
+IAM-SEC-083
+Prueba técnica
+2026-05-04
+Conforme
+EV-IAM-557
+—
+IAM-SEC-085
+Revisión documental
+2026-05-02
+Conforme
+EV-IAM-270
+—
+IAM-SEC-086
+Revisión documental
+2026-04-19
+Conforme
+EV-IAM-228
+—
+IAM-SEC-087
+Revisión documental
+2026-04-05
+Conforme
+EV-IAM-955
+—
+IAM-SEC-088
+Prueba técnica
+2026-05-08
+Conforme
+EV-IAM-702
+—
+IAM-SEC-089
+Revisión documental
+2026-05-06
+Conforme
+EV-IAM-503
+—
+IAM-SEC-090
+Prueba técnica
+2026-05-18
+Conforme
+EV-IAM-652
+—
+IAM-SEC-091
+Revisión documental
+2026-05-10
+No conforme
+EV-IAM-464
+Véase la tabla de desviaciones
+IAM-SEC-092
+Prueba técnica
+2026-04-19
+Conforme
+EV-IAM-583
+—
+IAM-SEC-093
+Prueba técnica
+2026-04-08
+Conforme
+EV-IAM-480
+—
+5. Desviaciones
+Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.
+IVS-SEC-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 6
+
+<<PAGE 6>>
+Tabla 4. Desviaciones abiertas.
+ID
+Requisito
+Descripción
+Responsable
+Fecha comprometida
+DSV-IAM-02
+IAM-SEC-091
+El comportamiento observado no satisface el criterio de aceptación
+M. Arroyo
+2026-07-05
+DSV-IAM-03
+IAM-SEC-051
+El comportamiento observado no satisface el criterio de aceptación
+M. Arroyo
+2026-07-12
+6. Conclusión
+Todos los requisitos de seguridad del subsistema IAM han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.
+Fin del documento IVS-SEC-IAM v1.0.
+IVS-SEC-IAM v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 6 de 6

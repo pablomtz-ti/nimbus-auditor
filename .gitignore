@@ -1,0 +1,63 @@
+# Secretos
+.env
+.env.*
+!.env.example
+.claude/
+# PDFs: no se versionan (GitLab corta la descarga de packs grandes; 130 PDFs de prueba dejaron main sin
+# poder descargarse). Los de data/corpus/ ya versionados siguen; los nuevos van por la CLI `databricks`.
+*.pdf
+# Corpus de prueba de Pablo (130 PDF + textos esperados .md + manifest): fuera de git entero. Sus .md llegaron
+# dañados al servidor (GitLab no puede servirlos) y resubirlos no lo arregla (mismo contenido = mismo objeto).
+# Se comparte por .zip / CLI de datos y se usa con `run_audit.py --input <ruta>`.
+data/pdf_prueba/
+env.txt
+extraccion_pdfs_claude_api/*.pdf
+extraccion_pdfs_claude_api/*_extraido/
+
+# Artefactos (data/ sí se versiona: corpus, normativa y kit)
+.cache/
+.cache*/
+out/
+material_reto/
+.databricks/
+databricks_shared/
+
+eval/timings.jsonl
+eval/usage.jsonl
+eval/report.json
+eval/error_report.json
+eval/runs/
+respuestas*.csv
+audit_traces.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Frontend
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Part-IS XML de EASA (52 MB, se descarga con rag/easa_xml_parser.py --download); se versiona data/easa_clauses.json
+data/normativa/
+
+# PDFs de prueba locales
+data/airpdf/
+
+# Documentación visual del pipeline (local, no se sube)
+pipeline_pdfs/
+
+# Documentación subida desde el área de administración del frontend
+data/subidas/

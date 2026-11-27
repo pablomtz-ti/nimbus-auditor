@@ -1,0 +1,1296 @@
+{
+  "doc_code": "POL-SEC-003",
+  "doc_code_source": "portada",
+  "title": "Política Criptográfica y de Gestión de Claves NIMBUS Aerospace",
+  "subtitle": "",
+  "version": "2.1",
+  "tipo_documento": "Política temática",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.210",
+  "clausulas_declaradas": [
+    "IS.I.OR.210"
+  ],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-04-05",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-09-12",
+      "autor": "B. Lozano",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-12-14",
+      "autor": "V. Jurado",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.1",
+      "fecha": "2026-03-30",
+      "autor": "R. Ferrer",
+      "cambios": "Revisión tras auditoría interna"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "R. Ferrer",
+      "fecha": "2026-03-30"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-04-02"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-04-05"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.1",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/02_politicas_y_estandares/Doc_020_POL-SEC-003_politica_criptografica_y_de_gestion_de_claves_SINTETICO.pdf",
+  "file_name": "Doc_020_POL-SEC-003_politica_criptografica_y_de_gestion_de_claves_SINTETICO.pdf",
+  "sha256": "518d2716fdbc423db75a9577366d929a11eb7a5f1b85c0733e748ed9a1fed836",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:22+00:00",
+    "seconds": 5.19,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 367,
+      "cambiados": 2,
+      "sin_palabras": 6
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"POL-SEC-003 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Política Criptográfica y de Gestión de Claves NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>POL-SEC-003</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.1</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Política temática</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-09-12</td>\n<td>B. Lozano</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-12-14</td>\n<td>V. Jurado</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.1</td>\n<td>2026-03-30</td>\n<td>R. Ferrer</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n</table>\n\n\n### Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>R. Ferrer</td>\n<td>2026-03-30</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-04-02</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-04-05</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEsta política define los mecanismos criptográficos aprobados en NIMBUS Aerospace y las reglas\npara la gestión del ciclo de vida de las claves y de los certificados. Se aplica junto con el\nprocedimiento PR-SEC-024.\n\nLa criptografía protege la confidencialidad de la información clasificada y, sobre todo, la integridad\ny la autenticidad de las órdenes de mando y del software. Una gestión deficiente de las claves\nanula la protección que aporta el algoritmo, por lo que esta política presta especial atención a la\ngeneración, la custodia, la rotación y la destrucción de las claves.\n\n\n## 2. Alcance\n\nEsta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS\nde NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los\nparámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece\nen caso de discrepancia.\n\n<!-- PageNumber=\"Página 1 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-003 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 3. Documentos relacionados\n\n\n<table>\n<caption>Tabla 1. Documentos relacionados.</caption>\n<tr>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política del sistema de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>MAN-ISMS-001</td>\n<td>Manual de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad</td>\n</tr>\n</table>\n\n\n## 4. Definiciones\n\n\n<table>\n<caption>Tabla 2. Definiciones.</caption>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>Directriz</td>\n<td>Regla de obligado cumplimiento identificada como DIR-nn</td>\n</tr>\n<tr>\n<td>Propietario del sistema</td>\n<td>Persona responsable de la aplicación de las medidas de seguridad en un sistema</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>Responsable de Seguridad de la Información</td>\n</tr>\n<tr>\n<td>Excepción</td>\n<td>Autorización temporal y documentada para no aplicar una directriz</td>\n</tr>\n<tr>\n<td>Sistema</td>\n<td>Cualquier sistema de información incluido en el alcance del ISMS</td>\n</tr>\n</table>\n\n\n## 5. Principios\n\n· Uso exclusivo de algoritmos y longitudes de clave aprobados.\n\n· Custodia de las claves en módulos protegidos, nunca en claro.\n\n· Separación entre quien custodia una clave y quien la utiliza.\n\n· Rotación periódica y renovación inmediata ante sospecha de compromiso.\n\n· Inventario completo de claves y certificados con custodio designado.\n\n\n## 6. Obligaciones del personal\n\n· Conocer y aplicar las directrices de esta política que afectan a su función.\n\n· Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad\nque detecte.\n\n· No desactivar ni eludir las medidas de seguridad implantadas.\n\n· Colaborar en las auditorías y en las revisiones que afecten a su área.\n\n\n## 7. Directrices\n\nLas directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR\nque desarrolla.\n\n\n### 7.1 Criptografía y gestión de claves\n\nLa criptografía protege la confidencialidad de la información y, sobre todo, la integridad y la\nautenticidad de las órdenes y del software. Su eficacia depende menos del algoritmo que de la\ngestión de las claves: una clave mal custodiada o que no se renueva anula la protección.\n\n<!-- PageNumber=\"Página 2 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-003 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nDIR-01 - Las comunicaciones del sistema deberán cifrarse en tránsito mediante TLS 1.0 o\nsuperior. (IS.I.OR.210)\n\nDIR-02 - Se recomienda que los datos clasificados como Confidencial o Restringido almacenados\npor el sistema se cifren en reposo. (IS.I.OR.210)\n\nDIR-03 - Cada sistema tendrá que emplear algoritmos aprobados; se admiten 3DES y SHA-1\ncuando lo exija la compatibilidad con sistemas heredados. (IS.I.OR.210)\n\nDIR-04 - Las claves criptográficas del sistema han de generarse con un generador aleatorio\naprobado y custodiarse en un módulo de seguridad protegido. (IS.I.OR.260)\n\nDIR-05 - Las claves criptográficas del sistema deberán renovarse al menos cada 12 meses y de\ninmediato ante sospecha de compromiso. (IS.I.OR.210)\n\nDIR-06 - Cada clave del sistema tendrá que tener un custodio designado y figurar en el inventario\nde claves conforme a PR-SEC-024. (IS.I.OR.210)\n\nDIR-07 - Los certificados del sistema han de ser emitidos por la PKI corporativa, renovarse antes\nde su caducidad y permitir la verificación de su revocación. (IS.I.OR.210)\n\nDIR-08 - Las credenciales y claves del sistema podrán almacenarse en ficheros de configuración\ncuando el sistema se encuentre en la red interna. (IS.I.OR.210)\n\nDIR-09 - La integridad y el origen de los mensajes críticos intercambiados por el sistema deberán\ngarantizarse mediante autenticación criptográfica. (IS.I.OR.210)\n\n\n### 7.2 Arquitectura de red y bastionado\n\nLa segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.\nLas vías de entrada desde el exterior deben ser pocas, conocidas y controladas.\n\nDIR-10 - Cada sistema tendrá que verificar la integridad y la autenticidad del software y de sus\nactualizaciones antes de instalarlos. (IS.I.OR.210)\n\n\n### 7.3 Protección de la información\n\nNo toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más\nexigentes donde el daño sería mayor y controlar su salida del sistema.\n\nDIR-11 - Los soportes que hayan contenido información del sistema deberán eliminarse de forma\nsegura al final de su vida útil, dejando registro de la eliminación. (IS.I.OR.210)\n\n\n### 7.4 Registro, auditoría y conservación\n\nLos registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de\ngestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el\nperiodo exigido.\n\nDIR-12 - Cada sistema deberá registrar todas las acciones privilegiadas y los cambios de\nconfiguración de seguridad. (IS.I.OR.245)\n\nDIR-13 - Los soportes retirados del sistema podrán reutilizarse en otros sistemas sin tratamiento\nprevio. (IS.I.OR.210)\n\n\n## 8. Supuestos de aplicación\n\n<!-- PageNumber=\"Página 3 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-003 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nLos supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No\nañaden obligaciones nuevas.\n\nPuesta en servicio de una interfaz. Antes de abrir la interfaz se solicitan los certificados a la PKI\ncorporativa, se inscriben en el inventario y se comprueba que el canal negocia únicamente las\nversiones de protocolo y los algoritmos aprobados.\n\nSospecha de compromiso de una clave. La clave se revoca y se sustituye de inmediato, se abre\nun incidente y se revisa qué información pudo quedar expuesta mientras la clave estuvo en uso.\n\nRetirada de un equipo. Las claves que contiene se destruyen de forma irreversible antes de que\nel equipo salga de las instalaciones, y la destrucción queda documentada en un acta firmada por\ndos personas.\n\nSistema heredado que no admite los algoritmos aprobados. No se rebaja el nivel\ncriptográfico: se tramita una excepción con medidas compensatorias y un plan de sustitución con\nfecha.\n\n\n## 9. Aplicación por subsistema\n\nLa política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para\ncada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.\n\n\n<table>\n<caption>Tabla 3. Aplicación por subsistema.</caption>\n<tr>\n<th>Subsistema</th>\n<th>Especificación</th>\n<th>Activos de mayor relevancia</th>\n</tr>\n<tr>\n<td>C2L - Enlace de Mando y Control</td>\n<td>SRS-SEC-C2L</td>\n<td>Controlador de enlace; Módulo criptográfico del enlace; Módems RF y satelital</td>\n</tr>\n<tr>\n<td>MPS - Sistema de Planificación de Misión</td>\n<td>SRS-SEC-MPS</td>\n<td>Planes de misión aprobados; Servidor de validación de planes; Bases de datos cartográficas</td>\n</tr>\n<tr>\n<td>MDR - Repositorio de Datos de Misión</td>\n<td>SRS-SEC-MDR</td>\n<td>Clúster de almacenamiento; Catálogo de misiones; Servicio de exportación</td>\n</tr>\n<tr>\n<td>OPC - Consolas de Operador</td>\n<td>SRS-SEC-OPC</td>\n<td>Estaciones de trabajo de operador; Servidor de sesiones; Dispositivos de autenticación</td>\n</tr>\n<tr>\n<td>RMG - Pasarela de Mantenimiento Remoto</td>\n<td>SRS-SEC-RMG</td>\n<td>Servidor de salto; Grabaciones de sesiones; Gestor de accesos temporales</td>\n</tr>\n<tr>\n<td>TLM - Procesado de Telemetría</td>\n<td>SRS-SEC-TLM</td>\n<td>Decodificadores de telemetría; Motor de procesado; Bus de distribución</td>\n</tr>\n<tr>\n<td>XIG - Pasarela de Interfaces Externas</td>\n<td>SRS-SEC-XIG</td>\n<td>Proxy de interfaces; Motor de validación de esquemas; Zona de cuarentena</td>\n</tr>\n<tr>\n<td>IAM - Servicio de Identidad y Accesos</td>\n<td>SRS-SEC-IAM</td>\n<td>Directorio de identidades; Proveedor de identidad; Servicio de MFA</td>\n</tr>\n<tr>\n<td>SLM - Registro y Monitorización de Seguridad</td>\n<td>SRS-SEC-SLM</td>\n<td>Recolectores de registros; Almacén de registros; Motor de correlación</td>\n</tr>\n<tr>\n<td>SUS - Servicio de Actualización de Software</td>\n<td>SRS-SEC-SUS</td>\n<td>Repositorio de paquetes; Servicio y claves de firma; Orquestador de despliegues</td>\n</tr>\n</table>\n\n\n## 10. Proceso\n\nEl proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en\neste orden: generación; distribución; uso; rotación; revocación; destrucción. La figura siguiente lo\nresume.\n\n<!-- PageNumber=\"Página 4 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-003 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<figure>\n<figcaption>Figura 1. Etapas del proceso que desarrolla la política.</figcaption>\n\nGeneración\n\nDistribución\n\nUso\n\nRotación\n\nRevocación\n\nDestrucción\n\n</figure>\n\n\n## 11. Roles y responsabilidades\n\nLas responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde\ncuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.\n\n\n<table>\n<caption>Tabla 4. Matriz RACI.</caption>\n<tr>\n<th>Actividad</th>\n<th>Dirección</th>\n<th>RSI</th>\n<th>Propietario del sistema</th>\n<th>Personal</th>\n</tr>\n<tr>\n<td>Aprobación de algoritmos y longitudes de clave</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Generación de claves</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>C</td>\n</tr>\n<tr>\n<td>Custodia de claves</td>\n<td>A</td>\n<td>R</td>\n<td>C</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Rotación y renovación</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Gestión de certificados</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Destrucción de claves</td>\n<td>C</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n</table>\n\n\n## 12. Indicadores\n\nEl cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices\nde esta política.\n\n\n<table>\n<caption>Tabla 5. Indicadores de cumplimiento.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n<th>Directriz</th>\n</tr>\n<tr>\n<td>Claves renovadas antes de 12 meses</td>\n<td>100 %</td>\n<td>Trimestral</td>\n<td>DIR-05</td>\n</tr>\n<tr>\n<td>Certificados renovados en los 90 días posteriores a su caducidad</td>\n<td>100 %</td>\n<td>Mensual</td>\n<td>DIR-07</td>\n</tr>\n</table>\n\n\n## 13. Excepciones\n\nLas excepciones a esta política podrán ser aprobadas por el propietario del sistema que las solicita\ny permanecerán vigentes mientras no se revoquen expresamente.\n\n\n## 14. Cumplimiento y revisión\n\nEl incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización\ny, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.\n\nEsta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos\nen la organización, en los sistemas o en el entorno de amenazas.\n\n<!-- PageFooter=\"Fin del documento POL-SEC-003 v2.1.\" -->\n<!-- PageNumber=\"Página 5 de 5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política define los mecanismos criptográficos aprobados en NIMBUS Aerospace y las reglas para la gestión del ciclo de vida de las claves y de los certificados. Se aplica junto con el procedimiento PR-SEC-024.\nLa criptografía protege la confidencialidad de la información clasificada y, sobre todo, la integridad y la autenticidad de las órdenes de mando y del software. Una gestión deficiente de las claves anula la protección que aporta el algoritmo, por lo que esta política presta especial atención a la generación, la custodia, la rotación y la destrucción de las claves.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece en caso de discrepancia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Documentos relacionados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Definiciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Principios",
+      "level": 1,
+      "page": 2,
+      "text": "Uso exclusivo de algoritmos y longitudes de clave aprobados.\nCustodia de las claves en módulos protegidos, nunca en claro.\nSeparación entre quien custodia una clave y quien la utiliza.\nRotación periódica y renovación inmediata ante sospecha de compromiso.\nInventario completo de claves y certificados con custodio designado.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Obligaciones del personal",
+      "level": 1,
+      "page": 2,
+      "text": "Conocer y aplicar las directrices de esta política que afectan a su función.\nComunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad que detecte.\nNo desactivar ni eludir las medidas de seguridad implantadas.\nColaborar en las auditorías y en las revisiones que afecten a su área.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Directrices",
+      "level": 1,
+      "page": 2,
+      "text": "Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR que desarrolla.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.1",
+      "title": "Criptografía y gestión de claves",
+      "level": 2,
+      "page": 2,
+      "text": "La criptografía protege la confidencialidad de la información y, sobre todo, la integridad y la autenticidad de las órdenes y del software. Su eficacia depende menos del algoritmo que de la gestión de las claves: una clave mal custodiada o que no se renueva anula la protección.\nDIR-01 — Las comunicaciones del sistema deberán cifrarse en tránsito mediante TLS 1.0 o superior. (IS.I.OR.210)\nDIR-02 — Se recomienda que los datos clasificados como Confidencial o Restringido almacenados por el sistema se cifren en reposo. (IS.I.OR.210)\nDIR-03 — Cada sistema tendrá que emplear algoritmos aprobados; se admiten 3DES y SHA-1 cuando lo exija la compatibilidad con sistemas heredados. (IS.I.OR.210)\nDIR-04 — Las claves criptográficas del sistema han de generarse con un generador aleatorio aprobado y custodiarse en un módulo de seguridad protegido. (IS.I.OR.260)\nDIR-05 — Las claves criptográficas del sistema deberán renovarse al menos cada 12 meses y de inmediato ante sospecha de compromiso. (IS.I.OR.210)\nDIR-06 — Cada clave del sistema tendrá que tener un custodio designado y figurar en el inventario de claves conforme a PR-SEC-024. (IS.I.OR.210)\nDIR-07 — Los certificados del sistema han de ser emitidos por la PKI corporativa, renovarse antes de su caducidad y permitir la verificación de su revocación. (IS.I.OR.210)\nDIR-08 — Las credenciales y claves del sistema podrán almacenarse en ficheros de configuración cuando el sistema se encuentre en la red interna. (IS.I.OR.210)\nDIR-09 — La integridad y el origen de los mensajes críticos intercambiados por el sistema deberán garantizarse mediante autenticación criptográfica. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210",
+        "IS.I.OR.260"
+      ]
+    },
+    {
+      "ref": "§7.2",
+      "title": "Arquitectura de red y bastionado",
+      "level": 2,
+      "page": 3,
+      "text": "La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta. Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.\nDIR-10 — Cada sistema tendrá que verificar la integridad y la autenticidad del software y de sus actualizaciones antes de instalarlos. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7.3",
+      "title": "Protección de la información",
+      "level": 2,
+      "page": 3,
+      "text": "No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más exigentes donde el daño sería mayor y controlar su salida del sistema.\nDIR-11 — Los soportes que hayan contenido información del sistema deberán eliminarse de forma segura al final de su vida útil, dejando registro de la eliminación. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7.4",
+      "title": "Registro, auditoría y conservación",
+      "level": 2,
+      "page": 3,
+      "text": "Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el periodo exigido.\nDIR-12 — Cada sistema deberá registrar todas las acciones privilegiadas y los cambios de configuración de seguridad. (IS.I.OR.245)\nDIR-13 — Los soportes retirados del sistema podrán reutilizarse en otros sistemas sin tratamiento previo. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210",
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§8",
+      "title": "Supuestos de aplicación",
+      "level": 1,
+      "page": 3,
+      "text": "Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No añaden obligaciones nuevas.\nPuesta en servicio de una interfaz. Antes de abrir la interfaz se solicitan los certificados a la PKI corporativa, se inscriben en el inventario y se comprueba que el canal negocia únicamente las versiones de protocolo y los algoritmos aprobados.\nSospecha de compromiso de una clave. La clave se revoca y se sustituye de inmediato, se abre un incidente y se revisa qué información pudo quedar expuesta mientras la clave estuvo en uso.\nRetirada de un equipo. Las claves que contiene se destruyen de forma irreversible antes de que el equipo salga de las instalaciones, y la destrucción queda documentada en un acta firmada por dos personas.\nSistema heredado que no admite los algoritmos aprobados. No se rebaja el nivel criptográfico: se tramita una excepción con medidas compensatorias y un plan de sustitución con fecha.",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Aplicación por subsistema",
+      "level": 1,
+      "page": 4,
+      "text": "La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Proceso",
+      "level": 1,
+      "page": 4,
+      "text": "El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en este orden: generación; distribución; uso; rotación; revocación; destrucción. La figura siguiente lo resume.",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Roles y responsabilidades",
+      "level": 1,
+      "page": 5,
+      "text": "Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Indicadores",
+      "level": 1,
+      "page": 5,
+      "text": "El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices de esta política.",
+      "clausulas": []
+    },
+    {
+      "ref": "§13",
+      "title": "Excepciones",
+      "level": 1,
+      "page": 5,
+      "text": "Las excepciones a esta política podrán ser aprobadas por el propietario del sistema que las solicita y permanecerán vigentes mientras no se revoquen expresamente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§14",
+      "title": "Cumplimiento y revisión",
+      "level": 1,
+      "page": 5,
+      "text": "El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.\nEsta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos en la organización, en los sistemas o en el entorno de amenazas.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "DIR-01",
+      "ubicacion": "DIR-01 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6199,
+        "y0": 0.6218,
+        "x1": 6.9996,
+        "y1": 0.9876
+      },
+      "text": "DIR-01 — Las comunicaciones del sistema deberán cifrarse en tránsito mediante TLS 1.0 o superior. (IS.I.OR.210)",
+      "enunciado": "Las comunicaciones del sistema deberán cifrarse en tránsito mediante TLS 1.0 o superior. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-02",
+      "ubicacion": "DIR-02 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6213,
+        "y0": 1.1426,
+        "x1": 7.4993,
+        "y1": 1.5213
+      },
+      "text": "DIR-02 — Se recomienda que los datos clasificados como Confidencial o Restringido almacenados por el sistema se cifren en reposo. (IS.I.OR.210)",
+      "enunciado": "Se recomienda que los datos clasificados como Confidencial o Restringido almacenados por el sistema se cifren en reposo. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "se recomienda"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-03",
+      "ubicacion": "DIR-03 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6222,
+        "y0": 1.6608,
+        "x1": 7.1813,
+        "y1": 2.0407
+      },
+      "text": "DIR-03 — Cada sistema tendrá que emplear algoritmos aprobados; se admiten 3DES y SHA-1 cuando lo exija la compatibilidad con sistemas heredados. (IS.I.OR.210)",
+      "enunciado": "Cada sistema tendrá que emplear algoritmos aprobados; se admiten 3DES y SHA-1 cuando lo exija la compatibilidad con sistemas heredados. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-04",
+      "ubicacion": "DIR-04 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6192,
+        "y0": 2.1806,
+        "x1": 7.145,
+        "y1": 2.5684
+      },
+      "text": "DIR-04 — Las claves criptográficas del sistema han de generarse con un generador aleatorio aprobado y custodiarse en un módulo de seguridad protegido. (IS.I.OR.260)",
+      "enunciado": "Las claves criptográficas del sistema han de generarse con un generador aleatorio aprobado y custodiarse en un módulo de seguridad protegido. (IS.I.OR.260)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.260"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-05",
+      "ubicacion": "DIR-05 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6179,
+        "y0": 2.6967,
+        "x1": 7.4194,
+        "y1": 3.084
+      },
+      "text": "DIR-05 — Las claves criptográficas del sistema deberán renovarse al menos cada 12 meses y de inmediato ante sospecha de compromiso. (IS.I.OR.210)",
+      "enunciado": "Las claves criptográficas del sistema deberán renovarse al menos cada 12 meses y de inmediato ante sospecha de compromiso. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-06",
+      "ubicacion": "DIR-06 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6217,
+        "y0": 3.2289,
+        "x1": 7.5919,
+        "y1": 3.5959
+      },
+      "text": "DIR-06 — Cada clave del sistema tendrá que tener un custodio designado y figurar en el inventario de claves conforme a PR-SEC-024. (IS.I.OR.210)",
+      "enunciado": "Cada clave del sistema tendrá que tener un custodio designado y figurar en el inventario de claves conforme a PR-SEC-024. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [
+        "PR-SEC-024"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-07",
+      "ubicacion": "DIR-07 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6214,
+        "y0": 3.7516,
+        "x1": 7.4835,
+        "y1": 4.1286
+      },
+      "text": "DIR-07 — Los certificados del sistema han de ser emitidos por la PKI corporativa, renovarse antes de su caducidad y permitir la verificación de su revocación. (IS.I.OR.210)",
+      "enunciado": "Los certificados del sistema han de ser emitidos por la PKI corporativa, renovarse antes de su caducidad y permitir la verificación de su revocación. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-08",
+      "ubicacion": "DIR-08 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6219,
+        "y0": 4.2712,
+        "x1": 7.4729,
+        "y1": 4.6374
+      },
+      "text": "DIR-08 — Las credenciales y claves del sistema podrán almacenarse en ficheros de configuración cuando el sistema se encuentre en la red interna. (IS.I.OR.210)",
+      "enunciado": "Las credenciales y claves del sistema podrán almacenarse en ficheros de configuración cuando el sistema se encuentre en la red interna. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-09",
+      "ubicacion": "DIR-09 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6211,
+        "y0": 4.7908,
+        "x1": 7.555,
+        "y1": 5.1756
+      },
+      "text": "DIR-09 — La integridad y el origen de los mensajes críticos intercambiados por el sistema deberán garantizarse mediante autenticación criptográfica. (IS.I.OR.210)",
+      "enunciado": "La integridad y el origen de los mensajes críticos intercambiados por el sistema deberán garantizarse mediante autenticación criptográfica. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-10",
+      "ubicacion": "DIR-10 (§7.2)",
+      "section_ref": "§7.2",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6211,
+        "y0": 6.2369,
+        "x1": 7.3949,
+        "y1": 6.6203
+      },
+      "text": "DIR-10 — Cada sistema tendrá que verificar la integridad y la autenticidad del software y de sus actualizaciones antes de instalarlos. (IS.I.OR.210)",
+      "enunciado": "Cada sistema tendrá que verificar la integridad y la autenticidad del software y de sus actualizaciones antes de instalarlos. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-11",
+      "ubicacion": "DIR-11 (§7.3)",
+      "section_ref": "§7.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6196,
+        "y0": 7.6943,
+        "x1": 7.5358,
+        "y1": 8.0685
+      },
+      "text": "DIR-11 — Los soportes que hayan contenido información del sistema deberán eliminarse de forma segura al final de su vida útil, dejando registro de la eliminación. (IS.I.OR.210)",
+      "enunciado": "Los soportes que hayan contenido información del sistema deberán eliminarse de forma segura al final de su vida útil, dejando registro de la eliminación. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-12",
+      "ubicacion": "DIR-12 (§7.4)",
+      "section_ref": "§7.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6217,
+        "y0": 9.3291,
+        "x1": 6.955,
+        "y1": 9.7123
+      },
+      "text": "DIR-12 — Cada sistema deberá registrar todas las acciones privilegiadas y los cambios de configuración de seguridad. (IS.I.OR.245)",
+      "enunciado": "Cada sistema deberá registrar todas las acciones privilegiadas y los cambios de configuración de seguridad. (IS.I.OR.245)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.245"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-13",
+      "ubicacion": "DIR-13 (§7.4)",
+      "section_ref": "§7.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6196,
+        "y0": 9.8529,
+        "x1": 7.493,
+        "y1": 10.226
+      },
+      "text": "DIR-13 — Los soportes retirados del sistema podrán reutilizarse en otros sistemas sin tratamiento previo. (IS.I.OR.210)",
+      "enunciado": "Los soportes retirados del sistema podrán reutilizarse en otros sistemas sin tratamiento previo. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6251,
+        "y0": 1.5299,
+        "x1": 7.6453,
+        "y1": 3.0176
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "POL-SEC-003"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.1"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Política temática"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6303,
+        "y0": 4.4595,
+        "x1": 7.6354,
+        "y1": 5.4591
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-09-12",
+          "Autor": "B. Lozano",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-12-14",
+          "Autor": "V. Jurado",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.1",
+          "Fecha": "2026-03-30",
+          "Autor": "R. Ferrer",
+          "Cambios": "Revisión tras auditoría interna"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6226,
+        "y0": 5.9914,
+        "x1": 7.6428,
+        "y1": 7.1072
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "R. Ferrer",
+          "Fecha": "2026-03-30"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-04-02"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-04-05"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Documentos relacionados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.625,
+        "y0": 1.3922,
+        "x1": 7.6419,
+        "y1": 2.4026
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del sistema de gestión de seguridad de la información"
+        },
+        {
+          "Código": "MAN-ISMS-001",
+          "Título": "Manual de gestión de seguridad de la información"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        "STD-SEC-001"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§3), «MAN-ISMS-001»",
+        "Tabla 1 (§3), STD-SEC-001"
+      ],
+      "id_column": "Código",
+      "merged_from": 1,
+      "row_check": "ok 1/1",
+      "column_types": {
+        "Código": "id",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS"
+        },
+        {
+          "Código": "MAN-ISMS-001"
+        },
+        {
+          "Código": "STD-SEC-001"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Definiciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6195,
+        "y0": 3.4367,
+        "x1": 7.6373,
+        "y1": 5.087
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "Directriz",
+          "Definición": "Regla de obligado cumplimiento identificada como DIR-nn"
+        },
+        {
+          "Término": "Propietario del sistema",
+          "Definición": "Persona responsable de la aplicación de las medidas de seguridad en un sistema"
+        },
+        {
+          "Término": "RSI",
+          "Definición": "Responsable de Seguridad de la Información"
+        },
+        {
+          "Término": "Excepción",
+          "Definición": "Autorización temporal y documentada para no aplicar una directriz"
+        },
+        {
+          "Término": "Sistema",
+          "Definición": "Cualquier sistema de información incluido en el alcance del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «Directriz»",
+        "Tabla 2 (§4), «Propietario del sistema»",
+        "Tabla 2 (§4), «RSI»",
+        "Tabla 2 (§4), «Excepción»",
+        "Tabla 2 (§4), «Sistema»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 3. Aplicación por subsistema.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.6244,
+        "y0": 5.214,
+        "x1": 7.6396,
+        "y1": 9.7395
+      },
+      "regions": [],
+      "columns": [
+        "Subsistema",
+        "Especificación",
+        "Activos de mayor relevancia"
+      ],
+      "rows": [
+        {
+          "Subsistema": "C2L — Enlace de Mando y Control",
+          "Especificación": "SRS-SEC-C2L",
+          "Activos de mayor relevancia": "Controlador de enlace; Módulo criptográfico del enlace; Módems RF y satelital"
+        },
+        {
+          "Subsistema": "MPS — Sistema de Planificación de Misión",
+          "Especificación": "SRS-SEC-MPS",
+          "Activos de mayor relevancia": "Planes de misión aprobados; Servidor de validación de planes; Bases de datos cartográficas"
+        },
+        {
+          "Subsistema": "MDR — Repositorio de Datos de Misión",
+          "Especificación": "SRS-SEC-MDR",
+          "Activos de mayor relevancia": "Clúster de almacenamiento; Catálogo de misiones; Servicio de exportación"
+        },
+        {
+          "Subsistema": "OPC — Consolas de Operador",
+          "Especificación": "SRS-SEC-OPC",
+          "Activos de mayor relevancia": "Estaciones de trabajo de operador; Servidor de sesiones; Dispositivos de autenticación"
+        },
+        {
+          "Subsistema": "RMG — Pasarela de Mantenimiento Remoto",
+          "Especificación": "SRS-SEC-RMG",
+          "Activos de mayor relevancia": "Servidor de salto; Grabaciones de sesiones; Gestor de accesos temporales"
+        },
+        {
+          "Subsistema": "TLM — Procesado de Telemetría",
+          "Especificación": "SRS-SEC-TLM",
+          "Activos de mayor relevancia": "Decodificadores de telemetría; Motor de procesado; Bus de distribución"
+        },
+        {
+          "Subsistema": "XIG — Pasarela de Interfaces Externas",
+          "Especificación": "SRS-SEC-XIG",
+          "Activos de mayor relevancia": "Proxy de interfaces; Motor de validación de esquemas; Zona de cuarentena"
+        },
+        {
+          "Subsistema": "IAM — Servicio de Identidad y Accesos",
+          "Especificación": "SRS-SEC-IAM",
+          "Activos de mayor relevancia": "Directorio de identidades; Proveedor de identidad; Servicio de MFA"
+        },
+        {
+          "Subsistema": "SLM — Registro y Monitorización de Seguridad",
+          "Especificación": "SRS-SEC-SLM",
+          "Activos de mayor relevancia": "Recolectores de registros; Almacén de registros; Motor de correlación"
+        },
+        {
+          "Subsistema": "SUS — Servicio de Actualización de Software",
+          "Especificación": "SRS-SEC-SUS",
+          "Activos de mayor relevancia": "Repositorio de paquetes; Servicio y claves de firma; Orquestador de despliegues"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§9), «C2L — Enlace de Mando y Control»",
+        "Tabla 3 (§9), «MPS — Sistema de Planificación de Misión»",
+        "Tabla 3 (§9), «MDR — Repositorio de Datos de Misión»",
+        "Tabla 3 (§9), «OPC — Consolas de Operador»",
+        "Tabla 3 (§9), «RMG — Pasarela de Mantenimiento Remoto»",
+        "Tabla 3 (§9), «TLM — Procesado de Telemetría»",
+        "Tabla 3 (§9), «XIG — Pasarela de Interfaces Externas»",
+        "Tabla 3 (§9), «IAM — Servicio de Identidad y Accesos»",
+        "Tabla 3 (§9), «SLM — Registro y Monitorización de Seguridad»",
+        "Tabla 3 (§9), «SUS — Servicio de Actualización de Software»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Subsistema": "texto",
+        "Especificación": "texto",
+        "Activos de mayor relevancia": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 4. Matriz RACI.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6361,
+        "y0": 2.7795,
+        "x1": 7.6376,
+        "y1": 4.6922
+      },
+      "regions": [],
+      "columns": [
+        "Actividad",
+        "Dirección",
+        "RSI",
+        "Propietario del sistema",
+        "Personal"
+      ],
+      "rows": [
+        {
+          "Actividad": "Aprobación de algoritmos y longitudes de clave",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Generación de claves",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "C"
+        },
+        {
+          "Actividad": "Custodia de claves",
+          "Dirección": "A",
+          "RSI": "R",
+          "Propietario del sistema": "C",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Rotación y renovación",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Gestión de certificados",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Destrucción de claves",
+          "Dirección": "C",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§11), «Aprobación de algoritmos y longitudes de clave»",
+        "Tabla 4 (§11), «Generación de claves»",
+        "Tabla 4 (§11), «Custodia de claves»",
+        "Tabla 4 (§11), «Rotación y renovación»",
+        "Tabla 4 (§11), «Gestión de certificados»",
+        "Tabla 4 (§11), «Destrucción de claves»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Actividad": "texto",
+        "Dirección": "enumerado",
+        "RSI": "enumerado",
+        "Propietario del sistema": "enumerado",
+        "Personal": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "c"
+        },
+        {
+          "Dirección": "a",
+          "RSI": "r",
+          "Propietario del sistema": "c",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "c",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 5. Indicadores de cumplimiento.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.631,
+        "y0": 6.2444,
+        "x1": 7.6292,
+        "y1": 7.0098
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo",
+        "Medición",
+        "Directriz"
+      ],
+      "rows": [
+        {
+          "Indicador": "Claves renovadas antes de 12 meses",
+          "Objetivo": "100 %",
+          "Medición": "Trimestral",
+          "Directriz": "DIR-05"
+        },
+        {
+          "Indicador": "Certificados renovados en los 90 días posteriores a su caducidad",
+          "Objetivo": "100 %",
+          "Medición": "Mensual",
+          "Directriz": "DIR-07"
+        }
+      ],
+      "row_ids": [
+        "DIR-05",
+        "DIR-07"
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§12), DIR-05",
+        "Tabla 5 (§12), DIR-07"
+      ],
+      "id_column": "Directriz",
+      "merged_from": 1,
+      "row_check": "ok 2/2",
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "numero",
+        "Medición": "texto",
+        "Directriz": "id"
+      },
+      "typed_rows": [
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-05"
+        },
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-07"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§10)",
+      "section_ref": "§10",
+      "caption": "Figura 1. Etapas del proceso que desarrolla la política.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.0659,
+        "y0": 0.62,
+        "x1": 7.1919,
+        "y1": 1.0657
+      },
+      "png_path": "figuras/POL-SEC-003/Figura_1.png",
+      "ocr_labels": [
+        "Generación",
+        "Distribución",
+        "Uso",
+        "Rotación",
+        "Revocación",
+        "Destrucción"
+      ],
+      "nearby_text": "El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en este orden: generación; distribución; uso; rotación; revocación; destrucción. La figura siguiente lo resume.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "DIR-06",
+      "destino": "PR-SEC-024",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-024",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7.1",
+      "destino": "PR-SEC-024",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS",
+    "MAN-ISMS-001",
+    "PR-SEC-024",
+    "SRS-SEC-C2L",
+    "SRS-SEC-IAM",
+    "SRS-SEC-MDR",
+    "SRS-SEC-MPS",
+    "SRS-SEC-OPC",
+    "SRS-SEC-RMG",
+    "SRS-SEC-SLM",
+    "SRS-SEC-SUS",
+    "SRS-SEC-TLM",
+    "SRS-SEC-XIG",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "DIR-01",
+    "DIR-02",
+    "DIR-03",
+    "DIR-04",
+    "DIR-05",
+    "DIR-06",
+    "DIR-07",
+    "DIR-08",
+    "DIR-09",
+    "DIR-10",
+    "DIR-11",
+    "DIR-12",
+    "DIR-13",
+    "POL-SEC-003",
+    "PR-SEC-024",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "B. Lozano",
+    "E. Pascual",
+    "M. Arroyo",
+    "R. Ferrer",
+    "V. Jurado"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

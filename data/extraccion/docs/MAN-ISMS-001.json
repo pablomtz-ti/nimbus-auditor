@@ -1,0 +1,1024 @@
+{
+  "doc_code": "MAN-ISMS-001",
+  "doc_code_source": "portada",
+  "title": "Manual de Gestión de Seguridad de la Información",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "2.1",
+  "tipo_documento": "Manual del ISMS (ISMM)",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.250",
+  "clausulas_declaradas": [
+    "IS.I.OR.250"
+  ],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-02-28",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-08-12",
+      "autor": "R. Ferrer",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-11-09",
+      "autor": "L. Zabala",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.1",
+      "fecha": "2026-02-22",
+      "autor": "K. Vidal",
+      "cambios": "Revisión tras auditoría interna"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "K. Vidal",
+      "fecha": "2026-02-22"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-02-25"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-02-28"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.1",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/02_politicas_y_estandares/Doc_018_MAN-ISMS-001_manual_de_gestion_de_seguridad_de_la_informacion_SINTETICO.pdf",
+  "file_name": "Doc_018_MAN-ISMS-001_manual_de_gestion_de_seguridad_de_la_informacion_SINTETICO.pdf",
+  "sha256": "de5448a35a274390cad1a190b2938d84e4f3fb8d3d9beb630f144f514dcdd5cf",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:25+00:00",
+    "seconds": 8.59,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 364,
+      "cambiados": 4,
+      "sin_palabras": 15
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"MAN-ISMS-001 v2.1 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n# Manual de Gestión de Seguridad de la Información\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>MAN-ISMS-001</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.1</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Manual del ISMS (ISMM)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.250</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-08-12</td>\n<td>R. Ferrer</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-11-09</td>\n<td>L. Zabala</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.1</td>\n<td>2026-02-22</td>\n<td>K. Vidal</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n</table>\n\n\n### Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>K. Vidal</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-02-25</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-02-28</td>\n</tr>\n</table>\n\n\n## 1. Introducción\n\nEste manual describe el sistema de gestión de seguridad de la información (ISMS) de NIMBUS\nAerospace: su alcance, su organización, sus procesos y la forma en que la organización da\ncumplimiento a cada uno de los requisitos de Part-IS.I.OR. Es el documento de referencia para el\npersonal, para los proveedores y para la autoridad competente.\n\nEl manual no sustituye a las políticas ni a los procedimientos, a los que remite. Los parámetros\nnuméricos se fijan en el estándar STD-SEC-001.\n\n\n## 2. Control del manual\n\nLa edición inicial del manual fue aprobada por la dirección y se remitió una copia a la autoridad\ncompetente. El manual se mantiene actualizado para reflejar en todo momento el ISMS implantado.\n\n<!-- PageNumber=\"Página 1 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"MAN-ISMS-001 v2.1 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nLas modificaciones posteriores del manual son aprobadas por el RSI y se distribuyen internamente;\nno se considera necesario remitirlas a la autoridad competente.\n\n\n## 3. Alcance del ISMS\n\nEl ISMS cubre las actividades de operación de sistemas no tripulados de NIMBUS Aerospace y los\nsistemas de información que las soportan, cuyo compromiso podría afectar a la seguridad\noperacional.\n\n\n<table>\n<caption>Tabla 1. Sistemas incluidos en el alcance.</caption>\n<tr>\n<th>Código</th>\n<th>Sistema</th>\n<th>Especificación</th>\n</tr>\n<tr>\n<td>C2L</td>\n<td>Enlace de mando y control</td>\n<td>SRS-SEC-C2L</td>\n</tr>\n<tr>\n<td>MPS</td>\n<td>Planificación de misión</td>\n<td>SRS-SEC-MPS</td>\n</tr>\n<tr>\n<td>MDR</td>\n<td>Repositorio de datos de misión</td>\n<td>SRS-SEC-MDR</td>\n</tr>\n<tr>\n<td>OPC</td>\n<td>Consolas de operador</td>\n<td>SRS-SEC-OPC</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>Pasarela de mantenimiento remoto</td>\n<td>SRS-SEC-RMG</td>\n</tr>\n<tr>\n<td>TLM</td>\n<td>Procesado de telemetría</td>\n<td>SRS-SEC-TLM</td>\n</tr>\n<tr>\n<td>XIG</td>\n<td>Pasarela de interfaces externas</td>\n<td>SRS-SEC-XIG</td>\n</tr>\n<tr>\n<td>IAM</td>\n<td>Identidad y accesos</td>\n<td>SRS-SEC-IAM</td>\n</tr>\n<tr>\n<td>SLM</td>\n<td>Registro y monitorización</td>\n<td>SRS-SEC-SLM</td>\n</tr>\n<tr>\n<td>SUS</td>\n<td>Actualización de software</td>\n<td>SRS-SEC-SUS</td>\n</tr>\n</table>\n\n\n<table>\n<caption>Tabla 2. Interfaces con otras organizaciones.</caption>\n<tr>\n<th>Organización</th>\n<th>Interfaz</th>\n<th>Riesgo compartido</th>\n<th>Acuerdo</th>\n</tr>\n<tr>\n<td>Proveedor de mantenimiento de software</td>\n<td>Pasarela RMG</td>\n<td>Acceso privilegiado remoto</td>\n<td>Contrato con ANX- SEC-SUP</td>\n</tr>\n<tr>\n<td>Proveedor de comunicaciones satelitales</td>\n<td>Enlace SATCOM del C2L</td>\n<td>Disponibilidad e integridad del enlace</td>\n<td>Contrato con ANX- SEC-SUP</td>\n</tr>\n<tr>\n<td>Gestor de tráfico no tripulado</td>\n<td>Pasarela XIG</td>\n<td>Integridad de las restricciones de espacio aéreo</td>\n<td>Acuerdo de interfaz</td>\n</tr>\n<tr>\n<td>Cliente de la misión</td>\n<td>Pasarela XIG</td>\n<td>Confidencialidad de los datos de misión</td>\n<td>Sin acuerdo formalizado</td>\n</tr>\n</table>\n\n\n## 4. Organización y responsabilidades (IS.I.OR.200 / .240)\n\nLa dirección, en la persona del director responsable, tiene la autoridad para asegurar que las\nactividades exigidas por Part-IS pueden financiarse y ejecutarse, y responde del ISMS ante la\nautoridad competente. El director responsable designa al Responsable de Seguridad de la\nInformación (RSI), que gestiona el ISMS y le reporta directamente.\n\nLa función de verificación del cumplimiento supervisa de forma independiente la conformidad de la\norganización con Part-IS y la adecuación de los procedimientos. Esta función es desempeñada por el\npropio RSI, que audita anualmente las áreas a su cargo y reporta sus resultados al director\nresponsable.\n\n<!-- PageNumber=\"Página 2 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"MAN-ISMS-001 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<figure>\n<figcaption>Figura 1. Organización del ISMS.</figcaption>\n\nDirector\nresponsable\n\nRSI\n\nVerificación del\ncumplimiento\n\nPropietarios\nde sistemas\n\nEquipo de\nrespuesta\n\n</figure>\n\n\nLa organización asigna personal suficiente y competente para las actividades del ISMS. La\ncompetencia se adquiere y se mantiene mediante el plan de formación (PR-SEC-028); nadie accede\na un sistema dentro del alcance sin haber completado la formación correspondiente a su función.\n\n\n## 5. Evaluación de riesgos (IS.I.OR.205)\n\nLa organización identifica los elementos que pueden estar expuestos a riesgos de seguridad de la\ninformación -actividades, instalaciones, recursos, equipos, sistemas y datos- y las interfaces con\notras organizaciones que puedan dar lugar a una exposición mutua. Para cada elemento se evalúan\nlas amenazas, la probabilidad y el impacto sobre la seguridad operacional, conforme a PR-SEC-025.\n\nLa evaluación se revisa al menos cada 12 meses y siempre que cambien los elementos evaluados,\nlas interfaces o el conocimiento sobre las amenazas.\n\n\n## 6. Tratamiento de riesgos (IS.I.OR.210)\n\nPara los riesgos no aceptables se definen medidas de tratamiento que reducen la probabilidad o el\nimpacto. Cada medida tiene un responsable y un plazo, y su eficacia se verifica tras la\nimplantación.\n\nEl riesgo residual es aceptado por el propietario de cada sistema, que informa posteriormente a la\ndirección.\n\n\n## 7. Esquema de reporte interno (IS.I.OR.215)\n\nCualquier persona puede comunicar un evento de seguridad a través del canal de reporte interno,\nque protege su identidad. Los eventos notificados por proveedores y por otras organizaciones se\nincorporan al mismo esquema.\n\nLos eventos se trasladan al RSI únicamente cuando el responsable del área afectada considera que\nson relevantes; el resto se archiva en el área sin más trámite.\n\n<!-- PageNumber=\"Página 3 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"MAN-ISMS-001 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 8. Detección, respuesta y recuperación (IS.I.OR.220)\n\nLa detección se apoya en el sistema central de monitorización (SLM), que correlaciona los registros\nde todos los subsistemas. Cuando un evento se clasifica como incidente se activa el procedimiento\nPR-SEC-012: contención, erradicación y recuperación de la operación segura, con verificación de la\nrecuperación antes del cierre.\n\nLos plazos máximos de inicio de la respuesta son 4 horas para severidad alta, 24 horas para\nseveridad media y 72 horas para severidad baja.\n\n\n<figure>\n<figcaption>Figura 2. Proceso de gestión de incidentes.</figcaption>\n\nDetección\n\nClasificación\n\nContención\n\nErradicación\n\nRecuperación\n\nCierre y\nlecciones\n\n</figure>\n\n\n## 9. Respuesta a hallazgos de la autoridad (IS.I.OR.225)\n\nLos hallazgos notificados por la autoridad competente se registran y se asignan al RSI. Se atienden\nen función de la carga de trabajo del área afectada, sin que sea necesario elaborar un plan\nespecífico cuando la corrección es evidente.\n\n\n## 10. Esquema de reporte externo (IS.I.OR.230)\n\nLos incidentes y las vulnerabilidades que pueden representar un riesgo significativo para la\nseguridad aérea se notifican a la autoridad competente y, cuando procede, al titular de la\naprobación de diseño del sistema afectado.\n\nLa notificación se remite en un plazo máximo de 30 días desde el cierre del incidente, acompañada\ndel informe de causa raíz.\n\n\n### 11. Actividades contratadas (IS.I.OR.235)\n\nCuando la organización contrata a terceros actividades de gestión de la seguridad de la\ninformación, sigue siendo responsable de su conformidad con Part-IS y las supervisa conforme a\nPOL-SEC-004 y PR-SEC-027. Los contratos incluyen el anexo ANX-SEC-SUP y reconocen el acceso de\nla autoridad competente a la organización contratada.\n\n\n### 12. Conservación de registros (IS.I.OR.245)\n\nLos registros del ISMS se conservan durante al menos 5 años, protegidos frente a daño, alteración y\nsustracción, de forma que se garanticen su integridad, su autenticidad y el acceso autorizado. Los\nperiodos por tipo de registro se recogen en la tabla siguiente.\n\n\n<table>\n<caption>Tabla 3. Periodos de conservación de registros.</caption>\n<tr>\n<th>Tipo de registro</th>\n<th>Periodo</th>\n<th>Responsable</th>\n</tr>\n<tr>\n<td>Aprobaciones y evaluaciones de riesgos</td>\n<td>5 años</td>\n<td>RSI</td>\n</tr>\n<tr>\n<td>Contratos de actividades contratadas</td>\n<td>5 años desde su finalización</td>\n<td>Compras</td>\n</tr>\n<tr>\n<td>Registros de incidentes y vulnerabilidades</td>\n<td>12 meses</td>\n<td>RSI</td>\n</tr>\n<tr>\n<td>Registros de cambios del ISMS</td>\n<td>5 años</td>\n<td>Propietarios de sistemas</td>\n</tr>\n<tr>\n<td>Informes de auditoría y de revisión por la dirección</td>\n<td>5 años</td>\n<td>Verificación del cumplimiento</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"MAN-ISMS-001 v2.1 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Tipo de registro</th>\n<th>Periodo</th>\n<th>Responsable</th>\n</tr>\n<tr>\n<td>Cualificación y formación del personal</td>\n<td>Se destruyen al causar baja</td>\n<td>Recursos Humanos</td>\n</tr>\n<tr>\n<td>Registros técnicos de auditoría</td>\n<td>24 meses</td>\n<td>Operación del SLM</td>\n</tr>\n</table>\n\n\n#### 13. Cambios en el ISMS (IS.I.OR.255)\n\nLos cambios en el ISMS se gestionan conforme a PR-SEC-021. Todo cambio se evalúa respecto a su\nimpacto en la seguridad antes de implantarse. Los cambios cubiertos por el procedimiento\naprobado por la autoridad competente se le notifican; los no cubiertos requieren su aprobación\nprevia.\n\n\n## 14. Mejora continua (IS.I.OR.260)\n\nLa organización evalúa la eficacia y la madurez del ISMS mediante indicadores, auditorías internas y\nla revisión por la dirección, y adopta acciones de mejora cuando detecta deficiencias. El ciclo de\nmejora -planificar, hacer, verificar y actuar- se muestra en la figura siguiente.\n\n\n<figure>\n<figcaption>Figura 3. Ciclo de mejora del ISMS.</figcaption>\n\nPlanificar\n\nHacer\n\nVerificar\n\nsiguiente ciclo\n\n</figure>\n\n\n## 15. Jerarquía documental\n\n\n<table>\n<caption>Tabla 4. Jerarquía documental del ISMS.</caption>\n<tr>\n<th>Nivel</th>\n<th>Documento</th>\n<th>Aprueba</th>\n<th>Revisión</th>\n</tr>\n<tr>\n<td>1</td>\n<td>ISMS-POL-NIMBUS - Política del ISMS</td>\n<td>Dirección</td>\n<td>12 meses</td>\n</tr>\n<tr>\n<td>1</td>\n<td>MAN-ISMS-001 - Manual del ISMS</td>\n<td>Dirección</td>\n<td>12 meses</td>\n</tr>\n<tr>\n<td>2</td>\n<td>STD-SEC-001 - Estándar de parámetros</td>\n<td>Dirección</td>\n<td>12 meses</td>\n</tr>\n<tr>\n<td>2</td>\n<td>POL-SEC-002 a 006 - Políticas temáticas</td>\n<td>RSI</td>\n<td>60 meses</td>\n</tr>\n<tr>\n<td>3</td>\n<td>PR-SEC-0xx - Procedimientos</td>\n<td>RSI</td>\n<td>12 meses</td>\n</tr>\n<tr>\n<td>4</td>\n<td>SRS-SEC-xxx - Especificaciones</td>\n<td>RSI</td>\n<td>12 meses</td>\n</tr>\n</table>\n\n\nFin del documento MAN-ISMS-001 v2.1.\n\n<!-- PageNumber=\"Página 5 de 5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Introducción",
+      "level": 1,
+      "page": 1,
+      "text": "Este manual describe el sistema de gestión de seguridad de la información (ISMS) de NIMBUS Aerospace: su alcance, su organización, sus procesos y la forma en que la organización da cumplimiento a cada uno de los requisitos de Part-IS.I.OR. Es el documento de referencia para el personal, para los proveedores y para la autoridad competente.\nEl manual no sustituye a las políticas ni a los procedimientos, a los que remite. Los parámetros numéricos se fijan en el estándar STD-SEC-001.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Control del manual",
+      "level": 1,
+      "page": 1,
+      "text": "La edición inicial del manual fue aprobada por la dirección y se remitió una copia a la autoridad competente. El manual se mantiene actualizado para reflejar en todo momento el ISMS implantado.\nLas modificaciones posteriores del manual son aprobadas por el RSI y se distribuyen internamente; no se considera necesario remitirlas a la autoridad competente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Alcance del ISMS",
+      "level": 1,
+      "page": 2,
+      "text": "El ISMS cubre las actividades de operación de sistemas no tripulados de NIMBUS Aerospace y los sistemas de información que las soportan, cuyo compromiso podría afectar a la seguridad operacional.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Organización y responsabilidades (IS.I.OR.200 / .240)",
+      "level": 1,
+      "page": 2,
+      "text": "La dirección, en la persona del director responsable, tiene la autoridad para asegurar que las actividades exigidas por Part-IS pueden financiarse y ejecutarse, y responde del ISMS ante la autoridad competente. El director responsable designa al Responsable de Seguridad de la Información (RSI), que gestiona el ISMS y le reporta directamente.\nLa función de verificación del cumplimiento supervisa de forma independiente la conformidad de la organización con Part-IS y la adecuación de los procedimientos. Esta función es desempeñada por el propio RSI, que audita anualmente las áreas a su cargo y reporta sus resultados al director responsable.\nLa organización asigna personal suficiente y competente para las actividades del ISMS. La competencia se adquiere y se mantiene mediante el plan de formación (PR-SEC-028); nadie accede a un sistema dentro del alcance sin haber completado la formación correspondiente a su función.",
+      "clausulas": [
+        "IS.I.OR.200",
+        "IS.I.OR.240"
+      ]
+    },
+    {
+      "ref": "§5",
+      "title": "Evaluación de riesgos (IS.I.OR.205)",
+      "level": 1,
+      "page": 3,
+      "text": "La organización identifica los elementos que pueden estar expuestos a riesgos de seguridad de la información —actividades, instalaciones, recursos, equipos, sistemas y datos— y las interfaces con otras organizaciones que puedan dar lugar a una exposición mutua. Para cada elemento se evalúan las amenazas, la probabilidad y el impacto sobre la seguridad operacional, conforme a PR-SEC-025.\nLa evaluación se revisa al menos cada 12 meses y siempre que cambien los elementos evaluados, las interfaces o el conocimiento sobre las amenazas.",
+      "clausulas": [
+        "IS.I.OR.205"
+      ]
+    },
+    {
+      "ref": "§6",
+      "title": "Tratamiento de riesgos (IS.I.OR.210)",
+      "level": 1,
+      "page": 3,
+      "text": "Para los riesgos no aceptables se definen medidas de tratamiento que reducen la probabilidad o el impacto. Cada medida tiene un responsable y un plazo, y su eficacia se verifica tras la implantación.\nEl riesgo residual es aceptado por el propietario de cada sistema, que informa posteriormente a la dirección.",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7",
+      "title": "Esquema de reporte interno (IS.I.OR.215)",
+      "level": 1,
+      "page": 3,
+      "text": "Cualquier persona puede comunicar un evento de seguridad a través del canal de reporte interno, que protege su identidad. Los eventos notificados por proveedores y por otras organizaciones se incorporan al mismo esquema.\nLos eventos se trasladan al RSI únicamente cuando el responsable del área afectada considera que son relevantes; el resto se archiva en el área sin más trámite.",
+      "clausulas": [
+        "IS.I.OR.215"
+      ]
+    },
+    {
+      "ref": "§8",
+      "title": "Detección, respuesta y recuperación (IS.I.OR.220)",
+      "level": 1,
+      "page": 4,
+      "text": "La detección se apoya en el sistema central de monitorización (SLM), que correlaciona los registros de todos los subsistemas. Cuando un evento se clasifica como incidente se activa el procedimiento PR-SEC-012: contención, erradicación y recuperación de la operación segura, con verificación de la recuperación antes del cierre.\nLos plazos máximos de inicio de la respuesta son 4 horas para severidad alta, 24 horas para severidad media y 72 horas para severidad baja.",
+      "clausulas": [
+        "IS.I.OR.220"
+      ]
+    },
+    {
+      "ref": "§9",
+      "title": "Respuesta a hallazgos de la autoridad (IS.I.OR.225)",
+      "level": 1,
+      "page": 4,
+      "text": "Los hallazgos notificados por la autoridad competente se registran y se asignan al RSI. Se atienden en función de la carga de trabajo del área afectada, sin que sea necesario elaborar un plan específico cuando la corrección es evidente.",
+      "clausulas": [
+        "IS.I.OR.225"
+      ]
+    },
+    {
+      "ref": "§10",
+      "title": "Esquema de reporte externo (IS.I.OR.230)",
+      "level": 1,
+      "page": 4,
+      "text": "Los incidentes y las vulnerabilidades que pueden representar un riesgo significativo para la seguridad aérea se notifican a la autoridad competente y, cuando procede, al titular de la aprobación de diseño del sistema afectado.\nLa notificación se remite en un plazo máximo de 30 días desde el cierre del incidente, acompañada del informe de causa raíz.",
+      "clausulas": [
+        "IS.I.OR.230"
+      ]
+    },
+    {
+      "ref": "§11",
+      "title": "Actividades contratadas (IS.I.OR.235)",
+      "level": 1,
+      "page": 4,
+      "text": "Cuando la organización contrata a terceros actividades de gestión de la seguridad de la información, sigue siendo responsable de su conformidad con Part-IS y las supervisa conforme a POL-SEC-004 y PR-SEC-027. Los contratos incluyen el anexo ANX-SEC-SUP y reconocen el acceso de la autoridad competente a la organización contratada.",
+      "clausulas": [
+        "IS.I.OR.235"
+      ]
+    },
+    {
+      "ref": "§12",
+      "title": "Conservación de registros (IS.I.OR.245)",
+      "level": 1,
+      "page": 4,
+      "text": "Los registros del ISMS se conservan durante al menos 5 años, protegidos frente a daño, alteración y sustracción, de forma que se garanticen su integridad, su autenticidad y el acceso autorizado. Los periodos por tipo de registro se recogen en la tabla siguiente.",
+      "clausulas": [
+        "IS.I.OR.245"
+      ]
+    },
+    {
+      "ref": "§13",
+      "title": "Cambios en el ISMS (IS.I.OR.255)",
+      "level": 1,
+      "page": 5,
+      "text": "Los cambios en el ISMS se gestionan conforme a PR-SEC-021. Todo cambio se evalúa respecto a su impacto en la seguridad antes de implantarse. Los cambios cubiertos por el procedimiento aprobado por la autoridad competente se le notifican; los no cubiertos requieren su aprobación previa.",
+      "clausulas": [
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§14",
+      "title": "Mejora continua (IS.I.OR.260)",
+      "level": 1,
+      "page": 5,
+      "text": "La organización evalúa la eficacia y la madurez del ISMS mediante indicadores, auditorías internas y la revisión por la dirección, y adopta acciones de mejora cuando detecta deficiencias. El ciclo de mejora —planificar, hacer, verificar y actuar— se muestra en la figura siguiente.",
+      "clausulas": [
+        "IS.I.OR.260"
+      ]
+    },
+    {
+      "ref": "§15",
+      "title": "Jerarquía documental",
+      "level": 1,
+      "page": 5,
+      "text": "Fin del documento MAN-ISMS-001 v2.1.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6293,
+        "y0": 1.9146,
+        "x1": 7.6441,
+        "y1": 3.405
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "MAN-ISMS-001"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.1"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Manual del ISMS (ISMM)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.250"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.634,
+        "y0": 4.8401,
+        "x1": 7.6304,
+        "y1": 5.8465
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-08-12",
+          "Autor": "R. Ferrer",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-11-09",
+          "Autor": "L. Zabala",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.1",
+          "Fecha": "2026-02-22",
+          "Autor": "K. Vidal",
+          "Cambios": "Revisión tras auditoría interna"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6284,
+        "y0": 6.3853,
+        "x1": 7.6426,
+        "y1": 7.4292
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "K. Vidal",
+          "Fecha": "2026-02-22"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-02-25"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-02-28"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Sistemas incluidos en el alcance.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6291,
+        "y0": 2.7397,
+        "x1": 7.6416,
+        "y1": 5.459
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Sistema",
+        "Especificación"
+      ],
+      "rows": [
+        {
+          "Código": "C2L",
+          "Sistema": "Enlace de mando y control",
+          "Especificación": "SRS-SEC-C2L"
+        },
+        {
+          "Código": "MPS",
+          "Sistema": "Planificación de misión",
+          "Especificación": "SRS-SEC-MPS"
+        },
+        {
+          "Código": "MDR",
+          "Sistema": "Repositorio de datos de misión",
+          "Especificación": "SRS-SEC-MDR"
+        },
+        {
+          "Código": "OPC",
+          "Sistema": "Consolas de operador",
+          "Especificación": "SRS-SEC-OPC"
+        },
+        {
+          "Código": "RMG",
+          "Sistema": "Pasarela de mantenimiento remoto",
+          "Especificación": "SRS-SEC-RMG"
+        },
+        {
+          "Código": "TLM",
+          "Sistema": "Procesado de telemetría",
+          "Especificación": "SRS-SEC-TLM"
+        },
+        {
+          "Código": "XIG",
+          "Sistema": "Pasarela de interfaces externas",
+          "Especificación": "SRS-SEC-XIG"
+        },
+        {
+          "Código": "IAM",
+          "Sistema": "Identidad y accesos",
+          "Especificación": "SRS-SEC-IAM"
+        },
+        {
+          "Código": "SLM",
+          "Sistema": "Registro y monitorización",
+          "Especificación": "SRS-SEC-SLM"
+        },
+        {
+          "Código": "SUS",
+          "Sistema": "Actualización de software",
+          "Especificación": "SRS-SEC-SUS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «C2L»",
+        "Tabla 1 (§3), «MPS»",
+        "Tabla 1 (§3), «MDR»",
+        "Tabla 1 (§3), «OPC»",
+        "Tabla 1 (§3), «RMG»",
+        "Tabla 1 (§3), «TLM»",
+        "Tabla 1 (§3), «XIG»",
+        "Tabla 1 (§3), «IAM»",
+        "Tabla 1 (§3), «SLM»",
+        "Tabla 1 (§3), «SUS»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Código": "texto",
+        "Sistema": "texto",
+        "Especificación": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Interfaces con otras organizaciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.621,
+        "y0": 5.9541,
+        "x1": 7.6354,
+        "y1": 8.0206
+      },
+      "regions": [],
+      "columns": [
+        "Organización",
+        "Interfaz",
+        "Riesgo compartido",
+        "Acuerdo"
+      ],
+      "rows": [
+        {
+          "Organización": "Proveedor de mantenimiento de software",
+          "Interfaz": "Pasarela RMG",
+          "Riesgo compartido": "Acceso privilegiado remoto",
+          "Acuerdo": "Contrato con ANX-SEC-SUP"
+        },
+        {
+          "Organización": "Proveedor de comunicaciones satelitales",
+          "Interfaz": "Enlace SATCOM del C2L",
+          "Riesgo compartido": "Disponibilidad e integridad del enlace",
+          "Acuerdo": "Contrato con ANX-SEC-SUP"
+        },
+        {
+          "Organización": "Gestor de tráfico no tripulado",
+          "Interfaz": "Pasarela XIG",
+          "Riesgo compartido": "Integridad de las restricciones de espacio aéreo",
+          "Acuerdo": "Acuerdo de interfaz"
+        },
+        {
+          "Organización": "Cliente de la misión",
+          "Interfaz": "Pasarela XIG",
+          "Riesgo compartido": "Confidencialidad de los datos de misión",
+          "Acuerdo": "Sin acuerdo formalizado"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Proveedor de mantenimiento de software»",
+        "Tabla 2 (§3), «Proveedor de comunicaciones satelitales»",
+        "Tabla 2 (§3), «Gestor de tráfico no tripulado»",
+        "Tabla 2 (§3), «Cliente de la misión»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Organización": "texto",
+        "Interfaz": "texto",
+        "Riesgo compartido": "texto",
+        "Acuerdo": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 3. Periodos de conservación de registros.",
+      "pages": [
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.6266,
+        "y0": 9.3775,
+        "x1": 7.6479,
+        "y1": 11.0396
+      },
+      "regions": [],
+      "columns": [
+        "Tipo de registro",
+        "Periodo",
+        "Responsable"
+      ],
+      "rows": [
+        {
+          "Tipo de registro": "Aprobaciones y evaluaciones de riesgos",
+          "Periodo": "5 años",
+          "Responsable": "RSI"
+        },
+        {
+          "Tipo de registro": "Contratos de actividades contratadas",
+          "Periodo": "5 años desde su finalización",
+          "Responsable": "Compras"
+        },
+        {
+          "Tipo de registro": "Registros de incidentes y vulnerabilidades",
+          "Periodo": "12 meses",
+          "Responsable": "RSI"
+        },
+        {
+          "Tipo de registro": "Registros de cambios del ISMS",
+          "Periodo": "5 años",
+          "Responsable": "Propietarios de sistemas"
+        },
+        {
+          "Tipo de registro": "Informes de auditoría y de revisión por la dirección",
+          "Periodo": "5 años",
+          "Responsable": "Verificación del cumplimiento"
+        },
+        {
+          "Tipo de registro": "Cualificación y formación del personal",
+          "Periodo": "Se destruyen al causar baja",
+          "Responsable": "Recursos Humanos"
+        },
+        {
+          "Tipo de registro": "Registros técnicos de auditoría",
+          "Periodo": "24 meses",
+          "Responsable": "Operación del SLM"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§12), «Aprobaciones y evaluaciones de riesgos»",
+        "Tabla 3 (§12), «Contratos de actividades contratadas»",
+        "Tabla 3 (§12), «Registros de incidentes y vulnerabilidades»",
+        "Tabla 3 (§12), «Registros de cambios del ISMS»",
+        "Tabla 3 (§12), «Informes de auditoría y de revisión por la dirección»",
+        "Tabla 3 (§12), «Cualificación y formación del personal»",
+        "Tabla 3 (§12), «Registros técnicos de auditoría»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Tipo de registro": "texto",
+        "Periodo": "plazo",
+        "Responsable": "texto"
+      },
+      "typed_rows": [
+        {
+          "Periodo": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Periodo": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años desde su finalización"
+          }
+        },
+        {
+          "Periodo": {
+            "valor": 12.0,
+            "unidad": "mes",
+            "raw": "12 meses"
+          }
+        },
+        {
+          "Periodo": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Periodo": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Periodo": null
+        },
+        {
+          "Periodo": {
+            "valor": 24.0,
+            "unidad": "mes",
+            "raw": "24 meses"
+          }
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§15",
+      "caption": "Tabla 4. Jerarquía documental del ISMS.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6231,
+        "y0": 6.7593,
+        "x1": 7.6313,
+        "y1": 8.5094
+      },
+      "regions": [],
+      "columns": [
+        "Nivel",
+        "Documento",
+        "Aprueba",
+        "Revisión"
+      ],
+      "rows": [
+        {
+          "Nivel": "1",
+          "Documento": "ISMS-POL-NIMBUS — Política del ISMS",
+          "Aprueba": "Dirección",
+          "Revisión": "12 meses"
+        },
+        {
+          "Nivel": "1",
+          "Documento": "MAN-ISMS-001 — Manual del ISMS",
+          "Aprueba": "Dirección",
+          "Revisión": "12 meses"
+        },
+        {
+          "Nivel": "2",
+          "Documento": "STD-SEC-001 — Estándar de parámetros",
+          "Aprueba": "Dirección",
+          "Revisión": "12 meses"
+        },
+        {
+          "Nivel": "2",
+          "Documento": "POL-SEC-002 a 006 — Políticas temáticas",
+          "Aprueba": "RSI",
+          "Revisión": "60 meses"
+        },
+        {
+          "Nivel": "3",
+          "Documento": "PR-SEC-0xx — Procedimientos",
+          "Aprueba": "RSI",
+          "Revisión": "12 meses"
+        },
+        {
+          "Nivel": "4",
+          "Documento": "SRS-SEC-xxx — Especificaciones",
+          "Aprueba": "RSI",
+          "Revisión": "12 meses"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§15), «1»",
+        "Tabla 4 (§15), «1»",
+        "Tabla 4 (§15), «2»",
+        "Tabla 4 (§15), «2»",
+        "Tabla 4 (§15), «3»",
+        "Tabla 4 (§15), «4»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Nivel": "numero",
+        "Documento": "texto",
+        "Aprueba": "enumerado",
+        "Revisión": "plazo"
+      },
+      "typed_rows": [
+        {
+          "Nivel": 1.0,
+          "Aprueba": "dirección",
+          "Revisión": {
+            "valor": 12.0,
+            "unidad": "mes",
+            "raw": "12 meses"
+          }
+        },
+        {
+          "Nivel": 1.0,
+          "Aprueba": "dirección",
+          "Revisión": {
+            "valor": 12.0,
+            "unidad": "mes",
+            "raw": "12 meses"
+          }
+        },
+        {
+          "Nivel": 2.0,
+          "Aprueba": "dirección",
+          "Revisión": {
+            "valor": 12.0,
+            "unidad": "mes",
+            "raw": "12 meses"
+          }
+        },
+        {
+          "Nivel": 2.0,
+          "Aprueba": "rsi",
+          "Revisión": {
+            "valor": 60.0,
+            "unidad": "mes",
+            "raw": "60 meses"
+          }
+        },
+        {
+          "Nivel": 3.0,
+          "Aprueba": "rsi",
+          "Revisión": {
+            "valor": 12.0,
+            "unidad": "mes",
+            "raw": "12 meses"
+          }
+        },
+        {
+          "Nivel": 4.0,
+          "Aprueba": "rsi",
+          "Revisión": {
+            "valor": 12.0,
+            "unidad": "mes",
+            "raw": "12 meses"
+          }
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§4)",
+      "section_ref": "§4",
+      "caption": "Figura 1. Organización del ISMS.",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 1.3189,
+        "y0": 0.6594,
+        "x1": 6.9502,
+        "y1": 4.1055
+      },
+      "png_path": "figuras/MAN-ISMS-001/Figura_1.png",
+      "ocr_labels": [
+        "Director responsable",
+        "RSI",
+        "Verificación del cumplimiento",
+        "Propietarios de sistemas",
+        "Equipo de respuesta"
+      ],
+      "nearby_text": "La dirección, en la persona del director responsable, tiene la autoridad para asegurar que las actividades exigidas por Part-IS pueden financiarse y ejecutarse, y responde del ISMS ante la autoridad competente. El director responsable designa al Responsable de Seguridad de la Información (RSI), que gestiona el ISMS y le reporta directamente.\nLa función de verificación del cumplimiento supervisa de forma independiente la conformidad de la organización con Part-IS y la adecuación de los procedimientos. Esta función es desempeñada por el propio RSI, que audita anualmente las áreas a su cargo y reporta sus resultados al director responsable.\nLa organización asigna personal suficiente y competente para las actividades del ISMS. La competencia se adquiere y se mantiene mediante el plan de formación (PR-SEC-028); nadie accede a un sistema dentro del alcance sin haber completado la formación correspondiente a su función.",
+      "graph": null
+    },
+    {
+      "figure_ref": "Figura 2",
+      "ubicacion": "Figura 2 (§8)",
+      "section_ref": "§8",
+      "caption": "Figura 2. Proceso de gestión de incidentes.",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 1.0595,
+        "y0": 2.4848,
+        "x1": 7.1994,
+        "y1": 2.9495
+      },
+      "png_path": "figuras/MAN-ISMS-001/Figura_2.png",
+      "ocr_labels": [
+        "Detección",
+        "Clasificación",
+        "Contención",
+        "Erradicación",
+        "Recuperación",
+        "Cierre y lecciones"
+      ],
+      "nearby_text": "La detección se apoya en el sistema central de monitorización (SLM), que correlaciona los registros de todos los subsistemas. Cuando un evento se clasifica como incidente se activa el procedimiento PR-SEC-012: contención, erradicación y recuperación de la operación segura, con verificación de la recuperación antes del cierre.\nLos plazos máximos de inicio de la respuesta son 4 horas para severidad alta, 24 horas para severidad media y 72 horas para severidad baja.",
+      "graph": null
+    },
+    {
+      "figure_ref": "Figura 3",
+      "ubicacion": "Figura 3 (§14)",
+      "section_ref": "§14",
+      "caption": "Figura 3. Ciclo de mejora del ISMS.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.5591,
+        "y0": 4.3157,
+        "x1": 6.7409,
+        "y1": 5.5258
+      },
+      "png_path": "figuras/MAN-ISMS-001/Figura_3.png",
+      "ocr_labels": [
+        "Planificar",
+        "Hacer",
+        "Verificar",
+        "siguiente ciclo"
+      ],
+      "nearby_text": "La organización evalúa la eficacia y la madurez del ISMS mediante indicadores, auditorías internas y la revisión por la dirección, y adopta acciones de mejora cuando detecta deficiencias. El ciclo de mejora —planificar, hacer, verificar y actuar— se muestra en la figura siguiente.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "PR-SEC-028",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§5",
+      "destino": "PR-SEC-025",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§8",
+      "destino": "PR-SEC-012",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§11",
+      "destino": "POL-SEC-004",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§11",
+      "destino": "PR-SEC-027",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§11",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§13",
+      "destino": "PR-SEC-021",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§15",
+      "destino": "MAN-ISMS-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ANX-SEC-SUP",
+    "ISMS-POL-NIMBUS",
+    "POL-SEC-002",
+    "POL-SEC-004",
+    "PR-SEC",
+    "PR-SEC-012",
+    "PR-SEC-021",
+    "PR-SEC-025",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "SRS-SEC",
+    "SRS-SEC-C2L",
+    "SRS-SEC-IAM",
+    "SRS-SEC-MDR",
+    "SRS-SEC-MPS",
+    "SRS-SEC-OPC",
+    "SRS-SEC-RMG",
+    "SRS-SEC-SLM",
+    "SRS-SEC-SUS",
+    "SRS-SEC-TLM",
+    "SRS-SEC-XIG",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "POL-SEC-002",
+    "POL-SEC-004",
+    "PR-SEC-012",
+    "PR-SEC-021",
+    "PR-SEC-025",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "K. Vidal",
+    "L. Zabala",
+    "M. Arroyo",
+    "R. Ferrer"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

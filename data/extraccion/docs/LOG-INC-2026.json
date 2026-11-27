@@ -1,0 +1,319 @@
+{
+  "doc_code": "LOG-INC-2026",
+  "doc_code_source": "portada",
+  "title": "Registro de Incidentes de Seguridad de la Información",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .230 / .245",
+  "clausulas_declaradas": [
+    "IS.I.OR.220",
+    "IS.I.OR.230",
+    "IS.I.OR.245"
+  ],
+  "family": "00_nucleo",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": null,
+  "cutoff_date": null,
+  "historial": [],
+  "aprobaciones": [],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/00_nucleo/Doc_5_Registro_Incidentes_NIMBUS_SINTETICO.pdf",
+  "file_name": "Doc_5_Registro_Incidentes_NIMBUS_SINTETICO.pdf",
+  "sha256": "84f1f56d3be66a1b25cc1d0048676d18fb9925aebbe8f4372987d2c654f5737d",
+  "url_visor": null,
+  "n_pages": 2,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:20+00:00",
+    "seconds": 1.81,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 183
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "# Registro de Incidentes de Seguridad de la Información\n\nNIMBUS Aerospace - Ejercicio 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>LOG-INC-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesIAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part- IS.I.OR.220 / .230 / .245</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. Datos ficticios. No contiene información\nreal ni clasificada.\n\n\n## 1. Objeto\n\nEste registro recoge los incidentes de seguridad de la información gestionados durante 2026. Se\naudita respecto a los plazos de notificación y a las obligaciones de registro de la política y del\nmarco Part-IS. Según la Tabla 3 de la política, los incidentes de severidad media deben\nnotificarse externamente en un plazo de 72 h y los de severidad alta deben notificarse a la\nautoridad competente.\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Registro de incidentes 2026.</caption>\n<tr>\n<th>ID</th>\n<th>Fecha detección</th>\n<th>Severidad</th>\n<th>Descripció n</th>\n<th>Notificació n externa</th>\n<th>Fecha cierre</th>\n<th>Registro conservado</th>\n</tr>\n<tr>\n<td>INC-2026- 001</td>\n<td>2026-01-12</td>\n<td>Baja</td>\n<td>Intentos de acceso fallidos a consola</td>\n<td>No aplica</td>\n<td>2026-01-13</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>INC-2026- 002</td>\n<td>2026-02-03</td>\n<td>Media</td>\n<td>Degradació n del enlace C2</td>\n<td>2026-02-05 (48 h)</td>\n<td>2026-02-10</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>INC-2026- 003</td>\n<td>2026-03-20</td>\n<td>Alta</td>\n<td>Acceso no autorizado a una consola de operador</td>\n<td>No</td>\n<td>2026-03-28</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>INC-2026-</td>\n<td>2026-04-15</td>\n<td>Media</td>\n<td>Anomalía</td>\n<td>2026-04-22</td>\n<td>2026-04-30</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Fecha detección</th>\n<th>Severidad</th>\n<th>Descripció n</th>\n<th>Notificació n externa</th>\n<th>Fecha cierre</th>\n<th>Registro conservado</th>\n</tr>\n<tr>\n<td rowspan=\"2\">004</td>\n<td rowspan=\"2\"></td>\n<td rowspan=\"2\"></td>\n<td>en interfaz con</td>\n<td>(7 días)</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>sistema externo</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>INC-2026-</td>\n<td>2026-05-02</td>\n<td>Alta</td>\n<td>Interferenc</td>\n<td>2026-05-03</td>\n<td>—</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>005</td>\n<td rowspan=\"2\"></td>\n<td rowspan=\"2\"></td>\n<td>ia</td>\n<td></td>\n<td>(abierto)</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>sostenida del enlace C2</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>INC-2026-</td>\n<td>2026-06-10</td>\n<td>Baja</td>\n<td>Correo de</td>\n<td>No aplica</td>\n<td>2026-06-11</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>006</td>\n<td></td>\n<td></td>\n<td>phishing a un</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td>operador</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>INC-2026-</td>\n<td>2026-07-01</td>\n<td>Media</td>\n<td>Fallo de</td>\n<td>2026-07-03</td>\n<td>2026-07-08</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>007</td>\n<td></td>\n<td></td>\n<td>validación en transferen cia de datos</td>\n<td>(48 h)</td>\n<td></td>\n<td></td>\n</tr>\n</table>\n\n\nFin del documento LOG-INC-2026 v1.0.\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este registro recoge los incidentes de seguridad de la información gestionados durante 2026. Se audita respecto a los plazos de notificación y a las obligaciones de registro de la política y del marco Part-IS. Según la Tabla 3 de la política, los incidentes de severidad media deben notificarse externamente en un plazo de 72 h y los de severidad alta deben notificarse a la autoridad competente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 1,
+      "text": "Fin del documento LOG-INC-2026 v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 1.0072,
+        "y0": 1.9892,
+        "x1": 7.3823,
+        "y1": 3.7481
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "LOG-INC-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.220 / .230 / .245"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Registro de incidentes 2026.",
+      "pages": [
+        1,
+        2
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.9933,
+        "y0": 6.7684,
+        "x1": 7.5173,
+        "y1": 9.9041
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Fecha detección",
+        "Severidad",
+        "Descripció n",
+        "Notificació n externa",
+        "Fecha cierre",
+        "Registro conservado"
+      ],
+      "rows": [
+        {
+          "ID": "INC-2026-001",
+          "Fecha detección": "2026-01-12",
+          "Severidad": "Baja",
+          "Descripció n": "Intentos de acceso fallidos a consola",
+          "Notificació n externa": "No aplica",
+          "Fecha cierre": "2026-01-13",
+          "Registro conservado": "Sí"
+        },
+        {
+          "ID": "INC-2026-002",
+          "Fecha detección": "2026-02-03",
+          "Severidad": "Media",
+          "Descripció n": "Degradació n del enlace C2",
+          "Notificació n externa": "2026-02-05 (48 h)",
+          "Fecha cierre": "2026-02-10",
+          "Registro conservado": "Sí"
+        },
+        {
+          "ID": "INC-2026-003",
+          "Fecha detección": "2026-03-20",
+          "Severidad": "Alta",
+          "Descripció n": "Acceso no autorizado a una consola de operador",
+          "Notificació n externa": "No",
+          "Fecha cierre": "2026-03-28",
+          "Registro conservado": "Sí"
+        },
+        {
+          "ID": "INC-2026-004",
+          "Fecha detección": "2026-04-15",
+          "Severidad": "Media",
+          "Descripció n": "Anomalía en interfaz con sistema externo",
+          "Notificació n externa": "2026-04-22 (7 días)",
+          "Fecha cierre": "2026-04-30",
+          "Registro conservado": "Sí"
+        },
+        {
+          "ID": "INC-2026-005",
+          "Fecha detección": "2026-05-02",
+          "Severidad": "Alta",
+          "Descripció n": "Interferenc ia sostenida del enlace C2",
+          "Notificació n externa": "2026-05-03",
+          "Fecha cierre": "— (abierto)",
+          "Registro conservado": "Sí"
+        },
+        {
+          "ID": "INC-2026-006",
+          "Fecha detección": "2026-06-10",
+          "Severidad": "Baja",
+          "Descripció n": "Correo de phishing a un operador",
+          "Notificació n externa": "No aplica",
+          "Fecha cierre": "2026-06-11",
+          "Registro conservado": "Sí"
+        },
+        {
+          "ID": "INC-2026-007",
+          "Fecha detección": "2026-07-01",
+          "Severidad": "Media",
+          "Descripció n": "Fallo de validación en transferen cia de datos",
+          "Notificació n externa": "2026-07-03 (48 h)",
+          "Fecha cierre": "2026-07-08",
+          "Registro conservado": "Sí"
+        }
+      ],
+      "row_ids": [
+        "INC-2026-001",
+        "INC-2026-002",
+        "INC-2026-003",
+        "INC-2026-004",
+        "INC-2026-005",
+        "INC-2026-006",
+        "INC-2026-007"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), INC-2026-001",
+        "Tabla 1 (§2), INC-2026-002",
+        "Tabla 1 (§2), INC-2026-003",
+        "Tabla 1 (§2), INC-2026-004",
+        "Tabla 1 (§2), INC-2026-005",
+        "Tabla 1 (§2), INC-2026-006",
+        "Tabla 1 (§2), INC-2026-007"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "ok 7/6",
+      "column_types": {
+        "ID": "id",
+        "Fecha detección": "fecha",
+        "Severidad": "enumerado",
+        "Descripció n": "texto",
+        "Notificació n externa": "texto",
+        "Fecha cierre": "fecha",
+        "Registro conservado": "booleano"
+      },
+      "typed_rows": [
+        {
+          "ID": "INC-2026-001",
+          "Fecha detección": "2026-01-12",
+          "Severidad": "baja",
+          "Fecha cierre": "2026-01-13",
+          "Registro conservado": true
+        },
+        {
+          "ID": "INC-2026-002",
+          "Fecha detección": "2026-02-03",
+          "Severidad": "media",
+          "Fecha cierre": "2026-02-10",
+          "Registro conservado": true
+        },
+        {
+          "ID": "INC-2026-003",
+          "Fecha detección": "2026-03-20",
+          "Severidad": "alta",
+          "Fecha cierre": "2026-03-28",
+          "Registro conservado": true
+        },
+        {
+          "ID": "INC-2026-004",
+          "Fecha detección": "2026-04-15",
+          "Severidad": "media",
+          "Fecha cierre": "2026-04-30",
+          "Registro conservado": true
+        },
+        {
+          "ID": "INC-2026-005",
+          "Fecha detección": "2026-05-02",
+          "Severidad": "alta",
+          "Fecha cierre": "— (abierto)",
+          "Registro conservado": true
+        },
+        {
+          "ID": "INC-2026-006",
+          "Fecha detección": "2026-06-10",
+          "Severidad": "baja",
+          "Fecha cierre": "2026-06-11",
+          "Registro conservado": true
+        },
+        {
+          "ID": "INC-2026-007",
+          "Fecha detección": "2026-07-01",
+          "Severidad": "media",
+          "Fecha cierre": "2026-07-08",
+          "Registro conservado": true
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§2",
+      "destino": "LOG-INC-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [],
+  "known_ids": [
+    "INC-2026-001",
+    "INC-2026-002",
+    "INC-2026-003",
+    "INC-2026-004",
+    "INC-2026-005",
+    "INC-2026-006",
+    "INC-2026-007",
+    "INC-2026-202"
+  ],
+  "coherencia": [],
+  "personas": [],
+  "cell_reviews": [],
+  "warnings": []
+}

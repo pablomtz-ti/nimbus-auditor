@@ -1,0 +1,1539 @@
+{
+  "doc_code": "LISTA-DOC",
+  "doc_code_source": "portada",
+  "title": "Lista Maestra de Documentos del ISMS",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "7.0",
+  "tipo_documento": "Lista maestra (documento de referencia)",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.245 / .250",
+  "clausulas_declaradas": [
+    "IS.I.OR.245",
+    "IS.I.OR.250"
+  ],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 3,
+  "es_referencia": true,
+  "subsistema": null,
+  "doc_date": "2026-11-08",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-01-03",
+      "autor": "P. Domingo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-04-05",
+      "autor": "A. Ibarra",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2025-07-08",
+      "autor": "O. Cifuentes",
+      "cambios": "Revisión tras auditoría interna"
+    },
+    {
+      "version": "3.0",
+      "fecha": "2025-10-07",
+      "autor": "H. Salcedo",
+      "cambios": "Actualización por cambios en el sistema"
+    },
+    {
+      "version": "4.0",
+      "fecha": "2026-01-14",
+      "autor": "L. Zabala",
+      "cambios": "Alineación con STD-SEC-001"
+    },
+    {
+      "version": "5.0",
+      "fecha": "2026-04-15",
+      "autor": "D. Ochoa",
+      "cambios": "Revisión periódica"
+    },
+    {
+      "version": "6.0",
+      "fecha": "2026-07-26",
+      "autor": "Q. Echeverría",
+      "cambios": "Revisión periódica"
+    },
+    {
+      "version": "7.0",
+      "fecha": "2026-11-02",
+      "autor": "H. Salcedo",
+      "cambios": "Revisión periódica"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "H. Salcedo",
+      "fecha": "2026-11-02"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-11-05"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-11-08"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "7.0",
+    "estado": "Referencia",
+    "vigente": true
+  },
+  "file_path": "data/corpus/02_politicas_y_estandares/Doc_075_LISTA-DOC_lista_maestra_de_documentos_del_isms_SINTETICO.pdf",
+  "file_name": "Doc_075_LISTA-DOC_lista_maestra_de_documentos_del_isms_SINTETICO.pdf",
+  "sha256": "32d8b8d3d14172c932776382d78df6dbfb3d30346396d5659fa66052aeb7f680",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:26+00:00",
+    "seconds": 7.97,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 924,
+      "cambiados": 2
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"LISTA-DOC v7.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Lista Maestra de Documentos del ISMS\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>LISTA-DOC</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>7.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Lista maestra (documento de referencia)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.245 / .250</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-01-03</td>\n<td>P. Domingo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-04-05</td>\n<td>A. Ibarra</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2025-07-08</td>\n<td>O. Cifuentes</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n<tr>\n<td>3.0</td>\n<td>2025-10-07</td>\n<td>H. Salcedo</td>\n<td>Actualización por cambios en el sistema</td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>2026-01-14</td>\n<td>L. Zabala</td>\n<td>Alineación con STD-SEC-001</td>\n</tr>\n<tr>\n<td>5.0</td>\n<td>2026-04-15</td>\n<td>D. Ochoa</td>\n<td>Revisión periódica</td>\n</tr>\n<tr>\n<td>6.0</td>\n<td>2026-07-26</td>\n<td>Q. Echeverría</td>\n<td>Revisión periódica</td>\n</tr>\n<tr>\n<td>7.0</td>\n<td>2026-11-02</td>\n<td>H. Salcedo</td>\n<td>Revisión periódica</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>H. Salcedo</td>\n<td>2026-11-02</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-11-05</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-11-08</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEsta lista identifica todos los documentos del ISMS de NIMBUS Aerospace y la versión en vigor de\ncada uno. Solo la versión indicada como vigente tiene validez; las versiones sustituidas se\nconservan únicamente como registro y no deben aplicarse ni referenciarse. Todo documento que\ncite otro debe citar su versión vigente.\n\n\n## 2. Documentos\n\nTabla 1. Lista maestra de documentos.\n\n<!-- PageNumber=\"Página 1 de 5\" -->\n<!-- PageBreak -->\n\nLISTA-DOC v7.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Código</th>\n<th>Título</th>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>SRS-SEC- NIMBUS-GCS</td>\n<td>Especificación de requisitos de seguridad del GCS</td>\n<td>3.0</td>\n<td>2026- 07-08</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ISMS-POL- NIMBUS</td>\n<td>Política del ISMS</td>\n<td>4.0</td>\n<td>2026- 07-08</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-012</td>\n<td>Procedimiento de respuesta a incidentes</td>\n<td>2.0</td>\n<td>—</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-ACME</td>\n<td>Declaración de seguridad del proveedor ACME</td>\n<td>1.0</td>\n<td>—</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>LOG-INC-2026</td>\n<td>Registro de incidentes 2026 (extracto)</td>\n<td>1.0</td>\n<td>—</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-C2L</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema C2L - Enlace de Mando y Control</td>\n<td>2.0</td>\n<td>2026- 04-29</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-MPS</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema MPS - Sistema de Planificación de Misión</td>\n<td>3.0</td>\n<td>2026- 02-25</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-MDR</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema MDR - Repositorio de Datos de Misión</td>\n<td>4.0</td>\n<td>2026- 06-10</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-OPC</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema OPC - Consolas de Operador</td>\n<td>2.0</td>\n<td>2026- 02-06</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-RMG</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema RMG - Pasarela de Mantenimiento Remoto</td>\n<td>3.0</td>\n<td>2026- 04-25</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-TLM</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema TLM - Procesado de Telemetría</td>\n<td>4.0</td>\n<td>2026- 06-03</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-XIG</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema XIG - Pasarela de Interfaces Externas</td>\n<td>2.0</td>\n<td>2026- 03-02</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-IAM</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema IAM - Servicio de Identidad y Accesos</td>\n<td>3.0</td>\n<td>2026- 04-20</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-SLM</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema SLM - Registro y Monitorización de Seguridad</td>\n<td>4.0</td>\n<td>2026- 02-04</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SRS-SEC-SUS</td>\n<td>Especificación de Requisitos de Seguridad - Subsistema SUS - Servicio de Actualización de Software</td>\n<td>2.0</td>\n<td>2026- 04-04</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar Corporativo de Parámetros de Seguridad</td>\n<td>3.0</td>\n<td>2026- 04-08</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar Corporativo de Parámetros de Seguridad</td>\n<td>2.0</td>\n<td>2024- 05-20</td>\n<td>Sustituido por la versión 3.0</td>\n</tr>\n<tr>\n<td>MAN-ISMS-001</td>\n<td>Manual de Gestión de Seguridad de la Información</td>\n<td>2.1</td>\n<td>2026- 02-22</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>POL-SEC-002</td>\n<td>Política de Control de Accesos</td>\n<td>1.0</td>\n<td>2026- 02-22</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>POL-SEC-003</td>\n<td>Política Criptográfica y de Gestión de Claves</td>\n<td>2.1</td>\n<td>2026- 03-30</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>POL-SEC-004</td>\n<td>Política de Seguridad en la Relación con Proveedores</td>\n<td>3.0</td>\n<td>2026- 04-21</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>POL-SEC-005</td>\n<td>Política de Registro y Monitorización</td>\n<td>1.1</td>\n<td>2026- 03-12</td>\n<td>Vigente</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 5\" -->\n<!-- PageBreak -->\n\nLISTA-DOC v7.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Código</th>\n<th>Título</th>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>POL-SEC-006</td>\n<td>Política de Continuidad y Copias de Seguridad</td>\n<td>2.0</td>\n<td>2026- 03-10</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-020</td>\n<td>Procedimiento de Gestión de Accesos</td>\n<td>1.0</td>\n<td>2026- 03-29</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-021</td>\n<td>Procedimiento de Gestión de Cambios</td>\n<td>2.0</td>\n<td>2026- 02-17</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-022</td>\n<td>Procedimiento de Gestión de Vulnerabilidades y Parches</td>\n<td>3.0</td>\n<td>2026- 02-04</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-023</td>\n<td>Procedimiento de Copias de Seguridad y Recuperación</td>\n<td>4.0</td>\n<td>2026- 04-20</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-024</td>\n<td>Procedimiento de Gestión de Claves Criptográficas</td>\n<td>1.0</td>\n<td>2026- 04-02</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-025</td>\n<td>Procedimiento de Evaluación y Tratamiento de Riesgos</td>\n<td>2.0</td>\n<td>2026- 05-26</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-026</td>\n<td>Procedimiento de Reporte Externo a la Autoridad Competente</td>\n<td>3.0</td>\n<td>2026- 02-15</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-027</td>\n<td>Procedimiento de Supervisión de Proveedores</td>\n<td>4.0</td>\n<td>2026- 03-19</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-028</td>\n<td>Procedimiento de Formación y Concienciación</td>\n<td>1.0</td>\n<td>2026- 04-23</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-029</td>\n<td>Procedimiento de Control de Registros</td>\n<td>2.0</td>\n<td>2026- 05-16</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-030</td>\n<td>Procedimiento de Auditoría Interna del ISMS</td>\n<td>3.0</td>\n<td>2026- 03-11</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>PR-SEC-031</td>\n<td>Procedimiento de Respuesta a Hallazgos de la Autoridad Competente</td>\n<td>4.0</td>\n<td>2026- 02-04</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ANX-SEC-SUP</td>\n<td>Anexo de Seguridad para Contratos con Proveedores</td>\n<td>2.0</td>\n<td>2026- 06-06</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-HAL</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Halcón Software Services (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 02-22</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-BOR</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Boreal SatCom (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 03-28</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-TEC</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Tecnored Integración (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 06-27</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-VIG</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Vigía SOC (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 05-19</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-DAT</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Datacustodia (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 06-22</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-AER</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Aerocarta (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 05-28</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>SUP-SEC-KES</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Kestrel Radio Support (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 06-12</td>\n<td>Vigente</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 5\" -->\n<!-- PageBreak -->\n\nLISTA-DOC v7.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Código</th>\n<th>Título</th>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>SUP-SEC-FOR</td>\n<td>Declaración de Seguridad de la Información del Proveedor - Formasegur (proveedor ficticio)</td>\n<td>1.0</td>\n<td>2026- 03-21</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-PER-2026</td>\n<td>Registro de Personal con Acceso - Altas, bajas y cambios de función - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-ACC-2026</td>\n<td>Registro de Cuentas y Revisiones de Acceso - Cuentas, revocaciones y revisiones periódicas - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-FOR-2026</td>\n<td>Registro de Formación en Seguridad - Personal con acceso a sistemas del ISMS - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-VUL-2026</td>\n<td>Registro de Vulnerabilidades - Segmento terrestre NIMBUS-GCS - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-CAM-2026</td>\n<td>Registro de Cambios - Segmento terrestre NIMBUS-GCS - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-EXC-2026</td>\n<td>Registro de Excepciones de Seguridad - Segmento terrestre NIMBUS-GCS - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>LOG-INC-2025- S2</td>\n<td>Registro de Incidentes de Seguridad de la Información - Segundo semestre de 2025</td>\n<td>1.0</td>\n<td>2026- 01-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>LOG-INC-2026- S1</td>\n<td>Registro de Incidentes de Seguridad de la Información - Primer semestre de 2026</td>\n<td>1.0</td>\n<td>2026- 07-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-NOT-2026</td>\n<td>Registro de Notificaciones a la Autoridad Competente - Julio de 2025 a junio de 2026</td>\n<td>1.0</td>\n<td>2026- 07-14</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-BKP-2026</td>\n<td>Registro de Copias de Seguridad y Pruebas de Restauración - Segmento terrestre NIMBUS-GCS - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>REG-KEY-2026</td>\n<td>Inventario de Claves y Certificados - Segmento terrestre NIMBUS-GCS - ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-12</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>IVS-SEC-C2L</td>\n<td>Informe de Verificación de Seguridad - Subsistema C2L - Enlace de Mando y Control</td>\n<td>1.0</td>\n<td>2026- 05-25</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>IVS-SEC-MDR</td>\n<td>Informe de Verificación de Seguridad - Subsistema MDR - Repositorio de Datos de Misión</td>\n<td>1.0</td>\n<td>2026- 06-19</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>IVS-SEC-RMG</td>\n<td>Informe de Verificación de Seguridad - Subsistema RMG - Pasarela de Mantenimiento Remoto</td>\n<td>1.0</td>\n<td>2026- 05-15</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>IVS-SEC-IAM</td>\n<td>Informe de Verificación de Seguridad - Subsistema IAM - Servicio de Identidad y Accesos</td>\n<td>1.0</td>\n<td>2026- 06-11</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ICD-XIG-EXT</td>\n<td>Documento de Control de Interfaz - Pasarela XIG +&gt; Sistema de planificación externo</td>\n<td>1.0</td>\n<td>2026- 03-23</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ICD-C2L-OPC</td>\n<td>Documento de Control de Interfaz - Enlace C2L + Consolas de operador</td>\n<td>2.1</td>\n<td>2026- 01-15</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ICD-RMG-PRV</td>\n<td>Documento de Control de Interfaz - Pasarela RMG + Proveedores de mantenimiento</td>\n<td>1.2</td>\n<td>2026- 06-05</td>\n<td>Vigente</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 5\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"LISTA-DOC v7.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Código</th>\n<th>Título</th>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ICD-MPS-MDR</td>\n<td>Documento de Control de Interfaz - Planificación MPS + Repositorio MDR</td>\n<td>2.3</td>\n<td>2026- 01-16</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>EVR-C2L</td>\n<td>Informe de Evaluación de Riesgos de Seguridad - Enlace de mando y control (C2L)</td>\n<td>1.0</td>\n<td>2026- 05-02</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>EVR-MDR</td>\n<td>Informe de Evaluación de Riesgos de Seguridad - Repositorio de datos de misión (MDR)</td>\n<td>1.0</td>\n<td>2026- 05-28</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>EVR-XIG</td>\n<td>Informe de Evaluación de Riesgos de Seguridad - Pasarela de interfaces externas (XIG)</td>\n<td>1.0</td>\n<td>2026- 01-23</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>EVR-IAM</td>\n<td>Informe de Evaluación de Riesgos de Seguridad - Servicio de identidad y accesos (IAM)</td>\n<td>1.0</td>\n<td>2026- 02-10</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>EVR-PRV</td>\n<td>Informe de Evaluación de Riesgos de Seguridad - Servicios prestados por proveedores</td>\n<td>1.0</td>\n<td>2026- 02-24</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>AUD-2026-01</td>\n<td>Informe de Auditoría Interna del ISMS - Auditoría 1 del programa 2026</td>\n<td>1.0</td>\n<td>2026- 01-26</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>AUD-2026-02</td>\n<td>Informe de Auditoría Interna del ISMS - Auditoría 2 del programa 2026</td>\n<td>1.0</td>\n<td>2026- 03-23</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>AUD-2026-03</td>\n<td>Informe de Auditoría Interna del ISMS - Auditoría 3 del programa 2026</td>\n<td>1.0</td>\n<td>2026- 05-18</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ACT-RD-2025</td>\n<td>Acta de Revisión del ISMS por la Dirección - Revisión del ejercicio 2025</td>\n<td>1.0</td>\n<td>2025- 11-27</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>ACT-RD-2026</td>\n<td>Acta de Revisión del ISMS por la Dirección - Revisión del ejercicio 2026</td>\n<td>1.0</td>\n<td>2026- 10-22</td>\n<td>Vigente</td>\n</tr>\n<tr>\n<td>MCM-PARTIS- 001</td>\n<td>Matriz de Cumplimiento de Part-IS</td>\n<td>2.0</td>\n<td>2026- 03-31</td>\n<td>Vigente</td>\n</tr>\n</table>\n\n\n## 3. Reglas de vigencia\n\n· En caso de discrepancia entre documentos internos prevalece STD-SEC-001 en su versión\nvigente.\n\n· Un documento sustituido no puede invocarse para justificar un parámetro.\n\n· Los registros operativos se auditan con los parámetros vigentes en la fecha de corte de cada\nregistro.\n\n<!-- PageFooter=\"Fin del documento LISTA-DOC v7.0.\" -->\n<!-- PageNumber=\"Página 5 de 5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta lista identifica todos los documentos del ISMS de NIMBUS Aerospace y la versión en vigor de cada uno. Solo la versión indicada como vigente tiene validez; las versiones sustituidas se conservan únicamente como registro y no deben aplicarse ni referenciarse. Todo documento que cite otro debe citar su versión vigente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Documentos",
+      "level": 1,
+      "page": 1,
+      "text": "LISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nLISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nLISTA-DOC v7.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Reglas de vigencia",
+      "level": 1,
+      "page": 5,
+      "text": "En caso de discrepancia entre documentos internos prevalece STD-SEC-001 en su versión vigente.\nUn documento sustituido no puede invocarse para justificar un parámetro.\nLos registros operativos se auditan con los parámetros vigentes en la fecha de corte de cada registro.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6276,
+        "y0": 1.5307,
+        "x1": 7.6458,
+        "y1": 3.0185
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "LISTA-DOC"
+        },
+        {
+          "col1": "Versión",
+          "col2": "7.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Lista maestra (documento de referencia)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.245 / .250"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6251,
+        "y0": 4.4575,
+        "x1": 7.6367,
+        "y1": 6.6956
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-01-03",
+          "Autor": "P. Domingo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-04-05",
+          "Autor": "A. Ibarra",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2025-07-08",
+          "Autor": "O. Cifuentes",
+          "Cambios": "Revisión tras auditoría interna"
+        },
+        {
+          "Versión": "3.0",
+          "Fecha": "2025-10-07",
+          "Autor": "H. Salcedo",
+          "Cambios": "Actualización por cambios en el sistema"
+        },
+        {
+          "Versión": "4.0",
+          "Fecha": "2026-01-14",
+          "Autor": "L. Zabala",
+          "Cambios": "Alineación con STD-SEC-001"
+        },
+        {
+          "Versión": "5.0",
+          "Fecha": "2026-04-15",
+          "Autor": "D. Ochoa",
+          "Cambios": "Revisión periódica"
+        },
+        {
+          "Versión": "6.0",
+          "Fecha": "2026-07-26",
+          "Autor": "Q. Echeverría",
+          "Cambios": "Revisión periódica"
+        },
+        {
+          "Versión": "7.0",
+          "Fecha": "2026-11-02",
+          "Autor": "H. Salcedo",
+          "Cambios": "Revisión periódica"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6222,
+        "y0": 7.2164,
+        "x1": 7.6422,
+        "y1": 8.2314
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "H. Salcedo",
+          "Fecha": "2026-11-02"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-11-05"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-11-08"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Lista maestra de documentos.",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6237,
+        "y0": 0.6112,
+        "x1": 7.6447,
+        "y1": 11.0426
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título",
+        "Versión",
+        "Fecha",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "Código": "SRS-SEC-NIMBUS-GCS",
+          "Título": "Especificación de requisitos de seguridad del GCS",
+          "Versión": "3.0",
+          "Fecha": "2026-07-08",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del ISMS",
+          "Versión": "4.0",
+          "Fecha": "2026-07-08",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-012",
+          "Título": "Procedimiento de respuesta a incidentes",
+          "Versión": "2.0",
+          "Fecha": "—",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-ACME",
+          "Título": "Declaración de seguridad del proveedor ACME",
+          "Versión": "1.0",
+          "Fecha": "—",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "LOG-INC-2026",
+          "Título": "Registro de incidentes 2026 (extracto)",
+          "Versión": "1.0",
+          "Fecha": "—",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-C2L",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema C2L — Enlace de Mando y Control",
+          "Versión": "2.0",
+          "Fecha": "2026-04-29",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-MPS",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema MPS — Sistema de Planificación de Misión",
+          "Versión": "3.0",
+          "Fecha": "2026-02-25",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-MDR",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema MDR — Repositorio de Datos de Misión",
+          "Versión": "4.0",
+          "Fecha": "2026-06-10",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-OPC",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema OPC — Consolas de Operador",
+          "Versión": "2.0",
+          "Fecha": "2026-02-06",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-RMG",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema RMG — Pasarela de Mantenimiento Remoto",
+          "Versión": "3.0",
+          "Fecha": "2026-04-25",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-TLM",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema TLM — Procesado de Telemetría",
+          "Versión": "4.0",
+          "Fecha": "2026-06-03",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-XIG",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema XIG — Pasarela de Interfaces Externas",
+          "Versión": "2.0",
+          "Fecha": "2026-03-02",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-IAM",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema IAM — Servicio de Identidad y Accesos",
+          "Versión": "3.0",
+          "Fecha": "2026-04-20",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-SLM",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema SLM — Registro y Monitorización de Seguridad",
+          "Versión": "4.0",
+          "Fecha": "2026-02-04",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SRS-SEC-SUS",
+          "Título": "Especificación de Requisitos de Seguridad — Subsistema SUS — Servicio de Actualización de Software",
+          "Versión": "2.0",
+          "Fecha": "2026-04-04",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar Corporativo de Parámetros de Seguridad",
+          "Versión": "3.0",
+          "Fecha": "2026-04-08",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar Corporativo de Parámetros de Seguridad",
+          "Versión": "2.0",
+          "Fecha": "2024-05-20",
+          "Estado": "Sustituido por la versión 3.0"
+        },
+        {
+          "Código": "MAN-ISMS-001",
+          "Título": "Manual de Gestión de Seguridad de la Información",
+          "Versión": "2.1",
+          "Fecha": "2026-02-22",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "POL-SEC-002",
+          "Título": "Política de Control de Accesos",
+          "Versión": "1.0",
+          "Fecha": "2026-02-22",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "POL-SEC-003",
+          "Título": "Política Criptográfica y de Gestión de Claves",
+          "Versión": "2.1",
+          "Fecha": "2026-03-30",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "POL-SEC-004",
+          "Título": "Política de Seguridad en la Relación con Proveedores",
+          "Versión": "3.0",
+          "Fecha": "2026-04-21",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "POL-SEC-005",
+          "Título": "Política de Registro y Monitorización",
+          "Versión": "1.1",
+          "Fecha": "2026-03-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "POL-SEC-006",
+          "Título": "Política de Continuidad y Copias de Seguridad",
+          "Versión": "2.0",
+          "Fecha": "2026-03-10",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-020",
+          "Título": "Procedimiento de Gestión de Accesos",
+          "Versión": "1.0",
+          "Fecha": "2026-03-29",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-021",
+          "Título": "Procedimiento de Gestión de Cambios",
+          "Versión": "2.0",
+          "Fecha": "2026-02-17",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-022",
+          "Título": "Procedimiento de Gestión de Vulnerabilidades y Parches",
+          "Versión": "3.0",
+          "Fecha": "2026-02-04",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-023",
+          "Título": "Procedimiento de Copias de Seguridad y Recuperación",
+          "Versión": "4.0",
+          "Fecha": "2026-04-20",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-024",
+          "Título": "Procedimiento de Gestión de Claves Criptográficas",
+          "Versión": "1.0",
+          "Fecha": "2026-04-02",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-025",
+          "Título": "Procedimiento de Evaluación y Tratamiento de Riesgos",
+          "Versión": "2.0",
+          "Fecha": "2026-05-26",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-026",
+          "Título": "Procedimiento de Reporte Externo a la Autoridad Competente",
+          "Versión": "3.0",
+          "Fecha": "2026-02-15",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-027",
+          "Título": "Procedimiento de Supervisión de Proveedores",
+          "Versión": "4.0",
+          "Fecha": "2026-03-19",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-028",
+          "Título": "Procedimiento de Formación y Concienciación",
+          "Versión": "1.0",
+          "Fecha": "2026-04-23",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-029",
+          "Título": "Procedimiento de Control de Registros",
+          "Versión": "2.0",
+          "Fecha": "2026-05-16",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-030",
+          "Título": "Procedimiento de Auditoría Interna del ISMS",
+          "Versión": "3.0",
+          "Fecha": "2026-03-11",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "PR-SEC-031",
+          "Título": "Procedimiento de Respuesta a Hallazgos de la Autoridad Competente",
+          "Versión": "4.0",
+          "Fecha": "2026-02-04",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ANX-SEC-SUP",
+          "Título": "Anexo de Seguridad para Contratos con Proveedores",
+          "Versión": "2.0",
+          "Fecha": "2026-06-06",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-HAL",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Halcón Software Services (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-02-22",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-BOR",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Boreal SatCom (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-03-28",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-TEC",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Tecnored Integración (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-06-27",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-VIG",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Vigía SOC (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-05-19",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-DAT",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Datacustodia (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-06-22",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-AER",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Aerocarta (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-05-28",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-KES",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Kestrel Radio Support (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-06-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "SUP-SEC-FOR",
+          "Título": "Declaración de Seguridad de la Información del Proveedor — Formasegur (proveedor ficticio)",
+          "Versión": "1.0",
+          "Fecha": "2026-03-21",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-PER-2026",
+          "Título": "Registro de Personal con Acceso — Altas, bajas y cambios de función — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-ACC-2026",
+          "Título": "Registro de Cuentas y Revisiones de Acceso — Cuentas, revocaciones y revisiones periódicas — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-FOR-2026",
+          "Título": "Registro de Formación en Seguridad — Personal con acceso a sistemas del ISMS — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-VUL-2026",
+          "Título": "Registro de Vulnerabilidades — Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-CAM-2026",
+          "Título": "Registro de Cambios — Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-EXC-2026",
+          "Título": "Registro de Excepciones de Seguridad — Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "LOG-INC-2025-S2",
+          "Título": "Registro de Incidentes de Seguridad de la Información — Segundo semestre de 2025",
+          "Versión": "1.0",
+          "Fecha": "2026-01-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "LOG-INC-2026-S1",
+          "Título": "Registro de Incidentes de Seguridad de la Información — Primer semestre de 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-07-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-NOT-2026",
+          "Título": "Registro de Notificaciones a la Autoridad Competente — Julio de 2025 a junio de 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-07-14",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-BKP-2026",
+          "Título": "Registro de Copias de Seguridad y Pruebas de Restauración — Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "REG-KEY-2026",
+          "Título": "Inventario de Claves y Certificados — Segmento terrestre NIMBUS-GCS — ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "IVS-SEC-C2L",
+          "Título": "Informe de Verificación de Seguridad — Subsistema C2L — Enlace de Mando y Control",
+          "Versión": "1.0",
+          "Fecha": "2026-05-25",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "IVS-SEC-MDR",
+          "Título": "Informe de Verificación de Seguridad — Subsistema MDR — Repositorio de Datos de Misión",
+          "Versión": "1.0",
+          "Fecha": "2026-06-19",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "IVS-SEC-RMG",
+          "Título": "Informe de Verificación de Seguridad — Subsistema RMG — Pasarela de Mantenimiento Remoto",
+          "Versión": "1.0",
+          "Fecha": "2026-05-15",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "IVS-SEC-IAM",
+          "Título": "Informe de Verificación de Seguridad — Subsistema IAM — Servicio de Identidad y Accesos",
+          "Versión": "1.0",
+          "Fecha": "2026-06-11",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ICD-XIG-EXT",
+          "Título": "Documento de Control de Interfaz — Pasarela XIG ↔︎ Sistema de planificación externo",
+          "Versión": "1.0",
+          "Fecha": "2026-03-23",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ICD-C2L-OPC",
+          "Título": "Documento de Control de Interfaz — Enlace C2L ↔︎ Consolas de operador",
+          "Versión": "2.1",
+          "Fecha": "2026-01-15",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ICD-RMG-PRV",
+          "Título": "Documento de Control de Interfaz — Pasarela RMG ↔︎ Proveedores de mantenimiento",
+          "Versión": "1.2",
+          "Fecha": "2026-06-05",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ICD-MPS-MDR",
+          "Título": "Documento de Control de Interfaz — Planificación MPS ↔︎ Repositorio MDR",
+          "Versión": "2.3",
+          "Fecha": "2026-01-16",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "EVR-C2L",
+          "Título": "Informe de Evaluación de Riesgos de Seguridad — Enlace de mando y control (C2L)",
+          "Versión": "1.0",
+          "Fecha": "2026-05-02",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "EVR-MDR",
+          "Título": "Informe de Evaluación de Riesgos de Seguridad — Repositorio de datos de misión (MDR)",
+          "Versión": "1.0",
+          "Fecha": "2026-05-28",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "EVR-XIG",
+          "Título": "Informe de Evaluación de Riesgos de Seguridad — Pasarela de interfaces externas (XIG)",
+          "Versión": "1.0",
+          "Fecha": "2026-01-23",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "EVR-IAM",
+          "Título": "Informe de Evaluación de Riesgos de Seguridad — Servicio de identidad y accesos (IAM)",
+          "Versión": "1.0",
+          "Fecha": "2026-02-10",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "EVR-PRV",
+          "Título": "Informe de Evaluación de Riesgos de Seguridad — Servicios prestados por proveedores",
+          "Versión": "1.0",
+          "Fecha": "2026-02-24",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "AUD-2026-01",
+          "Título": "Informe de Auditoría Interna del ISMS — Auditoría 1 del programa 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-01-26",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "AUD-2026-02",
+          "Título": "Informe de Auditoría Interna del ISMS — Auditoría 2 del programa 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-03-23",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "AUD-2026-03",
+          "Título": "Informe de Auditoría Interna del ISMS — Auditoría 3 del programa 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-05-18",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ACT-RD-2025",
+          "Título": "Acta de Revisión del ISMS por la Dirección — Revisión del ejercicio 2025",
+          "Versión": "1.0",
+          "Fecha": "2025-11-27",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "ACT-RD-2026",
+          "Título": "Acta de Revisión del ISMS por la Dirección — Revisión del ejercicio 2026",
+          "Versión": "1.0",
+          "Fecha": "2026-10-22",
+          "Estado": "Vigente"
+        },
+        {
+          "Código": "MCM-PARTIS-001",
+          "Título": "Matriz de Cumplimiento de Part-IS",
+          "Versión": "2.0",
+          "Fecha": "2026-03-31",
+          "Estado": "Vigente"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «SRS-SEC-NIMBUS-GCS»",
+        "Tabla 1 (§2), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§2), «PR-SEC-012»",
+        "Tabla 1 (§2), «SUP-SEC-ACME»",
+        "Tabla 1 (§2), «LOG-INC-2026»",
+        "Tabla 1 (§2), «SRS-SEC-C2L»",
+        "Tabla 1 (§2), «SRS-SEC-MPS»",
+        "Tabla 1 (§2), «SRS-SEC-MDR»",
+        "Tabla 1 (§2), «SRS-SEC-OPC»",
+        "Tabla 1 (§2), «SRS-SEC-RMG»",
+        "Tabla 1 (§2), «SRS-SEC-TLM»",
+        "Tabla 1 (§2), «SRS-SEC-XIG»",
+        "Tabla 1 (§2), «SRS-SEC-IAM»",
+        "Tabla 1 (§2), «SRS-SEC-SLM»",
+        "Tabla 1 (§2), «SRS-SEC-SUS»",
+        "Tabla 1 (§2), «STD-SEC-001»",
+        "Tabla 1 (§2), «STD-SEC-001»",
+        "Tabla 1 (§2), «MAN-ISMS-001»",
+        "Tabla 1 (§2), «POL-SEC-002»",
+        "Tabla 1 (§2), «POL-SEC-003»",
+        "Tabla 1 (§2), «POL-SEC-004»",
+        "Tabla 1 (§2), «POL-SEC-005»",
+        "Tabla 1 (§2), «POL-SEC-006»",
+        "Tabla 1 (§2), «PR-SEC-020»",
+        "Tabla 1 (§2), «PR-SEC-021»",
+        "Tabla 1 (§2), «PR-SEC-022»",
+        "Tabla 1 (§2), «PR-SEC-023»",
+        "Tabla 1 (§2), «PR-SEC-024»",
+        "Tabla 1 (§2), «PR-SEC-025»",
+        "Tabla 1 (§2), «PR-SEC-026»",
+        "Tabla 1 (§2), «PR-SEC-027»",
+        "Tabla 1 (§2), «PR-SEC-028»",
+        "Tabla 1 (§2), «PR-SEC-029»",
+        "Tabla 1 (§2), «PR-SEC-030»",
+        "Tabla 1 (§2), «PR-SEC-031»",
+        "Tabla 1 (§2), «ANX-SEC-SUP»",
+        "Tabla 1 (§2), «SUP-SEC-HAL»",
+        "Tabla 1 (§2), «SUP-SEC-BOR»",
+        "Tabla 1 (§2), «SUP-SEC-TEC»",
+        "Tabla 1 (§2), «SUP-SEC-VIG»",
+        "Tabla 1 (§2), «SUP-SEC-DAT»",
+        "Tabla 1 (§2), «SUP-SEC-AER»",
+        "Tabla 1 (§2), «SUP-SEC-KES»",
+        "Tabla 1 (§2), «SUP-SEC-FOR»",
+        "Tabla 1 (§2), «REG-PER-2026»",
+        "Tabla 1 (§2), «REG-ACC-2026»",
+        "Tabla 1 (§2), «REG-FOR-2026»",
+        "Tabla 1 (§2), «REG-VUL-2026»",
+        "Tabla 1 (§2), «REG-CAM-2026»",
+        "Tabla 1 (§2), «REG-EXC-2026»",
+        "Tabla 1 (§2), «LOG-INC-2025-S2»",
+        "Tabla 1 (§2), «LOG-INC-2026-S1»",
+        "Tabla 1 (§2), «REG-NOT-2026»",
+        "Tabla 1 (§2), «REG-BKP-2026»",
+        "Tabla 1 (§2), «REG-KEY-2026»",
+        "Tabla 1 (§2), «IVS-SEC-C2L»",
+        "Tabla 1 (§2), «IVS-SEC-MDR»",
+        "Tabla 1 (§2), «IVS-SEC-RMG»",
+        "Tabla 1 (§2), «IVS-SEC-IAM»",
+        "Tabla 1 (§2), «ICD-XIG-EXT»",
+        "Tabla 1 (§2), «ICD-C2L-OPC»",
+        "Tabla 1 (§2), «ICD-RMG-PRV»",
+        "Tabla 1 (§2), «ICD-MPS-MDR»",
+        "Tabla 1 (§2), «EVR-C2L»",
+        "Tabla 1 (§2), «EVR-MDR»",
+        "Tabla 1 (§2), «EVR-XIG»",
+        "Tabla 1 (§2), «EVR-IAM»",
+        "Tabla 1 (§2), «EVR-PRV»",
+        "Tabla 1 (§2), «AUD-2026-01»",
+        "Tabla 1 (§2), «AUD-2026-02»",
+        "Tabla 1 (§2), «AUD-2026-03»",
+        "Tabla 1 (§2), «ACT-RD-2025»",
+        "Tabla 1 (§2), «ACT-RD-2026»",
+        "Tabla 1 (§2), «MCM-PARTIS-001»"
+      ],
+      "id_column": null,
+      "merged_from": 4,
+      "row_check": null,
+      "column_types": {
+        "Código": "texto",
+        "Título": "texto",
+        "Versión": "numero",
+        "Fecha": "fecha",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-07-08",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-07-08",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": null,
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": null,
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": null,
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-04-29",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-02-25",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-06-10",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-02-06",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-04-25",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-06-03",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-03-02",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-04-20",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-02-04",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-04-04",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-04-08",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2024-05-20",
+          "Estado": "sustituido"
+        },
+        {
+          "Versión": 2.1,
+          "Fecha": "2026-02-22",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-02-22",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.1,
+          "Fecha": "2026-03-30",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-04-21",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.1,
+          "Fecha": "2026-03-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-03-10",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-03-29",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-02-17",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-02-04",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-04-20",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-04-02",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-05-26",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-02-15",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-03-19",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-04-23",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-05-16",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 3.0,
+          "Fecha": "2026-03-11",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 4.0,
+          "Fecha": "2026-02-04",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-06-06",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-02-22",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-03-28",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-06-27",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-19",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-06-22",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-28",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-06-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-03-21",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-01-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-07-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-07-14",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-12",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-25",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-06-19",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-15",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-06-11",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-03-23",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.1,
+          "Fecha": "2026-01-15",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.2,
+          "Fecha": "2026-06-05",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.3,
+          "Fecha": "2026-01-16",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-02",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-28",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-01-23",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-02-10",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-02-24",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-01-26",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-03-23",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-05-18",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2025-11-27",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 1.0,
+          "Fecha": "2026-10-22",
+          "Estado": "vigente"
+        },
+        {
+          "Versión": 2.0,
+          "Fecha": "2026-03-31",
+          "Estado": "vigente"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§2",
+      "destino": "LISTA-DOC",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§3",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ACT-RD-2025",
+    "ACT-RD-2026",
+    "ANX-SEC-SUP",
+    "AUD-2026-01",
+    "AUD-2026-02",
+    "AUD-2026-03",
+    "EVR-C2L",
+    "EVR-IAM",
+    "EVR-MDR",
+    "EVR-PRV",
+    "EVR-XIG",
+    "ICD-C2L-OPC",
+    "ICD-MPS-MDR",
+    "ICD-RMG-PRV",
+    "ICD-XIG-EXT",
+    "ISMS-POL",
+    "ISMS-POL-NIMBUS",
+    "IVS-SEC-C2L",
+    "IVS-SEC-IAM",
+    "IVS-SEC-MDR",
+    "IVS-SEC-RMG",
+    "LOG-INC-2025",
+    "LOG-INC-2025-S2",
+    "LOG-INC-2026",
+    "LOG-INC-2026-S1",
+    "MAN-ISMS-001",
+    "MCM-PARTIS",
+    "MCM-PARTIS-001",
+    "POL-SEC-002",
+    "POL-SEC-003",
+    "POL-SEC-004",
+    "POL-SEC-005",
+    "POL-SEC-006",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-022",
+    "PR-SEC-023",
+    "PR-SEC-024",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031",
+    "REG-ACC-2026",
+    "REG-BKP-2026",
+    "REG-CAM-2026",
+    "REG-EXC-2026",
+    "REG-FOR-2026",
+    "REG-KEY-2026",
+    "REG-NOT-2026",
+    "REG-PER-2026",
+    "REG-VUL-2026",
+    "SRS-SEC",
+    "SRS-SEC-C2L",
+    "SRS-SEC-IAM",
+    "SRS-SEC-MDR",
+    "SRS-SEC-MPS",
+    "SRS-SEC-NIMBUS-GCS",
+    "SRS-SEC-OPC",
+    "SRS-SEC-RMG",
+    "SRS-SEC-SLM",
+    "SRS-SEC-SUS",
+    "SRS-SEC-TLM",
+    "SRS-SEC-XIG",
+    "STD-SEC-001",
+    "SUP-SEC-ACME",
+    "SUP-SEC-AER",
+    "SUP-SEC-BOR",
+    "SUP-SEC-DAT",
+    "SUP-SEC-FOR",
+    "SUP-SEC-HAL",
+    "SUP-SEC-KES",
+    "SUP-SEC-TEC",
+    "SUP-SEC-VIG"
+  ],
+  "known_ids": [
+    "EXC-202",
+    "KEY-202",
+    "NOT-2026",
+    "POL-SEC-002",
+    "POL-SEC-003",
+    "POL-SEC-004",
+    "POL-SEC-005",
+    "POL-SEC-006",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-022",
+    "PR-SEC-023",
+    "PR-SEC-024",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Ibarra",
+    "D. Ochoa",
+    "E. Pascual",
+    "H. Salcedo",
+    "L. Zabala",
+    "M. Arroyo",
+    "O. Cifuentes",
+    "P. Domingo",
+    "Q. Echeverría"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

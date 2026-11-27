@@ -1,0 +1,7 @@
+Revisa la matriz de cumplimiento de Part-IS (MCM). Para cada fila comprueba contra el texto normativo dado:
+- que el punto citado (IS.I.OR.xxx(a)...) existe y trata el tema de la fila;
+- que el estado declarado («Cumple»...) tiene evidencia y documento de soporte vigente según LISTA-DOC.
+Mismas reglas anti-falsos positivos y formato JSON que doc_audit.
+Ubicación: el identificador de la fila (p. ej. "IS.I.OR.205(a)") o "Tabla N (§X), «celda»".
+
+{context}

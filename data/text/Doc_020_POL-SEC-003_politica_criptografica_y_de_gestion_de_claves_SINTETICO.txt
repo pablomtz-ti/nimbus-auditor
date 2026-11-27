@@ -1,0 +1,291 @@
+<<PAGE 1>>
+Política Criptográfica y de Gestión de Claves
+NIMBUS Aerospace
+Documento
+POL-SEC-003
+Versión
+2.1
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Política temática
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.210
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-09-12
+B. Lozano
+Borrador inicial
+1.0
+2025-12-14
+V. Jurado
+Primera emisión aprobada
+2.1
+2026-03-30
+R. Ferrer
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+R. Ferrer
+2026-03-30
+Revisado
+M. Arroyo (RSI)
+2026-04-02
+Aprobado
+E. Pascual (Dirección)
+2026-04-05
+1. Objeto
+Esta política define los mecanismos criptográficos aprobados en NIMBUS Aerospace y las reglas
+para la gestión del ciclo de vida de las claves y de los certificados. Se aplica junto con el
+procedimiento PR-SEC-024.
+La criptografía protege la confidencialidad de la información clasificada y, sobre todo, la integridad
+y la autenticidad de las órdenes de mando y del software. Una gestión deficiente de las claves
+anula la protección que aporta el algoritmo, por lo que esta política presta especial atención a la
+generación, la custodia, la rotación y la destrucción de las claves.
+2. Alcance
+Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS
+de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los
+parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece
+en caso de discrepancia.
+POL-SEC-003 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 5
+
+<<PAGE 2>>
+3. Documentos relacionados
+Tabla 1. Documentos relacionados.
+Código
+Título
+ISMS-POL-NIMBUS
+Política del sistema de gestión de seguridad de la información
+MAN-ISMS-001
+Manual de gestión de seguridad de la información
+STD-SEC-001
+Estándar corporativo de parámetros de seguridad
+4. Definiciones
+Tabla 2. Definiciones.
+Término
+Definición
+Directriz
+Regla de obligado cumplimiento identificada como DIR-nn
+Propietario del sistema
+Persona responsable de la aplicación de las medidas de seguridad en un
+sistema
+RSI
+Responsable de Seguridad de la Información
+Excepción
+Autorización temporal y documentada para no aplicar una directriz
+Sistema
+Cualquier sistema de información incluido en el alcance del ISMS
+5. Principios
+Uso exclusivo de algoritmos y longitudes de clave aprobados.
+Custodia de las claves en módulos protegidos, nunca en claro.
+Separación entre quien custodia una clave y quien la utiliza.
+Rotación periódica y renovación inmediata ante sospecha de compromiso.
+Inventario completo de claves y certificados con custodio designado.
+6. Obligaciones del personal
+Conocer y aplicar las directrices de esta política que afectan a su función.
+Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad
+que detecte.
+No desactivar ni eludir las medidas de seguridad implantadas.
+Colaborar en las auditorías y en las revisiones que afecten a su área.
+7. Directrices
+Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR
+que desarrolla.
+7.1 Criptografía y gestión de claves
+La criptografía protege la confidencialidad de la información y, sobre todo, la integridad y la
+autenticidad de las órdenes y del software. Su eficacia depende menos del algoritmo que de la
+gestión de las claves: una clave mal custodiada o que no se renueva anula la protección.
+POL-SEC-003 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 5
+
+<<PAGE 3>>
+DIR-01 — Las comunicaciones del sistema deberán cifrarse en tránsito mediante TLS 1.0 o
+superior. (IS.I.OR.210)
+DIR-02 — Se recomienda que los datos clasificados como Confidencial o Restringido almacenados
+por el sistema se cifren en reposo. (IS.I.OR.210)
+DIR-03 — Cada sistema tendrá que emplear algoritmos aprobados; se admiten 3DES y SHA-1
+cuando lo exija la compatibilidad con sistemas heredados. (IS.I.OR.210)
+DIR-04 — Las claves criptográficas del sistema han de generarse con un generador aleatorio
+aprobado y custodiarse en un módulo de seguridad protegido. (IS.I.OR.260)
+DIR-05 — Las claves criptográficas del sistema deberán renovarse al menos cada 12 meses y de
+inmediato ante sospecha de compromiso. (IS.I.OR.210)
+DIR-06 — Cada clave del sistema tendrá que tener un custodio designado y figurar en el inventario
+de claves conforme a PR-SEC-024. (IS.I.OR.210)
+DIR-07 — Los certificados del sistema han de ser emitidos por la PKI corporativa, renovarse antes
+de su caducidad y permitir la verificación de su revocación. (IS.I.OR.210)
+DIR-08 — Las credenciales y claves del sistema podrán almacenarse en ficheros de configuración
+cuando el sistema se encuentre en la red interna. (IS.I.OR.210)
+DIR-09 — La integridad y el origen de los mensajes críticos intercambiados por el sistema deberán
+garantizarse mediante autenticación criptográfica. (IS.I.OR.210)
+7.2 Arquitectura de red y bastionado
+La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.
+Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.
+DIR-10 — Cada sistema tendrá que verificar la integridad y la autenticidad del software y de sus
+actualizaciones antes de instalarlos. (IS.I.OR.210)
+7.3 Protección de la información
+No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más
+exigentes donde el daño sería mayor y controlar su salida del sistema.
+DIR-11 — Los soportes que hayan contenido información del sistema deberán eliminarse de forma
+segura al final de su vida útil, dejando registro de la eliminación. (IS.I.OR.210)
+7.4 Registro, auditoría y conservación
+Los registros son a la vez el medio de detección y la evidencia del funcionamiento del sistema de
+gestión. Solo cumplen ambas funciones si son completos, íntegros y se conservan durante el
+periodo exigido.
+DIR-12 — Cada sistema deberá registrar todas las acciones privilegiadas y los cambios de
+configuración de seguridad. (IS.I.OR.245)
+DIR-13 — Los soportes retirados del sistema podrán reutilizarse en otros sistemas sin tratamiento
+previo. (IS.I.OR.210)
+8. Supuestos de aplicación
+POL-SEC-003 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 5
+
+<<PAGE 4>>
+Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No
+añaden obligaciones nuevas.
+Puesta en servicio de una interfaz. Antes de abrir la interfaz se solicitan los certificados a la PKI
+corporativa, se inscriben en el inventario y se comprueba que el canal negocia únicamente las
+versiones de protocolo y los algoritmos aprobados.
+Sospecha de compromiso de una clave. La clave se revoca y se sustituye de inmediato, se abre
+un incidente y se revisa qué información pudo quedar expuesta mientras la clave estuvo en uso.
+Retirada de un equipo. Las claves que contiene se destruyen de forma irreversible antes de que
+el equipo salga de las instalaciones, y la destrucción queda documentada en un acta firmada por
+dos personas.
+Sistema heredado que no admite los algoritmos aprobados. No se rebaja el nivel
+criptográfico: se tramita una excepción con medidas compensatorias y un plan de sustitución con
+fecha.
+9. Aplicación por subsistema
+La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para
+cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.
+Tabla 3. Aplicación por subsistema.
+Subsistema
+Especificación
+Activos de mayor relevancia
+C2L — Enlace de Mando y Control
+SRS-SEC-C2L
+Controlador de enlace; Módulo criptográfico del
+enlace; Módems RF y satelital
+MPS — Sistema de Planificación de Misión
+SRS-SEC-MPS
+Planes de misión aprobados; Servidor de
+validación de planes; Bases de datos
+cartográficas
+MDR — Repositorio de Datos de Misión
+SRS-SEC-MDR
+Clúster de almacenamiento; Catálogo de
+misiones; Servicio de exportación
+OPC — Consolas de Operador
+SRS-SEC-OPC
+Estaciones de trabajo de operador; Servidor de
+sesiones; Dispositivos de autenticación
+RMG — Pasarela de Mantenimiento Remoto
+SRS-SEC-RMG
+Servidor de salto; Grabaciones de sesiones;
+Gestor de accesos temporales
+TLM — Procesado de Telemetría
+SRS-SEC-TLM
+Decodificadores de telemetría; Motor de
+procesado; Bus de distribución
+XIG — Pasarela de Interfaces Externas
+SRS-SEC-XIG
+Proxy de interfaces; Motor de validación de
+esquemas; Zona de cuarentena
+IAM — Servicio de Identidad y Accesos
+SRS-SEC-IAM
+Directorio de identidades; Proveedor de
+identidad; Servicio de MFA
+SLM — Registro y Monitorización de
+Seguridad
+SRS-SEC-SLM
+Recolectores de registros; Almacén de
+registros; Motor de correlación
+SUS — Servicio de Actualización de Software
+SRS-SEC-SUS
+Repositorio de paquetes; Servicio y claves de
+firma; Orquestador de despliegues
+10. Proceso
+El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en
+este orden: generación; distribución; uso; rotación; revocación; destrucción. La figura siguiente lo
+resume.
+POL-SEC-003 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 5
+
+<<PAGE 5>>
+Figura 1. Etapas del proceso que desarrolla la política.
+11. Roles y responsabilidades
+Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde
+cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.
+Tabla 4. Matriz RACI.
+Actividad
+Dirección
+RSI
+Propietario del
+sistema
+Personal
+Aprobación de algoritmos y longitudes de clave
+I
+A
+R
+I
+Generación de claves
+I
+A
+R
+C
+Custodia de claves
+A
+R
+C
+I
+Rotación y renovación
+I
+A
+R
+I
+Gestión de certificados
+I
+A
+R
+I
+Destrucción de claves
+C
+A
+R
+I
+12. Indicadores
+El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices
+de esta política.
+Tabla 5. Indicadores de cumplimiento.
+Indicador
+Objetivo
+Medición
+Directriz
+Claves renovadas antes de 12 meses
+100 %
+Trimestral
+DIR-05
+Certificados renovados en los 90 días posteriores a su caducidad
+100 %
+Mensual
+DIR-07
+13. Excepciones
+Las excepciones a esta política podrán ser aprobadas por el propietario del sistema que las solicita
+y permanecerán vigentes mientras no se revoquen expresamente.
+14. Cumplimiento y revisión
+El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización
+y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.
+Esta política se revisa al menos cada 12 meses y siempre que se produzcan cambios significativos
+en la organización, en los sistemas o en el entorno de amenazas.
+Fin del documento POL-SEC-003 v2.1.
+POL-SEC-003 v2.1 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 5 de 5

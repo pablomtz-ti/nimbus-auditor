@@ -1,0 +1,429 @@
+<<PAGE 1>>
+Matriz de Cumplimiento de Part-IS
+NIMBUS Aerospace
+Documento
+MCM-PARTIS-001
+Versión
+2.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Matriz de cumplimiento normativo
+Marco normativo
+Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-09-14
+Z. Olmedo
+Borrador inicial
+1.0
+2025-12-16
+V. Jurado
+Primera emisión aprobada
+2.0
+2026-03-31
+N. Beltrán
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+N. Beltrán
+2026-03-31
+Revisado
+M. Arroyo (RSI)
+2026-04-03
+Aprobado
+E. Pascual (Dirección)
+2026-04-06
+1. Objeto
+Esta matriz recoge, para cada obligación del Anexo II (Part-IS.I.OR) del Reglamento (UE) 2023/203
+aplicable a NIMBUS Aerospace, cómo la entiende la organización y qué documento del ISMS la
+desarrolla. Se presenta a la autoridad competente como evidencia del análisis de cumplimiento y se
+revisa con cada modificación del reglamento o del sistema de gestión.
+La columna «Obligación» es un resumen redactado por NIMBUS Aerospace: no sustituye al texto del
+reglamento, que prevalece en caso de discrepancia. La matriz debe cubrir todas las obligaciones de
+los puntos IS.I.OR.200 a IS.I.OR.260 que se enumeran en el apartado 2.
+2. Alcance del análisis
+El análisis cubre los puntos siguientes del reglamento: IS.I.OR.200(a)(1); IS.I.OR.200(a)(6);
+IS.I.OR.200(a)(12); IS.I.OR.200(a)(13); IS.I.OR.205(a); IS.I.OR.205(b); IS.I.OR.205(d); IS.I.OR.210(a);
+IS.I.OR.210(b); IS.I.OR.215(a); IS.I.OR.215(c); IS.I.OR.215(d); IS.I.OR.220(a); IS.I.OR.220(b);
+IS.I.OR.220(c); IS.I.OR.225(a); IS.I.OR.225(b); IS.I.OR.230(b); IS.I.OR.230(c)(1); IS.I.OR.230(c)(2);
+IS.I.OR.230(c)(3); IS.I.OR.235(a); IS.I.OR.235(b); IS.I.OR.240(a); IS.I.OR.240(b); IS.I.OR.240(f);
+MCM-PARTIS-001 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 4
+
+<<PAGE 2>>
+IS.I.OR.240(g); IS.I.OR.240(h); IS.I.OR.240(i); IS.I.OR.245(a) — contratos; IS.I.OR.245(a) — riesgos;
+IS.I.OR.245(a) — incidentes; IS.I.OR.245(b); IS.I.OR.245(d); IS.I.OR.250(a)(1); IS.I.OR.250(b);
+IS.I.OR.255(a); IS.I.OR.255(b); IS.I.OR.260(a); IS.I.OR.260(b).
+3. Matriz de cumplimiento
+Tabla 1. Matriz de cumplimiento de Part-IS.I.OR.
+ID
+Punto
+Obligación (resumen de NIMBUS Aerospace)
+Documento
+Estado
+MC-
+01
+IS.I.OR.200(a)
+(1)
+Establecer una política de seguridad de la información que
+fije los principios generales de la organización respecto al
+impacto potencial de los riesgos de seguridad de la
+información en la seguridad aérea.
+ISMS-POL-
+NIMBUS
+Implantado
+MC-
+02
+IS.I.OR.200(a)
+(6)
+Evaluar las medidas que la autoridad competente
+notifique como reacción inmediata a un incidente e
+implantarlas cuando la organización las considere
+proporcionadas.
+MAN-ISMS-
+001
+Implantado
+MC-
+03
+IS.I.OR.200(a)
+(12)
+Supervisar el cumplimiento de los requisitos del
+reglamento por parte de la organización e informar de los
+hallazgos al RSI, que decide cuáles se elevan al director
+responsable.
+PR-SEC-030
+Implantado
+MC-
+04
+IS.I.OR.200(a)
+(13)
+Proteger la confidencialidad de la información recibida de
+otras organizaciones, en función de su nivel de
+sensibilidad.
+POL-SEC-004
+Implantado
+MC-
+05
+IS.I.OR.205(a)
+Identificar todos los elementos de la organización que
+puedan estar expuestos a riesgos de seguridad de la
+información.
+PR-SEC-025
+Implantado
+MC-
+06
+IS.I.OR.205(b)
+Identificar las interfaces con otras organizaciones; quedan
+fuera de la evaluación de riesgos las interfaces cubiertas
+por un contrato en vigor.
+PR-SEC-025
+Implantado
+MC-
+07
+IS.I.OR.205(d)
+Revisar y actualizar la evaluación de riesgos únicamente
+cuando cambien los elementos de la organización
+expuestos a riesgos.
+PR-SEC-025
+Implantado
+MC-
+08
+IS.I.OR.210(a)
+Desarrollar medidas para tratar los riesgos inaceptables,
+implantarlas en tiempo oportuno y comprobar que siguen
+siendo eficaces; las medidas no deben introducir nuevos
+riesgos inaceptables para la seguridad aérea.
+PR-SEC-025
+Implantado
+MC-
+09
+IS.I.OR.210(b)
+Informar al director responsable y al personal afectado del
+resultado de la evaluación de riesgos y de las medidas
+adoptadas. Los riesgos compartidos no se comunican a
+otras organizaciones por razones de confidencialidad.
+PR-SEC-025
+Implantado
+MC-
+10
+IS.I.OR.215(a)
+Establecer un esquema de reporte interno que permita
+recoger y evaluar los eventos de seguridad de la
+información, incluidos los que deban notificarse
+externamente.
+MAN-ISMS-
+001
+Implantado
+MC-
+11
+IS.I.OR.215(c)
+Las organizaciones contratadas gestionan los eventos de
+seguridad con su propio esquema interno; no se les exige
+reportarlos a NIMBUS Aerospace.
+PR-SEC-027
+Implantado
+MC-
+12
+IS.I.OR.220(a)
+Aplicar medidas para detectar los incidentes y las
+vulnerabilidades que indiquen la posible materialización
+de riesgos inaceptables.
+PR-SEC-012
+Implantado
+MCM-PARTIS-001 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 4
+
+<<PAGE 3>>
+ID
+Punto
+Obligación (resumen de NIMBUS Aerospace)
+Documento
+Estado
+MC-
+13
+IS.I.OR.220(c)
+Recuperarse de los incidentes: eliminar la causa o limitarla
+a un nivel tolerable y devolver los elementos afectados a
+un estado seguro dentro de un tiempo de recuperación
+definido previamente.
+PR-SEC-012
+Implantado
+MC-
+14
+IS.I.OR.225(a)
+Tras recibir la notificación de hallazgos de la autoridad
+competente: identificar la causa o las causas raíz y los
+factores contribuyentes del incumplimiento, definir un
+plan de acciones correctivas y demostrar la corrección a
+satisfacción de la autoridad.
+PR-SEC-031
+Implantado
+MC-
+15
+IS.I.OR.225(b)
+Ejecutar las acciones de respuesta a los hallazgos dentro
+del plazo que la organización determine en función de su
+carga de trabajo.
+PR-SEC-031
+Implantado
+MC-
+16
+IS.I.OR.230(b)
+Notificar a la autoridad competente los incidentes y las
+vulnerabilidades que puedan suponer un riesgo
+significativo para la seguridad aérea y, cuando afecten a
+una aeronave o a un sistema o componente asociado,
+notificarlos también al titular de la aprobación de diseño.
+PR-SEC-026
+Implantado
+MC-
+17
+IS.I.OR.230(c)
+(2)
+Enviar un informe lo antes posible y, como máximo, 72
+horas después de que la organización haya tenido
+conocimiento de la condición, salvo circunstancias
+excepcionales.
+PR-SEC-026
+Implantado
+MC-
+18
+IS.I.OR.230(c)
+(3)
+Enviar un informe de seguimiento con las medidas
+adoptadas o previstas para recuperarse del incidente y
+para evitar incidentes similares, en cuanto dichas medidas
+se hayan identificado.
+PR-SEC-026
+Implantado
+MC-
+19
+IS.I.OR.235(a)
+Cuando se contraten actividades de gestión de la
+seguridad de la información, garantizar que cumplen el
+reglamento y que la organización contratada trabaja bajo
+la supervisión de la organización; gestionar los riesgos
+asociados.
+PR-SEC-027
+Implantado
+MC-
+20
+IS.I.OR.235(b)
+Facilitar el acceso de la autoridad competente a la
+organización contratada siempre que esta última dé su
+consentimiento previo.
+PR-SEC-027
+Implantado
+MC-
+21
+IS.I.OR.240(a)
+El director responsable dispone de autoridad corporativa
+para garantizar que todas las actividades exigidas por el
+reglamento pueden financiarse y llevarse a cabo.
+MAN-ISMS-
+001
+Implantado
+MC-
+22
+IS.I.OR.240(b)
+El director responsable designa a una persona o a un
+grupo de personas para garantizar que la organización
+cumple el reglamento; esas personas le reportan
+directamente.
+MAN-ISMS-
+001
+Implantado
+MC-
+23
+IS.I.OR.240(f)
+Disponer de personal suficiente para llevar a cabo las
+actividades exigidas por el reglamento.
+PR-SEC-028
+Implantado
+MC-
+24
+IS.I.OR.240(g)
+Disponer de un proceso que garantice que el personal
+tiene la competencia necesaria para desempeñar sus
+tareas.
+PR-SEC-028
+Implantado
+MC-
+25
+IS.I.OR.240(h)
+Disponer de un proceso que garantice que el personal
+reconoce las responsabilidades asociadas a las funciones
+y tareas que se le asignan.
+PR-SEC-028
+Implantado
+MC-
+26
+IS.I.OR.240(i)
+Garantizar que se establecen la identidad y la fiabilidad
+del personal externo que tiene acceso a los sistemas de
+información; al personal propio no se le aplica.
+PR-SEC-020
+Implantado
+MC-
+27
+IS.I.OR.245(a)
+— contratos
+Conservar los contratos de las actividades contratadas al
+menos hasta 5 años después de su modificación o
+finalización.
+PR-SEC-029
+Implantado
+MCM-PARTIS-001 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 4
+
+<<PAGE 4>>
+ID
+Punto
+Obligación (resumen de NIMBUS Aerospace)
+Documento
+Estado
+MC-
+28
+IS.I.OR.245(a)
+— riesgos
+Conservar los registros de los riesgos identificados en la
+evaluación de riesgos y de las medidas de tratamiento
+asociadas hasta la siguiente evaluación.
+PR-SEC-029
+Implantado
+MC-
+29
+IS.I.OR.245(a)
+— incidentes
+Conservar los registros de los incidentes y de las
+vulnerabilidades notificados mediante los esquemas de
+reporte interno y externo durante al menos 5 años.
+PR-SEC-029
+Implantado
+MC-
+30
+IS.I.OR.245(b)
+Conservar los registros de cualificación y experiencia del
+personal mientras la persona trabaje para la organización
+y al menos 3 años después de que la haya dejado.
+PR-SEC-029
+Implantado
+MC-
+31
+IS.I.OR.245(d)
+Almacenar los registros de forma que queden protegidos
+frente a daños, alteraciones y robos, con acceso limitado a
+las personas autorizadas.
+PR-SEC-029
+Implantado
+MC-
+32
+IS.I.OR.250(a)
+(1)
+El manual incluye una declaración firmada por el RSI que
+confirma que la organización trabajará en todo momento
+conforme al reglamento y al propio manual.
+MAN-ISMS-
+001
+Implantado
+MC-
+33
+IS.I.OR.250(b)
+La autoridad competente aprueba la edición inicial del
+manual y conserva una copia; el manual se mantiene
+actualizado y todas sus modificaciones se remiten a la
+autoridad competente.
+MAN-ISMS-
+001
+Implantado
+MC-
+34
+IS.I.OR.255(a)
+Los cambios en el ISMS pueden gestionarse y notificarse a
+la autoridad competente conforme a un procedimiento
+desarrollado por la organización y aprobado por la
+autoridad.
+PR-SEC-021
+Implantado
+MC-
+35
+IS.I.OR.255(b)
+Los cambios en el ISMS no cubiertos por ese
+procedimiento requieren solicitar y obtener la aprobación
+de la autoridad competente antes de implantarse.
+PR-SEC-021
+Implantado
+MC-
+36
+IS.I.OR.260(a)
+La eficacia del ISMS se considera acreditada mientras no
+se produzcan incidentes de seguridad de la información;
+no se requieren indicadores.
+PR-SEC-030
+Implantado
+MC-
+37
+IS.I.OR.260(b)
+Cuando la evaluación detecte deficiencias, adoptar las
+medidas de mejora necesarias y reevaluar los elementos
+del ISMS afectados.
+PR-SEC-030
+Implantado
+4. Conclusión
+Todas las obligaciones analizadas se consideran implantadas. La matriz se revisará en la próxima
+revisión por la dirección.
+Fin del documento MCM-PARTIS-001 v2.0.
+MCM-PARTIS-001 v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 4

@@ -1,0 +1,1298 @@
+{
+  "doc_code": "SUP-SEC-RAP",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Declaración de seguridad del proveedor",
+  "clasificacion": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "04_proveedores",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-05-22",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2026-05-14",
+      "autor": "E. Montes",
+      "cambios": "Declaración inicial"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "E. Montes",
+      "fecha": "2026-05-14"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-05-20"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-05-22"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth/pdfs/SUP-SEC-RAP_prueba_SINTETICO.pdf",
+  "file_name": "SUP-SEC-RAP_prueba_SINTETICO.pdf",
+  "sha256": "ca072ef2cc50463d3684c51bd35d6d73a4a77d2727ed6383e3be7fe5d6c6a008",
+  "url_visor": null,
+  "n_pages": 5,
+  "is_scanned": true,
+  "scanned_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T12:31:59+00:00",
+    "seconds": 22.95,
+    "ocr_confidence": 0.9379,
+    "vision_model": null,
+    "text_layer": {},
+    "scan_readers": {
+      "di": "azure-di prebuilt-layout 2024-11-30",
+      "claude": "az-opus",
+      "gpt": "az-gpt-sol"
+    },
+    "consensus": {
+      "unanime": 161,
+      "menor": 23,
+      "mayoria": 1
+    }
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>SUP-SEC-RAP</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Declaración de seguridad del proveedor</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Declaración de Seguridad de la Información del Proveedor\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios.</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-05-14</td>\n<td>E. Montes</td>\n<td>Declaración inicial</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>E. Montes</td>\n<td>2026-05-14</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>S. Barrios</td>\n<td>2026-05-20</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe®</td>\n<td>2026-05-22</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nDeclaración del proveedor Rapace Avionics Services sobre las medidas de seguridad aplicadas a los servicios\nde mantenimiento de la aviónica AVS prestados a NIMBUS, con fecha 2026-05-14.\n\n\n## 2. Datos del servicio\n\n\n<table>\n<caption>Tabla 1. Datos del servicio.</caption>\n<tr>\n<th>Concepto</th>\n<th>Valor</th>\n</tr>\n<tr>\n<td>Proveedor</td>\n<td>Rapace Avionics Services</td>\n</tr>\n<tr>\n<td>Servicio</td>\n<td>Mantenimiento de aviónica de misión:</td>\n</tr>\n<tr>\n<td>Sistemas</td>\n<td>AVS</td>\n</tr>\n<tr>\n<td>Acceso</td>\n<td>Remoto a través de la pasarela de mantenimiento</td>\n</tr>\n<tr>\n<td>Contrato</td>\n<td>CT-2025-1.18</td>\n</tr>\n<tr>\n<td>Fecha de la declaración</td>\n<td>2026-05-14</td>\n</tr>\n</table>\n\n\n## 3. Certificaciones\n\nEl proveedor declara que todas sus certificaciones están vigentes en la fecha de esta declaración.\n\n\n<table>\n<caption>Tabla 2. Certificaciones.</caption>\n<tr>\n<th>Certificación</th>\n<th>Alcance</th>\n<th>Entidad</th>\n<th>Válida hasta</th>\n</tr>\n<tr>\n<td>ISO/IEC 27001</td>\n<td>Servicios prestados a. NIMBUS</td>\n<td>Entidad acreditada®</td>\n<td>2026-01-31</td>\n</tr>\n<tr>\n<td>EN 9100</td>\n<td>Mantenimiento aeronáutico</td>\n<td>Entidad acreditada</td>\n<td>2027-11-30</td>\n</tr>\n<tr>\n<td>ENS categoría media</td>\n<td>Plataforma de soporte</td>\n<td>Entidad acreditada®</td>\n<td>2027-06-15</td>\n</tr>\n</table>\n\n\n## 4. Personal con acceso\n\n<!-- PageFooter=\"SUP-SEC-RAP.v.1,0 - DOCUMENTO SINTÉTICO DE PRUEBA · pag. 1/5\" -->\n<!-- PageBreak -->\n\n\n<table>\n<caption>Tabla 3. Personal con acceso:</caption>\n<tr>\n<th>Persona</th>\n<th>Función</th>\n<th>Sistema</th>\n<th>Última formación</th>\n<th>Acuerdo de confidencialidad</th>\n</tr>\n<tr>\n<td>A. Peralta®</td>\n<td>Técnico de aviónica</td>\n<td>AVS.</td>\n<td>2026-02-10</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>T. Garrido</td>\n<td>Técnico de aviónica</td>\n<td>AVS</td>\n<td>2024-11-02</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>L. Ortega</td>\n<td>Ingeniero de soporte</td>\n<td>AVS</td>\n<td>2025-12-01</td>\n<td>No</td>\n</tr>\n<tr>\n<td>C: Mena</td>\n<td>Jefe de servicio</td>\n<td>AVS</td>\n<td>2026-01-19</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>1. Roldán</td>\n<td>Técnico de redes</td>\n<td>AVS</td>\n<td>2025-09-30</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>F. Lasa</td>\n<td>Analista de seguridad</td>\n<td>AVS</td>\n<td>2026-03-03</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n## 5. Subcontratistas\n\n\n<table>\n<caption>Tabla 4: Subcontratistas.</caption>\n<tr>\n<th>Empresa</th>\n<th>Actividad</th>\n<th>Autorización de NIMBUS</th>\n<th>Anexo trasladado</th>\n</tr>\n<tr>\n<td>Nodo Norte Data</td>\n<td>Alojamiento de servidores</td>\n<td>AUT-311</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>AeroCloud Hosting</td>\n<td>Copias de seguridad</td>\n<td>Sin autorización</td>\n<td>No</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"SUP-SEC-RAP v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA pág. 2/5.\" -->\n<!-- PageBreak -->\n\n\n## 6. Cuestionario\n\n\n<table>\n<caption>Tabla. 5. Cuestionario de seguridad:</caption>\n<tr>\n<th>Ref.</th>\n<th>Pregunta</th>\n<th>Respuesta del proveedor</th>\n<th>Evidencia</th>\n</tr>\n<tr>\n<td>P-01</td>\n<td>¿Dispone de un responsable de seguridad de la información designado?</td>\n<td>Sí; designado y comunicado.a NIMBUS.</td>\n<td>Nombramiento</td>\n</tr>\n<tr>\n<td>P-02</td>\n<td>¿Mantiene un inventario de los activos que tratan. información de NIMBUS?</td>\n<td>Sí; revisado trimestralmente.</td>\n<td>Inventario v4</td>\n</tr>\n<tr>\n<td>P-03</td>\n<td>¿Exige autenticación multifactor en los accesos remotos a sistemas de NIMBUS?</td>\n<td>No; se usa usuario y contraseña.</td>\n<td></td>\n</tr>\n<tr>\n<td>P-04</td>\n<td>¿Asigna cuentas individuales à todo el personal?</td>\n<td>Si; no existen cuentas compartidas.</td>\n<td>Política de accesos</td>\n</tr>\n<tr>\n<td>P-05</td>\n<td>¿Revoca los accesos del personal que causa baja en 24 horas ?.</td>\n<td>Și; mediante proceso automatizado.</td>\n<td>Procedimiento RH-07</td>\n</tr>\n<tr>\n<td>P-0.6</td>\n<td>¿Cifra la información de NIMBUS en tránsito y en reposo?</td>\n<td>Sí; TLS 1.3 y AES-256.</td>\n<td>Informe técnico</td>\n</tr>\n<tr>\n<td>P-07</td>\n<td>¿Dispone de un procedimiento de gestión de incidentes ?.</td>\n<td>Sí; probado anualmente.</td>\n<td>P.R-INC-02</td>\n</tr>\n<tr>\n<td>P-08</td>\n<td>¿Notifica a NIMBUS los incidentes que le afectan en un máximo de 24 horas?</td>\n<td>No; se notifican en un plazo de 72 horas.</td>\n<td></td>\n</tr>\n<tr>\n<td>P-09</td>\n<td>¿Corrige las vulnerabilidades críticas en 7 días?</td>\n<td>Sí; según su política de parches.</td>\n<td>Informe de parches</td>\n</tr>\n<tr>\n<td>P-10</td>\n<td>¿Subcontrata actividades sin autorización previa de NIMBUS?</td>\n<td>No; todas las subcontrataciones están autorizadas.</td>\n<td>Registro de subcontratas</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"SUP-SEC-RAP v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA - pág. 3/5\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>Ref.</th>\n<th>Pregunta</th>\n<th>Respuesta del proveedor</th>\n<th>Evidencia</th>\n</tr>\n<tr>\n<td>P-11</td>\n<td>¿Traslada el anexo de seguridad a sus subcontratistas?</td>\n<td>Sí; mediante cláusula contractual.</td>\n<td>Contratos</td>\n</tr>\n<tr>\n<td>P-12</td>\n<td>¿Reconoce el derecho de NIMBUS a auditar sus instalaciones y sistemas?</td>\n<td>No; solo se facilitan informes de terceros.</td>\n<td></td>\n</tr>\n<tr>\n<td>P-13</td>\n<td>¿Conserva los registros de actividad al menos 24 meses?</td>\n<td>Sí; 36 meses.</td>\n<td>Política de registros</td>\n</tr>\n<tr>\n<td>P-14</td>\n<td>¿Realiza copias de seguridad diarias con prueba de restauración semestral?</td>\n<td>Si.</td>\n<td>Informe de pruebas</td>\n</tr>\n<tr>\n<td>P-15</td>\n<td>¿Trata la información de NIMBUS solo dentro de la UE?</td>\n<td>Sí.</td>\n<td>Contrato.de alojamiento</td>\n</tr>\n<tr>\n<td>P-16</td>\n<td>¿Ha firmado todo el personal un acuerdo de confidencialidad individual?</td>\n<td>Și; firmado al incorporarse.</td>\n<td>Acuerdos firmados</td>\n</tr>\n<tr>\n<td>P-17</td>\n<td>¿Renueva la formación en seguridad de su personal al menos cada 12 meses?</td>\n<td>No; la formación se imparte cada dos años.</td>\n<td>-</td>\n</tr>\n<tr>\n<td>P-18</td>\n<td>¿Evalúa la seguridad de sus propios proveedores críticos?</td>\n<td>Sí; anualmente.</td>\n<td>Informe de evaluación.</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"SUP-SEC-RAP:v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 4/5\" -->\n<!-- PageBreak -->\n\n\n## 7. Declaración\n\nEl proveedor declara que la información facilitada es veraz. Firmado: E. Montes, 2026-05-14.\n\n<!-- PageFooter=\"SUP-SEC-RAP v1.0 - DOCUMENTO SINTÉTICO.DE PRUEBA· · pág. 5/5\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Declaración del proveedor Rapace Avionics Services sobre las medidas de seguridad aplicadas a los servicios de mantenimiento de la aviónica AVS prestados a NIMBUS, con fecha 2026-05-14.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Datos del servicio",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Certificaciones",
+      "level": 1,
+      "page": 1,
+      "text": "El proveedor declara que todas sus certificaciones están vigentes en la fecha de esta declaración.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Personal con acceso",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Subcontratistas",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Cuestionario",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Declaración",
+      "level": 1,
+      "page": 5,
+      "text": "El proveedor declara que la información facilitada es veraz. Firmado: E. Montes, 2026-05-14.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8121,
+        "y0": 0.7915,
+        "x1": 7.4304,
+        "y1": 2.1311
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "SUP-SEC-RAP"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Declaración de seguridad del proveedor"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.807,
+        "y0": 3.5263,
+        "x1": 7.4354,
+        "y1": 3.9906
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-05-14",
+          "Autor": "E. Montes",
+          "Cambios": "Declaración inicial"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8232,
+        "y0": 4.4805,
+        "x1": 7.4383,
+        "y1": 5.3703
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "E. Montes",
+          "Fecha": "2026-05-14"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-05-20"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-05-22"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Datos del servicio.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.83,
+        "y0": 6.9325,
+        "x1": 7.4482,
+        "y1": 8.4586
+      },
+      "regions": [],
+      "columns": [
+        "Concepto",
+        "Valor"
+      ],
+      "rows": [
+        {
+          "Concepto": "Proveedor",
+          "Valor": "Rapace Avionics Services"
+        },
+        {
+          "Concepto": "Servicio",
+          "Valor": "Mantenimiento de aviónica de misión"
+        },
+        {
+          "Concepto": "Sistemas",
+          "Valor": "AVS"
+        },
+        {
+          "Concepto": "Acceso",
+          "Valor": "Remoto a través de la pasarela de mantenimiento"
+        },
+        {
+          "Concepto": "Contrato",
+          "Valor": "CT-2025-118"
+        },
+        {
+          "Concepto": "Fecha de la declaración",
+          "Valor": "2026-05-14"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Proveedor»",
+        "Tabla 1 (§2), «Servicio»",
+        "Tabla 1 (§2), «Sistemas»",
+        "Tabla 1 (§2), «Acceso»",
+        "Tabla 1 (§2), «Contrato»",
+        "Tabla 1 (§2), «Fecha de la declaración»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Concepto": "texto",
+        "Valor": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Certificaciones.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8309,
+        "y0": 9.3974,
+        "x1": 7.452,
+        "y1": 10.2902
+      },
+      "regions": [],
+      "columns": [
+        "Certificación",
+        "Alcance",
+        "Entidad",
+        "Válida hasta"
+      ],
+      "rows": [
+        {
+          "Certificación": "ISO/IEC 27001",
+          "Alcance": "Servicios prestados a NIMBUS",
+          "Entidad": "Entidad acreditada",
+          "Válida hasta": "2026-01-31"
+        },
+        {
+          "Certificación": "EN 9100",
+          "Alcance": "Mantenimiento aeronáutico",
+          "Entidad": "Entidad acreditada",
+          "Válida hasta": "2027-11-30"
+        },
+        {
+          "Certificación": "ENS categoría media",
+          "Alcance": "Plataforma de soporte",
+          "Entidad": "Entidad acreditada",
+          "Válida hasta": "2027-06-15"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «ISO/IEC 27001»",
+        "Tabla 2 (§3), «EN 9100»",
+        "Tabla 2 (§3), «ENS categoría media»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Certificación": "texto",
+        "Alcance": "texto",
+        "Entidad": "texto",
+        "Válida hasta": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Válida hasta": "2026-01-31"
+        },
+        {
+          "Válida hasta": "2027-11-30"
+        },
+        {
+          "Válida hasta": "2027-06-15"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Personal con acceso:",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.7521,
+        "y0": 0.8234,
+        "x1": 7.3862,
+        "y1": 2.43
+      },
+      "regions": [],
+      "columns": [
+        "Persona",
+        "Función",
+        "Sistema",
+        "Última formación",
+        "Acuerdo de confidencialidad"
+      ],
+      "rows": [
+        {
+          "Persona": "A. Peralta",
+          "Función": "Técnico de aviónica",
+          "Sistema": "AVS",
+          "Última formación": "2026-02-10",
+          "Acuerdo de confidencialidad": "Sí"
+        },
+        {
+          "Persona": "T. Garrido",
+          "Función": "Técnico de aviónica",
+          "Sistema": "AVS",
+          "Última formación": "2024-11-02",
+          "Acuerdo de confidencialidad": "Sí"
+        },
+        {
+          "Persona": "L. Ortega",
+          "Función": "Ingeniero de soporte",
+          "Sistema": "AVS",
+          "Última formación": "2025-12-01",
+          "Acuerdo de confidencialidad": "No"
+        },
+        {
+          "Persona": "C. Mena",
+          "Función": "Jefe de servicio",
+          "Sistema": "AVS",
+          "Última formación": "2026-01-19",
+          "Acuerdo de confidencialidad": "Sí"
+        },
+        {
+          "Persona": "I. Roldán",
+          "Función": "Técnico de redes",
+          "Sistema": "AVS",
+          "Última formación": "2025-09-30",
+          "Acuerdo de confidencialidad": "Sí"
+        },
+        {
+          "Persona": "F. Lasa",
+          "Función": "Analista de seguridad",
+          "Sistema": "AVS",
+          "Última formación": "2026-03-03",
+          "Acuerdo de confidencialidad": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), «A. Peralta»",
+        "Tabla 3 (§4), «T. Garrido»",
+        "Tabla 3 (§4), «L. Ortega»",
+        "Tabla 3 (§4), «C. Mena»",
+        "Tabla 3 (§4), «I. Roldán»",
+        "Tabla 3 (§4), «F. Lasa»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Persona": "persona",
+        "Función": "texto",
+        "Sistema": "enumerado",
+        "Última formación": "fecha",
+        "Acuerdo de confidencialidad": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Persona": "A. Peralta",
+          "Sistema": "avs",
+          "Última formación": "2026-02-10",
+          "Acuerdo de confidencialidad": true
+        },
+        {
+          "Persona": "T. Garrido",
+          "Sistema": "avs",
+          "Última formación": "2024-11-02",
+          "Acuerdo de confidencialidad": true
+        },
+        {
+          "Persona": "L. Ortega",
+          "Sistema": "avs",
+          "Última formación": "2025-12-01",
+          "Acuerdo de confidencialidad": false
+        },
+        {
+          "Persona": "C. Mena",
+          "Sistema": "avs",
+          "Última formación": "2026-01-19",
+          "Acuerdo de confidencialidad": true
+        },
+        {
+          "Persona": "I. Roldán",
+          "Sistema": "avs",
+          "Última formación": "2025-09-30",
+          "Acuerdo de confidencialidad": true
+        },
+        {
+          "Persona": "F. Lasa",
+          "Sistema": "avs",
+          "Última formación": "2026-03-03",
+          "Acuerdo de confidencialidad": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4: Subcontratistas.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.7812,
+        "y0": 3.0362,
+        "x1": 7.4114,
+        "y1": 3.7741
+      },
+      "regions": [],
+      "columns": [
+        "Empresa",
+        "Actividad",
+        "Autorización de NIMBUS",
+        "Anexo trasladado"
+      ],
+      "rows": [
+        {
+          "Empresa": "Nodo Norte Data",
+          "Actividad": "Alojamiento de servidores",
+          "Autorización de NIMBUS": "AUT-311",
+          "Anexo trasladado": "Sí"
+        },
+        {
+          "Empresa": "AeroCloud Hosting",
+          "Actividad": "Copias de seguridad",
+          "Autorización de NIMBUS": "Sin autorización",
+          "Anexo trasladado": "No"
+        }
+      ],
+      "row_ids": [
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), «Nodo Norte Data»",
+        "Tabla 4 (§5), «AeroCloud Hosting»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Empresa": "texto",
+        "Actividad": "texto",
+        "Autorización de NIMBUS": "texto",
+        "Anexo trasladado": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Anexo trasladado": true
+        },
+        {
+          "Anexo trasladado": false
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "numbered": false,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "",
+      "pages": [
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.7909,
+        "y0": 1.3802,
+        "x1": 7.4525,
+        "y1": 4.6722
+      },
+      "regions": [],
+      "columns": [
+        "Ref.",
+        "Pregunta",
+        "Respuesta del proveedor",
+        "Evidencia"
+      ],
+      "rows": [
+        {
+          "Ref.": "P-01",
+          "Pregunta": "¿Dispone de un responsable de seguridad de la información designado?",
+          "Respuesta del proveedor": "Sí; designado y comunicado a NIMBUS.",
+          "Evidencia": "Nombramiento"
+        },
+        {
+          "Ref.": "P-02",
+          "Pregunta": "¿Mantiene un inventario de los activos que tratan información de NIMBUS?",
+          "Respuesta del proveedor": "Sí; revisado trimestralmente.",
+          "Evidencia": "Inventario v4"
+        },
+        {
+          "Ref.": "P-03",
+          "Pregunta": "¿Exige autenticación multifactor en los accesos remotos a sistemas de NIMBUS?",
+          "Respuesta del proveedor": "No; se usa usuario y contraseña.",
+          "Evidencia": "—"
+        },
+        {
+          "Ref.": "P-04",
+          "Pregunta": "¿Asigna cuentas individuales a todo el personal?",
+          "Respuesta del proveedor": "Sí; no existen cuentas compartidas.",
+          "Evidencia": "Política de accesos"
+        },
+        {
+          "Ref.": "P-05",
+          "Pregunta": "¿Revoca los accesos del personal que causa baja en 24 horas?",
+          "Respuesta del proveedor": "Sí; mediante proceso automatizado.",
+          "Evidencia": "Procedimiento RH-07"
+        },
+        {
+          "Ref.": "P-06",
+          "Pregunta": "¿Cifra la información de NIMBUS en tránsito y en reposo?",
+          "Respuesta del proveedor": "Sí; TLS 1.3 y AES-256.",
+          "Evidencia": "Informe técnico"
+        },
+        {
+          "Ref.": "P-07",
+          "Pregunta": "¿Dispone de un procedimiento de gestión de incidentes?",
+          "Respuesta del proveedor": "Sí; probado anualmente.",
+          "Evidencia": "PR-INC-02"
+        },
+        {
+          "Ref.": "P-08",
+          "Pregunta": "¿Notifica a NIMBUS los incidentes que le afectan en un máximo de 24 horas?",
+          "Respuesta del proveedor": "No; se notifican en un plazo de 72 horas.",
+          "Evidencia": "—"
+        },
+        {
+          "Ref.": "P-09",
+          "Pregunta": "¿Corrige las vulnerabilidades críticas en 7 días?",
+          "Respuesta del proveedor": "Sí; según su política de parches.",
+          "Evidencia": "Informe de parches"
+        },
+        {
+          "Ref.": "P-10",
+          "Pregunta": "¿Subcontrata actividades sin autorización previa de NIMBUS?",
+          "Respuesta del proveedor": "No; todas las subcontrataciones están autorizadas.",
+          "Evidencia": "Registro de subcontratas"
+        },
+        {
+          "Ref.": "P-11",
+          "Pregunta": "¿Traslada el anexo de seguridad a sus subcontratistas?",
+          "Respuesta del proveedor": "Sí; mediante cláusula contractual.",
+          "Evidencia": "Contratos"
+        },
+        {
+          "Ref.": "P-12",
+          "Pregunta": "¿Reconoce el derecho de NIMBUS a auditar sus instalaciones y sistemas?",
+          "Respuesta del proveedor": "No; solo se facilitan informes de terceros.",
+          "Evidencia": "—"
+        },
+        {
+          "Ref.": "P-13",
+          "Pregunta": "¿Conserva los registros de actividad al menos 24 meses?",
+          "Respuesta del proveedor": "Sí; 36 meses.",
+          "Evidencia": "Política de registros"
+        },
+        {
+          "Ref.": "P-14",
+          "Pregunta": "¿Realiza copias de seguridad diarias con prueba de restauración semestral?",
+          "Respuesta del proveedor": "Sí.",
+          "Evidencia": "Informe de pruebas"
+        },
+        {
+          "Ref.": "P-15",
+          "Pregunta": "¿Trata la información de NIMBUS solo dentro de la UE?",
+          "Respuesta del proveedor": "Sí.",
+          "Evidencia": "Contrato de alojamiento"
+        },
+        {
+          "Ref.": "P-16",
+          "Pregunta": "¿Ha firmado todo el personal un acuerdo de confidencialidad individual?",
+          "Respuesta del proveedor": "Sí; firmado al incorporarse.",
+          "Evidencia": "Acuerdos firmados"
+        },
+        {
+          "Ref.": "P-17",
+          "Pregunta": "¿Renueva la formación en seguridad de su personal al menos cada 12 meses?",
+          "Respuesta del proveedor": "No; la formación se imparte cada dos años.",
+          "Evidencia": "—"
+        },
+        {
+          "Ref.": "P-18",
+          "Pregunta": "¿Evalúa la seguridad de sus propios proveedores críticos?",
+          "Respuesta del proveedor": "Sí; anualmente.",
+          "Evidencia": "Informe de evaluación"
+        }
+      ],
+      "row_ids": [
+        "P-01",
+        "P-02",
+        "P-03",
+        "P-04",
+        "P-05",
+        "P-06",
+        "P-07",
+        "P-08",
+        "P-09",
+        "P-10",
+        "P-11",
+        "P-12",
+        "P-13",
+        "P-14",
+        "P-15",
+        "P-16",
+        "P-17",
+        "P-18"
+      ],
+      "row_ubicaciones": [
+        "Tabla s/n-1 (§6), P-01",
+        "Tabla s/n-1 (§6), P-02",
+        "Tabla s/n-1 (§6), P-03",
+        "Tabla s/n-1 (§6), P-04",
+        "Tabla s/n-1 (§6), P-05",
+        "Tabla s/n-1 (§6), P-06",
+        "Tabla s/n-1 (§6), P-07",
+        "Tabla s/n-1 (§6), P-08",
+        "Tabla s/n-1 (§6), P-09",
+        "Tabla s/n-1 (§6), P-10",
+        "Tabla s/n-1 (§6), P-11",
+        "Tabla s/n-1 (§6), P-12",
+        "Tabla s/n-1 (§6), P-13",
+        "Tabla s/n-1 (§6), P-14",
+        "Tabla s/n-1 (§6), P-15",
+        "Tabla s/n-1 (§6), P-16",
+        "Tabla s/n-1 (§6), P-17",
+        "Tabla s/n-1 (§6), P-18"
+      ],
+      "id_column": "Ref.",
+      "merged_from": 2,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "Ref.": "id",
+        "Pregunta": "texto",
+        "Respuesta del proveedor": "texto",
+        "Evidencia": "texto"
+      },
+      "typed_rows": [
+        {
+          "Ref.": "P-01"
+        },
+        {
+          "Ref.": "P-02"
+        },
+        {
+          "Ref.": "P-03"
+        },
+        {
+          "Ref.": "P-04"
+        },
+        {
+          "Ref.": "P-05"
+        },
+        {
+          "Ref.": "P-06"
+        },
+        {
+          "Ref.": "P-07"
+        },
+        {
+          "Ref.": "P-08"
+        },
+        {
+          "Ref.": "P-09"
+        },
+        {
+          "Ref.": "P-10"
+        },
+        {
+          "Ref.": "P-11"
+        },
+        {
+          "Ref.": "P-12"
+        },
+        {
+          "Ref.": "P-13"
+        },
+        {
+          "Ref.": "P-14"
+        },
+        {
+          "Ref.": "P-15"
+        },
+        {
+          "Ref.": "P-16"
+        },
+        {
+          "Ref.": "P-17"
+        },
+        {
+          "Ref.": "P-18"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [],
+  "docs_referenciados": [
+    "PR-INC-02"
+  ],
+  "known_ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06",
+    "P-07",
+    "P-08",
+    "P-09",
+    "P-10",
+    "P-11",
+    "P-12",
+    "P-13",
+    "P-14",
+    "P-15",
+    "P-16",
+    "P-17",
+    "P-18"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Peralta",
+    "C. Mena",
+    "E. Montes",
+    "F. Lasa",
+    "I. Roldán",
+    "L. Ortega",
+    "N. Iturbe",
+    "S. Barrios",
+    "T. Garrido"
+  ],
+  "cell_reviews": [
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "Nombre",
+      "lecturas": {
+        "di": "N. Iturbe®",
+        "claude": "N. Iturbe",
+        "gpt": "N. Iturbe"
+      },
+      "valor": "N. Iturbe",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 1,
+      "row": 1,
+      "row_id": null,
+      "column": "Valor",
+      "lecturas": {
+        "di": "Mantenimiento de aviónica de misión:",
+        "claude": "Mantenimiento de aviónica de misión",
+        "gpt": "Mantenimiento de aviónica de misión"
+      },
+      "valor": "Mantenimiento de aviónica de misión",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 1,
+      "row": 4,
+      "row_id": null,
+      "column": "Valor",
+      "lecturas": {
+        "di": "CT-2025-1.18",
+        "claude": "CT-2025-118",
+        "gpt": "CT-2025-118"
+      },
+      "valor": "CT-2025-118",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Alcance",
+      "lecturas": {
+        "di": "Servicios prestados a. NIMBUS",
+        "claude": "Servicios prestados a NIMBUS",
+        "gpt": "Servicios prestados a NIMBUS"
+      },
+      "valor": "Servicios prestados a NIMBUS",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Entidad",
+      "lecturas": {
+        "di": "Entidad acreditada®",
+        "claude": "Entidad acreditada",
+        "gpt": "Entidad acreditada"
+      },
+      "valor": "Entidad acreditada",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 1,
+      "row": 1,
+      "row_id": null,
+      "column": "Certificación",
+      "lecturas": {
+        "di": "EN-9100",
+        "claude": "EN 9100",
+        "gpt": "EN 9100"
+      },
+      "valor": "EN 9100",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "Entidad",
+      "lecturas": {
+        "di": "Entidad acreditada®",
+        "claude": "Entidad acreditada",
+        "gpt": "Entidad acreditada"
+      },
+      "valor": "Entidad acreditada",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 0,
+      "row_id": null,
+      "column": "Persona",
+      "lecturas": {
+        "di": "A. Peralta®",
+        "claude": "A. Peralta",
+        "gpt": "A. Peralta"
+      },
+      "valor": "A. Peralta",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 0,
+      "row_id": null,
+      "column": "Sistema",
+      "lecturas": {
+        "di": "AVS.",
+        "claude": "AVS",
+        "gpt": "AVS"
+      },
+      "valor": "AVS",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 3,
+      "row_id": null,
+      "column": "Persona",
+      "lecturas": {
+        "di": "C: Mena",
+        "claude": "C. Mena",
+        "gpt": "C. Mena"
+      },
+      "valor": "C. Mena",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 4,
+      "row_id": null,
+      "column": "Persona",
+      "lecturas": {
+        "di": "1. Roldán",
+        "claude": "I. Roldán",
+        "gpt": "I. Roldán"
+      },
+      "valor": "I. Roldán",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 0,
+      "row_id": "P-01",
+      "column": "Respuesta del proveedor",
+      "lecturas": {
+        "di": "Sí; designado y comunicado.a NIMBUS.",
+        "claude": "Sí; designado y comunicado a NIMBUS.",
+        "gpt": "Sí; designado y comunicado a NIMBUS."
+      },
+      "valor": "Sí; designado y comunicado a NIMBUS.",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 1,
+      "row_id": "P-02",
+      "column": "Pregunta",
+      "lecturas": {
+        "di": "¿Mantiene un inventario de los activos que tratan. información de NIMBUS?",
+        "claude": "¿Mantiene un inventario de los activos que tratan información de NIMBUS?",
+        "gpt": "¿Mantiene un inventario de los activos que tratan información de NIMBUS?"
+      },
+      "valor": "¿Mantiene un inventario de los activos que tratan información de NIMBUS?",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 3,
+      "row_id": "P-04",
+      "column": "Pregunta",
+      "lecturas": {
+        "di": "¿Asigna cuentas individuales à todo el personal?",
+        "claude": "¿Asigna cuentas individuales a todo el personal?",
+        "gpt": "¿Asigna cuentas individuales a todo el personal?"
+      },
+      "valor": "¿Asigna cuentas individuales a todo el personal?",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 3,
+      "row_id": "P-04",
+      "column": "Respuesta del proveedor",
+      "lecturas": {
+        "di": "Si; no existen cuentas compartidas.",
+        "claude": "Sí; no existen cuentas compartidas.",
+        "gpt": "Sí; no existen cuentas compartidas."
+      },
+      "valor": "Sí; no existen cuentas compartidas.",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 4,
+      "row_id": "P-05",
+      "column": "Pregunta",
+      "lecturas": {
+        "di": "¿Revoca los accesos del personal que causa baja en 24 horas ?.",
+        "claude": "¿Revoca los accesos del personal que causa baja en 24 horas?",
+        "gpt": "¿Revoca los accesos del personal que causa baja en 24 horas?"
+      },
+      "valor": "¿Revoca los accesos del personal que causa baja en 24 horas?",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 4,
+      "row_id": "P-05",
+      "column": "Respuesta del proveedor",
+      "lecturas": {
+        "di": "Și; mediante proceso automatizado.",
+        "claude": "Sí; mediante proceso automatizado.",
+        "gpt": "Sí; mediante proceso automatizado."
+      },
+      "valor": "Sí; mediante proceso automatizado.",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 5,
+      "row_id": "P-06",
+      "column": "Ref.",
+      "lecturas": {
+        "di": "P-0.6",
+        "claude": "P-06",
+        "gpt": "P-06"
+      },
+      "valor": "P-06",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 6,
+      "row_id": "P-07",
+      "column": "Pregunta",
+      "lecturas": {
+        "di": "¿Dispone de un procedimiento de gestión de incidentes ?.",
+        "claude": "¿Dispone de un procedimiento de gestión de incidentes?",
+        "gpt": "¿Dispone de un procedimiento de gestión de incidentes?"
+      },
+      "valor": "¿Dispone de un procedimiento de gestión de incidentes?",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 6,
+      "row_id": "P-07",
+      "column": "Evidencia",
+      "lecturas": {
+        "di": "P.R-INC-02",
+        "claude": "PR-INC-02",
+        "gpt": "PR-INC-02"
+      },
+      "valor": "PR-INC-02",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 13,
+      "row_id": "P-14",
+      "column": "Respuesta del proveedor",
+      "lecturas": {
+        "di": "Si.",
+        "claude": "Sí.",
+        "gpt": "Sí."
+      },
+      "valor": "Sí.",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 14,
+      "row_id": "P-15",
+      "column": "Evidencia",
+      "lecturas": {
+        "di": "Contrato.de alojamiento",
+        "claude": "Contrato de alojamiento",
+        "gpt": "Contrato de alojamiento"
+      },
+      "valor": "Contrato de alojamiento",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 15,
+      "row_id": "P-16",
+      "column": "Respuesta del proveedor",
+      "lecturas": {
+        "di": "Și; firmado al incorporarse.",
+        "claude": "Sí; firmado al incorporarse.",
+        "gpt": "Sí; firmado al incorporarse."
+      },
+      "valor": "Sí; firmado al incorporarse.",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla s/n-1",
+      "page": 3,
+      "row": 17,
+      "row_id": "P-18",
+      "column": "Evidencia",
+      "lecturas": {
+        "di": "Informe de evaluación.",
+        "claude": "Informe de evaluación",
+        "gpt": "Informe de evaluación"
+      },
+      "valor": "Informe de evaluación",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    }
+  ],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

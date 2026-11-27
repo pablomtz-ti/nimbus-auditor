@@ -1,0 +1,1720 @@
+{
+  "doc_code": "PR-SEC-021",
+  "doc_code_source": "portada",
+  "title": "Procedimiento de Gestión de Cambios NIMBUS Aerospace",
+  "subtitle": "",
+  "version": "2.0",
+  "tipo_documento": "Procedimiento",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.255",
+  "clausulas_declaradas": [
+    "IS.I.OR.255"
+  ],
+  "family": "03_procedimientos",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-02-23",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-08-02",
+      "autor": "Q. Echeverría",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-11-09",
+      "autor": "Z. Olmedo",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2026-02-17",
+      "autor": "G. Rivas",
+      "cambios": "Revisión tras auditoría interna"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "G. Rivas",
+      "fecha": "2026-02-17"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-02-20"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-02-23"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/03_procedimientos/Doc_025_PR-SEC-021_procedimiento_de_gestion_de_cambios_SINTETICO.pdf",
+  "file_name": "Doc_025_PR-SEC-021_procedimiento_de_gestion_de_cambios_SINTETICO.pdf",
+  "sha256": "a2acfda9bb2abb6e9daff02f7ec0f68c6e3163bab2ef82f18842631bd3fb78f6",
+  "url_visor": null,
+  "n_pages": 9,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:27+00:00",
+    "seconds": 2.99,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 733,
+      "cambiados": 4,
+      "sin_palabras": 9
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Procedimiento de Gestión de Cambios NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>PR-SEC-021</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Procedimiento</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.255</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-08-02</td>\n<td>Q. Echeverría</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-11-09</td>\n<td>Z. Olmedo</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2026-02-17</td>\n<td>G. Rivas</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>G. Rivas</td>\n<td>2026-02-17</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-02-20</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-02-23</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste procedimiento regula la solicitud, evaluación, aprobación, implantación y verificación de los\ncambios en los sistemas y en el propio ISMS.\n\nTodo cambio puede degradar una medida de seguridad existente. Por ello ningún cambio se\nimplanta sin haber evaluado antes su impacto en la seguridad de la información y sin la aprobación\nde una persona distinta de quien lo solicita.\n\n\n## 2. Alcance\n\nEste procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS\nAerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que\ndescribe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en\ncaso de discrepancia.\n\n\n## 3. Documentos de referencia\n\n<!-- PageNumber=\"Página 1 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<caption>Tabla 1. Documentos de referencia.</caption>\n<tr>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>Reglamento (UE) 2023/203</td>\n<td>Part-IS.I.OR.255</td>\n</tr>\n<tr>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política del sistema de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>MAN-ISMS-001</td>\n<td>Manual de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad, versión 3.0</td>\n</tr>\n<tr>\n<td>LISTA-DOC</td>\n<td>Lista maestra de documentos del ISMS</td>\n</tr>\n<tr>\n<td>PR-SEC-029</td>\n<td>Procedimiento de control de registros</td>\n</tr>\n</table>\n\n\n## 4. Definiciones\n\n\n<table>\n<caption>Tabla 2. Definiciones.</caption>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>Actividad</td>\n<td>Cada uno de los pasos numerados del capítulo de desarrollo</td>\n</tr>\n<tr>\n<td>Plazo</td>\n<td>Tiempo máximo para completar una actividad, contado desde el fin de la anterior salvo indicación expresa</td>\n</tr>\n<tr>\n<td>Registro</td>\n<td>Evidencia documental de que una actividad se ha realizado</td>\n</tr>\n<tr>\n<td>Propietario del sistema</td>\n<td>Persona responsable de la aplicación de las medidas de seguridad en un sistema</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>Responsable de Seguridad de la Información</td>\n</tr>\n<tr>\n<td>Autoridad competente</td>\n<td>Autoridad de supervisión designada conforme al Reglamento (UE) 2023/203</td>\n</tr>\n</table>\n\n\n## 5. Criterios generales\n\n· Todas las actividades se registran en la herramienta corporativa correspondiente; no se\nadmiten registros en soportes personales.\n\n· Los plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al\nRSI antes de su vencimiento.\n\n· Las situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este\nprocedimiento.\n\n· Quien ejecuta una actividad no verifica ni aprueba su propio trabajo.\n\n· Las desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.\n\n\n## 6. Roles\n\n\n<table>\n<caption>Tabla 3. Roles que intervienen.</caption>\n<tr>\n<th>Rol</th>\n<th>Actividades a su cargo</th>\n</tr>\n<tr>\n<td>Solicitante</td>\n<td>solicitud de cambio</td>\n</tr>\n<tr>\n<td>Gestor de cambios</td>\n<td>clasificación; verificación posterior; cierre</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>evaluación del impacto en la seguridad</td>\n</tr>\n<tr>\n<td>Administrador del sistema</td>\n<td>plan de pruebas y de marcha atrás; implantación; pruebas en entorno no operativo</td>\n</tr>\n<tr>\n<td>Comité de cambios</td>\n<td>aprobación; revisión de cambios de emergencia</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 7. Desarrollo\n\nLa tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado.\nCada actividad se describe a continuación de la tabla.\n\n\n<table>\n<caption>Tabla 4. Actividades del procedimiento.</caption>\n<tr>\n<th>N.º</th>\n<th>Actividad</th>\n<th>Responsable</th>\n<th>Plazo</th>\n<th>Registro</th>\n</tr>\n<tr>\n<td>1</td>\n<td>Solicitud de cambio</td>\n<td>Solicitante</td>\n<td>—</td>\n<td>Solicitud de cambio (RFC)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Clasificación</td>\n<td>Gestor de cambios</td>\n<td>2 días laborables</td>\n<td>RFC clasificada</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Evaluación del impacto en la seguridad</td>\n<td>RSI</td>\n<td>5 días laborables</td>\n<td>Informe de impacto</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Plan de pruebas y de marcha atrás (opcional)</td>\n<td>Administrador del sistema</td>\n<td>—</td>\n<td>Plan de pruebas y marcha atrás</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Aprobación</td>\n<td>Comité de cambios</td>\n<td>Siguiente sesión semanal</td>\n<td>Acta del comité</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Implantación</td>\n<td>Administrador del sistema</td>\n<td>En la ventana aprobada</td>\n<td>Registro de implantación</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Pruebas en entorno no operativo</td>\n<td>Administrador del sistema</td>\n<td>—</td>\n<td>Informe de pruebas</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Verificación posterior</td>\n<td>Gestor de cambios</td>\n<td>5 días laborables</td>\n<td>Verificación posterior</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Revisión de cambios de emergencia</td>\n<td>Comité de cambios</td>\n<td>30 días</td>\n<td>Acta de revisión retrospectiva</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Cierre</td>\n<td>Gestor de cambios</td>\n<td>—</td>\n<td>RFC cerrada</td>\n</tr>\n</table>\n\n\n### 7.1 Solicitud de cambio\n\nEl solicitante registra la solicitud con la descripción del cambio, su justificación y los sistemas\nafectados.\n\nLa actividad se da por finalizada cuando el registro «Solicitud de cambio (RFC)» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Solicitante. Registro: Solicitud de cambio (RFC).\n\n· Evidencia: registro «Solicitud de cambio (RFC)», disponible para la actividad siguiente y para\nlas auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.2 Clasificación\n\nEl gestor de cambios clasifica el cambio como normal, mayor o de emergencia, y determina si\nafecta al ISMS.\n\nLa actividad se da por finalizada cuando el registro «RFC clasificada» está completo y archivado. Si\nno puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del\nvencimiento y la desviación queda registrada.\n\nResponsable: Gestor de cambios. Registro: RFC clasificada.\n\n· Evidencia: registro «RFC clasificada», disponible para la actividad siguiente y para las\nauditorías.\n\n<!-- PageNumber=\"Página 3 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.3 Evaluación del impacto en la seguridad\n\nEl RSI evalúa el impacto del cambio sobre las medidas de seguridad y sobre la evaluación de\nriesgos. La evaluación es siempre previa a la implantación.\n\nLa actividad se da por finalizada cuando el registro «Informe de impacto» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: RSI. Registro: Informe de impacto.\n\n· Evidencia: registro «Informe de impacto», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.4 Plan de pruebas y de marcha atrás\n\nEsta actividad es opcional y se realiza cuando la disponibilidad de recursos lo permite. Se define\ncómo se probará el cambio y cómo se volverá al estado anterior si falla.\n\nLa actividad se da por finalizada cuando el registro «Plan de pruebas y marcha atrás» está completo\ny archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Administrador del sistema. Registro: Plan de pruebas y marcha atrás.\n\n· Evidencia: registro «Plan de pruebas y marcha atrás», disponible para la actividad siguiente y\npara las auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.5 Aprobación\n\nEl cambio es aprobado por el comité de cambios a la vista del informe de impacto. Ningún miembro\npuede aprobar un cambio que haya solicitado.\n\nLa actividad se da por finalizada cuando el registro «Acta del comité» está completo y archivado. Si\nno puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del\nvencimiento y la desviación queda registrada.\n\nResponsable: Comité de cambios. Registro: Acta del comité.\n\n· Evidencia: registro «Acta del comité», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.6 Implantación\n\nEl cambio se despliega en la ventana aprobada, a través del servicio de actualización cuando se\ntrata de software.\n\nLa actividad se da por finalizada cuando el registro «Registro de implantación» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Administrador del sistema. Registro: Registro de implantación.\n\n<!-- PageNumber=\"Página 4 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n· Evidencia: registro «Registro de implantación», disponible para la actividad siguiente y para\nlas auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.7 Pruebas en entorno no operativo\n\nEl cambio se prueba en preproducción conforme al plan. Solo los cambios con pruebas satisfactorias\npasan a implantación.\n\nLa actividad se da por finalizada cuando el registro «Informe de pruebas» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Administrador del sistema. Registro: Informe de pruebas.\n\n· Evidencia: registro «Informe de pruebas», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.8 Verificación posterior\n\nSe comprueba que el cambio ha producido el resultado esperado y que las medidas de seguridad\nsiguen operativas.\n\nLa actividad se da por finalizada cuando el registro «Verificación posterior» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Gestor de cambios. Registro: Verificación posterior.\n\n· Evidencia: registro «Verificación posterior», disponible para la actividad siguiente y para las\nauditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.9 Revisión de cambios de emergencia\n\nLos cambios de emergencia se registran siempre y se revisan retrospectivamente en un máximo de\n5 días laborables.\n\nLa actividad se da por finalizada cuando el registro «Acta de revisión retrospectiva» está completo y\narchivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al\nRSI antes del vencimiento y la desviación queda registrada.\n\nResponsable: Comité de cambios. Registro: Acta de revisión retrospectiva.\n\n· Evidencia: registro «Acta de revisión retrospectiva», disponible para la actividad siguiente y\npara las auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n### 7.10 Cierre\n\nEl cambio se cierra con todas sus evidencias y se actualiza la documentación afectada.\n\nLa actividad se da por finalizada cuando el registro «RFC cerrada» está completo y archivado. Si no\npuede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del\nvencimiento y la desviación queda registrada.\n\nResponsable: Gestor de cambios. Registro: RFC cerrada.\n\n<!-- PageNumber=\"Página 5 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n· Evidencia: registro «RFC cerrada», disponible para la actividad siguiente y para las auditorías.\n\n· Soporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.\n\n\n## 8. Diagrama de flujo\n\nLa figura siguiente representa la secuencia de actividades del procedimiento.\n\n\n<figure>\n<figcaption>Figura 1. Diagrama de flujo del procedimiento.</figcaption>\n\nSolicitud de\ncambio\n\nClasificación\n\nPlan de pruebas\ny de marcha\natrás\n\nAprobación\n\nImplantación\n\nPruebas en\nentorno no\noperativo\n\nVerificación\nposterior\n\nRevisión de\ncambios de\nemergencia\n\nCierre\n\n</figure>\n\n\n## 9. Registros\n\nLos registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros\ndel ISMS se conservan al menos 5 años.\n\n\n<table>\n<caption>Tabla 5. Registros del procedimiento.</caption>\n<tr>\n<th>Registro</th>\n<th>Responsable</th>\n<th>Conservación</th>\n</tr>\n<tr>\n<td>Solicitud de cambio (RFC)</td>\n<td>Solicitante</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>RFC clasificada</td>\n<td>Gestor de cambios</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Informe de impacto</td>\n<td>RSI</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Plan de pruebas y marcha atrás</td>\n<td>Administrador del sistema</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Acta del comité</td>\n<td>Comité de cambios</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Registro de implantación</td>\n<td>Administrador del sistema</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Informe de pruebas</td>\n<td>Administrador del sistema</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Verificación posterior</td>\n<td>Gestor de cambios</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>Acta de revisión retrospectiva</td>\n<td>Comité de cambios</td>\n<td>5 años</td>\n</tr>\n<tr>\n<td>RFC cerrada</td>\n<td>Gestor de cambios</td>\n<td>5 años</td>\n</tr>\n</table>\n\n\n# 10. Entradas y salidas\n\n\n<table>\n<caption>Tabla 6. Entradas y salidas del procedimiento.</caption>\n<tr>\n<th>Tipo</th>\n<th>Elemento</th>\n<th>Origen o destino</th>\n</tr>\n<tr>\n<td>Entrada</td>\n<td>Evento o solicitud que inicia «Solicitud de cambio»</td>\n<td>Solicitante</td>\n</tr>\n<tr>\n<td>Entrada</td>\n<td>Parámetros y plazos de STD-SEC-001</td>\n<td>Estándar corporativo</td>\n</tr>\n<tr>\n<td>Salida</td>\n<td>Verificación posterior</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n<tr>\n<td>Salida</td>\n<td>Acta de revisión retrospectiva</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n<tr>\n<td>Salida</td>\n<td>RFC cerrada</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n</table>\n\n\n# 11. Indicadores\n\n\n<table>\n<caption>Tabla 7. Indicadores del procedimiento.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n</tr>\n<tr>\n<td>Actividades ejecutadas dentro de plazo</td>\n<td>≥ 95 %</td>\n<td>Trimestral</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 6 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n</tr>\n<tr>\n<td>Registros completos y archivados</td>\n<td>100 %</td>\n<td>Semestral</td>\n</tr>\n<tr>\n<td>Desviaciones detectadas en auditoría interna</td>\n<td>0 no conformidades mayores</td>\n<td>Anual</td>\n</tr>\n</table>\n\n\n# 12. Relación con otros procedimientos\n\n\n<table>\n<caption>Tabla 8. Relación con otros procedimientos.</caption>\n<tr>\n<th>Procedimiento</th>\n<th>Relación</th>\n</tr>\n<tr>\n<td>PR-SEC-020</td>\n<td>Gestión de Accesos</td>\n</tr>\n<tr>\n<td>PR-SEC-022</td>\n<td>Gestión de Vulnerabilidades y Parches</td>\n</tr>\n<tr>\n<td>PR-SEC-023</td>\n<td>Copias de Seguridad y Recuperación</td>\n</tr>\n<tr>\n<td>PR-SEC-024</td>\n<td>Gestión de Claves Criptográficas</td>\n</tr>\n<tr>\n<td>PR-SEC-025</td>\n<td>Evaluación y Tratamiento de Riesgos</td>\n</tr>\n<tr>\n<td>PR-SEC-026</td>\n<td>Reporte Externo a la Autoridad Competente</td>\n</tr>\n<tr>\n<td>PR-SEC-027</td>\n<td>Supervisión de Proveedores</td>\n</tr>\n<tr>\n<td>PR-SEC-028</td>\n<td>Formación y Concienciación</td>\n</tr>\n<tr>\n<td>PR-SEC-029</td>\n<td>Control de Registros</td>\n</tr>\n<tr>\n<td>PR-SEC-030</td>\n<td>Auditoría Interna del ISMS</td>\n</tr>\n<tr>\n<td>PR-SEC-031</td>\n<td>Respuesta a Hallazgos de la Autoridad Competente</td>\n</tr>\n<tr>\n<td>PR-SEC-012</td>\n<td>Respuesta a incidentes</td>\n</tr>\n</table>\n\n\nCuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el\nesquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como\nun cambio; y todos los registros que genera se conservan conforme al procedimiento de control de\nregistros.\n\n\n## 13. Formulario de registro\n\nCada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.\n\n\n<table>\n<caption>Tabla 9. Campos mínimos del registro.</caption>\n<tr>\n<th>Campo</th>\n<th>Descripción</th>\n<th>Obligatorio</th>\n</tr>\n<tr>\n<td>Identificador</td>\n<td>Código único de la ejecución</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Fecha y hora de inicio</td>\n<td>Momento en que se inicia la primera actividad</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Sistema afectado</td>\n<td>Sistema o sistemas dentro del alcance</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Responsable de cada actividad</td>\n<td>Persona que la ejecuta</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Fecha y hora de cada actividad</td>\n<td>Permite comprobar el cumplimiento de los plazos</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Evidencias</td>\n<td>Referencia a los registros generados</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td>Desviaciones</td>\n<td>Plazos superados y su justificación</td>\n<td>Cuando existan</td>\n</tr>\n<tr>\n<td>Fecha de cierre</td>\n<td>Momento en que finaliza la última actividad</td>\n<td>Sí</td>\n</tr>\n</table>\n\n\n# 14. Lista de comprobación para auditoría\n\n<!-- PageNumber=\"Página 7 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nLa auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de\nla tabla siguiente.\n\n\n<table>\n<caption>Tabla 10. Lista de comprobación.</caption>\n<tr>\n<th>N.º</th>\n<th>Comprobación</th>\n<th>Evidencia esperada</th>\n</tr>\n<tr>\n<td>1</td>\n<td>¿Se ha realizado la actividad «solicitud de cambio» y existe su registro?</td>\n<td>Solicitud de cambio (RFC)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>¿Se ha realizado la actividad «clasificación» y existe su registro?</td>\n<td>RFC clasificada</td>\n</tr>\n<tr>\n<td>3</td>\n<td>¿Se ha realizado la actividad «evaluación del impacto en la seguridad» y existe su registro?</td>\n<td>Informe de impacto</td>\n</tr>\n<tr>\n<td>4</td>\n<td>¿Se ha realizado la actividad «plan de pruebas y de marcha atrás» y existe su registro?</td>\n<td>Plan de pruebas y marcha atrás</td>\n</tr>\n<tr>\n<td>5</td>\n<td>¿Se ha realizado la actividad «aprobación» y existe su registro?</td>\n<td>Acta del comité</td>\n</tr>\n<tr>\n<td>6</td>\n<td>¿Se ha realizado la actividad «implantación» y existe su registro?</td>\n<td>Registro de implantación</td>\n</tr>\n<tr>\n<td>7</td>\n<td>¿Se ha realizado la actividad «pruebas en entorno no operativo» y existe su registro?</td>\n<td>Informe de pruebas</td>\n</tr>\n<tr>\n<td>8</td>\n<td>¿Se ha realizado la actividad «verificación posterior» y existe su registro?</td>\n<td>Verificación posterior</td>\n</tr>\n<tr>\n<td>9</td>\n<td>¿Se ha realizado la actividad «revisión de cambios de emergencia» y existe su registro?</td>\n<td>Acta de revisión retrospectiva</td>\n</tr>\n<tr>\n<td>10</td>\n<td>¿Se ha realizado la actividad «cierre» y existe su registro?</td>\n<td>RFC cerrada</td>\n</tr>\n<tr>\n<td>11</td>\n<td>¿Constan la fecha y la hora de cada actividad, de modo que puedan comprobarse los plazos?</td>\n<td>Marcas de tiempo del registro</td>\n</tr>\n<tr>\n<td>12</td>\n<td>¿Se han comunicado al RSI las desviaciones de plazo antes de su vencimiento?</td>\n<td>Registro de desviaciones</td>\n</tr>\n<tr>\n<td>13</td>\n<td>¿Están archivados todos los registros conforme a PR-SEC-029?</td>\n<td>Archivo de registros del ISMS</td>\n</tr>\n</table>\n\n\n# 15. Preguntas frecuentes\n\n¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede\njustificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las\naprobaciones previstas.\n\n¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la\nasume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo\ntrabajo.\n\n¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la\nactividad indique expresamente otro origen.\n\n¿Quién decide ante una discrepancia entre este procedimiento y otro documento?\nPrevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve\nla corrección del documento que corresponda.\n\n¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS,\ncon análisis de causa y acción correctiva.\n\n\n# 16. Revisión del procedimiento\n\n<!-- PageNumber=\"Página 8 de 9\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"PR-SEC-021 v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nEste procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la\norganización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.\n\nFin del documento PR-SEC-021 v2.0.\n\n<!-- PageNumber=\"Página 9 de 9\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este procedimiento regula la solicitud, evaluación, aprobación, implantación y verificación de los cambios en los sistemas y en el propio ISMS.\nTodo cambio puede degradar una medida de seguridad existente. Por ello ningún cambio se implanta sin haber evaluado antes su impacto en la seguridad de la información y sin la aprobación de una persona distinta de quien lo solicita.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Este procedimiento se aplica a todos los sistemas incluidos en el alcance del ISMS de NIMBUS Aerospace y a todo el personal, propio o de proveedores, que interviene en las actividades que describe. Los plazos y parámetros que cita proceden del estándar STD-SEC-001, que prevalece en caso de discrepancia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Documentos de referencia",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Definiciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Criterios generales",
+      "level": 1,
+      "page": 2,
+      "text": "Todas las actividades se registran en la herramienta corporativa correspondiente; no se admiten registros en soportes personales.\nLos plazos son máximos. Cuando un plazo no puede cumplirse, el responsable lo comunica al RSI antes de su vencimiento.\nLas situaciones de urgencia no eximen del registro ni de las aprobaciones previstas en este procedimiento.\nQuien ejecuta una actividad no verifica ni aprueba su propio trabajo.\nLas desviaciones respecto a este procedimiento se tratan como no conformidades del ISMS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Roles",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Desarrollo",
+      "level": 1,
+      "page": 3,
+      "text": "La tabla siguiente resume las actividades del procedimiento, que se ejecutan en el orden indicado. Cada actividad se describe a continuación de la tabla.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.1",
+      "title": "Solicitud de cambio",
+      "level": 2,
+      "page": 3,
+      "text": "El solicitante registra la solicitud con la descripción del cambio, su justificación y los sistemas afectados.\nLa actividad se da por finalizada cuando el registro «Solicitud de cambio (RFC)» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Solicitante. Registro: Solicitud de cambio (RFC).\nEvidencia: registro «Solicitud de cambio (RFC)», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.2",
+      "title": "Clasificación",
+      "level": 2,
+      "page": 3,
+      "text": "El gestor de cambios clasifica el cambio como normal, mayor o de emergencia, y determina si afecta al ISMS.\nLa actividad se da por finalizada cuando el registro «RFC clasificada» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Gestor de cambios. Registro: RFC clasificada.\nEvidencia: registro «RFC clasificada», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.3",
+      "title": "Evaluación del impacto en la seguridad",
+      "level": 2,
+      "page": 4,
+      "text": "El RSI evalúa el impacto del cambio sobre las medidas de seguridad y sobre la evaluación de riesgos. La evaluación es siempre previa a la implantación.\nLa actividad se da por finalizada cuando el registro «Informe de impacto» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: RSI. Registro: Informe de impacto.\nEvidencia: registro «Informe de impacto», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.4",
+      "title": "Plan de pruebas y de marcha atrás",
+      "level": 2,
+      "page": 4,
+      "text": "Esta actividad es opcional y se realiza cuando la disponibilidad de recursos lo permite. Se define cómo se probará el cambio y cómo se volverá al estado anterior si falla.\nLa actividad se da por finalizada cuando el registro «Plan de pruebas y marcha atrás» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Administrador del sistema. Registro: Plan de pruebas y marcha atrás.\nEvidencia: registro «Plan de pruebas y marcha atrás», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.5",
+      "title": "Aprobación",
+      "level": 2,
+      "page": 4,
+      "text": "El cambio es aprobado por el comité de cambios a la vista del informe de impacto. Ningún miembro puede aprobar un cambio que haya solicitado.\nLa actividad se da por finalizada cuando el registro «Acta del comité» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Comité de cambios. Registro: Acta del comité.\nEvidencia: registro «Acta del comité», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.6",
+      "title": "Implantación",
+      "level": 2,
+      "page": 4,
+      "text": "El cambio se despliega en la ventana aprobada, a través del servicio de actualización cuando se trata de software.\nLa actividad se da por finalizada cuando el registro «Registro de implantación» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Administrador del sistema. Registro: Registro de implantación.\nEvidencia: registro «Registro de implantación», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.7",
+      "title": "Pruebas en entorno no operativo",
+      "level": 2,
+      "page": 5,
+      "text": "El cambio se prueba en preproducción conforme al plan. Solo los cambios con pruebas satisfactorias pasan a implantación.\nLa actividad se da por finalizada cuando el registro «Informe de pruebas» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Administrador del sistema. Registro: Informe de pruebas.\nEvidencia: registro «Informe de pruebas», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.8",
+      "title": "Verificación posterior",
+      "level": 2,
+      "page": 5,
+      "text": "Se comprueba que el cambio ha producido el resultado esperado y que las medidas de seguridad siguen operativas.\nLa actividad se da por finalizada cuando el registro «Verificación posterior» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Gestor de cambios. Registro: Verificación posterior.\nEvidencia: registro «Verificación posterior», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.9",
+      "title": "Revisión de cambios de emergencia",
+      "level": 2,
+      "page": 5,
+      "text": "Los cambios de emergencia se registran siempre y se revisan retrospectivamente en un máximo de 5 días laborables.\nLa actividad se da por finalizada cuando el registro «Acta de revisión retrospectiva» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Comité de cambios. Registro: Acta de revisión retrospectiva.\nEvidencia: registro «Acta de revisión retrospectiva», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.10",
+      "title": "Cierre",
+      "level": 2,
+      "page": 5,
+      "text": "El cambio se cierra con todas sus evidencias y se actualiza la documentación afectada.\nLa actividad se da por finalizada cuando el registro «RFC cerrada» está completo y archivado. Si no puede completarse en el plazo previsto, quien la tiene a su cargo lo comunica al RSI antes del vencimiento y la desviación queda registrada.\nResponsable: Gestor de cambios. Registro: RFC cerrada.\nEvidencia: registro «RFC cerrada», disponible para la actividad siguiente y para las auditorías.\nSoporte: herramienta corporativa de gestión; no se admiten registros en soportes personales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Diagrama de flujo",
+      "level": 1,
+      "page": 6,
+      "text": "La figura siguiente representa la secuencia de actividades del procedimiento.",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Registros",
+      "level": 1,
+      "page": 6,
+      "text": "Los registros generados por este procedimiento se conservan conforme a PR-SEC-029. Los registros del ISMS se conservan al menos 5 años.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Entradas y salidas",
+      "level": 1,
+      "page": 6,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Indicadores",
+      "level": 1,
+      "page": 6,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Relación con otros procedimientos",
+      "level": 1,
+      "page": 7,
+      "text": "Cuando la ejecución de este procedimiento revela un evento de seguridad, se comunica por el esquema de reporte interno; cuando exige modificar un sistema, la modificación se tramita como un cambio; y todos los registros que genera se conservan conforme al procedimiento de control de registros.",
+      "clausulas": []
+    },
+    {
+      "ref": "§13",
+      "title": "Formulario de registro",
+      "level": 1,
+      "page": 7,
+      "text": "Cada ejecución del procedimiento se documenta con los campos mínimos de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§14",
+      "title": "Lista de comprobación para auditoría",
+      "level": 1,
+      "page": 7,
+      "text": "La auditoría interna comprueba, para una muestra de ejecuciones del procedimiento, los puntos de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§15",
+      "title": "Preguntas frecuentes",
+      "level": 1,
+      "page": 8,
+      "text": "¿Puede omitirse una actividad en una situación de urgencia? No. La urgencia puede justificar que una actividad se ejecute de inmediato, pero no exime de registrarla ni de obtener las aprobaciones previstas.\n¿Qué ocurre si la persona responsable de una actividad está ausente? La actividad la asume su suplente designado, que nunca puede ser quien deba verificar o aprobar ese mismo trabajo.\n¿Desde cuándo se cuentan los plazos? Desde el fin de la actividad anterior, salvo que la actividad indique expresamente otro origen.\n¿Quién decide ante una discrepancia entre este procedimiento y otro documento? Prevalece el estándar corporativo vigente; el RSI resuelve las dudas de interpretación y promueve la corrección del documento que corresponda.\n¿Cómo se trata un incumplimiento del procedimiento? Como una no conformidad del ISMS, con análisis de causa y acción correctiva.",
+      "clausulas": []
+    },
+    {
+      "ref": "§16",
+      "title": "Revisión del procedimiento",
+      "level": 1,
+      "page": 8,
+      "text": "Este procedimiento se revisa al menos cada 12 meses y siempre que cambien los sistemas, la organización o los requisitos aplicables. Las modificaciones se gestionan conforme a PR-SEC-021.\nFin del documento PR-SEC-021 v2.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6264,
+        "y0": 1.5259,
+        "x1": 7.6452,
+        "y1": 3.0187
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "PR-SEC-021"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Procedimiento"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.255"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6287,
+        "y0": 4.4587,
+        "x1": 7.6362,
+        "y1": 5.458
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-08-02",
+          "Autor": "Q. Echeverría",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-11-09",
+          "Autor": "Z. Olmedo",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2026-02-17",
+          "Autor": "G. Rivas",
+          "Cambios": "Revisión tras auditoría interna"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6223,
+        "y0": 5.9927,
+        "x1": 7.6437,
+        "y1": 7.1043
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "G. Rivas",
+          "Fecha": "2026-02-17"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-02-20"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-02-23"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Documentos de referencia.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6205,
+        "y0": 0.9343,
+        "x1": 7.6412,
+        "y1": 2.6857
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Código": "Reglamento (UE) 2023/203",
+          "Título": "Part-IS.I.OR.255"
+        },
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del sistema de gestión de seguridad de la información"
+        },
+        {
+          "Código": "MAN-ISMS-001",
+          "Título": "Manual de gestión de seguridad de la información"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad, versión 3.0"
+        },
+        {
+          "Código": "LISTA-DOC",
+          "Título": "Lista maestra de documentos del ISMS"
+        },
+        {
+          "Código": "PR-SEC-029",
+          "Título": "Procedimiento de control de registros"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «Reglamento (UE) 2023/203»",
+        "Tabla 1 (§3), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§3), «MAN-ISMS-001»",
+        "Tabla 1 (§3), «STD-SEC-001»",
+        "Tabla 1 (§3), «LISTA-DOC»",
+        "Tabla 1 (§3), «PR-SEC-029»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Código": "texto",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Definiciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6208,
+        "y0": 3.7016,
+        "x1": 7.6351,
+        "y1": 5.9448
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "Actividad",
+          "Definición": "Cada uno de los pasos numerados del capítulo de desarrollo"
+        },
+        {
+          "Término": "Plazo",
+          "Definición": "Tiempo máximo para completar una actividad, contado desde el fin de la anterior salvo indicación expresa"
+        },
+        {
+          "Término": "Registro",
+          "Definición": "Evidencia documental de que una actividad se ha realizado"
+        },
+        {
+          "Término": "Propietario del sistema",
+          "Definición": "Persona responsable de la aplicación de las medidas de seguridad en un sistema"
+        },
+        {
+          "Término": "RSI",
+          "Definición": "Responsable de Seguridad de la Información"
+        },
+        {
+          "Término": "Autoridad competente",
+          "Definición": "Autoridad de supervisión designada conforme al Reglamento (UE) 2023/203"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «Actividad»",
+        "Tabla 2 (§4), «Plazo»",
+        "Tabla 2 (§4), «Registro»",
+        "Tabla 2 (§4), «Propietario del sistema»",
+        "Tabla 2 (§4), «RSI»",
+        "Tabla 2 (§4), «Autoridad competente»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 3. Roles que intervienen.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6219,
+        "y0": 9.1981,
+        "x1": 7.6403,
+        "y1": 10.8634
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Actividades a su cargo"
+      ],
+      "rows": [
+        {
+          "Rol": "Solicitante",
+          "Actividades a su cargo": "solicitud de cambio"
+        },
+        {
+          "Rol": "Gestor de cambios",
+          "Actividades a su cargo": "clasificación; verificación posterior; cierre"
+        },
+        {
+          "Rol": "RSI",
+          "Actividades a su cargo": "evaluación del impacto en la seguridad"
+        },
+        {
+          "Rol": "Administrador del sistema",
+          "Actividades a su cargo": "plan de pruebas y de marcha atrás; implantación; pruebas en entorno no operativo"
+        },
+        {
+          "Rol": "Comité de cambios",
+          "Actividades a su cargo": "aprobación; revisión de cambios de emergencia"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§6), «Solicitante»",
+        "Tabla 3 (§6), «Gestor de cambios»",
+        "Tabla 3 (§6), «RSI»",
+        "Tabla 3 (§6), «Administrador del sistema»",
+        "Tabla 3 (§6), «Comité de cambios»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Rol": "texto",
+        "Actividades a su cargo": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§7",
+      "caption": "Tabla 4. Actividades del procedimiento.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.6151,
+        "y0": 1.9133,
+        "x1": 7.6434,
+        "y1": 5.7817
+      },
+      "regions": [],
+      "columns": [
+        "N.º",
+        "Actividad",
+        "Responsable",
+        "Plazo",
+        "Registro"
+      ],
+      "rows": [
+        {
+          "N.º": "1",
+          "Actividad": "Solicitud de cambio",
+          "Responsable": "Solicitante",
+          "Plazo": "—",
+          "Registro": "Solicitud de cambio (RFC)"
+        },
+        {
+          "N.º": "2",
+          "Actividad": "Clasificación",
+          "Responsable": "Gestor de cambios",
+          "Plazo": "2 días laborables",
+          "Registro": "RFC clasificada"
+        },
+        {
+          "N.º": "3",
+          "Actividad": "Evaluación del impacto en la seguridad",
+          "Responsable": "RSI",
+          "Plazo": "5 días laborables",
+          "Registro": "Informe de impacto"
+        },
+        {
+          "N.º": "4",
+          "Actividad": "Plan de pruebas y de marcha atrás (opcional)",
+          "Responsable": "Administrador del sistema",
+          "Plazo": "—",
+          "Registro": "Plan de pruebas y marcha atrás"
+        },
+        {
+          "N.º": "5",
+          "Actividad": "Aprobación",
+          "Responsable": "Comité de cambios",
+          "Plazo": "Siguiente sesión semanal",
+          "Registro": "Acta del comité"
+        },
+        {
+          "N.º": "6",
+          "Actividad": "Implantación",
+          "Responsable": "Administrador del sistema",
+          "Plazo": "En la ventana aprobada",
+          "Registro": "Registro de implantación"
+        },
+        {
+          "N.º": "7",
+          "Actividad": "Pruebas en entorno no operativo",
+          "Responsable": "Administrador del sistema",
+          "Plazo": "—",
+          "Registro": "Informe de pruebas"
+        },
+        {
+          "N.º": "8",
+          "Actividad": "Verificación posterior",
+          "Responsable": "Gestor de cambios",
+          "Plazo": "5 días laborables",
+          "Registro": "Verificación posterior"
+        },
+        {
+          "N.º": "9",
+          "Actividad": "Revisión de cambios de emergencia",
+          "Responsable": "Comité de cambios",
+          "Plazo": "30 días",
+          "Registro": "Acta de revisión retrospectiva"
+        },
+        {
+          "N.º": "10",
+          "Actividad": "Cierre",
+          "Responsable": "Gestor de cambios",
+          "Plazo": "—",
+          "Registro": "RFC cerrada"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§7), «1»",
+        "Tabla 4 (§7), «2»",
+        "Tabla 4 (§7), «3»",
+        "Tabla 4 (§7), «4»",
+        "Tabla 4 (§7), «5»",
+        "Tabla 4 (§7), «6»",
+        "Tabla 4 (§7), «7»",
+        "Tabla 4 (§7), «8»",
+        "Tabla 4 (§7), «9»",
+        "Tabla 4 (§7), «10»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "N.º": "numero",
+        "Actividad": "texto",
+        "Responsable": "enumerado",
+        "Plazo": "texto",
+        "Registro": "texto"
+      },
+      "typed_rows": [
+        {
+          "N.º": 1.0,
+          "Responsable": "solicitante"
+        },
+        {
+          "N.º": 2.0,
+          "Responsable": "gestor de cambios"
+        },
+        {
+          "N.º": 3.0,
+          "Responsable": "rsi"
+        },
+        {
+          "N.º": 4.0,
+          "Responsable": "administrador del sistema"
+        },
+        {
+          "N.º": 5.0,
+          "Responsable": "comité de cambios"
+        },
+        {
+          "N.º": 6.0,
+          "Responsable": "administrador del sistema"
+        },
+        {
+          "N.º": 7.0,
+          "Responsable": "administrador del sistema"
+        },
+        {
+          "N.º": 8.0,
+          "Responsable": "gestor de cambios"
+        },
+        {
+          "N.º": 9.0,
+          "Responsable": "comité de cambios"
+        },
+        {
+          "N.º": 10.0,
+          "Responsable": "gestor de cambios"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 5. Registros del procedimiento.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6243,
+        "y0": 4.1114,
+        "x1": 7.6384,
+        "y1": 6.833
+      },
+      "regions": [],
+      "columns": [
+        "Registro",
+        "Responsable",
+        "Conservación"
+      ],
+      "rows": [
+        {
+          "Registro": "Solicitud de cambio (RFC)",
+          "Responsable": "Solicitante",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "RFC clasificada",
+          "Responsable": "Gestor de cambios",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Informe de impacto",
+          "Responsable": "RSI",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Plan de pruebas y marcha atrás",
+          "Responsable": "Administrador del sistema",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Acta del comité",
+          "Responsable": "Comité de cambios",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Registro de implantación",
+          "Responsable": "Administrador del sistema",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Informe de pruebas",
+          "Responsable": "Administrador del sistema",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Verificación posterior",
+          "Responsable": "Gestor de cambios",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "Acta de revisión retrospectiva",
+          "Responsable": "Comité de cambios",
+          "Conservación": "5 años"
+        },
+        {
+          "Registro": "RFC cerrada",
+          "Responsable": "Gestor de cambios",
+          "Conservación": "5 años"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§9), «Solicitud de cambio (RFC)»",
+        "Tabla 5 (§9), «RFC clasificada»",
+        "Tabla 5 (§9), «Informe de impacto»",
+        "Tabla 5 (§9), «Plan de pruebas y marcha atrás»",
+        "Tabla 5 (§9), «Acta del comité»",
+        "Tabla 5 (§9), «Registro de implantación»",
+        "Tabla 5 (§9), «Informe de pruebas»",
+        "Tabla 5 (§9), «Verificación posterior»",
+        "Tabla 5 (§9), «Acta de revisión retrospectiva»",
+        "Tabla 5 (§9), «RFC cerrada»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Registro": "texto",
+        "Responsable": "enumerado",
+        "Conservación": "plazo"
+      },
+      "typed_rows": [
+        {
+          "Responsable": "solicitante",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "gestor de cambios",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "rsi",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "administrador del sistema",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "comité de cambios",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "administrador del sistema",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "administrador del sistema",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "gestor de cambios",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "comité de cambios",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        },
+        {
+          "Responsable": "gestor de cambios",
+          "Conservación": {
+            "valor": 5.0,
+            "unidad": "año",
+            "raw": "5 años"
+          }
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 6",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§10",
+      "caption": "Tabla 6. Entradas y salidas del procedimiento.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6278,
+        "y0": 7.8439,
+        "x1": 7.6377,
+        "y1": 9.3556
+      },
+      "regions": [],
+      "columns": [
+        "Tipo",
+        "Elemento",
+        "Origen o destino"
+      ],
+      "rows": [
+        {
+          "Tipo": "Entrada",
+          "Elemento": "Evento o solicitud que inicia «Solicitud de cambio»",
+          "Origen o destino": "Solicitante"
+        },
+        {
+          "Tipo": "Entrada",
+          "Elemento": "Parámetros y plazos de STD-SEC-001",
+          "Origen o destino": "Estándar corporativo"
+        },
+        {
+          "Tipo": "Salida",
+          "Elemento": "Verificación posterior",
+          "Origen o destino": "Archivo de registros del ISMS"
+        },
+        {
+          "Tipo": "Salida",
+          "Elemento": "Acta de revisión retrospectiva",
+          "Origen o destino": "Archivo de registros del ISMS"
+        },
+        {
+          "Tipo": "Salida",
+          "Elemento": "RFC cerrada",
+          "Origen o destino": "Archivo de registros del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 6 (§10), «Entrada»",
+        "Tabla 6 (§10), «Entrada»",
+        "Tabla 6 (§10), «Salida»",
+        "Tabla 6 (§10), «Salida»",
+        "Tabla 6 (§10), «Salida»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Tipo": "enumerado",
+        "Elemento": "texto",
+        "Origen o destino": "texto"
+      },
+      "typed_rows": [
+        {
+          "Tipo": "entrada"
+        },
+        {
+          "Tipo": "entrada"
+        },
+        {
+          "Tipo": "salida"
+        },
+        {
+          "Tipo": "salida"
+        },
+        {
+          "Tipo": "salida"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 7",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 7. Indicadores del procedimiento.",
+      "pages": [
+        6,
+        7
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6298,
+        "y0": 10.3852,
+        "x1": 7.6199,
+        "y1": 10.9171
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo",
+        "Medición"
+      ],
+      "rows": [
+        {
+          "Indicador": "Actividades ejecutadas dentro de plazo",
+          "Objetivo": "≥ 95 %",
+          "Medición": "Trimestral"
+        },
+        {
+          "Indicador": "Registros completos y archivados",
+          "Objetivo": "100 %",
+          "Medición": "Semestral"
+        },
+        {
+          "Indicador": "Desviaciones detectadas en auditoría interna",
+          "Objetivo": "0 no conformidades mayores",
+          "Medición": "Anual"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 7 (§11), «Actividades ejecutadas dentro de plazo»",
+        "Tabla 7 (§11), «Registros completos y archivados»",
+        "Tabla 7 (§11), «Desviaciones detectadas en auditoría interna»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "texto",
+        "Medición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 8",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 8. Relación con otros procedimientos.",
+      "pages": [
+        7
+      ],
+      "bbox": {
+        "page": 7,
+        "x0": 0.6262,
+        "y0": 2.4071,
+        "x1": 7.6396,
+        "y1": 5.6079
+      },
+      "regions": [],
+      "columns": [
+        "Procedimiento",
+        "Relación"
+      ],
+      "rows": [
+        {
+          "Procedimiento": "PR-SEC-020",
+          "Relación": "Gestión de Accesos"
+        },
+        {
+          "Procedimiento": "PR-SEC-022",
+          "Relación": "Gestión de Vulnerabilidades y Parches"
+        },
+        {
+          "Procedimiento": "PR-SEC-023",
+          "Relación": "Copias de Seguridad y Recuperación"
+        },
+        {
+          "Procedimiento": "PR-SEC-024",
+          "Relación": "Gestión de Claves Criptográficas"
+        },
+        {
+          "Procedimiento": "PR-SEC-025",
+          "Relación": "Evaluación y Tratamiento de Riesgos"
+        },
+        {
+          "Procedimiento": "PR-SEC-026",
+          "Relación": "Reporte Externo a la Autoridad Competente"
+        },
+        {
+          "Procedimiento": "PR-SEC-027",
+          "Relación": "Supervisión de Proveedores"
+        },
+        {
+          "Procedimiento": "PR-SEC-028",
+          "Relación": "Formación y Concienciación"
+        },
+        {
+          "Procedimiento": "PR-SEC-029",
+          "Relación": "Control de Registros"
+        },
+        {
+          "Procedimiento": "PR-SEC-030",
+          "Relación": "Auditoría Interna del ISMS"
+        },
+        {
+          "Procedimiento": "PR-SEC-031",
+          "Relación": "Respuesta a Hallazgos de la Autoridad Competente"
+        },
+        {
+          "Procedimiento": "PR-SEC-012",
+          "Relación": "Respuesta a incidentes"
+        }
+      ],
+      "row_ids": [
+        "PR-SEC-020",
+        "PR-SEC-022",
+        "PR-SEC-023",
+        "PR-SEC-024",
+        "PR-SEC-025",
+        "PR-SEC-026",
+        "PR-SEC-027",
+        "PR-SEC-028",
+        "PR-SEC-029",
+        "PR-SEC-030",
+        "PR-SEC-031",
+        "PR-SEC-012"
+      ],
+      "row_ubicaciones": [
+        "Tabla 8 (§12), PR-SEC-020",
+        "Tabla 8 (§12), PR-SEC-022",
+        "Tabla 8 (§12), PR-SEC-023",
+        "Tabla 8 (§12), PR-SEC-024",
+        "Tabla 8 (§12), PR-SEC-025",
+        "Tabla 8 (§12), PR-SEC-026",
+        "Tabla 8 (§12), PR-SEC-027",
+        "Tabla 8 (§12), PR-SEC-028",
+        "Tabla 8 (§12), PR-SEC-029",
+        "Tabla 8 (§12), PR-SEC-030",
+        "Tabla 8 (§12), PR-SEC-031",
+        "Tabla 8 (§12), PR-SEC-012"
+      ],
+      "id_column": "Procedimiento",
+      "merged_from": 1,
+      "row_check": "ok 12/12",
+      "column_types": {
+        "Procedimiento": "id",
+        "Relación": "texto"
+      },
+      "typed_rows": [
+        {
+          "Procedimiento": "PR-SEC-020"
+        },
+        {
+          "Procedimiento": "PR-SEC-022"
+        },
+        {
+          "Procedimiento": "PR-SEC-023"
+        },
+        {
+          "Procedimiento": "PR-SEC-024"
+        },
+        {
+          "Procedimiento": "PR-SEC-025"
+        },
+        {
+          "Procedimiento": "PR-SEC-026"
+        },
+        {
+          "Procedimiento": "PR-SEC-027"
+        },
+        {
+          "Procedimiento": "PR-SEC-028"
+        },
+        {
+          "Procedimiento": "PR-SEC-029"
+        },
+        {
+          "Procedimiento": "PR-SEC-030"
+        },
+        {
+          "Procedimiento": "PR-SEC-031"
+        },
+        {
+          "Procedimiento": "PR-SEC-012"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 9",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§13",
+      "caption": "Tabla 9. Campos mínimos del registro.",
+      "pages": [
+        7
+      ],
+      "bbox": {
+        "page": 7,
+        "x0": 0.6241,
+        "y0": 7.8945,
+        "x1": 7.6379,
+        "y1": 10.2929
+      },
+      "regions": [],
+      "columns": [
+        "Campo",
+        "Descripción",
+        "Obligatorio"
+      ],
+      "rows": [
+        {
+          "Campo": "Identificador",
+          "Descripción": "Código único de la ejecución",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Fecha y hora de inicio",
+          "Descripción": "Momento en que se inicia la primera actividad",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Sistema afectado",
+          "Descripción": "Sistema o sistemas dentro del alcance",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Responsable de cada actividad",
+          "Descripción": "Persona que la ejecuta",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Fecha y hora de cada actividad",
+          "Descripción": "Permite comprobar el cumplimiento de los plazos",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Evidencias",
+          "Descripción": "Referencia a los registros generados",
+          "Obligatorio": "Sí"
+        },
+        {
+          "Campo": "Desviaciones",
+          "Descripción": "Plazos superados y su justificación",
+          "Obligatorio": "Cuando existan"
+        },
+        {
+          "Campo": "Fecha de cierre",
+          "Descripción": "Momento en que finaliza la última actividad",
+          "Obligatorio": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 9 (§13), «Identificador»",
+        "Tabla 9 (§13), «Fecha y hora de inicio»",
+        "Tabla 9 (§13), «Sistema afectado»",
+        "Tabla 9 (§13), «Responsable de cada actividad»",
+        "Tabla 9 (§13), «Fecha y hora de cada actividad»",
+        "Tabla 9 (§13), «Evidencias»",
+        "Tabla 9 (§13), «Desviaciones»",
+        "Tabla 9 (§13), «Fecha de cierre»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Campo": "texto",
+        "Descripción": "texto",
+        "Obligatorio": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": true
+        },
+        {
+          "Obligatorio": null
+        },
+        {
+          "Obligatorio": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 10",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§14",
+      "caption": "Tabla 10. Lista de comprobación.",
+      "pages": [
+        8
+      ],
+      "bbox": {
+        "page": 8,
+        "x0": 0.6201,
+        "y0": 1.464,
+        "x1": 7.6416,
+        "y1": 6.7312
+      },
+      "regions": [],
+      "columns": [
+        "N.º",
+        "Comprobación",
+        "Evidencia esperada"
+      ],
+      "rows": [
+        {
+          "N.º": "1",
+          "Comprobación": "¿Se ha realizado la actividad «solicitud de cambio» y existe su registro?",
+          "Evidencia esperada": "Solicitud de cambio (RFC)"
+        },
+        {
+          "N.º": "2",
+          "Comprobación": "¿Se ha realizado la actividad «clasificación» y existe su registro?",
+          "Evidencia esperada": "RFC clasificada"
+        },
+        {
+          "N.º": "3",
+          "Comprobación": "¿Se ha realizado la actividad «evaluación del impacto en la seguridad» y existe su registro?",
+          "Evidencia esperada": "Informe de impacto"
+        },
+        {
+          "N.º": "4",
+          "Comprobación": "¿Se ha realizado la actividad «plan de pruebas y de marcha atrás» y existe su registro?",
+          "Evidencia esperada": "Plan de pruebas y marcha atrás"
+        },
+        {
+          "N.º": "5",
+          "Comprobación": "¿Se ha realizado la actividad «aprobación» y existe su registro?",
+          "Evidencia esperada": "Acta del comité"
+        },
+        {
+          "N.º": "6",
+          "Comprobación": "¿Se ha realizado la actividad «implantación» y existe su registro?",
+          "Evidencia esperada": "Registro de implantación"
+        },
+        {
+          "N.º": "7",
+          "Comprobación": "¿Se ha realizado la actividad «pruebas en entorno no operativo» y existe su registro?",
+          "Evidencia esperada": "Informe de pruebas"
+        },
+        {
+          "N.º": "8",
+          "Comprobación": "¿Se ha realizado la actividad «verificación posterior» y existe su registro?",
+          "Evidencia esperada": "Verificación posterior"
+        },
+        {
+          "N.º": "9",
+          "Comprobación": "¿Se ha realizado la actividad «revisión de cambios de emergencia» y existe su registro?",
+          "Evidencia esperada": "Acta de revisión retrospectiva"
+        },
+        {
+          "N.º": "10",
+          "Comprobación": "¿Se ha realizado la actividad «cierre» y existe su registro?",
+          "Evidencia esperada": "RFC cerrada"
+        },
+        {
+          "N.º": "11",
+          "Comprobación": "¿Constan la fecha y la hora de cada actividad, de modo que puedan comprobarse los plazos?",
+          "Evidencia esperada": "Marcas de tiempo del registro"
+        },
+        {
+          "N.º": "12",
+          "Comprobación": "¿Se han comunicado al RSI las desviaciones de plazo antes de su vencimiento?",
+          "Evidencia esperada": "Registro de desviaciones"
+        },
+        {
+          "N.º": "13",
+          "Comprobación": "¿Están archivados todos los registros conforme a PR-SEC-029?",
+          "Evidencia esperada": "Archivo de registros del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 10 (§14), «1»",
+        "Tabla 10 (§14), «2»",
+        "Tabla 10 (§14), «3»",
+        "Tabla 10 (§14), «4»",
+        "Tabla 10 (§14), «5»",
+        "Tabla 10 (§14), «6»",
+        "Tabla 10 (§14), «7»",
+        "Tabla 10 (§14), «8»",
+        "Tabla 10 (§14), «9»",
+        "Tabla 10 (§14), «10»",
+        "Tabla 10 (§14), «11»",
+        "Tabla 10 (§14), «12»",
+        "Tabla 10 (§14), «13»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "N.º": "numero",
+        "Comprobación": "texto",
+        "Evidencia esperada": "texto"
+      },
+      "typed_rows": [
+        {
+          "N.º": 1.0
+        },
+        {
+          "N.º": 2.0
+        },
+        {
+          "N.º": 3.0
+        },
+        {
+          "N.º": 4.0
+        },
+        {
+          "N.º": 5.0
+        },
+        {
+          "N.º": 6.0
+        },
+        {
+          "N.º": 7.0
+        },
+        {
+          "N.º": 8.0
+        },
+        {
+          "N.º": 9.0
+        },
+        {
+          "N.º": 10.0
+        },
+        {
+          "N.º": 11.0
+        },
+        {
+          "N.º": 12.0
+        },
+        {
+          "N.º": 13.0
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§8)",
+      "section_ref": "§8",
+      "caption": "Figura 1. Diagrama de flujo del procedimiento.",
+      "page": 6,
+      "bbox": {
+        "page": 6,
+        "x0": 1.0677,
+        "y0": 2.031,
+        "x1": 7.205,
+        "y1": 2.3559
+      },
+      "png_path": "figuras/PR-SEC-021/Figura_1.png",
+      "ocr_labels": [
+        "Solicitud de cambio",
+        "Clasificación",
+        "Plan de pruebas y de marcha atrás",
+        "Aprobación",
+        "Implantación",
+        "Pruebas en entorno no operativo",
+        "Verificación posterior",
+        "Revisión de cambios de emergencia",
+        "Cierre"
+      ],
+      "nearby_text": "La figura siguiente representa la secuencia de actividades del procedimiento.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "§2",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§9",
+      "destino": "PR-SEC-029",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§16",
+      "destino": "PR-SEC-021",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS",
+    "LISTA-DOC",
+    "MAN-ISMS-001",
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-022",
+    "PR-SEC-023",
+    "PR-SEC-024",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "PR-SEC-012",
+    "PR-SEC-020",
+    "PR-SEC-021",
+    "PR-SEC-022",
+    "PR-SEC-023",
+    "PR-SEC-024",
+    "PR-SEC-025",
+    "PR-SEC-026",
+    "PR-SEC-027",
+    "PR-SEC-028",
+    "PR-SEC-029",
+    "PR-SEC-030",
+    "PR-SEC-031",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "G. Rivas",
+    "M. Arroyo",
+    "Q. Echeverría",
+    "Z. Olmedo"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

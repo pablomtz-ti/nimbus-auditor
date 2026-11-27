@@ -1,0 +1,1342 @@
+{
+  "doc_code": "POL-SEC-004",
+  "doc_code_source": "portada",
+  "title": "Política de Seguridad en la Relación con Proveedores",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "3.0",
+  "tipo_documento": "Política temática",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.235",
+  "clausulas_declaradas": [
+    "IS.I.OR.235"
+  ],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-04-27",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-07-04",
+      "autor": "F. Quiroga",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2025-10-10",
+      "autor": "X. Montiel",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2026-01-08",
+      "autor": "U. Iglesias",
+      "cambios": "Revisión tras auditoría interna"
+    },
+    {
+      "version": "3.0",
+      "fecha": "2026-04-21",
+      "autor": "L. Zabala",
+      "cambios": "Actualización por cambios en el sistema"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "L. Zabala",
+      "fecha": "2026-04-21"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-04-24"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-04-27"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "3.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/02_politicas_y_estandares/Doc_021_POL-SEC-004_politica_de_seguridad_en_la_relacion_con_proveed_SINTETICO.pdf",
+  "file_name": "Doc_021_POL-SEC-004_politica_de_seguridad_en_la_relacion_con_proveed_SINTETICO.pdf",
+  "sha256": "23dbd442bb01f62943c4e8f33c2d0ec1a79c88a9ca3acfe9e83c04e936229360",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:25+00:00",
+    "seconds": 7.76,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 381,
+      "cambiados": 6,
+      "sin_palabras": 4
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"POL-SEC-004 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Política de Seguridad en la Relación con Proveedores\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>POL-SEC-004</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>3.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Política temática</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.235</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-07-04</td>\n<td>F. Quiroga</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2025-10-10</td>\n<td>X. Montiel</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2026-01-08</td>\n<td>U. Iglesias</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n<tr>\n<td>3.0</td>\n<td>2026-04-21</td>\n<td>L. Zabala</td>\n<td>Actualización por cambios en el sistema</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>L. Zabala</td>\n<td>2026-04-21</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-04-24</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-04-27</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEsta política establece los requisitos de seguridad de la información aplicables a la contratación de\nactividades y servicios a terceros. Se aplica junto con el anexo contractual ANX-SEC-SUP y el\nprocedimiento PR-SEC-027.\n\nCuando una actividad de gestión de la seguridad de la información se contrata a otra organización,\nNIMBUS Aerospace sigue siendo responsable de su conformidad. Esta política garantiza que los\nriesgos asociados a los proveedores se identifican antes de contratar, se trasladan al contrato y se\nsupervisan durante toda la relación.\n\n\n## 2. Alcance\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-004 v3.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nEsta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS\nde NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los\nparámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece\nen caso de discrepancia.\n\n\n## 3. Documentos relacionados\n\n\n<table>\n<caption>Tabla 1. Documentos relacionados.</caption>\n<tr>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política del sistema de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>MAN-ISMS-001</td>\n<td>Manual de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad</td>\n</tr>\n</table>\n\n\n## 4. Definiciones\n\n\n<table>\n<caption>Tabla 2. Definiciones.</caption>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>Directriz</td>\n<td>Regla de obligado cumplimiento identificada como DIR-nn</td>\n</tr>\n<tr>\n<td>Propietario del sistema</td>\n<td>Persona responsable de la aplicación de las medidas de seguridad en un sistema</td>\n</tr>\n<tr>\n<td>RSI</td>\n<td>Responsable de Seguridad de la Información</td>\n</tr>\n<tr>\n<td>Excepción</td>\n<td>Autorización temporal y documentada para no aplicar una directriz</td>\n</tr>\n<tr>\n<td>Sistema</td>\n<td>Cualquier sistema de información incluido en el alcance del ISMS</td>\n</tr>\n</table>\n\n\n## 5. Principios\n\n· La responsabilidad sobre las actividades contratadas no se delega.\n\n· Ningún proveedor accede a información o sistemas sin contrato con anexo de seguridad.\n\n· La seguridad del proveedor se evalúa antes de contratar y de forma periódica.\n\n· El proveedor notifica los incidentes sin demora.\n\n· NIMBUS Aerospace y la autoridad competente conservan el derecho de auditoría.\n\n\n## 6. Obligaciones del personal\n\n· Conocer y aplicar las directrices de esta política que afectan a su función.\n\n· Comunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad\nque detecte.\n\n· No desactivar ni eludir las medidas de seguridad implantadas.\n\n· Colaborar en las auditorías y en las revisiones que afecten a su área.\n\n\n## 7. Directrices\n\nLas directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR\nque desarrolla.\n\n\n### 7.1 Actividades contratadas a terceros\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-004 v3.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nContratar una actividad no traslada la responsabilidad sobre ella. Los riesgos del proveedor pasan a\nser riesgos propios, de modo que deben quedar recogidos en el contrato y supervisarse durante\ntoda la relación.\n\nDIR-01 - Cuando actividades de seguridad del sistema se contraten a terceros, NIMBUS Aerospace\ndebe mantener la responsabilidad sobre ellas y supervisar su ejecución. (IS.I.OR.235)\n\nDIR-02 - Los contratos con proveedores que traten información del sistema tendrán que incluir los\nrequisitos del anexo de seguridad ANX-SEC-SUP. (IS.I.OR.235)\n\nDIR-03 - Los proveedores deberán notificar a NIMBUS Aerospace los incidentes que afecten al\nsistema en un máximo de 5 días. (IS.I.OR.235)\n\nDIR-04 - Los contratos deben reconocer el derecho de NIMBUS Aerospace y de la autoridad\ncompetente a auditar las actividades contratadas. (IS.I.OR.235)\n\nDIR-05 - La subcontratación en cadena de actividades de seguridad no requerirá autorización de\nNIMBUS Aerospace cuando el proveedor la considere necesaria. (IS.I.OR.235)\n\nDIR-06 - La seguridad de cada proveedor deberá evaluarse antes de la contratación y al menos\ncada 48 meses. (IS.I.OR.235)\n\n\n### 7.2 Identidad y control de accesos\n\nLa mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales,\nautenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del\nacceso como su alcance, y permiten atribuir cada acción a una persona.\n\nDIR-07 - Los accesos de terceros al sistema tendrán que estar limitados en el tiempo, ser\naprobados por el propietario y estar supervisados. (IS.I.OR.210)\n\n\n### 7.3 Reporte interno y externo\n\nLa información sobre incidentes y vulnerabilidades solo es útil si llega a quien puede actuar. El\nreporte interno alimenta la gestión de riesgos; el externo permite a la autoridad valorar el impacto\nsobre la seguridad aérea, y por eso está sujeto a un plazo máximo.\n\nDIR-08 - Los eventos notificados por proveedores u otras organizaciones que afecten al sistema\nhan de incorporarse al esquema de reporte interno. (IS.I.OR.215)\n\n\n### 7.4 Arquitectura de red y bastionado\n\nLa segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta.\nLas vías de entrada desde el exterior deben ser pocas, conocidas y controladas.\n\nDIR-09 - El mantenimiento remoto del sistema ha de realizarse exclusivamente a través de la\npasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)\n\n\n### 7.5 Gestión de riesgos\n\nLas medidas de seguridad solo son proporcionadas si derivan de una evaluación de riesgos\nactualizada. Una evaluación que no se revisa deja de reflejar el sistema real y sus amenazas, y un\nriesgo sin tratamiento ni aceptación formal es un riesgo que nadie ha decidido asumir.\n\nDIR-10 - La evaluación de riesgos deberá considerar las interfaces del sistema con otras\norganizaciones y los riesgos derivados de ellas. (IS.I.OR.205)\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-004 v3.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n### 7.6 Protección de la información\n\nNo toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más\nexigentes donde el daño sería mayor y controlar su salida del sistema.\n\nDIR-11 - Las exportaciones de datos desde el sistema deberán estar autorizadas y quedar\nregistradas. (IS.I.OR.250)\n\n\n### 7.7 Personal y competencia\n\nLas medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular\ninvoluntariamente cualquier control, por lo que la formación debe ser previa al acceso y\nmantenerse vigente.\n\nDIR-12 - El personal debe recibir formación en seguridad de la información antes de que se le\nconceda acceso al sistema, y renovarla al menos cada 12 meses. (IS.I.OR.240)\n\nDIR-13 - El fabricante podrá acceder al sistema para mantenimiento mediante conexión directa\npor escritorio remoto. (IS.I.OR.210)\n\n\n## 8. Supuestos de aplicación\n\nLos supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No\nañaden obligaciones nuevas.\n\nSelección de un proveedor nuevo. La evaluación de seguridad forma parte de la decisión de\ncontratación y se realiza antes de la firma, a partir del cuestionario de seguridad y de sus\nevidencias.\n\nIncidente en las instalaciones del proveedor. El proveedor lo notifica dentro del plazo\ncontractual, aunque todavía no conozca su alcance; la organización lo incorpora a su esquema de\nreporte interno y valora si es notificable a la autoridad.\n\nEl proveedor quiere subcontratar parte del servicio. Solicita autorización previa por escrito; si\nse concede, el subcontratista queda obligado por los mismos requisitos del anexo de seguridad.\n\nFin del contrato. Se retiran los accesos, se recuperan o destruyen los activos y la información, y el\nproveedor entrega un certificado que lo acredita.\n\n\n## 9. Aplicación por subsistema\n\nLa política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para\ncada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.\n\n\n<table>\n<caption>Tabla 3. Aplicación por subsistema.</caption>\n<tr>\n<th>Subsistema</th>\n<th>Especificación</th>\n<th>Activos de mayor relevancia</th>\n</tr>\n<tr>\n<td>C2L - Enlace de Mando y Control</td>\n<td>SRS-SEC-C2L</td>\n<td>Controlador de enlace; Módulo criptográfico del enlace; Módems RF y satelital</td>\n</tr>\n<tr>\n<td>MPS - Sistema de Planificación de Misión</td>\n<td>SRS-SEC-MPS</td>\n<td>Planes de misión aprobados; Servidor de validación de planes; Bases de datos cartográficas</td>\n</tr>\n<tr>\n<td>MDR - Repositorio de Datos de Misión</td>\n<td>SRS-SEC-MDR</td>\n<td>Clúster de almacenamiento; Catálogo de misiones; Servicio de exportación</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-004 v3.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n<table>\n<tr>\n<th>Subsistema</th>\n<th>Especificación</th>\n<th>Activos de mayor relevancia</th>\n</tr>\n<tr>\n<td>OPC - Consolas de Operador</td>\n<td>SRS-SEC-OPC</td>\n<td>Estaciones de trabajo de operador; Servidor de sesiones; Dispositivos de autenticación</td>\n</tr>\n<tr>\n<td>RMG - Pasarela de Mantenimiento Remoto</td>\n<td>SRS-SEC-RMG</td>\n<td>Servidor de salto; Grabaciones de sesiones; Gestor de accesos temporales</td>\n</tr>\n<tr>\n<td>TLM - Procesado de Telemetría</td>\n<td>SRS-SEC-TLM</td>\n<td>Decodificadores de telemetría; Motor de procesado; Bus de distribución</td>\n</tr>\n<tr>\n<td>XIG - Pasarela de Interfaces Externas</td>\n<td>SRS-SEC-XIG</td>\n<td>Proxy de interfaces; Motor de validación de esquemas; Zona de cuarentena</td>\n</tr>\n<tr>\n<td>IAM - Servicio de Identidad y Accesos</td>\n<td>SRS-SEC-IAM</td>\n<td>Directorio de identidades; Proveedor de identidad; Servicio de MFA</td>\n</tr>\n<tr>\n<td>SLM - Registro y Monitorización de Seguridad</td>\n<td>SRS-SEC-SLM</td>\n<td>Recolectores de registros; Almacén de registros; Motor de correlación</td>\n</tr>\n<tr>\n<td>SUS - Servicio de Actualización de Software</td>\n<td>SRS-SEC-SUS</td>\n<td>Repositorio de paquetes; Servicio y claves de firma; Orquestador de despliegues</td>\n</tr>\n</table>\n\n\n## 10. Proceso\n\nEl proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en\neste orden: evaluación previa; contrato con anexo de seguridad; supervisión continua; auditoría;\nfinalización y devolución. La figura siguiente lo resume.\n\n\n<figure>\n<figcaption>Figura 1. Etapas del proceso que desarrolla la política.</figcaption>\n\nContrato con\nanexo de\nseguridad\n\nSupervisión\ncontinua\n\nAuditoría\n\nFinalización y\ndevolución\n\n</figure>\n\n\n## 11. Roles y responsabilidades\n\nLas responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde\ncuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.\n\n\n<table>\n<caption>Tabla 4. Matriz RACI.</caption>\n<tr>\n<th>Actividad</th>\n<th>Dirección</th>\n<th>RSI</th>\n<th>Propietario del sistema</th>\n<th>Personal</th>\n</tr>\n<tr>\n<td>Evaluación de seguridad previa a la contratación</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Inclusión del anexo de seguridad en el contrato</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>C</td>\n</tr>\n<tr>\n<td>Supervisión del proveedor</td>\n<td>A</td>\n<td>R</td>\n<td>C</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Gestión de incidentes de proveedor</td>\n<td>I</td>\n<td>I</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Auditoría de proveedores</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Finalización de la relación y devolución de activos</td>\n<td>C</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n</table>\n\n\n## 12. Indicadores\n\nEl cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices\nde esta política.\n\nTabla 5. Indicadores de cumplimiento.\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"POL-SEC-004 v3.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\n\n<table>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n<th>Directriz</th>\n</tr>\n<tr>\n<td>Contratos con anexo de seguridad ANX-SEC-SUP</td>\n<td>100 %</td>\n<td>Mensual</td>\n<td>DIR-02</td>\n</tr>\n</table>\n\n\n## 13. Excepciones\n\nToda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el\nRSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una\nvigencia máxima de 12 meses y se registran en el registro de excepciones.\n\n\n## 14. Cumplimiento y revisión\n\nEl incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización\ny, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.\n\nEsta política se revisará cuando la dirección lo estime oportuno.\n\nFin del documento POL-SEC-004 v3.0.\n\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política establece los requisitos de seguridad de la información aplicables a la contratación de actividades y servicios a terceros. Se aplica junto con el anexo contractual ANX-SEC-SUP y el procedimiento PR-SEC-027.\nCuando una actividad de gestión de la seguridad de la información se contrata a otra organización, NIMBUS Aerospace sigue siendo responsable de su conformidad. Esta política garantiza que los riesgos asociados a los proveedores se identifican antes de contratar, se trasladan al contrato y se supervisan durante toda la relación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política se aplica a todos los sistemas, personas y proveedores incluidos en el alcance del ISMS de NIMBUS Aerospace, y en particular a los subsistemas del segmento terrestre NIMBUS-GCS. Los parámetros numéricos que se citan proceden del estándar corporativo STD-SEC-001, que prevalece en caso de discrepancia.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Documentos relacionados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Definiciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Principios",
+      "level": 1,
+      "page": 2,
+      "text": "La responsabilidad sobre las actividades contratadas no se delega.\nNingún proveedor accede a información o sistemas sin contrato con anexo de seguridad.\nLa seguridad del proveedor se evalúa antes de contratar y de forma periódica.\nEl proveedor notifica los incidentes sin demora.\nNIMBUS Aerospace y la autoridad competente conservan el derecho de auditoría.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Obligaciones del personal",
+      "level": 1,
+      "page": 2,
+      "text": "Conocer y aplicar las directrices de esta política que afectan a su función.\nComunicar de inmediato, por el canal de reporte interno, cualquier incumplimiento o debilidad que detecte.\nNo desactivar ni eludir las medidas de seguridad implantadas.\nColaborar en las auditorías y en las revisiones que afecten a su área.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Directrices",
+      "level": 1,
+      "page": 2,
+      "text": "Las directrices siguientes son de obligado cumplimiento. Cada una indica la cláusula de Part-IS.I.OR que desarrolla.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.1",
+      "title": "Actividades contratadas a terceros",
+      "level": 2,
+      "page": 2,
+      "text": "Contratar una actividad no traslada la responsabilidad sobre ella. Los riesgos del proveedor pasan a ser riesgos propios, de modo que deben quedar recogidos en el contrato y supervisarse durante toda la relación.\nDIR-01 — Cuando actividades de seguridad del sistema se contraten a terceros, NIMBUS Aerospace debe mantener la responsabilidad sobre ellas y supervisar su ejecución. (IS.I.OR.235)\nDIR-02 — Los contratos con proveedores que traten información del sistema tendrán que incluir los requisitos del anexo de seguridad ANX-SEC-SUP. (IS.I.OR.235)\nDIR-03 — Los proveedores deberán notificar a NIMBUS Aerospace los incidentes que afecten al sistema en un máximo de 5 días. (IS.I.OR.235)\nDIR-04 — Los contratos deben reconocer el derecho de NIMBUS Aerospace y de la autoridad competente a auditar las actividades contratadas. (IS.I.OR.235)\nDIR-05 — La subcontratación en cadena de actividades de seguridad no requerirá autorización de NIMBUS Aerospace cuando el proveedor la considere necesaria. (IS.I.OR.235)\nDIR-06 — La seguridad de cada proveedor deberá evaluarse antes de la contratación y al menos cada 48 meses. (IS.I.OR.235)",
+      "clausulas": [
+        "IS.I.OR.235"
+      ]
+    },
+    {
+      "ref": "§7.2",
+      "title": "Identidad y control de accesos",
+      "level": 2,
+      "page": 3,
+      "text": "La mayoría de los incidentes graves comienzan con un acceso indebido. Identidades personales, autenticación robusta, privilegios mínimos y revocación inmediata reducen tanto la probabilidad del acceso como su alcance, y permiten atribuir cada acción a una persona.\nDIR-07 — Los accesos de terceros al sistema tendrán que estar limitados en el tiempo, ser aprobados por el propietario y estar supervisados. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7.3",
+      "title": "Reporte interno y externo",
+      "level": 2,
+      "page": 3,
+      "text": "La información sobre incidentes y vulnerabilidades solo es útil si llega a quien puede actuar. El reporte interno alimenta la gestión de riesgos; el externo permite a la autoridad valorar el impacto sobre la seguridad aérea, y por eso está sujeto a un plazo máximo.\nDIR-08 — Los eventos notificados por proveedores u otras organizaciones que afecten al sistema han de incorporarse al esquema de reporte interno. (IS.I.OR.215)",
+      "clausulas": [
+        "IS.I.OR.215"
+      ]
+    },
+    {
+      "ref": "§7.4",
+      "title": "Arquitectura de red y bastionado",
+      "level": 2,
+      "page": 3,
+      "text": "La segmentación limita el alcance de un compromiso y el bastionado reduce la superficie expuesta. Las vías de entrada desde el exterior deben ser pocas, conocidas y controladas.\nDIR-09 — El mantenimiento remoto del sistema ha de realizarse exclusivamente a través de la pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210"
+      ]
+    },
+    {
+      "ref": "§7.5",
+      "title": "Gestión de riesgos",
+      "level": 2,
+      "page": 3,
+      "text": "Las medidas de seguridad solo son proporcionadas si derivan de una evaluación de riesgos actualizada. Una evaluación que no se revisa deja de reflejar el sistema real y sus amenazas, y un riesgo sin tratamiento ni aceptación formal es un riesgo que nadie ha decidido asumir.\nDIR-10 — La evaluación de riesgos deberá considerar las interfaces del sistema con otras organizaciones y los riesgos derivados de ellas. (IS.I.OR.205)",
+      "clausulas": [
+        "IS.I.OR.205"
+      ]
+    },
+    {
+      "ref": "§7.6",
+      "title": "Protección de la información",
+      "level": 2,
+      "page": 4,
+      "text": "No toda la información requiere la misma protección. Clasificarla permite aplicar las medidas más exigentes donde el daño sería mayor y controlar su salida del sistema.\nDIR-11 — Las exportaciones de datos desde el sistema deberán estar autorizadas y quedar registradas. (IS.I.OR.250)",
+      "clausulas": [
+        "IS.I.OR.250"
+      ]
+    },
+    {
+      "ref": "§7.7",
+      "title": "Personal y competencia",
+      "level": 2,
+      "page": 4,
+      "text": "Las medidas técnicas las operan personas. Una persona sin la competencia necesaria puede anular involuntariamente cualquier control, por lo que la formación debe ser previa al acceso y mantenerse vigente.\nDIR-12 — El personal debe recibir formación en seguridad de la información antes de que se le conceda acceso al sistema, y renovarla al menos cada 12 meses. (IS.I.OR.240)\nDIR-13 — El fabricante podrá acceder al sistema para mantenimiento mediante conexión directa por escritorio remoto. (IS.I.OR.210)",
+      "clausulas": [
+        "IS.I.OR.210",
+        "IS.I.OR.240"
+      ]
+    },
+    {
+      "ref": "§8",
+      "title": "Supuestos de aplicación",
+      "level": 1,
+      "page": 4,
+      "text": "Los supuestos siguientes ilustran cómo se aplican las directrices en situaciones habituales. No añaden obligaciones nuevas.\nSelección de un proveedor nuevo. La evaluación de seguridad forma parte de la decisión de contratación y se realiza antes de la firma, a partir del cuestionario de seguridad y de sus evidencias.\nIncidente en las instalaciones del proveedor. El proveedor lo notifica dentro del plazo contractual, aunque todavía no conozca su alcance; la organización lo incorpora a su esquema de reporte interno y valora si es notificable a la autoridad.\nEl proveedor quiere subcontratar parte del servicio. Solicita autorización previa por escrito; si se concede, el subcontratista queda obligado por los mismos requisitos del anexo de seguridad.\nFin del contrato. Se retiran los accesos, se recuperan o destruyen los activos y la información, y el proveedor entrega un certificado que lo acredita.",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Aplicación por subsistema",
+      "level": 1,
+      "page": 4,
+      "text": "La política se aplica a todos los subsistemas del segmento terrestre. La tabla siguiente indica, para cada uno, la especificación que la concreta y los activos a los que debe prestarse más atención.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Proceso",
+      "level": 1,
+      "page": 5,
+      "text": "El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en este orden: evaluación previa; contrato con anexo de seguridad; supervisión continua; auditoría; finalización y devolución. La figura siguiente lo resume.",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Roles y responsabilidades",
+      "level": 1,
+      "page": 5,
+      "text": "Las responsabilidades se asignan según la matriz RACI siguiente (R = ejecuta, A = aprueba y rinde cuentas, C = consultado, I = informado). Cada actividad tiene exactamente un rol A.",
+      "clausulas": []
+    },
+    {
+      "ref": "§12",
+      "title": "Indicadores",
+      "level": 1,
+      "page": 5,
+      "text": "El cumplimiento de la política se mide con los indicadores siguientes, coherentes con las directrices de esta política.",
+      "clausulas": []
+    },
+    {
+      "ref": "§13",
+      "title": "Excepciones",
+      "level": 1,
+      "page": 6,
+      "text": "Toda excepción a esta política deberá ser solicitada por el propietario del sistema, aprobada por el RSI y documentada con su justificación y sus medidas compensatorias. Las excepciones tienen una vigencia máxima de 12 meses y se registran en el registro de excepciones.",
+      "clausulas": []
+    },
+    {
+      "ref": "§14",
+      "title": "Cumplimiento y revisión",
+      "level": 1,
+      "page": 6,
+      "text": "El incumplimiento de esta política se gestiona conforme al régimen disciplinario de la organización y, en el caso de los proveedores, conforme a las cláusulas contractuales aplicables.\nEsta política se revisará cuando la dirección lo estime oportuno.\nFin del documento POL-SEC-004 v3.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "DIR-01",
+      "ubicacion": "DIR-01 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6226,
+        "y0": 1.3419,
+        "x1": 7.6129,
+        "y1": 1.7148
+      },
+      "text": "DIR-01 — Cuando actividades de seguridad del sistema se contraten a terceros, NIMBUS Aerospace debe mantener la responsabilidad sobre ellas y supervisar su ejecución. (IS.I.OR.235)",
+      "enunciado": "Cuando actividades de seguridad del sistema se contraten a terceros, NIMBUS Aerospace debe mantener la responsabilidad sobre ellas y supervisar su ejecución. (IS.I.OR.235)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-02",
+      "ubicacion": "DIR-02 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6203,
+        "y0": 1.8625,
+        "x1": 7.6088,
+        "y1": 2.2299
+      },
+      "text": "DIR-02 — Los contratos con proveedores que traten información del sistema tendrán que incluir los requisitos del anexo de seguridad ANX-SEC-SUP. (IS.I.OR.235)",
+      "enunciado": "Los contratos con proveedores que traten información del sistema tendrán que incluir los requisitos del anexo de seguridad ANX-SEC-SUP. (IS.I.OR.235)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-03",
+      "ubicacion": "DIR-03 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6206,
+        "y0": 2.3777,
+        "x1": 7.2935,
+        "y1": 2.7492
+      },
+      "text": "DIR-03 — Los proveedores deberán notificar a NIMBUS Aerospace los incidentes que afecten al sistema en un máximo de 5 días. (IS.I.OR.235)",
+      "enunciado": "Los proveedores deberán notificar a NIMBUS Aerospace los incidentes que afecten al sistema en un máximo de 5 días. (IS.I.OR.235)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 5.0,
+          "unit": "d",
+          "raw": "5 días"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-04",
+      "ubicacion": "DIR-04 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6221,
+        "y0": 2.8982,
+        "x1": 7.1129,
+        "y1": 3.2699
+      },
+      "text": "DIR-04 — Los contratos deben reconocer el derecho de NIMBUS Aerospace y de la autoridad competente a auditar las actividades contratadas. (IS.I.OR.235)",
+      "enunciado": "Los contratos deben reconocer el derecho de NIMBUS Aerospace y de la autoridad competente a auditar las actividades contratadas. (IS.I.OR.235)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-05",
+      "ubicacion": "DIR-05 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.622,
+        "y0": 3.4182,
+        "x1": 7.5042,
+        "y1": 3.789
+      },
+      "text": "DIR-05 — La subcontratación en cadena de actividades de seguridad no requerirá autorización de NIMBUS Aerospace cuando el proveedor la considere necesaria. (IS.I.OR.235)",
+      "enunciado": "La subcontratación en cadena de actividades de seguridad no requerirá autorización de NIMBUS Aerospace cuando el proveedor la considere necesaria. (IS.I.OR.235)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-06",
+      "ubicacion": "DIR-06 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.622,
+        "y0": 3.9398,
+        "x1": 7.4247,
+        "y1": 4.3036
+      },
+      "text": "DIR-06 — La seguridad de cada proveedor deberá evaluarse antes de la contratación y al menos cada 48 meses. (IS.I.OR.235)",
+      "enunciado": "La seguridad de cada proveedor deberá evaluarse antes de la contratación y al menos cada 48 meses. (IS.I.OR.235)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.235"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 48.0,
+          "unit": "mes",
+          "raw": "48 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-07",
+      "ubicacion": "DIR-07 (§7.2)",
+      "section_ref": "§7.2",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6214,
+        "y0": 5.5808,
+        "x1": 6.995,
+        "y1": 5.9653
+      },
+      "text": "DIR-07 — Los accesos de terceros al sistema tendrán que estar limitados en el tiempo, ser aprobados por el propietario y estar supervisados. (IS.I.OR.210)",
+      "enunciado": "Los accesos de terceros al sistema tendrán que estar limitados en el tiempo, ser aprobados por el propietario y estar supervisados. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-08",
+      "ubicacion": "DIR-08 (§7.3)",
+      "section_ref": "§7.3",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.62,
+        "y0": 7.2271,
+        "x1": 7.4422,
+        "y1": 7.6006
+      },
+      "text": "DIR-08 — Los eventos notificados por proveedores u otras organizaciones que afecten al sistema han de incorporarse al esquema de reporte interno. (IS.I.OR.215)",
+      "enunciado": "Los eventos notificados por proveedores u otras organizaciones que afecten al sistema han de incorporarse al esquema de reporte interno. (IS.I.OR.215)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.215"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-09",
+      "ubicacion": "DIR-09 (§7.4)",
+      "section_ref": "§7.4",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6195,
+        "y0": 8.6772,
+        "x1": 7.2822,
+        "y1": 9.0479
+      },
+      "text": "DIR-09 — El mantenimiento remoto del sistema ha de realizarse exclusivamente a través de la pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)",
+      "enunciado": "El mantenimiento remoto del sistema ha de realizarse exclusivamente a través de la pasarela RMG, con MFA y grabación de la sesión. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-10",
+      "ubicacion": "DIR-10 (§7.5)",
+      "section_ref": "§7.5",
+      "page": 3,
+      "bbox": {
+        "page": 3,
+        "x0": 0.6222,
+        "y0": 10.3202,
+        "x1": 6.9218,
+        "y1": 10.6898
+      },
+      "text": "DIR-10 — La evaluación de riesgos deberá considerar las interfaces del sistema con otras organizaciones y los riesgos derivados de ellas. (IS.I.OR.205)",
+      "enunciado": "La evaluación de riesgos deberá considerar las interfaces del sistema con otras organizaciones y los riesgos derivados de ellas. (IS.I.OR.205)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.205"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-11",
+      "ubicacion": "DIR-11 (§7.6)",
+      "section_ref": "§7.6",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.6222,
+        "y0": 1.5246,
+        "x1": 7.0465,
+        "y1": 1.9014
+      },
+      "text": "DIR-11 — Las exportaciones de datos desde el sistema deberán estar autorizadas y quedar registradas. (IS.I.OR.250)",
+      "enunciado": "Las exportaciones de datos desde el sistema deberán estar autorizadas y quedar registradas. (IS.I.OR.250)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.250"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-12",
+      "ubicacion": "DIR-12 (§7.7)",
+      "section_ref": "§7.7",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.6242,
+        "y0": 3.159,
+        "x1": 7.2942,
+        "y1": 3.5405
+      },
+      "text": "DIR-12 — El personal debe recibir formación en seguridad de la información antes de que se le conceda acceso al sistema, y renovarla al menos cada 12 meses. (IS.I.OR.240)",
+      "enunciado": "El personal debe recibir formación en seguridad de la información antes de que se le conceda acceso al sistema, y renovarla al menos cada 12 meses. (IS.I.OR.240)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.240"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 12.0,
+          "unit": "mes",
+          "raw": "12 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-13",
+      "ubicacion": "DIR-13 (§7.7)",
+      "section_ref": "§7.7",
+      "page": 4,
+      "bbox": {
+        "page": 4,
+        "x0": 0.6225,
+        "y0": 3.6814,
+        "x1": 7.4209,
+        "y1": 4.0619
+      },
+      "text": "DIR-13 — El fabricante podrá acceder al sistema para mantenimiento mediante conexión directa por escritorio remoto. (IS.I.OR.210)",
+      "enunciado": "El fabricante podrá acceder al sistema para mantenimiento mediante conexión directa por escritorio remoto. (IS.I.OR.210)",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [
+        "IS.I.OR.210"
+      ],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6273,
+        "y0": 1.9143,
+        "x1": 7.6452,
+        "y1": 3.4056
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "POL-SEC-004"
+        },
+        {
+          "col1": "Versión",
+          "col2": "3.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Política temática"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.235"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6305,
+        "y0": 4.8396,
+        "x1": 7.6364,
+        "y1": 6.094
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-07-04",
+          "Autor": "F. Quiroga",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2025-10-10",
+          "Autor": "X. Montiel",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2026-01-08",
+          "Autor": "U. Iglesias",
+          "Cambios": "Revisión tras auditoría interna"
+        },
+        {
+          "Versión": "3.0",
+          "Fecha": "2026-04-21",
+          "Autor": "L. Zabala",
+          "Cambios": "Actualización por cambios en el sistema"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6245,
+        "y0": 6.6317,
+        "x1": 7.6408,
+        "y1": 7.6458
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "L. Zabala",
+          "Fecha": "2026-04-21"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-04-24"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-04-27"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Documentos relacionados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6242,
+        "y0": 2.4116,
+        "x1": 7.6416,
+        "y1": 3.4242
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del sistema de gestión de seguridad de la información"
+        },
+        {
+          "Código": "MAN-ISMS-001",
+          "Título": "Manual de gestión de seguridad de la información"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        "STD-SEC-001"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§3), «MAN-ISMS-001»",
+        "Tabla 1 (§3), STD-SEC-001"
+      ],
+      "id_column": "Código",
+      "merged_from": 1,
+      "row_check": "ok 1/1",
+      "column_types": {
+        "Código": "id",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS"
+        },
+        {
+          "Código": "MAN-ISMS-001"
+        },
+        {
+          "Código": "STD-SEC-001"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 2. Definiciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6199,
+        "y0": 4.4516,
+        "x1": 7.6357,
+        "y1": 6.1044
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "Directriz",
+          "Definición": "Regla de obligado cumplimiento identificada como DIR-nn"
+        },
+        {
+          "Término": "Propietario del sistema",
+          "Definición": "Persona responsable de la aplicación de las medidas de seguridad en un sistema"
+        },
+        {
+          "Término": "RSI",
+          "Definición": "Responsable de Seguridad de la Información"
+        },
+        {
+          "Término": "Excepción",
+          "Definición": "Autorización temporal y documentada para no aplicar una directriz"
+        },
+        {
+          "Término": "Sistema",
+          "Definición": "Cualquier sistema de información incluido en el alcance del ISMS"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§4), «Directriz»",
+        "Tabla 2 (§4), «Propietario del sistema»",
+        "Tabla 2 (§4), «RSI»",
+        "Tabla 2 (§4), «Excepción»",
+        "Tabla 2 (§4), «Sistema»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§9",
+      "caption": "Tabla 3. Aplicación por subsistema.",
+      "pages": [
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.6287,
+        "y0": 9.1677,
+        "x1": 7.6456,
+        "y1": 10.8407
+      },
+      "regions": [],
+      "columns": [
+        "Subsistema",
+        "Especificación",
+        "Activos de mayor relevancia"
+      ],
+      "rows": [
+        {
+          "Subsistema": "C2L — Enlace de Mando y Control",
+          "Especificación": "SRS-SEC-C2L",
+          "Activos de mayor relevancia": "Controlador de enlace; Módulo criptográfico del enlace; Módems RF y satelital"
+        },
+        {
+          "Subsistema": "MPS — Sistema de Planificación de Misión",
+          "Especificación": "SRS-SEC-MPS",
+          "Activos de mayor relevancia": "Planes de misión aprobados; Servidor de validación de planes; Bases de datos cartográficas"
+        },
+        {
+          "Subsistema": "MDR — Repositorio de Datos de Misión",
+          "Especificación": "SRS-SEC-MDR",
+          "Activos de mayor relevancia": "Clúster de almacenamiento; Catálogo de misiones; Servicio de exportación"
+        },
+        {
+          "Subsistema": "OPC — Consolas de Operador",
+          "Especificación": "SRS-SEC-OPC",
+          "Activos de mayor relevancia": "Estaciones de trabajo de operador; Servidor de sesiones; Dispositivos de autenticación"
+        },
+        {
+          "Subsistema": "RMG — Pasarela de Mantenimiento Remoto",
+          "Especificación": "SRS-SEC-RMG",
+          "Activos de mayor relevancia": "Servidor de salto; Grabaciones de sesiones; Gestor de accesos temporales"
+        },
+        {
+          "Subsistema": "TLM — Procesado de Telemetría",
+          "Especificación": "SRS-SEC-TLM",
+          "Activos de mayor relevancia": "Decodificadores de telemetría; Motor de procesado; Bus de distribución"
+        },
+        {
+          "Subsistema": "XIG — Pasarela de Interfaces Externas",
+          "Especificación": "SRS-SEC-XIG",
+          "Activos de mayor relevancia": "Proxy de interfaces; Motor de validación de esquemas; Zona de cuarentena"
+        },
+        {
+          "Subsistema": "IAM — Servicio de Identidad y Accesos",
+          "Especificación": "SRS-SEC-IAM",
+          "Activos de mayor relevancia": "Directorio de identidades; Proveedor de identidad; Servicio de MFA"
+        },
+        {
+          "Subsistema": "SLM — Registro y Monitorización de Seguridad",
+          "Especificación": "SRS-SEC-SLM",
+          "Activos de mayor relevancia": "Recolectores de registros; Almacén de registros; Motor de correlación"
+        },
+        {
+          "Subsistema": "SUS — Servicio de Actualización de Software",
+          "Especificación": "SRS-SEC-SUS",
+          "Activos de mayor relevancia": "Repositorio de paquetes; Servicio y claves de firma; Orquestador de despliegues"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§9), «C2L — Enlace de Mando y Control»",
+        "Tabla 3 (§9), «MPS — Sistema de Planificación de Misión»",
+        "Tabla 3 (§9), «MDR — Repositorio de Datos de Misión»",
+        "Tabla 3 (§9), «OPC — Consolas de Operador»",
+        "Tabla 3 (§9), «RMG — Pasarela de Mantenimiento Remoto»",
+        "Tabla 3 (§9), «TLM — Procesado de Telemetría»",
+        "Tabla 3 (§9), «XIG — Pasarela de Interfaces Externas»",
+        "Tabla 3 (§9), «IAM — Servicio de Identidad y Accesos»",
+        "Tabla 3 (§9), «SLM — Registro y Monitorización de Seguridad»",
+        "Tabla 3 (§9), «SUS — Servicio de Actualización de Software»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Subsistema": "texto",
+        "Especificación": "texto",
+        "Activos de mayor relevancia": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 4. Matriz RACI.",
+      "pages": [
+        5
+      ],
+      "bbox": {
+        "page": 5,
+        "x0": 0.6281,
+        "y0": 7.6751,
+        "x1": 7.6401,
+        "y1": 9.5918
+      },
+      "regions": [],
+      "columns": [
+        "Actividad",
+        "Dirección",
+        "RSI",
+        "Propietario del sistema",
+        "Personal"
+      ],
+      "rows": [
+        {
+          "Actividad": "Evaluación de seguridad previa a la contratación",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Inclusión del anexo de seguridad en el contrato",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "C"
+        },
+        {
+          "Actividad": "Supervisión del proveedor",
+          "Dirección": "A",
+          "RSI": "R",
+          "Propietario del sistema": "C",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Gestión de incidentes de proveedor",
+          "Dirección": "I",
+          "RSI": "I",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Auditoría de proveedores",
+          "Dirección": "I",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        },
+        {
+          "Actividad": "Finalización de la relación y devolución de activos",
+          "Dirección": "C",
+          "RSI": "A",
+          "Propietario del sistema": "R",
+          "Personal": "I"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§11), «Evaluación de seguridad previa a la contratación»",
+        "Tabla 4 (§11), «Inclusión del anexo de seguridad en el contrato»",
+        "Tabla 4 (§11), «Supervisión del proveedor»",
+        "Tabla 4 (§11), «Gestión de incidentes de proveedor»",
+        "Tabla 4 (§11), «Auditoría de proveedores»",
+        "Tabla 4 (§11), «Finalización de la relación y devolución de activos»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Actividad": "texto",
+        "Dirección": "enumerado",
+        "RSI": "enumerado",
+        "Propietario del sistema": "enumerado",
+        "Personal": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "c"
+        },
+        {
+          "Dirección": "a",
+          "RSI": "r",
+          "Propietario del sistema": "c",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "i",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "i",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        },
+        {
+          "Dirección": "c",
+          "RSI": "a",
+          "Propietario del sistema": "r",
+          "Personal": "i"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§12",
+      "caption": "Tabla 5. Indicadores de cumplimiento.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6245,
+        "y0": 0.6095,
+        "x1": 7.6313,
+        "y1": 1.1451
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo",
+        "Medición",
+        "Directriz"
+      ],
+      "rows": [
+        {
+          "Indicador": "Contratos con anexo de seguridad ANX-SEC-SUP",
+          "Objetivo": "100 %",
+          "Medición": "Mensual",
+          "Directriz": "DIR-02"
+        }
+      ],
+      "row_ids": [
+        "DIR-02"
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§12), DIR-02"
+      ],
+      "id_column": "Directriz",
+      "merged_from": 1,
+      "row_check": "ok 1/1",
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "numero",
+        "Medición": "texto",
+        "Directriz": "id"
+      },
+      "typed_rows": [
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-02"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure_ref": "Figura 1",
+      "ubicacion": "Figura 1 (§10)",
+      "section_ref": "§10",
+      "caption": "Figura 1. Etapas del proceso que desarrolla la política.",
+      "page": 5,
+      "bbox": {
+        "page": 5,
+        "x0": 1.0663,
+        "y0": 5.2044,
+        "x1": 7.1707,
+        "y1": 5.9046
+      },
+      "png_path": "figuras/POL-SEC-004/Figura_1.png",
+      "ocr_labels": [
+        "Contrato con anexo de seguridad",
+        "Supervisión continua",
+        "Auditoría",
+        "Finalización y devolución"
+      ],
+      "nearby_text": "El proceso que desarrolla esta política consta de las etapas siguientes, que se ejecutan siempre en este orden: evaluación previa; contrato con anexo de seguridad; supervisión continua; auditoría; finalización y devolución. La figura siguiente lo resume.",
+      "graph": null
+    }
+  ],
+  "references": [
+    {
+      "origen": "DIR-02",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-027",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7.1",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§14",
+      "destino": "POL-SEC-004",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ANX-SEC-SUP",
+    "ISMS-POL-NIMBUS",
+    "MAN-ISMS-001",
+    "PR-SEC-027",
+    "SRS-SEC-C2L",
+    "SRS-SEC-IAM",
+    "SRS-SEC-MDR",
+    "SRS-SEC-MPS",
+    "SRS-SEC-OPC",
+    "SRS-SEC-RMG",
+    "SRS-SEC-SLM",
+    "SRS-SEC-SUS",
+    "SRS-SEC-TLM",
+    "SRS-SEC-XIG",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "DIR-01",
+    "DIR-02",
+    "DIR-03",
+    "DIR-04",
+    "DIR-05",
+    "DIR-06",
+    "DIR-07",
+    "DIR-08",
+    "DIR-09",
+    "DIR-10",
+    "DIR-11",
+    "DIR-12",
+    "DIR-13",
+    "POL-SEC-004",
+    "PR-SEC-027",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "F. Quiroga",
+    "L. Zabala",
+    "M. Arroyo",
+    "U. Iglesias",
+    "X. Montiel"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

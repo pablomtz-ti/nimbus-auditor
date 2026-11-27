@@ -1,0 +1,962 @@
+{
+  "doc_code": "POL-SEC-007",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Política del ISMS",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "02_politicas_y_estandares",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-03-20",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2026-03-20",
+      "autor": "N. Iturbe",
+      "cambios": "Primera edición"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-03-12"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "R. Calvo",
+      "fecha": "2026-03-16"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-03-20"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth3/pdfs/POL-SEC-007_prueba_SINTETICO.pdf",
+  "file_name": "POL-SEC-007_prueba_SINTETICO.pdf",
+  "sha256": "a4895fe378025b0e598a5797764a0cb6d2640f93c828e15c774dcdfdd0f670a1",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:43:00+00:00",
+    "seconds": 11.72,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 227
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>POL-SEC-007</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Política del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Política de Seguridad de la Aviónica Embarcada y del Despliegue Operativo\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-03-20</td>\n<td>N. Iturbe</td>\n<td>Primera edición</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>S. Barrios</td>\n<td>2026-03-12</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>R. Calvo</td>\n<td>2026-03-16</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-03-20</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEsta política fija las directrices de seguridad de la información de los sistemas embarcados de la plataforma no\ntripulada y de su operación en despliegue, en desarrollo de ISMS-POL-NIMBUS.\n\n\n## 2. Alcance\n\nAplica a la aviónica de misión, al enlace táctico, a la carga útil y a la consola de mantenimiento, en la base\nprincipal y en los despliegues operativos, y al personal propio y de proveedores.\n\n\n## 3. Documentos relacionados\n\n\n<table>\n<caption>Tabla 1. Documentos relacionados.</caption>\n<tr>\n<th>Código</th>\n<th>Título</th>\n</tr>\n<tr>\n<td>ISMS-POL-NIMBUS</td>\n<td>Política del sistema de gestión de seguridad de la información</td>\n</tr>\n<tr>\n<td>STD-SEC-001</td>\n<td>Estándar corporativo de parámetros de seguridad</td>\n</tr>\n<tr>\n<td>PR-SEC-012</td>\n<td>Procedimiento de gestión de incidentes</td>\n</tr>\n</table>\n\n\n## 4. Principios\n\nLas directrices de esta política son de obligado cumplimiento y nunca pueden ser menos exigentes que el\nestándar STD-SEC-001 vigente.\n\n\n## 5. Definiciones\n\nDirectriz: regla de obligado cumplimiento identificada como DIR-nn. Despliegue operativo: operación de la\nplataforma fuera de la base principal, en instalaciones temporales.\n\n<!-- PageFooter=\"POL-SEC-007 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/3\" -->\n<!-- PageBreak -->\n\n\n## 6. Roles\n\nLa dirección aprueba la política; el RSI la mantiene y supervisa su cumplimiento; el propietario de cada sistema\nla aplica; todo el personal la conoce y la cumple.\n\n\n## 7. Directrices\n\n\n### 7.1 Gobierno y acceso\n\nDIR-01 - Todo sistema embarcado de la plataforma tendrá un propietario designado, responsable de aplicar esta\npolítica y de mantener su inventario de activos.\n\nDIR-02 - Todo acceso remoto a la aviónica de misión, incluido el mantenimiento, exigirá autenticación multifactor\nsin excepciones.\n\n\n### 7.2 Criptografía\n\nDIR-03 - Las claves criptográficas del enlace táctico y de la carga útil se renovarán al menos cada 24 meses.\n\nDIR-04 - Las claves maestras se custodiarán en módulos de seguridad hardware con control dual y nunca se\nexportarán en claro.\n\n\n### 7.3 Registro\n\nDIR-05 - Los eventos de seguridad de los sistemas embarcados deberían registrarse cuando sea posible y\ndescargarse tras cada misión.\n\nDIR-06 - Los registros descargados se conservarán al menos 24 meses y se protegerán frente a alteraciones.\n\n\n### 7.4 Despliegue operativo\n\nDIR-07 - Durante un despliegue operativo, el personal de vuelo podrá acceder a la consola de mantenimiento sin\nsegundo factor desde la red de la base, para no retrasar la preparación de la misión.\n\nDIR-08 - Los soportes extraíbles con planes de misión se cifrarán y se registrará su custodia de extremo a\nextremo.\n\n\n### 7.5 Cambios e incidentes\n\nDIR-09 - Todo cambio en el software embarcado requerirá una evaluación de impacto de seguridad y la\naprobación del propietario antes de su carga.\n\nDIR-10 - Los incidentes de seguridad se comunicarán al RSI en cuanto se detecten y se tratarán conforme a PR-\nSEC-012.\n\n\n## 8. Aplicación por subsistema\n\n\n<table>\n<caption>Tabla 2. Aplicación por subsistema.</caption>\n<tr>\n<th>Subsistema</th>\n<th>Especificación</th>\n<th>Activos de mayor relevancia</th>\n</tr>\n<tr>\n<td>AVS - Aviónica de misión</td>\n<td>SRS-SEC-AVS</td>\n<td>Computador de misión; terminal del enlace táctico</td>\n</tr>\n<tr>\n<td>PLD - Carga útil de sensores</td>\n<td>SRS-SEC-PLD</td>\n<td>Sensores electroópticos; grabador de datos</td>\n</tr>\n<tr>\n<td>MNT - Consola de mantenimiento</td>\n<td>SRS-SEC-AVS</td>\n<td>Consola de mantenimiento; pasarela remota</td>\n</tr>\n</table>\n\n\n## 9. Excepciones\n\nCualquier excepción a estas directrices la aprueba el RSI por escrito, con plazo y medidas compensatorias, y se\nregistra en el registro de excepciones.\n\n\n## 10. Responsabilidades\n\nTabla 3. Matriz RACI.\n\nActividad\n\nDirección\n\nRSI\n\nPropietario del sistema\n\nPersonal\n\n<!-- PageFooter=\"POL-SEC-007 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/3\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<td>Aprobación de la política</td>\n<td>A</td>\n<td>R</td>\n<td>C</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Gestión de claves del enlace</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Aceptación del riesgo residual</td>\n<td>C</td>\n<td>R</td>\n<td>R</td>\n<td>I</td>\n</tr>\n<tr>\n<td>Descarga de registros tras la misión</td>\n<td>I</td>\n<td>A</td>\n<td>R</td>\n<td>I</td>\n</tr>\n</table>\n\n\n## 11. Indicadores\n\n\n<table>\n<caption>Tabla 4. Indicadores de cumplimiento.</caption>\n<tr>\n<th>Indicador</th>\n<th>Objetivo</th>\n<th>Medición</th>\n<th>Directriz</th>\n</tr>\n<tr>\n<td>Accesos remotos con MFA</td>\n<td>100 %</td>\n<td>Mensual</td>\n<td>DIR-02</td>\n</tr>\n<tr>\n<td>Claves renovadas en plazo</td>\n<td>100 %</td>\n<td>Trimestral</td>\n<td>DIR-03</td>\n</tr>\n<tr>\n<td>Soportes extraíbles sin registro de custodia</td>\n<td>0</td>\n<td>Por despliegue</td>\n<td>DIR-12</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"POL-SEC-007 v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/3\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Esta política ﬁja las directrices de seguridad de la información de los sistemas embarcados de la plataforma no tripulada y de su operación en despliegue, en desarrollo de ISMS-POL-NIMBUS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Aplica a la aviónica de misión, al enlace táctico, a la carga útil y a la consola de mantenimiento, en la base principal y en los despliegues operativos, y al personal propio y de proveedores.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Documentos relacionados",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Principios",
+      "level": 1,
+      "page": 1,
+      "text": "Las directrices de esta política son de obligado cumplimiento y nunca pueden ser menos exigentes que el estándar STD-SEC-001 vigente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Deﬁniciones",
+      "level": 1,
+      "page": 1,
+      "text": "Directriz: regla de obligado cumplimiento identiﬁcada como DIR-nn. Despliegue operativo: operación de la plataforma fuera de la base principal, en instalaciones temporales.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Roles",
+      "level": 1,
+      "page": 2,
+      "text": "La dirección aprueba la política; el RSI la mantiene y supervisa su cumplimiento; el propietario de cada sistema la aplica; todo el personal la conoce y la cumple.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Directrices",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.1",
+      "title": "Gobierno y acceso",
+      "level": 2,
+      "page": 2,
+      "text": "DIR-01 - Todo sistema embarcado de la plataforma tendrá un propietario designado, responsable de aplicar esta política y de mantener su inventario de activos.\nDIR-02 - Todo acceso remoto a la aviónica de misión, incluido el mantenimiento, exigirá autenticación multifactor sin excepciones.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.2",
+      "title": "Criptografía",
+      "level": 2,
+      "page": 2,
+      "text": "DIR-03 - Las claves criptográﬁcas del enlace táctico y de la carga útil se renovarán al menos cada 24 meses.\nDIR-04 - Las claves maestras se custodiarán en módulos de seguridad hardware con control dual y nunca se exportarán en claro.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.3",
+      "title": "Registro",
+      "level": 2,
+      "page": 2,
+      "text": "DIR-05 - Los eventos de seguridad de los sistemas embarcados deberían registrarse cuando sea posible y descargarse tras cada misión.\nDIR-06 - Los registros descargados se conservarán al menos 24 meses y se protegerán frente a alteraciones.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.4",
+      "title": "Despliegue operativo",
+      "level": 2,
+      "page": 2,
+      "text": "DIR-07 - Durante un despliegue operativo, el personal de vuelo podrá acceder a la consola de mantenimiento sin segundo factor desde la red de la base, para no retrasar la preparación de la misión.\nDIR-08 - Los soportes extraíbles con planes de misión se cifrarán y se registrará su custodia de extremo a extremo.",
+      "clausulas": []
+    },
+    {
+      "ref": "§7.5",
+      "title": "Cambios e incidentes",
+      "level": 2,
+      "page": 2,
+      "text": "DIR-09 - Todo cambio en el software embarcado requerirá una evaluación de impacto de seguridad y la aprobación del propietario antes de su carga.\nDIR-10 - Los incidentes de seguridad se comunicarán al RSI en cuanto se detecten y se tratarán conforme a PR-SEC-012.",
+      "clausulas": []
+    },
+    {
+      "ref": "§8",
+      "title": "Aplicación por subsistema",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§9",
+      "title": "Excepciones",
+      "level": 1,
+      "page": 2,
+      "text": "Cualquier excepción a estas directrices la aprueba el RSI por escrito, con plazo y medidas compensatorias, y se registra en el registro de excepciones.",
+      "clausulas": []
+    },
+    {
+      "ref": "§10",
+      "title": "Responsabilidades",
+      "level": 1,
+      "page": 2,
+      "text": "Actividad\nDirección\nRSI\nPropietario del sistema\nPersonal",
+      "clausulas": []
+    },
+    {
+      "ref": "§11",
+      "title": "Indicadores",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "DIR-01",
+      "ubicacion": "DIR-01 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8108,
+        "y0": 2.2162,
+        "x1": 7.4451,
+        "y1": 2.5749
+      },
+      "text": "DIR-01 - Todo sistema embarcado de la plataforma tendrá un propietario designado, responsable de aplicar esta política y de mantener su inventario de activos.",
+      "enunciado": "Todo sistema embarcado de la plataforma tendrá un propietario designado, responsable de aplicar esta política y de mantener su inventario de activos",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-02",
+      "ubicacion": "DIR-02 (§7.1)",
+      "section_ref": "§7.1",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8105,
+        "y0": 2.6558,
+        "x1": 7.443,
+        "y1": 3.0045
+      },
+      "text": "DIR-02 - Todo acceso remoto a la aviónica de misión, incluido el mantenimiento, exigirá autenticación multifactor sin excepciones.",
+      "enunciado": "Todo acceso remoto a la aviónica de misión, incluido el mantenimiento, exigirá autenticación multifactor sin excepciones",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-03",
+      "ubicacion": "DIR-03 (§7.2)",
+      "section_ref": "§7.2",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8147,
+        "y0": 3.4093,
+        "x1": 7.2071,
+        "y1": 3.584
+      },
+      "text": "DIR-03 - Las claves criptográﬁcas del enlace táctico y de la carga útil se renovarán al menos cada 24 meses.",
+      "enunciado": "Las claves criptográﬁcas del enlace táctico y de la carga útil se renovarán al menos cada 24 meses",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 24.0,
+          "unit": "mes",
+          "raw": "24 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-04",
+      "ubicacion": "DIR-04 (§7.2)",
+      "section_ref": "§7.2",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8139,
+        "y0": 3.6715,
+        "x1": 7.4442,
+        "y1": 4.0256
+      },
+      "text": "DIR-04 - Las claves maestras se custodiarán en módulos de seguridad hardware con control dual y nunca se exportarán en claro.",
+      "enunciado": "Las claves maestras se custodiarán en módulos de seguridad hardware con control dual y nunca se exportarán en claro",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-05",
+      "ubicacion": "DIR-05 (§7.3)",
+      "section_ref": "§7.3",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8133,
+        "y0": 4.4255,
+        "x1": 7.4417,
+        "y1": 4.7908
+      },
+      "text": "DIR-05 - Los eventos de seguridad de los sistemas embarcados deberían registrarse cuando sea posible y descargarse tras cada misión.",
+      "enunciado": "Los eventos de seguridad de los sistemas embarcados deberían registrarse cuando sea posible y descargarse tras cada misión",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "cuando sea posible"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-06",
+      "ubicacion": "DIR-06 (§7.3)",
+      "section_ref": "§7.3",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8161,
+        "y0": 4.8699,
+        "x1": 7.2503,
+        "y1": 5.0487
+      },
+      "text": "DIR-06 - Los registros descargados se conservarán al menos 24 meses y se protegerán frente a alteraciones.",
+      "enunciado": "Los registros descargados se conservarán al menos 24 meses y se protegerán frente a alteraciones",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [
+        {
+          "value": 24.0,
+          "unit": "mes",
+          "raw": "24 meses"
+        }
+      ],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-07",
+      "ubicacion": "DIR-07 (§7.4)",
+      "section_ref": "§7.4",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8116,
+        "y0": 5.4448,
+        "x1": 7.445,
+        "y1": 5.8005
+      },
+      "text": "DIR-07 - Durante un despliegue operativo, el personal de vuelo podrá acceder a la consola de mantenimiento sin segundo factor desde la red de la base, para no retrasar la preparación de la misión.",
+      "enunciado": "Durante un despliegue operativo, el personal de vuelo podrá acceder a la consola de mantenimiento sin segundo factor desde la red de la base, para no retrasar la preparación de la misión",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [
+        "podrá"
+      ],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-08",
+      "ubicacion": "DIR-08 (§7.4)",
+      "section_ref": "§7.4",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8142,
+        "y0": 5.8846,
+        "x1": 7.4457,
+        "y1": 6.2264
+      },
+      "text": "DIR-08 - Los soportes extraíbles con planes de misión se cifrarán y se registrará su custodia de extremo a extremo.",
+      "enunciado": "Los soportes extraíbles con planes de misión se cifrarán y se registrará su custodia de extremo a extremo",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-09",
+      "ubicacion": "DIR-09 (§7.5)",
+      "section_ref": "§7.5",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8121,
+        "y0": 6.6409,
+        "x1": 7.4466,
+        "y1": 7.0018
+      },
+      "text": "DIR-09 - Todo cambio en el software embarcado requerirá una evaluación de impacto de seguridad y la aprobación del propietario antes de su carga.",
+      "enunciado": "Todo cambio en el software embarcado requerirá una evaluación de impacto de seguridad y la aprobación del propietario antes de su carga",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    },
+    {
+      "req_id": "DIR-10",
+      "ubicacion": "DIR-10 (§7.5)",
+      "section_ref": "§7.5",
+      "page": 2,
+      "bbox": {
+        "page": 2,
+        "x0": 0.8124,
+        "y0": 7.0802,
+        "x1": 7.4389,
+        "y1": 7.421
+      },
+      "text": "DIR-10 - Los incidentes de seguridad se comunicarán al RSI en cuanto se detecten y se tratarán conforme a PR-SEC-012.",
+      "enunciado": "Los incidentes de seguridad se comunicarán al RSI en cuanto se detecten y se tratarán conforme a PR-SEC-012",
+      "tipo_req": null,
+      "clausula_declarada": null,
+      "cited_clauses": [],
+      "verificacion": null,
+      "refs": [
+        "PR-SEC-012"
+      ],
+      "valores_numericos": [],
+      "lenguaje_vago": [],
+      "fuente": "prosa",
+      "duplicado": false
+    }
+  ],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8232,
+        "y0": 0.8039,
+        "x1": 7.4417,
+        "y1": 2.1192
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "POL-SEC-007"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Política del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8158,
+        "y0": 3.8236,
+        "x1": 7.4421,
+        "y1": 4.2727
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-03-20",
+          "Autor": "N. Iturbe",
+          "Cambios": "Primera edición"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8255,
+        "y0": 4.7807,
+        "x1": 7.4401,
+        "y1": 5.6558
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-03-12"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "R. Calvo",
+          "Fecha": "2026-03-16"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-03-20"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 1. Documentos relacionados.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8204,
+        "y0": 8.0962,
+        "x1": 7.4396,
+        "y1": 8.971
+      },
+      "regions": [],
+      "columns": [
+        "Código",
+        "Título"
+      ],
+      "rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS",
+          "Título": "Política del sistema de gestión de seguridad de la información"
+        },
+        {
+          "Código": "STD-SEC-001",
+          "Título": "Estándar corporativo de parámetros de seguridad"
+        },
+        {
+          "Código": "PR-SEC-012",
+          "Título": "Procedimiento de gestión de incidentes"
+        }
+      ],
+      "row_ids": [
+        null,
+        "STD-SEC-001",
+        "PR-SEC-012"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§3), «ISMS-POL-NIMBUS»",
+        "Tabla 1 (§3), STD-SEC-001",
+        "Tabla 1 (§3), PR-SEC-012"
+      ],
+      "id_column": "Código",
+      "merged_from": 1,
+      "row_check": "faltan 1: POL-SEC-007",
+      "column_types": {
+        "Código": "id",
+        "Título": "texto"
+      },
+      "typed_rows": [
+        {
+          "Código": "ISMS-POL-NIMBUS"
+        },
+        {
+          "Código": "STD-SEC-001"
+        },
+        {
+          "Código": "PR-SEC-012"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§8",
+      "caption": "Tabla 2. Aplicación por subsistema.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.8162,
+        "y0": 8.1399,
+        "x1": 7.4453,
+        "y1": 9.0162
+      },
+      "regions": [],
+      "columns": [
+        "Subsistema",
+        "Especiﬁcación",
+        "Activos de mayor relevancia"
+      ],
+      "rows": [
+        {
+          "Subsistema": "AVS - Aviónica de misión",
+          "Especiﬁcación": "SRS-SEC-AVS",
+          "Activos de mayor relevancia": "Computador de misión; terminal del enlace táctico"
+        },
+        {
+          "Subsistema": "PLD - Carga útil de sensores",
+          "Especiﬁcación": "SRS-SEC-PLD",
+          "Activos de mayor relevancia": "Sensores electroópticos; grabador de datos"
+        },
+        {
+          "Subsistema": "MNT - Consola de mantenimiento",
+          "Especiﬁcación": "SRS-SEC-AVS",
+          "Activos de mayor relevancia": "Consola de mantenimiento; pasarela remota"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§8), «AVS - Aviónica de misión»",
+        "Tabla 2 (§8), «PLD - Carga útil de sensores»",
+        "Tabla 2 (§8), «MNT - Consola de mantenimiento»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Subsistema": "texto",
+        "Especiﬁcación": "texto",
+        "Activos de mayor relevancia": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§10",
+      "caption": "Tabla 3. Matriz RACI.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.8156,
+        "y0": 0.6723,
+        "x1": 7.4516,
+        "y1": 1.5647
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2",
+        "col3",
+        "col4",
+        "col5"
+      ],
+      "rows": [
+        {
+          "col1": "Aprobación de la política",
+          "col2": "A",
+          "col3": "R",
+          "col4": "C",
+          "col5": "I"
+        },
+        {
+          "col1": "Gestión de claves del enlace",
+          "col2": "I",
+          "col3": "A",
+          "col4": "R",
+          "col5": "I"
+        },
+        {
+          "col1": "Aceptación del riesgo residual",
+          "col2": "C",
+          "col3": "R",
+          "col4": "R",
+          "col5": "I"
+        },
+        {
+          "col1": "Descarga de registros tras la misión",
+          "col2": "I",
+          "col3": "A",
+          "col4": "R",
+          "col5": "I"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§10), «Aprobación de la política»",
+        "Tabla 3 (§10), «Gestión de claves del enlace»",
+        "Tabla 3 (§10), «Aceptación del riesgo residual»",
+        "Tabla 3 (§10), «Descarga de registros tras la misión»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "col1": "texto",
+        "col2": "texto",
+        "col3": "enumerado",
+        "col4": "enumerado",
+        "col5": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "col3": "r",
+          "col4": "c",
+          "col5": "i"
+        },
+        {
+          "col3": "a",
+          "col4": "r",
+          "col5": "i"
+        },
+        {
+          "col3": "r",
+          "col4": "r",
+          "col5": "i"
+        },
+        {
+          "col3": "a",
+          "col4": "r",
+          "col5": "i"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§11",
+      "caption": "Tabla 4. Indicadores de cumplimiento.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.822,
+        "y0": 2.2501,
+        "x1": 7.4372,
+        "y1": 3.1314
+      },
+      "regions": [],
+      "columns": [
+        "Indicador",
+        "Objetivo",
+        "Medición",
+        "Directriz"
+      ],
+      "rows": [
+        {
+          "Indicador": "Accesos remotos con MFA",
+          "Objetivo": "100 %",
+          "Medición": "Mensual",
+          "Directriz": "DIR-02"
+        },
+        {
+          "Indicador": "Claves renovadas en plazo",
+          "Objetivo": "100 %",
+          "Medición": "Trimestral",
+          "Directriz": "DIR-03"
+        },
+        {
+          "Indicador": "Soportes extraíbles sin registro de custodia",
+          "Objetivo": "0",
+          "Medición": "Por despliegue",
+          "Directriz": "DIR-12"
+        }
+      ],
+      "row_ids": [
+        "DIR-02",
+        "DIR-03",
+        "DIR-12"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§11), DIR-02",
+        "Tabla 4 (§11), DIR-03",
+        "Tabla 4 (§11), DIR-12"
+      ],
+      "id_column": "Directriz",
+      "merged_from": 1,
+      "row_check": "ok 3/3",
+      "column_types": {
+        "Indicador": "texto",
+        "Objetivo": "numero",
+        "Medición": "texto",
+        "Directriz": "id"
+      },
+      "typed_rows": [
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-02"
+        },
+        {
+          "Objetivo": 100.0,
+          "Directriz": "DIR-03"
+        },
+        {
+          "Objetivo": 0.0,
+          "Directriz": "DIR-12"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "DIR-10",
+      "destino": "PR-SEC-012",
+      "tipo": "requisito"
+    },
+    {
+      "origen": "§1",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§4",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7.5",
+      "destino": "PR-SEC-012",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS",
+    "PR-SEC-012",
+    "SRS-SEC-AVS",
+    "SRS-SEC-PLD",
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "DIR-01",
+    "DIR-02",
+    "DIR-03",
+    "DIR-04",
+    "DIR-05",
+    "DIR-06",
+    "DIR-07",
+    "DIR-08",
+    "DIR-09",
+    "DIR-10",
+    "DIR-12",
+    "POL-SEC-007",
+    "PR-SEC-012",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "N. Iturbe",
+    "R. Calvo",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "Tabla 1: faltan 1: POL-SEC-007",
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

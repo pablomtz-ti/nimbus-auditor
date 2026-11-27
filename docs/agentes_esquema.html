@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Módulo de agentes</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  :root {
+    --ink: #1d2433; --muted: #5d6677; --line: #d9dde5; --bg: #ffffff; --soft: #f4f6f9;
+    --code: #6b7280; --code-bg: #eef0f3;
+    --claude: #c8643b; --claude-bg: #fbeee7;
+    --gpt: #138a7e; --gpt-bg: #e3f4f1;
+    --accent: #2f4fb5; --ok: #1f8a4c;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 297mm; height: 210mm; padding: 13mm 15mm 11mm; position: relative; overflow: hidden;
+    page-break-after: always; display: flex; flex-direction: column; }
+  .page:last-child { page-break-after: auto; }
+  .kicker { font-size: 10pt; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  h1 { font-size: 26pt; margin: 2mm 0 1mm; line-height: 1.1; }
+  h2 { font-size: 18pt; margin: 1mm 0 4mm; }
+  .lead { font-size: 12.5pt; color: var(--muted); margin: 0 0 5mm; max-width: 230mm; }
+  .foot { position: absolute; bottom: 6mm; left: 15mm; right: 15mm; display: flex; justify-content: space-between;
+    font-size: 8.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 2mm; }
+  .legend { display: flex; gap: 7mm; font-size: 10pt; color: var(--muted); margin-top: 2mm; }
+  .legend span { display: inline-flex; align-items: center; gap: 2mm; white-space: nowrap; }
+  .legend { flex-wrap: wrap; row-gap: 2mm; margin-top: 5mm; }
+  .sw { width: 4mm; height: 4mm; border-radius: 1mm; display: inline-block; border: 1.5px solid; }
+
+  /* página 2 */
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; }
+  .card { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm; background: #fff; display: flex; flex-direction: column; gap: 1.5mm; border-top: 4px solid var(--code); }
+  .card.claude { border-top-color: var(--claude); }
+  .card.gpt { border-top-color: var(--gpt); }
+  .card .n { font-size: 9pt; color: var(--muted); font-weight: 700; }
+  .card .t { font-size: 13pt; font-weight: 700; }
+  .card .d { font-size: 10pt; color: var(--ink); line-height: 1.35; flex: 1; }
+  .chip { align-self: flex-start; font-size: 9pt; font-weight: 600; padding: 1mm 2.5mm; border-radius: 10mm; background: var(--code-bg); color: var(--code); }
+  .claude .chip { background: var(--claude-bg); color: var(--claude); }
+  .gpt .chip { background: var(--gpt-bg); color: var(--gpt); }
+  .card.note { background: var(--soft); border-top-color: var(--accent); }
+  .news { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-top: 5mm; }
+  .new { background: var(--soft); border-radius: 3mm; padding: 3.5mm; font-size: 9.5pt; line-height: 1.35; }
+  .new b { display: block; font-size: 10.5pt; margin-bottom: 1mm; color: var(--accent); }
+  .sub { font-size: 11pt; font-weight: 700; margin: 5mm 0 0; }
+
+  /* página 3 */
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin-bottom: 6mm; }
+  .kpi { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm 5mm; }
+  .kpi .v { font-size: 26pt; font-weight: 800; line-height: 1; }
+  .kpi .l { font-size: 10pt; color: var(--muted); margin-top: 1.5mm; line-height: 1.3; }
+  .cols { display: grid; grid-template-columns: 1.45fr 1fr; gap: 8mm; flex: 1; }
+  .box h3 { font-size: 12.5pt; margin: 0 0 3mm; }
+  .bars { display: flex; flex-direction: column; gap: 3.5mm; }
+  .bar { display: grid; grid-template-columns: 52mm 1fr 22mm; align-items: center; gap: 3mm; font-size: 10pt; }
+  .bar .lab b { display: block; font-size: 10.5pt; }
+  .bar .lab small { color: var(--muted); }
+  .track { height: 8mm; background: var(--soft); border-radius: 1.5mm; overflow: hidden; }
+  .fill { height: 100%; border-radius: 1.5mm; }
+  .bar .val { font-weight: 700; text-align: right; font-size: 11pt; }
+  .est { background: repeating-linear-gradient(45deg, var(--gpt) 0 2.2mm, #5fb6ab 2.2mm 4.4mm); }
+  .total { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid var(--ink); margin-top: 4mm; padding-top: 2.5mm; font-size: 12pt; font-weight: 700; }
+  .total .big { font-size: 18pt; }
+  ul.facts { margin: 0; padding-left: 5mm; font-size: 10.5pt; line-height: 1.5; }
+  ul.facts li { margin-bottom: 1.5mm; }
+  .small { font-size: 8.5pt; color: var(--muted); margin-top: 3mm; line-height: 1.4; }
+  .pie { display: flex; align-items: center; gap: 5mm; margin-top: 4mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ PÁGINA 1 ============ -->
+<section class="page">
+  <div class="kicker">Auditor normativo · Reto Airbus · Módulo <code>agents</code></div>
+  <h1>Un equipo de revisores que audita cada documento</h1>
+  <p class="lead">El módulo recibe los documentos ya leídos y decide qué errores tienen frente a la norma EASA Part-IS.
+    Cada «revisor» tiene un papel y solo lo que supera todos los filtros se publica como defecto en
+    <b>respuestas.csv</b>.</p>
+
+  <svg viewBox="0 15 1240 320" width="100%" style="margin-top:4mm" font-family="Segoe UI, Arial, sans-serif">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="#8a93a6"/>
+      </marker>
+    </defs>
+    <!-- flechas -->
+    <g stroke="#8a93a6" stroke-width="2.2" fill="none" marker-end="url(#ar)">
+      <line x1="135" y1="170" x2="163" y2="170"/>
+      <line x1="290" y1="170" x2="318" y2="170"/>
+      <line x1="445" y1="170" x2="473" y2="170"/>
+      <path d="M600,160 C620,160 615,90 638,90"/>
+      <path d="M600,180 C620,180 615,250 638,250"/>
+      <path d="M765,90 C785,90 780,160 803,160"/>
+      <path d="M765,250 C785,250 780,180 803,180"/>
+      <line x1="930" y1="170" x2="968" y2="170"/>
+      <line x1="1095" y1="170" x2="1118" y2="170"/>
+      <path d="M382,205 C382,330 1032,330 1032,207" stroke-dasharray="6 5"/>
+    </g>
+    <text x="707" y="322" text-anchor="middle" font-size="13" fill="#5d6677">Los hallazgos de las reglas fijas ya son seguros: van directos al control final</text>
+
+    <!-- nodos -->
+    <g font-size="15" text-anchor="middle">
+      <!-- documento -->
+      <rect x="10" y="135" width="125" height="70" rx="10" fill="#fff" stroke="#1d2433" stroke-width="2"/>
+      <text x="72" y="166" font-weight="700" fill="#1d2433">Documento</text>
+      <text x="72" y="186" font-size="12" fill="#5d6677">ya leído</text>
+
+      <!-- código -->
+      <rect x="165" y="135" width="125" height="70" rx="10" fill="#eef0f3" stroke="#6b7280" stroke-width="2"/>
+      <text x="227" y="162" font-weight="700" fill="#1d2433">1 · Recepción</text>
+      <text x="227" y="182" font-size="12" fill="#5d6677">decide quién</text>
+      <text x="227" y="197" font-size="12" fill="#5d6677">lo revisa</text>
+
+      <rect x="320" y="135" width="125" height="70" rx="10" fill="#eef0f3" stroke="#6b7280" stroke-width="2"/>
+      <text x="382" y="162" font-weight="700" fill="#1d2433">2 · Contable</text>
+      <text x="382" y="182" font-size="12" fill="#5d6677">~40 reglas fijas</text>
+      <text x="382" y="197" font-size="12" fill="#5d6677">fechas, plazos, IDs</text>
+
+      <!-- claude haiku -->
+      <rect x="475" y="135" width="125" height="70" rx="10" fill="#fbeee7" stroke="#c8643b" stroke-width="2"/>
+      <text x="537" y="162" font-weight="700" fill="#1d2433">3 · Normas</text>
+      <text x="537" y="182" font-size="12" fill="#5d6677">cifras vs. estándar</text>
+      <text x="537" y="197" font-size="12" font-weight="600" fill="#c8643b">Claude Haiku</text>
+
+      <!-- claude opus -->
+      <rect x="640" y="55" width="125" height="70" rx="10" fill="#fbeee7" stroke="#c8643b" stroke-width="2.5"/>
+      <text x="702" y="82" font-weight="700" fill="#1d2433">4 · Auditor jefe</text>
+      <text x="702" y="102" font-size="12" fill="#5d6677">lee el documento</text>
+      <text x="702" y="117" font-size="12" font-weight="600" fill="#c8643b">Claude Opus</text>
+
+      <!-- gpt figuras -->
+      <rect x="640" y="215" width="125" height="70" rx="10" fill="#e3f4f1" stroke="#138a7e" stroke-width="2"/>
+      <text x="702" y="242" font-weight="700" fill="#1d2433">5 · Figuras</text>
+      <text x="702" y="262" font-size="12" fill="#5d6677">diagrama vs. texto</text>
+      <text x="702" y="277" font-size="12" font-weight="600" fill="#138a7e">GPT «sol»</text>
+
+      <!-- gpt verificador -->
+      <rect x="805" y="135" width="125" height="70" rx="10" fill="#e3f4f1" stroke="#138a7e" stroke-width="2.5"/>
+      <text x="867" y="162" font-weight="700" fill="#1d2433">6 · 2.º revisor</text>
+      <text x="867" y="182" font-size="12" fill="#5d6677">acepta o rechaza</text>
+      <text x="867" y="197" font-size="12" font-weight="600" fill="#138a7e">GPT «sol» / «luna»</text>
+
+      <!-- secretario -->
+      <rect x="970" y="135" width="125" height="70" rx="10" fill="#eef0f3" stroke="#6b7280" stroke-width="2"/>
+      <text x="1032" y="162" font-weight="700" fill="#1d2433">7 · Control final</text>
+      <text x="1032" y="182" font-size="12" fill="#5d6677">formato, cláusula,</text>
+      <text x="1032" y="197" font-size="12" fill="#5d6677">duplicados</text>
+
+      <!-- csv -->
+      <rect x="1120" y="135" width="110" height="70" rx="10" fill="#2f4fb5"/>
+      <text x="1175" y="166" font-weight="700" fill="#fff">Defectos</text>
+      <text x="1175" y="186" font-size="12" fill="#dfe6ff">respuestas.csv</text>
+    </g>
+
+    <!-- anotaciones -->
+    <g font-size="12.5" fill="#5d6677">
+      <text x="702" y="30" text-anchor="middle">Cita literal obligatoria</text>
+      <text x="867" y="228" text-anchor="middle">Otra empresa de IA:</text>
+      <text x="867" y="243" text-anchor="middle">no repite los errores</text>
+      <text x="867" y="258" text-anchor="middle">del auditor jefe</text>
+      <text x="1032" y="118" text-anchor="middle">Solo si confianza ≥ 60 %</text>
+    </g>
+  </svg>
+
+  <div class="legend">
+    <span><i class="sw" style="background:#eef0f3;border-color:#6b7280"></i>Código (sin IA, coste cero)</span>
+    <span><i class="sw" style="background:#fbeee7;border-color:#c8643b"></i>IA de Anthropic (Claude)</span>
+    <span><i class="sw" style="background:#e3f4f1;border-color:#138a7e"></i>IA de OpenAI (GPT)</span>
+    <span>Todo a través de Microsoft Azure (Foundry), con respaldo automático si un modelo falla</span>
+  </div>
+  <div class="news" style="grid-template-columns:repeat(3,1fr);margin-top:7mm">
+    <div class="new"><b>Código para calcular</b>Fechas, plazos, totales y códigos los comprueban reglas fijas: exactas, instantáneas y gratis.</div>
+    <div class="new"><b>IA para leer y razonar</b>La IA entiende el texto, detecta contradicciones y omisiones, y siempre cita la frase exacta.</div>
+    <div class="new"><b>Dos IA que se vigilan</b>Lo que propone Claude lo revisa GPT, y solo se publica si la confianza es de al menos el 60 %.</div>
+  </div>
+  <div class="foot"><span>Módulo agents · esquema</span><span>26/11/2026 · 1/3</span></div>
+</section>
+
+<!-- ============ PÁGINA 2 ============ -->
+<section class="page">
+  <div class="kicker">Quién es quién</div>
+  <h2>Siete papeles, tres de ellos son solo código</h2>
+  <div class="grid">
+    <div class="card"><div class="n">1</div><div class="t">Recepción</div>
+      <div class="d">Mira el tipo de documento (registro, especificación, procedimiento…) y si tiene figuras, y decide qué revisores intervienen.</div>
+      <span class="chip">Código</span></div>
+    <div class="card"><div class="n">2</div><div class="t">Contable</div>
+      <div class="d">Unas 40 reglas fijas: plazos vencidos, cruces entre registros, probabilidad × impacto, versiones vigentes, códigos inexistentes.</div>
+      <span class="chip">Código · nunca falla en números</span></div>
+    <div class="card claude"><div class="n">3</div><div class="t">Experto en normas</div>
+      <div class="d">La IA saca las cifras de cada requisito y el código las compara con el estándar interno. Es defecto solo si es menos exigente.</div>
+      <span class="chip">Claude Haiku 5.5 · rápido y barato</span></div>
+    <div class="card claude"><div class="n">4</div><div class="t">Auditor jefe</div>
+      <div class="d">Lee el documento entero junto con la norma: contradicciones, coberturas que faltan, cláusula mal asignada. Siempre copia la frase exacta.</div>
+      <span class="chip">Claude Opus 5.5 · el más capaz</span></div>
+    <div class="card gpt"><div class="n">5</div><div class="t">Revisor de figuras</div>
+      <div class="d">Mira los diagramas y comprueba que dicen lo mismo que el texto del apartado.</div>
+      <span class="chip">GPT-6.1 «sol» · ve imágenes</span></div>
+    <div class="card gpt"><div class="n">6</div><div class="t">Segundo revisor</div>
+      <div class="d">Relee cada sospecha de la IA y la confirma o la rechaza. Es de otra empresa que el auditor jefe, así no comparte sus fallos.</div>
+      <span class="chip">GPT «sol» (texto) · GPT-6 «luna» (figuras)</span></div>
+    <div class="card"><div class="n">7</div><div class="t">Control final</div>
+      <div class="d">Comprueba que los códigos existen, que la cláusula es válida y que no hay duplicados, igual que el puntuador oficial.</div>
+      <span class="chip">Código</span></div>
+    <div class="card note"><div class="n">Respaldo</div><div class="t">Si un modelo falla</div>
+      <div class="d">Entra otro automáticamente (p. ej. Claude Sonnet 5.5 en lugar del auditor jefe). Un paso que falla nunca tumba el documento.</div>
+      <span class="chip" style="background:#e4e9fa;color:#2f4fb5">Claude Sonnet 5.5</span></div>
+  </div>
+
+  <div class="sub">Qué cambia en la arquitectura nueva</div>
+  <div class="news">
+    <div class="new"><b>La IA también lee registros</b>Antes las tablas con columnas nuevas quedaban sin revisar. Ahora se leen fila por fila.</div>
+    <div class="new"><b>Listón de confianza al 60 %</b>Antes era el 40 % y se colaban falsos positivos.</div>
+    <div class="new"><b>Calidad completa siempre</b>No se salta ningún paso por falta de tiempo; solo se avisa.</div>
+    <div class="new"><b>Referencias rotas: solo reglas</b>Un código inexistente se comprueba, no se interpreta.</div>
+    <div class="new"><b>Reglas nuevas</b>Resumen de riesgos vs. su tabla, responsabilidades y referencias.</div>
+  </div>
+  <div class="foot"><span>Módulo agents · esquema</span><span>26/11/2026 · 2/3</span></div>
+</section>
+
+<!-- ============ PÁGINA 3 ============ -->
+<section class="page">
+  <div class="kicker">Resultados y coste</div>
+  <h2>Muy preciso y unos 20 $ por auditoría completa</h2>
+  <div class="kpis">
+    <div class="kpi"><div class="v" style="color:var(--ok)">0,97</div><div class="l">Acierto (F1) en el corpus de desarrollo<br>(de 0 a 1)</div></div>
+    <div class="kpi"><div class="v" style="color:var(--ok)">0,94</div><div class="l">Acierto en documentos nuevos nunca vistos<br>(antes 0,75)</div></div>
+    <div class="kpi"><div class="v">≈ 6 min</div><div class="l">Revisar ~75 documentos<br>(límite oficial: 45 min)</div></div>
+    <div class="kpi"><div class="v" style="color:var(--accent)">≈ 0,25 $</div><div class="l">Coste por documento<br>(≈ 20 $ por auditoría)</div></div>
+  </div>
+
+  <div class="cols">
+    <div class="box">
+      <h3>¿Dónde se va el dinero? <span style="font-weight:400;color:var(--muted);font-size:10pt">· una ejecución completa, 87 documentos</span></h3>
+      <div class="bars">
+        <div class="bar"><div class="lab"><b>Auditor jefe</b><small>Claude Opus 5.5 · 2,4 M tokens</small></div>
+          <div class="track"><div class="fill" style="width:100%;background:var(--claude)"></div></div><div class="val">13,80 $</div></div>
+        <div class="bar"><div class="lab"><b>2.º revisor y figuras</b><small>GPT «sol» y «luna» · 1,4 M tokens</small></div>
+          <div class="track"><div class="fill est" style="width:48%"></div></div><div class="val">≈ 6,70 $*</div></div>
+        <div class="bar"><div class="lab"><b>Experto en normas</b><small>Claude Haiku 5.5 · 0,09 M tokens</small></div>
+          <div class="track"><div class="fill" style="width:0.6%;min-width:1.2mm;background:var(--claude)"></div></div><div class="val">0,02 $</div></div>
+        <div class="bar"><div class="lab"><b>Recepción, contable, control</b><small>Código</small></div>
+          <div class="track"></div><div class="val">0 $</div></div>
+      </div>
+      <div class="total"><span>Total por auditoría</span><span class="big">≈ 20 $</span></div>
+      <div class="small">* Estimado: la tarifa de GPT en el recurso de Azure no está confirmada; se supone similar a Opus.
+        Tarifas Claude (Anthropic = Azure Foundry): Opus 5.5 4 $ / 20 $ y Haiku 5.5 0,10 $ / 0,50 $ por millón de tokens
+        leídos / escritos. Un token ≈ ¾ de palabra.</div>
+    </div>
+
+    <div class="box">
+      <h3>Lo esencial</h3>
+      <ul class="facts">
+        <li><b>~70 % del coste</b> es el auditor jefe, porque lee cada documento entero.</li>
+        <li><b>Repetir cuesta 0 $</b>: las respuestas se guardan y una segunda ejecución sobre los mismos documentos no vuelve a pagar.</li>
+        <li><b>Las reglas fijas son gratis</b> y resuelven gran parte de los defectos de tablas y cruces entre documentos.</li>
+        <li><b>Dos empresas de IA</b> se vigilan entre sí: lo que propone Claude lo revisa GPT.</li>
+        <li><b>Nada se inventa</b>: cada defecto lleva la frase exacta del documento y la página.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Fuente: eval/usage.jsonl, eval/timings.jsonl y config.yaml · detalle en docs/grafo_agentes.md</span><span>26/11/2026 · 3/3</span></div>
+</section>
+
+</body>
+</html>

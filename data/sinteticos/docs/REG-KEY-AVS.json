@@ -1,0 +1,1031 @@
+{
+  "doc_code": "REG-KEY-AVS",
+  "doc_code_source": "portada",
+  "title": "",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro del ISMS",
+  "clasificacion": "",
+  "marco_normativo": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)",
+  "clausulas_declaradas": [],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-07",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "1.0",
+      "fecha": "2026-10-07",
+      "autor": "S. Barrios",
+      "cambios": "Cierre a fecha de corte"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "S. Barrios",
+      "fecha": "2026-10-03"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "N. Iturbe",
+      "fecha": "2026-10-07"
+    }
+  ],
+  "vigencia": {
+    "en_lista": false,
+    "version_vigente": null,
+    "estado": null,
+    "vigente": null
+  },
+  "file_path": "out/synth3/pdfs/REG-KEY-AVS_prueba_SINTETICO.pdf",
+  "file_name": "REG-KEY-AVS_prueba_SINTETICO.pdf",
+  "sha256": "b87bc137e977a7333ca30745e5c82cc66341913d841fd52514319485798edbf2",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T13:43:01+00:00",
+    "seconds": 12.18,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 710
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<table>\n<tr>\n<td>Documento</td>\n<td>REG-KEY-AVS</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas aéreos no tripulados de defensa</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro del ISMS</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)</td>\n</tr>\n</table>\n\n\n# Inventario de Claves y Certificados Aviónica AVS - ejercicio 2026\n\nDocumento de prueba generado para validar el pipeline. La organización, los sistemas, las personas y los datos\nson ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-07</td>\n<td>S. Barrios</td>\n<td>Cierre a fecha de corte</td>\n</tr>\n</table>\n\n\n### Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>S. Barrios</td>\n<td>2026-10-03</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>N. Iturbe</td>\n<td>2026-10-07</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-KEY-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 1/3\" -->\n<!-- PageBreak -->\n\n\n## 1. Objeto\n\nInventario de las claves y certificados del subsistema AVS. Conforme a STD-SEC-001: rotación al menos cada\n12 meses, algoritmos aprobados (AES-256, ECDSA P-256 o superior, RSA de 3072 bits o más), custodio\ndistinto de quien la utiliza, revocación inmediata de toda clave comprometida y registro de la fecha de\ndestrucción. Fecha de corte del registro: 2026-09-30.\n\n\n## 2. Inventario\n\n\n<table>\n<caption>Tabla 1. Inventario de claves y certificados.</caption>\n<tr>\n<th>ID</th>\n<th>Tipo</th>\n<th>Sistema</th>\n<th>Algoritmo</th>\n<th>Custodio</th>\n<th>Utilizada por</th>\n<th>Generación</th>\n<th>Límite de rotación</th>\n<th>Estado</th>\n<th>Destrucción</th>\n</tr>\n<tr>\n<td>KEY-301</td>\n<td>Clave de cifrado del enlace</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2001</td>\n<td>E-2101</td>\n<td>2025-10-06</td>\n<td>2026-10-06</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-302</td>\n<td>Clave de firma de firmware</td>\n<td>AVS</td>\n<td>ECDSA P-384</td>\n<td>E-2002</td>\n<td>E-2102</td>\n<td>2025-10-17</td>\n<td>2026-10-17</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-303</td>\n<td>Certificado de la pasarela</td>\n<td>AVS</td>\n<td>RSA-3072</td>\n<td>E-2003</td>\n<td>E-2103</td>\n<td>2025-10-28</td>\n<td>2026-10-28</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-304</td>\n<td>Clave de la carga útil</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2004</td>\n<td>E-2104</td>\n<td>2025-11-08</td>\n<td>2028-11-08</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-305</td>\n<td>Certificado de la consola</td>\n<td>AVS</td>\n<td>ECDSA P-256</td>\n<td>E-2001</td>\n<td>E-2105</td>\n<td>2025-11-19</td>\n<td>2026-11-19</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-306</td>\n<td>Clave de cifrado del enlace</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2002</td>\n<td>E-2106</td>\n<td>2025-11-30</td>\n<td>2026-11-30</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-307</td>\n<td>Clave de firma de firmware</td>\n<td>AVS</td>\n<td>ECDSA P-384</td>\n<td>E-2003</td>\n<td>E-2107</td>\n<td>2025-12-11</td>\n<td>2026-12-11</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-308</td>\n<td>Certificado de la pasarela</td>\n<td>AVS</td>\n<td>RSA-3072</td>\n<td>E-2004</td>\n<td>E-2108</td>\n<td>2025-12-22</td>\n<td>2026-12-22</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-309</td>\n<td>Clave de la carga útil</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2001</td>\n<td>E-2109</td>\n<td>2025-05-12</td>\n<td>2026-05-12</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-310</td>\n<td>Certificado de la consola</td>\n<td>AVS</td>\n<td>ECDSA P-256</td>\n<td>E-2002</td>\n<td>E-2101</td>\n<td>2026-01-13</td>\n<td>2027-01-13</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-KEY-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 2/3\" -->\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Tipo</th>\n<th>Sistema</th>\n<th>Algoritmo</th>\n<th>Custodio</th>\n<th>Utilizada por</th>\n<th>Generación</th>\n<th>Límite de rotación</th>\n<th>Estado</th>\n<th>Destrucción</th>\n</tr>\n<tr>\n<td>KEY-311</td>\n<td>Clave de cifrado del enlace</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2003</td>\n<td>E-2102</td>\n<td>2026-01-24</td>\n<td>2027-01-24</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-312</td>\n<td>Clave de firma de firmware</td>\n<td>AVS</td>\n<td>ECDSA P-384</td>\n<td>E-2004</td>\n<td>E-2103</td>\n<td>2026-02-04</td>\n<td>2027-02-04</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-313</td>\n<td>Certificado de la pasarela</td>\n<td>AVS</td>\n<td>RSA-1024</td>\n<td>E-2001</td>\n<td>E-2104</td>\n<td>2026-02-15</td>\n<td>2027-02-15</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-314</td>\n<td>Clave de la carga útil</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2002</td>\n<td>E-2105</td>\n<td>2026-02-26</td>\n<td>2027-02-26</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-315</td>\n<td>Certificado de la consola</td>\n<td>AVS</td>\n<td>ECDSA P-256</td>\n<td>E-2003</td>\n<td>E-2106</td>\n<td>2026-03-09</td>\n<td>2027-03-09</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-316</td>\n<td>Clave de cifrado del enlace</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2004</td>\n<td>E-2107</td>\n<td>2026-03-20</td>\n<td>2027-03-20</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-317</td>\n<td>Clave de firma de firmware</td>\n<td>AVS</td>\n<td>ECDSA P-384</td>\n<td>E-2001</td>\n<td>E-2001</td>\n<td>2026-03-31</td>\n<td>2027-03-31</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-318</td>\n<td>Certificado de la pasarela</td>\n<td>AVS</td>\n<td>RSA-3072</td>\n<td>E-2002</td>\n<td>E-2109</td>\n<td>2026-04-11</td>\n<td>2027-04-11</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-319</td>\n<td>Clave de la carga útil</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2003</td>\n<td>E-2101</td>\n<td>2026-04-22</td>\n<td>2027-04-22</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-320</td>\n<td>Certificado de la consola</td>\n<td>AVS</td>\n<td>ECDSA P-256</td>\n<td>E-2004</td>\n<td>E-2102</td>\n<td>2026-05-03</td>\n<td>2027-05-03</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-321</td>\n<td>Clave de cifrado del enlace</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2001</td>\n<td>E-2103</td>\n<td>2026-05-14</td>\n<td>2027-05-14</td>\n<td>Comprometida</td>\n<td>-</td>\n</tr>\n<tr>\n<td>KEY-322</td>\n<td>Clave de firma de firmware</td>\n<td>AVS</td>\n<td>ECDSA P-384</td>\n<td>E-2002</td>\n<td>E-2104</td>\n<td>2026-05-25</td>\n<td>2027-05-25</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-323</td>\n<td>Certificado de la pasarela</td>\n<td>AVS</td>\n<td>RSA-3072</td>\n<td>E-2003</td>\n<td>E-2105</td>\n<td>2026-06-05</td>\n<td>2027-06-05</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-324</td>\n<td>Clave de la carga útil</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2004</td>\n<td>E-2106</td>\n<td>2026-06-16</td>\n<td>2027-06-16</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-325</td>\n<td>Certificado de la consola</td>\n<td>AVS</td>\n<td>ECDSA P-256</td>\n<td>E-2001</td>\n<td>E-2107</td>\n<td>2026-06-27</td>\n<td>2027-06-27</td>\n<td>Destruida</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-326</td>\n<td>Clave de cifrado del enlace</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2002</td>\n<td>E-2108</td>\n<td>2026-07-08</td>\n<td>2027-07-08</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-327</td>\n<td>Clave de firma de firmware</td>\n<td>AVS</td>\n<td>ECDSA P-384</td>\n<td>E-2003</td>\n<td>E-2109</td>\n<td>2026-07-19</td>\n<td>2027-07-19</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-328</td>\n<td>Certificado de la pasarela</td>\n<td>AVS</td>\n<td>RSA-3072</td>\n<td>E-2004</td>\n<td>E-2101</td>\n<td>2026-07-30</td>\n<td>2027-07-30</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-329</td>\n<td>Clave de la carga útil</td>\n<td>AVS</td>\n<td>AES-256</td>\n<td>E-2001</td>\n<td>E-2102</td>\n<td>2026-08-10</td>\n<td>2027-08-10</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n<tr>\n<td>KEY-330</td>\n<td>Certificado de la consola</td>\n<td>AVS</td>\n<td>ECDSA P-256</td>\n<td>E-2002</td>\n<td>E-2103</td>\n<td>2026-08-21</td>\n<td>2027-08-21</td>\n<td>Activa</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageFooter=\"REG-KEY-AVS v1.0 - DOCUMENTO SINTÉTICO DE PRUEBA · pág. 3/3\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 2,
+      "text": "Inventario de las claves y certiﬁcados del subsistema AVS. Conforme a STD-SEC-001: rotación al menos cada 12 meses, algoritmos aprobados (AES-256, ECDSA P-256 o superior, RSA de 3072 bits o más), custodio distinto de quien la utiliza, revocación inmediata de toda clave comprometida y registro de la fecha de destrucción. Fecha de corte del registro: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Inventario",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8198,
+        "y0": 0.8038,
+        "x1": 7.4415,
+        "y1": 2.1182
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-KEY-AVS"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasiﬁcación",
+          "col2": "UNCLASSIFIED - DOCUMENTO SINTÉTICO DE PRUEBA"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ﬁcticia) - operador de sistemas aéreos no tripulados de defensa"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro del ISMS"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Anexo II (Part-IS.I.OR)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8124,
+        "y0": 3.5437,
+        "x1": 7.4391,
+        "y1": 3.9868
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-07",
+          "Autor": "S. Barrios",
+          "Cambios": "Cierre a fecha de corte"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.8163,
+        "y0": 4.4923,
+        "x1": 7.4365,
+        "y1": 5.157
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "S. Barrios",
+          "Fecha": "2026-10-03"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "N. Iturbe",
+          "Fecha": "2026-10-07"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Inventario de claves y certiﬁcados.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.802,
+        "y0": 2.6255,
+        "x1": 7.4467,
+        "y1": 6.65
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Tipo",
+        "Sistema",
+        "Algoritmo",
+        "Custodio",
+        "Utilizada por",
+        "Generación",
+        "Límite de rotación",
+        "Estado",
+        "Destrucción"
+      ],
+      "rows": [
+        {
+          "ID": "KEY-301",
+          "Tipo": "Clave de cifrado del enlace",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2101",
+          "Generación": "2025-10-06",
+          "Límite de rotación": "2026-10-06",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-302",
+          "Tipo": "Clave de ﬁrma de ﬁrmware",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-384",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2102",
+          "Generación": "2025-10-17",
+          "Límite de rotación": "2026-10-17",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-303",
+          "Tipo": "Certiﬁcado de la pasarela",
+          "Sistema": "AVS",
+          "Algoritmo": "RSA-3072",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2103",
+          "Generación": "2025-10-28",
+          "Límite de rotación": "2026-10-28",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-304",
+          "Tipo": "Clave de la carga útil",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2104",
+          "Generación": "2025-11-08",
+          "Límite de rotación": "2028-11-08",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-305",
+          "Tipo": "Certiﬁcado de la consola",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-256",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2105",
+          "Generación": "2025-11-19",
+          "Límite de rotación": "2026-11-19",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-306",
+          "Tipo": "Clave de cifrado del enlace",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2106",
+          "Generación": "2025-11-30",
+          "Límite de rotación": "2026-11-30",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-307",
+          "Tipo": "Clave de ﬁrma de ﬁrmware",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-384",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2107",
+          "Generación": "2025-12-11",
+          "Límite de rotación": "2026-12-11",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-308",
+          "Tipo": "Certiﬁcado de la pasarela",
+          "Sistema": "AVS",
+          "Algoritmo": "RSA-3072",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2108",
+          "Generación": "2025-12-22",
+          "Límite de rotación": "2026-12-22",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-309",
+          "Tipo": "Clave de la carga útil",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2109",
+          "Generación": "2025-05-12",
+          "Límite de rotación": "2026-05-12",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-310",
+          "Tipo": "Certiﬁcado de la consola",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-256",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2101",
+          "Generación": "2026-01-13",
+          "Límite de rotación": "2027-01-13",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-311",
+          "Tipo": "Clave de cifrado del enlace",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2102",
+          "Generación": "2026-01-24",
+          "Límite de rotación": "2027-01-24",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-312",
+          "Tipo": "Clave de ﬁrma de ﬁrmware",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-384",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2103",
+          "Generación": "2026-02-04",
+          "Límite de rotación": "2027-02-04",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-313",
+          "Tipo": "Certiﬁcado de la pasarela",
+          "Sistema": "AVS",
+          "Algoritmo": "RSA-1024",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2104",
+          "Generación": "2026-02-15",
+          "Límite de rotación": "2027-02-15",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-314",
+          "Tipo": "Clave de la carga útil",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2105",
+          "Generación": "2026-02-26",
+          "Límite de rotación": "2027-02-26",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-315",
+          "Tipo": "Certiﬁcado de la consola",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-256",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2106",
+          "Generación": "2026-03-09",
+          "Límite de rotación": "2027-03-09",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-316",
+          "Tipo": "Clave de cifrado del enlace",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2107",
+          "Generación": "2026-03-20",
+          "Límite de rotación": "2027-03-20",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-317",
+          "Tipo": "Clave de ﬁrma de ﬁrmware",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-384",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2001",
+          "Generación": "2026-03-31",
+          "Límite de rotación": "2027-03-31",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-318",
+          "Tipo": "Certiﬁcado de la pasarela",
+          "Sistema": "AVS",
+          "Algoritmo": "RSA-3072",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2109",
+          "Generación": "2026-04-11",
+          "Límite de rotación": "2027-04-11",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-319",
+          "Tipo": "Clave de la carga útil",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2101",
+          "Generación": "2026-04-22",
+          "Límite de rotación": "2027-04-22",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-320",
+          "Tipo": "Certiﬁcado de la consola",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-256",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2102",
+          "Generación": "2026-05-03",
+          "Límite de rotación": "2027-05-03",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-321",
+          "Tipo": "Clave de cifrado del enlace",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2103",
+          "Generación": "2026-05-14",
+          "Límite de rotación": "2027-05-14",
+          "Estado": "Comprometida",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-322",
+          "Tipo": "Clave de ﬁrma de ﬁrmware",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-384",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2104",
+          "Generación": "2026-05-25",
+          "Límite de rotación": "2027-05-25",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-323",
+          "Tipo": "Certiﬁcado de la pasarela",
+          "Sistema": "AVS",
+          "Algoritmo": "RSA-3072",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2105",
+          "Generación": "2026-06-05",
+          "Límite de rotación": "2027-06-05",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-324",
+          "Tipo": "Clave de la carga útil",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2106",
+          "Generación": "2026-06-16",
+          "Límite de rotación": "2027-06-16",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-325",
+          "Tipo": "Certiﬁcado de la consola",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-256",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2107",
+          "Generación": "2026-06-27",
+          "Límite de rotación": "2027-06-27",
+          "Estado": "Destruida",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-326",
+          "Tipo": "Clave de cifrado del enlace",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2108",
+          "Generación": "2026-07-08",
+          "Límite de rotación": "2027-07-08",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-327",
+          "Tipo": "Clave de ﬁrma de ﬁrmware",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-384",
+          "Custodio": "E-2003",
+          "Utilizada por": "E-2109",
+          "Generación": "2026-07-19",
+          "Límite de rotación": "2027-07-19",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-328",
+          "Tipo": "Certiﬁcado de la pasarela",
+          "Sistema": "AVS",
+          "Algoritmo": "RSA-3072",
+          "Custodio": "E-2004",
+          "Utilizada por": "E-2101",
+          "Generación": "2026-07-30",
+          "Límite de rotación": "2027-07-30",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-329",
+          "Tipo": "Clave de la carga útil",
+          "Sistema": "AVS",
+          "Algoritmo": "AES-256",
+          "Custodio": "E-2001",
+          "Utilizada por": "E-2102",
+          "Generación": "2026-08-10",
+          "Límite de rotación": "2027-08-10",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        },
+        {
+          "ID": "KEY-330",
+          "Tipo": "Certiﬁcado de la consola",
+          "Sistema": "AVS",
+          "Algoritmo": "ECDSA P-256",
+          "Custodio": "E-2002",
+          "Utilizada por": "E-2103",
+          "Generación": "2026-08-21",
+          "Límite de rotación": "2027-08-21",
+          "Estado": "Activa",
+          "Destrucción": "—"
+        }
+      ],
+      "row_ids": [
+        "KEY-301",
+        "KEY-302",
+        "KEY-303",
+        "KEY-304",
+        "KEY-305",
+        "KEY-306",
+        "KEY-307",
+        "KEY-308",
+        "KEY-309",
+        "KEY-310",
+        "KEY-311",
+        "KEY-312",
+        "KEY-313",
+        "KEY-314",
+        "KEY-315",
+        "KEY-316",
+        "KEY-317",
+        "KEY-318",
+        "KEY-319",
+        "KEY-320",
+        "KEY-321",
+        "KEY-322",
+        "KEY-323",
+        "KEY-324",
+        "KEY-325",
+        "KEY-326",
+        "KEY-327",
+        "KEY-328",
+        "KEY-329",
+        "KEY-330"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), KEY-301",
+        "Tabla 1 (§2), KEY-302",
+        "Tabla 1 (§2), KEY-303",
+        "Tabla 1 (§2), KEY-304",
+        "Tabla 1 (§2), KEY-305",
+        "Tabla 1 (§2), KEY-306",
+        "Tabla 1 (§2), KEY-307",
+        "Tabla 1 (§2), KEY-308",
+        "Tabla 1 (§2), KEY-309",
+        "Tabla 1 (§2), KEY-310",
+        "Tabla 1 (§2), KEY-311",
+        "Tabla 1 (§2), KEY-312",
+        "Tabla 1 (§2), KEY-313",
+        "Tabla 1 (§2), KEY-314",
+        "Tabla 1 (§2), KEY-315",
+        "Tabla 1 (§2), KEY-316",
+        "Tabla 1 (§2), KEY-317",
+        "Tabla 1 (§2), KEY-318",
+        "Tabla 1 (§2), KEY-319",
+        "Tabla 1 (§2), KEY-320",
+        "Tabla 1 (§2), KEY-321",
+        "Tabla 1 (§2), KEY-322",
+        "Tabla 1 (§2), KEY-323",
+        "Tabla 1 (§2), KEY-324",
+        "Tabla 1 (§2), KEY-325",
+        "Tabla 1 (§2), KEY-326",
+        "Tabla 1 (§2), KEY-327",
+        "Tabla 1 (§2), KEY-328",
+        "Tabla 1 (§2), KEY-329",
+        "Tabla 1 (§2), KEY-330"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "ok 30/30",
+      "column_types": {
+        "ID": "id",
+        "Tipo": "texto",
+        "Sistema": "enumerado",
+        "Algoritmo": "enumerado",
+        "Custodio": "enumerado",
+        "Utilizada por": "texto",
+        "Generación": "fecha",
+        "Límite de rotación": "fecha",
+        "Estado": "estado",
+        "Destrucción": "texto"
+      },
+      "typed_rows": [
+        {
+          "ID": "KEY-301",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2001",
+          "Generación": "2025-10-06",
+          "Límite de rotación": "2026-10-06",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-302",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-384",
+          "Custodio": "e-2002",
+          "Generación": "2025-10-17",
+          "Límite de rotación": "2026-10-17",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-303",
+          "Sistema": "avs",
+          "Algoritmo": "rsa-3072",
+          "Custodio": "e-2003",
+          "Generación": "2025-10-28",
+          "Límite de rotación": "2026-10-28",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-304",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2004",
+          "Generación": "2025-11-08",
+          "Límite de rotación": "2028-11-08",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-305",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-256",
+          "Custodio": "e-2001",
+          "Generación": "2025-11-19",
+          "Límite de rotación": "2026-11-19",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-306",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2002",
+          "Generación": "2025-11-30",
+          "Límite de rotación": "2026-11-30",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-307",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-384",
+          "Custodio": "e-2003",
+          "Generación": "2025-12-11",
+          "Límite de rotación": "2026-12-11",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-308",
+          "Sistema": "avs",
+          "Algoritmo": "rsa-3072",
+          "Custodio": "e-2004",
+          "Generación": "2025-12-22",
+          "Límite de rotación": "2026-12-22",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-309",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2001",
+          "Generación": "2025-05-12",
+          "Límite de rotación": "2026-05-12",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-310",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-256",
+          "Custodio": "e-2002",
+          "Generación": "2026-01-13",
+          "Límite de rotación": "2027-01-13",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-311",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2003",
+          "Generación": "2026-01-24",
+          "Límite de rotación": "2027-01-24",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-312",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-384",
+          "Custodio": "e-2004",
+          "Generación": "2026-02-04",
+          "Límite de rotación": "2027-02-04",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-313",
+          "Sistema": "avs",
+          "Algoritmo": "rsa-1024",
+          "Custodio": "e-2001",
+          "Generación": "2026-02-15",
+          "Límite de rotación": "2027-02-15",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-314",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2002",
+          "Generación": "2026-02-26",
+          "Límite de rotación": "2027-02-26",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-315",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-256",
+          "Custodio": "e-2003",
+          "Generación": "2026-03-09",
+          "Límite de rotación": "2027-03-09",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-316",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2004",
+          "Generación": "2026-03-20",
+          "Límite de rotación": "2027-03-20",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-317",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-384",
+          "Custodio": "e-2001",
+          "Generación": "2026-03-31",
+          "Límite de rotación": "2027-03-31",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-318",
+          "Sistema": "avs",
+          "Algoritmo": "rsa-3072",
+          "Custodio": "e-2002",
+          "Generación": "2026-04-11",
+          "Límite de rotación": "2027-04-11",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-319",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2003",
+          "Generación": "2026-04-22",
+          "Límite de rotación": "2027-04-22",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-320",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-256",
+          "Custodio": "e-2004",
+          "Generación": "2026-05-03",
+          "Límite de rotación": "2027-05-03",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-321",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2001",
+          "Generación": "2026-05-14",
+          "Límite de rotación": "2027-05-14",
+          "Estado": null
+        },
+        {
+          "ID": "KEY-322",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-384",
+          "Custodio": "e-2002",
+          "Generación": "2026-05-25",
+          "Límite de rotación": "2027-05-25",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-323",
+          "Sistema": "avs",
+          "Algoritmo": "rsa-3072",
+          "Custodio": "e-2003",
+          "Generación": "2026-06-05",
+          "Límite de rotación": "2027-06-05",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-324",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2004",
+          "Generación": "2026-06-16",
+          "Límite de rotación": "2027-06-16",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-325",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-256",
+          "Custodio": "e-2001",
+          "Generación": "2026-06-27",
+          "Límite de rotación": "2027-06-27",
+          "Estado": null
+        },
+        {
+          "ID": "KEY-326",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2002",
+          "Generación": "2026-07-08",
+          "Límite de rotación": "2027-07-08",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-327",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-384",
+          "Custodio": "e-2003",
+          "Generación": "2026-07-19",
+          "Límite de rotación": "2027-07-19",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-328",
+          "Sistema": "avs",
+          "Algoritmo": "rsa-3072",
+          "Custodio": "e-2004",
+          "Generación": "2026-07-30",
+          "Límite de rotación": "2027-07-30",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-329",
+          "Sistema": "avs",
+          "Algoritmo": "aes-256",
+          "Custodio": "e-2001",
+          "Generación": "2026-08-10",
+          "Límite de rotación": "2027-08-10",
+          "Estado": "activa"
+        },
+        {
+          "ID": "KEY-330",
+          "Sistema": "avs",
+          "Algoritmo": "ecdsa p-256",
+          "Custodio": "e-2002",
+          "Generación": "2026-08-21",
+          "Límite de rotación": "2027-08-21",
+          "Estado": "activa"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC-001",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "STD-SEC-001"
+  ],
+  "known_ids": [
+    "E-2001",
+    "E-2002",
+    "E-2003",
+    "E-2004",
+    "E-2101",
+    "E-2102",
+    "E-2103",
+    "E-2104",
+    "E-2105",
+    "E-2106",
+    "E-2107",
+    "E-2108",
+    "E-2109",
+    "KEY-301",
+    "KEY-302",
+    "KEY-303",
+    "KEY-304",
+    "KEY-305",
+    "KEY-306",
+    "KEY-307",
+    "KEY-308",
+    "KEY-309",
+    "KEY-310",
+    "KEY-311",
+    "KEY-312",
+    "KEY-313",
+    "KEY-314",
+    "KEY-315",
+    "KEY-316",
+    "KEY-317",
+    "KEY-318",
+    "KEY-319",
+    "KEY-320",
+    "KEY-321",
+    "KEY-322",
+    "KEY-323",
+    "KEY-324",
+    "KEY-325",
+    "KEY-326",
+    "KEY-327",
+    "KEY-328",
+    "KEY-329",
+    "KEY-330",
+    "STD-SEC-001"
+  ],
+  "coherencia": [],
+  "personas": [
+    "N. Iturbe",
+    "S. Barrios"
+  ],
+  "cell_reviews": [],
+  "warnings": [
+    "LISTA-DOC no está en el corpus: vigencia no determinada"
+  ]
+}

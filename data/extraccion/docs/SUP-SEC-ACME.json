@@ -1,0 +1,277 @@
+{
+  "doc_code": "SUP-SEC-ACME",
+  "doc_code_source": "portada",
+  "title": "Declaración de Seguridad de la Información del Proveedor",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "",
+  "clausulas_declaradas": [],
+  "family": "00_nucleo",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": null,
+  "cutoff_date": null,
+  "historial": [],
+  "aprobaciones": [],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/00_nucleo/Doc_4_Declaracion_Seguridad_Proveedor_SINTETICO.pdf",
+  "file_name": "Doc_4_Declaracion_Seguridad_Proveedor_SINTETICO.pdf",
+  "sha256": "d163efbae6e37cefcf8630e9f920f41e086e4784e7d69267456f72e450c35b78",
+  "url_visor": null,
+  "n_pages": 2,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:20+00:00",
+    "seconds": 1.81,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 117
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "# Declaración de Seguridad de la Información del Proveedor\n\nCuestionario de seguridad - respuesta del proveedor\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>SUP-SEC-ACME</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesIAhack)</td>\n</tr>\n<tr>\n<td>Proveedor</td>\n<td>ACME Subsystems (ficticio)</td>\n</tr>\n<tr>\n<td>Contratante</td>\n<td>NIMBUS Aerospace (ficticia)</td>\n</tr>\n<tr>\n<td>Marco de referencia</td>\n<td>Requisitos de seguridad de NIMBUS (Part- IS.I.OR.235 y asociados)</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. Empresas y datos ficticios. No contiene\ninformación real ni clasificada.\n\n\n## 1. Objeto\n\nACME Subsystems presta servicios de mantenimiento de software para el GCS de NIMBUS-GCS.\nEsta declaración responde al cuestionario de seguridad de la información que NIMBUS exige a\nsus proveedores como parte de la supervisión de actividades contratadas.\n\n\n### 2. Cuestionario respondido\n\n\n<table>\n<caption>Tabla 1. Respuestas del proveedor.</caption>\n<tr>\n<th>#</th>\n<th>Pregunta</th>\n<th>Respuesta del proveedor</th>\n<th>Evidencia</th>\n</tr>\n<tr>\n<td>P-01</td>\n<td>¿Cifra los datos en tránsito en las interfaces con NIMBUS?</td>\n<td>Sí, TLS 1.2 o superior.</td>\n<td>Informe de configuración</td>\n</tr>\n<tr>\n<td>P-02</td>\n<td>¿Aplica MFA a los accesos a sistemas que tratan información de NIMBUS?</td>\n<td>Sí, en todos los accesos remotos.</td>\n<td>Política de accesos</td>\n</tr>\n<tr>\n<td>P-03</td>\n<td>¿Notifica a NIMBUS los incidentes de seguridad sin demora indebida?</td>\n<td>Solo a petición de NIMBUS.</td>\n<td>—</td>\n</tr>\n<tr>\n<td>P-04</td>\n<td>¿Permite a NIMBUS auditar o supervisar</td>\n<td>No.</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n\n<table>\n<tr>\n<th>#</th>\n<th>Pregunta</th>\n<th>Respuesta del proveedor</th>\n<th>Evidencia</th>\n</tr>\n<tr>\n<td></td>\n<td>las actividades de seguridad contratadas?</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>P-05</td>\n<td>¿Subcontrata parte de las actividades de seguridad a terceros?</td>\n<td>Sí, a terceros, sin notificación previa a NIMBUS.</td>\n<td>—</td>\n</tr>\n<tr>\n<td>P-06</td>\n<td>¿Durante cuánto tiempo conserva los registros de seguridad asociados al servicio?</td>\n<td>3 meses.</td>\n<td>Procedimiento interno</td>\n</tr>\n<tr>\n<td>P-07</td>\n<td>¿Dispone de un responsable de seguridad de la información designado?</td>\n<td>Sí.</td>\n<td>Organigrama</td>\n</tr>\n<tr>\n<td>P-08</td>\n<td>¿Forma a su personal en seguridad de la información?</td>\n<td>Sí, con periodicidad anual.</td>\n<td>Registros de formación</td>\n</tr>\n</table>\n\n\n#### 3. Declaración\n\nEl proveedor declara que la información facilitada es veraz y se compromete a comunicar\ncualquier cambio sustancial en sus medidas de seguridad.\n\n<!-- PageFooter=\"Fin del documento SUP-SEC-ACME v1.0.\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "ACME Subsystems presta servicios de mantenimiento de software para el GCS de NIMBUS-GCS. Esta declaración responde al cuestionario de seguridad de la información que NIMBUS exige a sus proveedores como parte de la supervisión de actividades contratadas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Cuestionario respondido",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Declaración",
+      "level": 1,
+      "page": 2,
+      "text": "El proveedor declara que la información facilitada es veraz y se compromete a comunicar cualquier cambio sustancial en sus medidas de seguridad.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 1.0036,
+        "y0": 1.9851,
+        "x1": 7.3913,
+        "y1": 3.8158
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "SUP-SEC-ACME"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Proveedor",
+          "col2": "ACME Subsystems (ficticio)"
+        },
+        {
+          "col1": "Contratante",
+          "col2": "NIMBUS Aerospace (ficticia)"
+        },
+        {
+          "col1": "Marco de referencia",
+          "col2": "Requisitos de seguridad de NIMBUS (Part-IS.I.OR.235 y asociados)"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Respuestas del proveedor.",
+      "pages": [
+        1,
+        2
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.9737,
+        "y0": 6.4373,
+        "x1": 7.5308,
+        "y1": 9.929
+      },
+      "regions": [],
+      "columns": [
+        "#",
+        "Pregunta",
+        "Respuesta del proveedor",
+        "Evidencia"
+      ],
+      "rows": [
+        {
+          "#": "P-01",
+          "Pregunta": "¿Cifra los datos en tránsito en las interfaces con NIMBUS?",
+          "Respuesta del proveedor": "Sí, TLS 1.2 o superior.",
+          "Evidencia": "Informe de configuración"
+        },
+        {
+          "#": "P-02",
+          "Pregunta": "¿Aplica MFA a los accesos a sistemas que tratan información de NIMBUS?",
+          "Respuesta del proveedor": "Sí, en todos los accesos remotos.",
+          "Evidencia": "Política de accesos"
+        },
+        {
+          "#": "P-03",
+          "Pregunta": "¿Notifica a NIMBUS los incidentes de seguridad sin demora indebida?",
+          "Respuesta del proveedor": "Solo a petición de NIMBUS.",
+          "Evidencia": "—"
+        },
+        {
+          "#": "P-04",
+          "Pregunta": "¿Permite a NIMBUS auditar o supervisar las actividades de seguridad contratadas?",
+          "Respuesta del proveedor": "No.",
+          "Evidencia": "—"
+        },
+        {
+          "#": "P-05",
+          "Pregunta": "¿Subcontrata parte de las actividades de seguridad a terceros?",
+          "Respuesta del proveedor": "Sí, a terceros, sin notificación previa a NIMBUS.",
+          "Evidencia": "—"
+        },
+        {
+          "#": "P-06",
+          "Pregunta": "¿Durante cuánto tiempo conserva los registros de seguridad asociados al servicio?",
+          "Respuesta del proveedor": "3 meses.",
+          "Evidencia": "Procedimiento interno"
+        },
+        {
+          "#": "P-07",
+          "Pregunta": "¿Dispone de un responsable de seguridad de la información designado?",
+          "Respuesta del proveedor": "Sí.",
+          "Evidencia": "Organigrama"
+        },
+        {
+          "#": "P-08",
+          "Pregunta": "¿Forma a su personal en seguridad de la información?",
+          "Respuesta del proveedor": "Sí, con periodicidad anual.",
+          "Evidencia": "Registros de formación"
+        }
+      ],
+      "row_ids": [
+        "P-01",
+        "P-02",
+        "P-03",
+        "P-04",
+        "P-05",
+        "P-06",
+        "P-07",
+        "P-08"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), P-01",
+        "Tabla 1 (§2), P-02",
+        "Tabla 1 (§2), P-03",
+        "Tabla 1 (§2), P-04",
+        "Tabla 1 (§2), P-05",
+        "Tabla 1 (§2), P-06",
+        "Tabla 1 (§2), P-07",
+        "Tabla 1 (§2), P-08"
+      ],
+      "id_column": "#",
+      "merged_from": 2,
+      "row_check": "ok 8/8",
+      "column_types": {
+        "#": "id",
+        "Pregunta": "texto",
+        "Respuesta del proveedor": "texto",
+        "Evidencia": "texto"
+      },
+      "typed_rows": [
+        {
+          "#": "P-01"
+        },
+        {
+          "#": "P-02"
+        },
+        {
+          "#": "P-03"
+        },
+        {
+          "#": "P-04"
+        },
+        {
+          "#": "P-05"
+        },
+        {
+          "#": "P-06"
+        },
+        {
+          "#": "P-07"
+        },
+        {
+          "#": "P-08"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [],
+  "docs_referenciados": [],
+  "known_ids": [
+    "P-01",
+    "P-02",
+    "P-03",
+    "P-04",
+    "P-05",
+    "P-06",
+    "P-07",
+    "P-08"
+  ],
+  "coherencia": [],
+  "personas": [],
+  "cell_reviews": [],
+  "warnings": []
+}

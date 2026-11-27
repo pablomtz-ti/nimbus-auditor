@@ -1,0 +1,2083 @@
+{
+  "doc_code": "IVS-SEC-IAM",
+  "doc_code_source": "portada",
+  "title": "Informe de Verificación de Seguridad Subsistema IAM — Servicio de Identidad y Accesos",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de verificación",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.210",
+  "clausulas_declaradas": [
+    "IS.I.OR.210"
+  ],
+  "family": "06_verificacion",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": "IAM",
+  "doc_date": "2026-06-17",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-03-02",
+      "autor": "S. Gallardo",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-06-11",
+      "autor": "X. Montiel",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "X. Montiel",
+      "fecha": "2026-06-11"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-06-14"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-06-17"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/06_verificacion/Doc_059_IVS-SEC-IAM_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_059_IVS-SEC-IAM_informe_de_verificacion_de_seguridad_SINTETICO.pdf",
+  "sha256": "4b9b14ef30e9733b0f8281a88941d5eda9d700f18b6badda4fd5e967dbb1b32a",
+  "url_visor": null,
+  "n_pages": 6,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:39+00:00",
+    "seconds": 2.56,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 1298,
+      "cambiados": 3
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"IVS-SEC-IAM v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Informe de Verificación de Seguridad Subsistema IAM - Servicio de Identidad y Accesos\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>IVS-SEC-IAM</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de verificación</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.210</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-03-02</td>\n<td>S. Gallardo</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-06-11</td>\n<td>X. Montiel</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>X. Montiel</td>\n<td>2026-06-11</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-06-14</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-06-17</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema IAM definidos en SRS-SEC-IAM. Cada requisito se ha verificado con\nel método que le asigna la especificación.\n\n<!-- PageNumber=\"Página 1 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-IAM v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nEl plan de verificación se aprobó el 2026-04-02 y la campaña finalizó el 2026-06-01. Todas las actividades de verificación se realizaron entre ambas fechas.\n\n\n## 2. Entorno y equipo de verificación\n\n\n<table>\n<caption>Tabla 1. Equipo de verificación.</caption>\n<tr>\n<th>Función</th>\n<th>Persona</th>\n</tr>\n<tr>\n<td>Responsable de verificación</td>\n<td>D. Ochoa</td>\n</tr>\n<tr>\n<td>Ingeniero de pruebas</td>\n<td>W. Lara</td>\n</tr>\n<tr>\n<td>Representante de seguridad</td>\n<td>M. Arroyo</td>\n</tr>\n</table>\n\n\nLas pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros\nse realizaron con personal de operación.\n\n\n## 3. Resumen de resultados\n\n\n<table>\n<caption>Tabla 2. Resumen de resultados.</caption>\n<tr>\n<td>Resultado</td>\n<td>Número de requisitos</td>\n</tr>\n<tr>\n<td>Conforme</td>\n<td>90</td>\n</tr>\n<tr>\n<td>No conforme</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Total verificados</td>\n<td>90</td>\n</tr>\n</table>\n\n\n## 4. Resultados por requisito\n\n\n<table>\n<caption>Tabla 3. Resultados de la verificación.</caption>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>IAM-SEC-001</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-IAM-495</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-002</td>\n<td>Revisión documental</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>EV-IAM-107</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-003</td>\n<td>Revisión documental</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>EV-IAM-487</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-004</td>\n<td>Revisión documental</td>\n<td>2026-04-26</td>\n<td>Conforme</td>\n<td>EV-IAM-528</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-005</td>\n<td>Revisión documental</td>\n<td>2026-05-24</td>\n<td>Conforme</td>\n<td>EV-IAM-767</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-IAM v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>IAM-SEC-006</td>\n<td>Análisis</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-IAM-218</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-007</td>\n<td>Análisis</td>\n<td>2026-04-09</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-008</td>\n<td>Inspección</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-IAM-739</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-010</td>\n<td>Revisión documental</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-IAM-428</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-011</td>\n<td>Revisión documental</td>\n<td>2026-05-19</td>\n<td>Conforme</td>\n<td>EV-IAM-178</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-012</td>\n<td>Revisión documental</td>\n<td>2026-05-03</td>\n<td>Conforme</td>\n<td>EV-IAM-896</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-013</td>\n<td>Análisis</td>\n<td>2026-05-05</td>\n<td>Conforme</td>\n<td>EV-IAM-898</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-014</td>\n<td>Prueba técnica</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-IAM-558</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-015</td>\n<td>Prueba técnica</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-IAM-256</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-016</td>\n<td>Inspección</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-IAM-673</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-017</td>\n<td>Revisión documental</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-IAM-301</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-018</td>\n<td>Inspección</td>\n<td>2026-05-19</td>\n<td>Conforme</td>\n<td>EV-IAM-368</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-019</td>\n<td>Prueba técnica</td>\n<td>2026-05-12</td>\n<td>Conforme</td>\n<td>EV-IAM-841</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-020</td>\n<td>Inspección</td>\n<td>2026-05-24</td>\n<td>Conforme</td>\n<td>EV-IAM-598</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-021</td>\n<td>Inspección</td>\n<td>2026-05-17</td>\n<td>Conforme</td>\n<td>EV-IAM-463</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-022</td>\n<td>Prueba técnica</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>EV-IAM-595</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-023</td>\n<td>Inspección</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-IAM-701</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-024</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-IAM-692</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-025</td>\n<td>Revisión documental</td>\n<td>2026-05-27</td>\n<td>Conforme</td>\n<td>EV-IAM-743</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-026</td>\n<td>Prueba técnica</td>\n<td>2026-05-26</td>\n<td>Conforme</td>\n<td>EV-IAM-300</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-027</td>\n<td>Revisión documental</td>\n<td>2026-04-18</td>\n<td>Conforme</td>\n<td>EV-IAM-281</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-028</td>\n<td>Inspección</td>\n<td>2026-05-25</td>\n<td>Conforme</td>\n<td>EV-IAM-748</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-029</td>\n<td>Revisión documental</td>\n<td>2026-05-05</td>\n<td>Conforme</td>\n<td>EV-IAM-468</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-030</td>\n<td>Prueba técnica</td>\n<td>2026-05-11</td>\n<td>Conforme</td>\n<td>EV-IAM-251</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-031</td>\n<td>Prueba técnica</td>\n<td>2026-05-09</td>\n<td>Conforme</td>\n<td>EV-IAM-519</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-032</td>\n<td>Inspección</td>\n<td>2026-04-28</td>\n<td>Conforme</td>\n<td>EV-IAM-611</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-034</td>\n<td>Prueba técnica</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-IAM-807</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-921</td>\n<td>Prueba técnica</td>\n<td>2026-04-22</td>\n<td>Conforme</td>\n<td>EV-IAM-167</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-035</td>\n<td>Revisión documental</td>\n<td>2026-05-19</td>\n<td>Conforme</td>\n<td>EV-IAM-467</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-036</td>\n<td>Prueba técnica</td>\n<td>2026-05-22</td>\n<td>Conforme</td>\n<td>—</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-IAM v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>IAM-SEC-037</td>\n<td>Revisión documental</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-IAM-319</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-038</td>\n<td>Simulacro</td>\n<td>2026-05-17</td>\n<td>Conforme</td>\n<td>EV-IAM-199</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-039</td>\n<td>Simulacro</td>\n<td>2026-04-16</td>\n<td>Conforme</td>\n<td>EV-IAM-729</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-040</td>\n<td>Prueba técnica</td>\n<td>2026-04-11</td>\n<td>Conforme</td>\n<td>EV-IAM-250</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-041</td>\n<td>Revisión documental</td>\n<td>2026-04-27</td>\n<td>Conforme</td>\n<td>EV-IAM-809</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-042</td>\n<td>Revisión documental</td>\n<td>2026-05-16</td>\n<td>Conforme</td>\n<td>EV-IAM-421</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-043</td>\n<td>Prueba técnica</td>\n<td>2026-05-03</td>\n<td>Conforme</td>\n<td>EV-IAM-308</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-044</td>\n<td>Revisión documental</td>\n<td>2026-05-17</td>\n<td>Conforme</td>\n<td>EV-IAM-249</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-045</td>\n<td>Revisión documental</td>\n<td>2026-05-23</td>\n<td>Conforme</td>\n<td>EV-IAM-145</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-046</td>\n<td>Revisión documental</td>\n<td>2026-05-23</td>\n<td>Conforme</td>\n<td>EV-IAM-294</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-047</td>\n<td>Revisión documental</td>\n<td>2026-05-15</td>\n<td>Conforme</td>\n<td>EV-IAM-541</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-048</td>\n<td>Revisión documental</td>\n<td>2026-05-19</td>\n<td>Conforme</td>\n<td>EV-IAM-313</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-049</td>\n<td>Revisión documental</td>\n<td>2026-04-15</td>\n<td>Conforme</td>\n<td>EV-IAM-725</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-050</td>\n<td>Revisión documental</td>\n<td>2026-05-20</td>\n<td>Conforme</td>\n<td>EV-IAM-262</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-051</td>\n<td>Revisión documental</td>\n<td>2026-05-27</td>\n<td>Conforme</td>\n<td>EV-IAM-688</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-052</td>\n<td>Análisis</td>\n<td>2026-04-17</td>\n<td>Conforme</td>\n<td>EV-IAM-695</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-053</td>\n<td>Revisión documental</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-IAM-660</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-054</td>\n<td>Revisión documental</td>\n<td>2026-05-24</td>\n<td>No conforme</td>\n<td>EV-IAM-504</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>IAM-SEC-055</td>\n<td>Revisión documental</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-IAM-372</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-056</td>\n<td>Inspección</td>\n<td>2026-05-14</td>\n<td>Conforme</td>\n<td>EV-IAM-449</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-057</td>\n<td>Revisión documental</td>\n<td>2026-05-21</td>\n<td>Conforme</td>\n<td>EV-IAM-810</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-058</td>\n<td>Revisión documental</td>\n<td>2026-05-12</td>\n<td>Conforme</td>\n<td>EV-IAM-606</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-059</td>\n<td>Inspección</td>\n<td>2026-05-08</td>\n<td>Conforme</td>\n<td>EV-IAM-502</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-051</td>\n<td>Inspección</td>\n<td>2026-05-20</td>\n<td>No conforme</td>\n<td>EV-IAM-509</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>IAM-SEC-061</td>\n<td>Prueba técnica</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-IAM-498</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-062</td>\n<td>Inspección</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-IAM-649</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-063</td>\n<td>Prueba técnica</td>\n<td>2026-05-22</td>\n<td>Conforme</td>\n<td>EV-IAM-473</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-064</td>\n<td>Prueba técnica</td>\n<td>2026-05-07</td>\n<td>Conforme</td>\n<td>EV-IAM-353</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-065</td>\n<td>Prueba técnica</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-IAM-257</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-066</td>\n<td>Revisión documental</td>\n<td>2026-05-13</td>\n<td>Conforme</td>\n<td>EV-IAM-492</td>\n<td>—</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-IAM v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Requisito</th>\n<th>Método</th>\n<th>Fecha</th>\n<th>Resultado</th>\n<th>Evidencia</th>\n<th>Observaciones</th>\n</tr>\n<tr>\n<td>IAM-SEC-067</td>\n<td>Prueba técnica</td>\n<td>2026-04-23</td>\n<td>Conforme</td>\n<td>EV-IAM-316</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-068</td>\n<td>Revisión documental</td>\n<td>2026-05-01</td>\n<td>Conforme</td>\n<td>EV-IAM-893</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-070</td>\n<td>Prueba técnica</td>\n<td>2026-05-15</td>\n<td>Conforme</td>\n<td>EV-IAM-280</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-071</td>\n<td>Inspección</td>\n<td>2026-05-10</td>\n<td>Conforme</td>\n<td>EV-IAM-182</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-072</td>\n<td>Revisión documental</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>EV-IAM-614</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-073</td>\n<td>Revisión documental</td>\n<td>2026-05-25</td>\n<td>Conforme</td>\n<td>EV-IAM-401</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-074</td>\n<td>Inspección</td>\n<td>2026-05-21</td>\n<td>Conforme</td>\n<td>EV-IAM-876</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-075</td>\n<td>Prueba técnica</td>\n<td>2026-04-10</td>\n<td>Conforme</td>\n<td>EV-IAM-126</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-076</td>\n<td>Inspección</td>\n<td>2026-04-25</td>\n<td>Conforme</td>\n<td>EV-IAM-760</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-077</td>\n<td>Revisión documental</td>\n<td>2026-05-08</td>\n<td>Conforme</td>\n<td>EV-IAM-604</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-078</td>\n<td>Inspección</td>\n<td>2026-04-12</td>\n<td>Conforme</td>\n<td>EV-IAM-761</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-079</td>\n<td>Inspección</td>\n<td>2026-04-06</td>\n<td>Conforme</td>\n<td>EV-IAM-164</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-080</td>\n<td>Prueba técnica</td>\n<td>2026-04-14</td>\n<td>Conforme</td>\n<td>EV-IAM-377</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-081</td>\n<td>Revisión documental</td>\n<td>2026-04-07</td>\n<td>Conforme</td>\n<td>EV-IAM-489</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-082</td>\n<td>Inspección</td>\n<td>2026-04-20</td>\n<td>Conforme</td>\n<td>EV-IAM-586</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-083</td>\n<td>Prueba técnica</td>\n<td>2026-05-04</td>\n<td>Conforme</td>\n<td>EV-IAM-557</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-085</td>\n<td>Revisión documental</td>\n<td>2026-05-02</td>\n<td>Conforme</td>\n<td>EV-IAM-270</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-086</td>\n<td>Revisión documental</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-IAM-228</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-087</td>\n<td>Revisión documental</td>\n<td>2026-04-05</td>\n<td>Conforme</td>\n<td>EV-IAM-955</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-088</td>\n<td>Prueba técnica</td>\n<td>2026-05-08</td>\n<td>Conforme</td>\n<td>EV-IAM-702</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-089</td>\n<td>Revisión documental</td>\n<td>2026-05-06</td>\n<td>Conforme</td>\n<td>EV-IAM-503</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-090</td>\n<td>Prueba técnica</td>\n<td>2026-05-18</td>\n<td>Conforme</td>\n<td>EV-IAM-652</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-091</td>\n<td>Revisión documental</td>\n<td>2026-05-10</td>\n<td>No conforme</td>\n<td>EV-IAM-464</td>\n<td>Véase la tabla de desviaciones</td>\n</tr>\n<tr>\n<td>IAM-SEC-092</td>\n<td>Prueba técnica</td>\n<td>2026-04-19</td>\n<td>Conforme</td>\n<td>EV-IAM-583</td>\n<td>—</td>\n</tr>\n<tr>\n<td>IAM-SEC-093</td>\n<td>Prueba técnica</td>\n<td>2026-04-08</td>\n<td>Conforme</td>\n<td>EV-IAM-480</td>\n<td>—</td>\n</tr>\n</table>\n\n\n## 5. Desviaciones\n\nCada resultado «No conforme» da lugar a una desviación con su acción correctiva.\n\n<!-- PageNumber=\"Página 5 de 6\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"IVS-SEC-IAM v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<caption>Tabla 4. Desviaciones abiertas.</caption>\n<tr>\n<th>ID</th>\n<th>Requisito</th>\n<th>Descripción</th>\n<th>Responsable</th>\n<th>Fecha comprometida</th>\n</tr>\n<tr>\n<td>DSV-IAM-02</td>\n<td>IAM-SEC-091</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>M. Arroyo</td>\n<td>2026-07-05</td>\n</tr>\n<tr>\n<td>DSV-IAM-03</td>\n<td>IAM-SEC-051</td>\n<td>El comportamiento observado no satisface el criterio de aceptación</td>\n<td>M. Arroyo</td>\n<td>2026-07-12</td>\n</tr>\n</table>\n\n\n## 6. Conclusión\n\nTodos los requisitos de seguridad del subsistema IAM han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.\n\nFin del documento IVS-SEC-IAM v1.0.\n\n<!-- PageNumber=\"Página 6 de 6\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este informe recoge los resultados de la verificación de los requisitos de seguridad del subsistema IAM definidos en SRS-SEC-IAM. Cada requisito se ha verificado con el método que le asigna la especificación.\nEl plan de verificación se aprobó el 2026-04-02 y la campaña finalizó el 2026-06-01. Todas las actividades de verificación se realizaron entre ambas fechas.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Entorno y equipo de verificación",
+      "level": 1,
+      "page": 2,
+      "text": "Las pruebas técnicas se ejecutaron en el entorno de preproducción, con la misma configuración de seguridad de referencia que el entorno operativo. Los simulacros se realizaron con personal de operación.",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen de resultados",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Resultados por requisito",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Desviaciones",
+      "level": 1,
+      "page": 5,
+      "text": "Cada resultado «No conforme» da lugar a una desviación con su acción correctiva.",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 6,
+      "text": "Todos los requisitos de seguridad del subsistema IAM han resultado conformes, sin desviaciones. Se recomienda la entrada en servicio sin condiciones.\nFin del documento IVS-SEC-IAM v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6194,
+        "y0": 1.5148,
+        "x1": 11.0845,
+        "y1": 2.9131
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "IVS-SEC-IAM"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de verificación"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.210"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6238,
+        "y0": 4.1689,
+        "x1": 11.0728,
+        "y1": 4.8849
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-03-02",
+          "Autor": "S. Gallardo",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-06-11",
+          "Autor": "X. Montiel",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6203,
+        "y0": 5.4021,
+        "x1": 11.0909,
+        "y1": 6.3534
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "X. Montiel",
+          "Fecha": "2026-06-11"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-06-14"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-06-17"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Equipo de verificación.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6307,
+        "y0": 1.7801,
+        "x1": 11.0851,
+        "y1": 2.7177
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Persona"
+      ],
+      "rows": [
+        {
+          "Función": "Responsable de verificación",
+          "Persona": "D. Ochoa"
+        },
+        {
+          "Función": "Ingeniero de pruebas",
+          "Persona": "W. Lara"
+        },
+        {
+          "Función": "Representante de seguridad",
+          "Persona": "M. Arroyo"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Responsable de verificación»",
+        "Tabla 1 (§2), «Ingeniero de pruebas»",
+        "Tabla 1 (§2), «Representante de seguridad»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Persona": "persona"
+      },
+      "typed_rows": [
+        {
+          "Persona": "D. Ochoa"
+        },
+        {
+          "Persona": "W. Lara"
+        },
+        {
+          "Persona": "M. Arroyo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Resumen de resultados.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6302,
+        "y0": 4.2134,
+        "x1": 11.0716,
+        "y1": 5.1586
+      },
+      "regions": [],
+      "columns": [
+        "Resultado",
+        "Número de requisitos"
+      ],
+      "rows": [
+        {
+          "Resultado": "Conforme",
+          "Número de requisitos": "90"
+        },
+        {
+          "Resultado": "No conforme",
+          "Número de requisitos": "0"
+        },
+        {
+          "Resultado": "Total verificados",
+          "Número de requisitos": "90"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Conforme»",
+        "Tabla 2 (§3), «No conforme»",
+        "Tabla 2 (§3), «Total verificados»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Resultado": "texto",
+        "Número de requisitos": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número de requisitos": 90.0
+        },
+        {
+          "Número de requisitos": 0.0
+        },
+        {
+          "Número de requisitos": 90.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Resultados de la verificación.",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6208,
+        "y0": 6.1405,
+        "x1": 11.0808,
+        "y1": 7.5333
+      },
+      "regions": [],
+      "columns": [
+        "Requisito",
+        "Método",
+        "Fecha",
+        "Resultado",
+        "Evidencia",
+        "Observaciones"
+      ],
+      "rows": [
+        {
+          "Requisito": "IAM-SEC-001",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-495",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-002",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-107",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-003",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-487",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-004",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-528",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-005",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-767",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-006",
+          "Método": "Análisis",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-218",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-007",
+          "Método": "Análisis",
+          "Fecha": "2026-04-09",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-008",
+          "Método": "Inspección",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-739",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-010",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-428",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-011",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-178",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-012",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-896",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-013",
+          "Método": "Análisis",
+          "Fecha": "2026-05-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-898",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-014",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-558",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-015",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-256",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-016",
+          "Método": "Inspección",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-673",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-017",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-301",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-018",
+          "Método": "Inspección",
+          "Fecha": "2026-05-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-368",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-019",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-841",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-020",
+          "Método": "Inspección",
+          "Fecha": "2026-05-24",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-598",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-021",
+          "Método": "Inspección",
+          "Fecha": "2026-05-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-463",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-022",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-595",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-023",
+          "Método": "Inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-701",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-024",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-692",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-025",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-743",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-026",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-26",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-300",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-027",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-281",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-028",
+          "Método": "Inspección",
+          "Fecha": "2026-05-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-748",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-029",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-468",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-030",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-251",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-031",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-09",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-519",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-032",
+          "Método": "Inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-611",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-034",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-807",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-921",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-167",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-035",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-467",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-036",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-22",
+          "Resultado": "Conforme",
+          "Evidencia": "—",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-037",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-319",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-038",
+          "Método": "Simulacro",
+          "Fecha": "2026-05-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-199",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-039",
+          "Método": "Simulacro",
+          "Fecha": "2026-04-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-729",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-040",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-11",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-250",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-041",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-809",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-042",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-16",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-421",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-043",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-03",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-308",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-044",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-249",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-045",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-145",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-046",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-294",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-047",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-541",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-048",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-313",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-049",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-725",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-050",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-262",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-051",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-688",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-052",
+          "Método": "Análisis",
+          "Fecha": "2026-04-17",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-695",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-053",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-660",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-054",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-IAM-504",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "IAM-SEC-055",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-372",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-056",
+          "Método": "Inspección",
+          "Fecha": "2026-05-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-449",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-057",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-810",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-058",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-606",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-059",
+          "Método": "Inspección",
+          "Fecha": "2026-05-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-502",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-051",
+          "Método": "Inspección",
+          "Fecha": "2026-05-20",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-IAM-509",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "IAM-SEC-061",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-498",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-062",
+          "Método": "Inspección",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-649",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-063",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-22",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-473",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-064",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-353",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-065",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-257",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-066",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-13",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-492",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-067",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-23",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-316",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-068",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-01",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-893",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-070",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-15",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-280",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-071",
+          "Método": "Inspección",
+          "Fecha": "2026-05-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-182",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-072",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-614",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-073",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-401",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-074",
+          "Método": "Inspección",
+          "Fecha": "2026-05-21",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-876",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-075",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-10",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-126",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-076",
+          "Método": "Inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-760",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-077",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-604",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-078",
+          "Método": "Inspección",
+          "Fecha": "2026-04-12",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-761",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-079",
+          "Método": "Inspección",
+          "Fecha": "2026-04-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-164",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-080",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-14",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-377",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-081",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-07",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-489",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-082",
+          "Método": "Inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-586",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-083",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-04",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-557",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-085",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-270",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-086",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-228",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-087",
+          "Método": "Revisión documental",
+          "Fecha": "2026-04-05",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-955",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-088",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-702",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-089",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-06",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-503",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-090",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-05-18",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-652",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-091",
+          "Método": "Revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "No conforme",
+          "Evidencia": "EV-IAM-464",
+          "Observaciones": "Véase la tabla de desviaciones"
+        },
+        {
+          "Requisito": "IAM-SEC-092",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-19",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-583",
+          "Observaciones": "—"
+        },
+        {
+          "Requisito": "IAM-SEC-093",
+          "Método": "Prueba técnica",
+          "Fecha": "2026-04-08",
+          "Resultado": "Conforme",
+          "Evidencia": "EV-IAM-480",
+          "Observaciones": "—"
+        }
+      ],
+      "row_ids": [
+        "IAM-SEC-001",
+        "IAM-SEC-002",
+        "IAM-SEC-003",
+        "IAM-SEC-004",
+        "IAM-SEC-005",
+        "IAM-SEC-006",
+        "IAM-SEC-007",
+        "IAM-SEC-008",
+        "IAM-SEC-010",
+        "IAM-SEC-011",
+        "IAM-SEC-012",
+        "IAM-SEC-013",
+        "IAM-SEC-014",
+        "IAM-SEC-015",
+        "IAM-SEC-016",
+        "IAM-SEC-017",
+        "IAM-SEC-018",
+        "IAM-SEC-019",
+        "IAM-SEC-020",
+        "IAM-SEC-021",
+        "IAM-SEC-022",
+        "IAM-SEC-023",
+        "IAM-SEC-024",
+        "IAM-SEC-025",
+        "IAM-SEC-026",
+        "IAM-SEC-027",
+        "IAM-SEC-028",
+        "IAM-SEC-029",
+        "IAM-SEC-030",
+        "IAM-SEC-031",
+        "IAM-SEC-032",
+        "IAM-SEC-034",
+        "IAM-SEC-921",
+        "IAM-SEC-035",
+        "IAM-SEC-036",
+        "IAM-SEC-037",
+        "IAM-SEC-038",
+        "IAM-SEC-039",
+        "IAM-SEC-040",
+        "IAM-SEC-041",
+        "IAM-SEC-042",
+        "IAM-SEC-043",
+        "IAM-SEC-044",
+        "IAM-SEC-045",
+        "IAM-SEC-046",
+        "IAM-SEC-047",
+        "IAM-SEC-048",
+        "IAM-SEC-049",
+        "IAM-SEC-050",
+        "IAM-SEC-051",
+        "IAM-SEC-052",
+        "IAM-SEC-053",
+        "IAM-SEC-054",
+        "IAM-SEC-055",
+        "IAM-SEC-056",
+        "IAM-SEC-057",
+        "IAM-SEC-058",
+        "IAM-SEC-059",
+        "IAM-SEC-051",
+        "IAM-SEC-061",
+        "IAM-SEC-062",
+        "IAM-SEC-063",
+        "IAM-SEC-064",
+        "IAM-SEC-065",
+        "IAM-SEC-066",
+        "IAM-SEC-067",
+        "IAM-SEC-068",
+        "IAM-SEC-070",
+        "IAM-SEC-071",
+        "IAM-SEC-072",
+        "IAM-SEC-073",
+        "IAM-SEC-074",
+        "IAM-SEC-075",
+        "IAM-SEC-076",
+        "IAM-SEC-077",
+        "IAM-SEC-078",
+        "IAM-SEC-079",
+        "IAM-SEC-080",
+        "IAM-SEC-081",
+        "IAM-SEC-082",
+        "IAM-SEC-083",
+        "IAM-SEC-085",
+        "IAM-SEC-086",
+        "IAM-SEC-087",
+        "IAM-SEC-088",
+        "IAM-SEC-089",
+        "IAM-SEC-090",
+        "IAM-SEC-091",
+        "IAM-SEC-092",
+        "IAM-SEC-093"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), IAM-SEC-001",
+        "Tabla 3 (§4), IAM-SEC-002",
+        "Tabla 3 (§4), IAM-SEC-003",
+        "Tabla 3 (§4), IAM-SEC-004",
+        "Tabla 3 (§4), IAM-SEC-005",
+        "Tabla 3 (§4), IAM-SEC-006",
+        "Tabla 3 (§4), IAM-SEC-007",
+        "Tabla 3 (§4), IAM-SEC-008",
+        "Tabla 3 (§4), IAM-SEC-010",
+        "Tabla 3 (§4), IAM-SEC-011",
+        "Tabla 3 (§4), IAM-SEC-012",
+        "Tabla 3 (§4), IAM-SEC-013",
+        "Tabla 3 (§4), IAM-SEC-014",
+        "Tabla 3 (§4), IAM-SEC-015",
+        "Tabla 3 (§4), IAM-SEC-016",
+        "Tabla 3 (§4), IAM-SEC-017",
+        "Tabla 3 (§4), IAM-SEC-018",
+        "Tabla 3 (§4), IAM-SEC-019",
+        "Tabla 3 (§4), IAM-SEC-020",
+        "Tabla 3 (§4), IAM-SEC-021",
+        "Tabla 3 (§4), IAM-SEC-022",
+        "Tabla 3 (§4), IAM-SEC-023",
+        "Tabla 3 (§4), IAM-SEC-024",
+        "Tabla 3 (§4), IAM-SEC-025",
+        "Tabla 3 (§4), IAM-SEC-026",
+        "Tabla 3 (§4), IAM-SEC-027",
+        "Tabla 3 (§4), IAM-SEC-028",
+        "Tabla 3 (§4), IAM-SEC-029",
+        "Tabla 3 (§4), IAM-SEC-030",
+        "Tabla 3 (§4), IAM-SEC-031",
+        "Tabla 3 (§4), IAM-SEC-032",
+        "Tabla 3 (§4), IAM-SEC-034",
+        "Tabla 3 (§4), IAM-SEC-921",
+        "Tabla 3 (§4), IAM-SEC-035",
+        "Tabla 3 (§4), IAM-SEC-036",
+        "Tabla 3 (§4), IAM-SEC-037",
+        "Tabla 3 (§4), IAM-SEC-038",
+        "Tabla 3 (§4), IAM-SEC-039",
+        "Tabla 3 (§4), IAM-SEC-040",
+        "Tabla 3 (§4), IAM-SEC-041",
+        "Tabla 3 (§4), IAM-SEC-042",
+        "Tabla 3 (§4), IAM-SEC-043",
+        "Tabla 3 (§4), IAM-SEC-044",
+        "Tabla 3 (§4), IAM-SEC-045",
+        "Tabla 3 (§4), IAM-SEC-046",
+        "Tabla 3 (§4), IAM-SEC-047",
+        "Tabla 3 (§4), IAM-SEC-048",
+        "Tabla 3 (§4), IAM-SEC-049",
+        "Tabla 3 (§4), IAM-SEC-050",
+        "Tabla 3 (§4), IAM-SEC-051",
+        "Tabla 3 (§4), IAM-SEC-052",
+        "Tabla 3 (§4), IAM-SEC-053",
+        "Tabla 3 (§4), IAM-SEC-054",
+        "Tabla 3 (§4), IAM-SEC-055",
+        "Tabla 3 (§4), IAM-SEC-056",
+        "Tabla 3 (§4), IAM-SEC-057",
+        "Tabla 3 (§4), IAM-SEC-058",
+        "Tabla 3 (§4), IAM-SEC-059",
+        "Tabla 3 (§4), IAM-SEC-051",
+        "Tabla 3 (§4), IAM-SEC-061",
+        "Tabla 3 (§4), IAM-SEC-062",
+        "Tabla 3 (§4), IAM-SEC-063",
+        "Tabla 3 (§4), IAM-SEC-064",
+        "Tabla 3 (§4), IAM-SEC-065",
+        "Tabla 3 (§4), IAM-SEC-066",
+        "Tabla 3 (§4), IAM-SEC-067",
+        "Tabla 3 (§4), IAM-SEC-068",
+        "Tabla 3 (§4), IAM-SEC-070",
+        "Tabla 3 (§4), IAM-SEC-071",
+        "Tabla 3 (§4), IAM-SEC-072",
+        "Tabla 3 (§4), IAM-SEC-073",
+        "Tabla 3 (§4), IAM-SEC-074",
+        "Tabla 3 (§4), IAM-SEC-075",
+        "Tabla 3 (§4), IAM-SEC-076",
+        "Tabla 3 (§4), IAM-SEC-077",
+        "Tabla 3 (§4), IAM-SEC-078",
+        "Tabla 3 (§4), IAM-SEC-079",
+        "Tabla 3 (§4), IAM-SEC-080",
+        "Tabla 3 (§4), IAM-SEC-081",
+        "Tabla 3 (§4), IAM-SEC-082",
+        "Tabla 3 (§4), IAM-SEC-083",
+        "Tabla 3 (§4), IAM-SEC-085",
+        "Tabla 3 (§4), IAM-SEC-086",
+        "Tabla 3 (§4), IAM-SEC-087",
+        "Tabla 3 (§4), IAM-SEC-088",
+        "Tabla 3 (§4), IAM-SEC-089",
+        "Tabla 3 (§4), IAM-SEC-090",
+        "Tabla 3 (§4), IAM-SEC-091",
+        "Tabla 3 (§4), IAM-SEC-092",
+        "Tabla 3 (§4), IAM-SEC-093"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 4,
+      "row_check": "ok 89/89",
+      "column_types": {
+        "Requisito": "id",
+        "Método": "enumerado",
+        "Fecha": "fecha",
+        "Resultado": "estado",
+        "Evidencia": "texto",
+        "Observaciones": "texto"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "IAM-SEC-001",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-002",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-003",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-004",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-005",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-006",
+          "Método": "análisis",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-007",
+          "Método": "análisis",
+          "Fecha": "2026-04-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-008",
+          "Método": "inspección",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-010",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-011",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-012",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-013",
+          "Método": "análisis",
+          "Fecha": "2026-05-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-014",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-015",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-016",
+          "Método": "inspección",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-017",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-018",
+          "Método": "inspección",
+          "Fecha": "2026-05-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-019",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-020",
+          "Método": "inspección",
+          "Fecha": "2026-05-24",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-021",
+          "Método": "inspección",
+          "Fecha": "2026-05-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-022",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-023",
+          "Método": "inspección",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-024",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-025",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-026",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-26",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-027",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-028",
+          "Método": "inspección",
+          "Fecha": "2026-05-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-029",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-030",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-031",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-09",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-032",
+          "Método": "inspección",
+          "Fecha": "2026-04-28",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-034",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-921",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-035",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-036",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-037",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-038",
+          "Método": "simulacro",
+          "Fecha": "2026-05-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-039",
+          "Método": "simulacro",
+          "Fecha": "2026-04-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-040",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-11",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-041",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-042",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-16",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-043",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-03",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-044",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-045",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-046",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-047",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-048",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-049",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-050",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-051",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-27",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-052",
+          "Método": "análisis",
+          "Fecha": "2026-04-17",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-053",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-054",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-24",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-055",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-056",
+          "Método": "inspección",
+          "Fecha": "2026-05-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-057",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-058",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-059",
+          "Método": "inspección",
+          "Fecha": "2026-05-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-051",
+          "Método": "inspección",
+          "Fecha": "2026-05-20",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-061",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-062",
+          "Método": "inspección",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-063",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-22",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-064",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-065",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-066",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-13",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-067",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-23",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-068",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-01",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-070",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-15",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-071",
+          "Método": "inspección",
+          "Fecha": "2026-05-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-072",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-073",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-074",
+          "Método": "inspección",
+          "Fecha": "2026-05-21",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-075",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-10",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-076",
+          "Método": "inspección",
+          "Fecha": "2026-04-25",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-077",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-078",
+          "Método": "inspección",
+          "Fecha": "2026-04-12",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-079",
+          "Método": "inspección",
+          "Fecha": "2026-04-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-080",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-14",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-081",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-07",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-082",
+          "Método": "inspección",
+          "Fecha": "2026-04-20",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-083",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-04",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-085",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-02",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-086",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-087",
+          "Método": "revisión documental",
+          "Fecha": "2026-04-05",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-088",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-08",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-089",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-06",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-090",
+          "Método": "prueba técnica",
+          "Fecha": "2026-05-18",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-091",
+          "Método": "revisión documental",
+          "Fecha": "2026-05-10",
+          "Resultado": "no conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-092",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-19",
+          "Resultado": "conforme"
+        },
+        {
+          "Requisito": "IAM-SEC-093",
+          "Método": "prueba técnica",
+          "Fecha": "2026-04-08",
+          "Resultado": "conforme"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Desviaciones abiertas.",
+      "pages": [
+        6
+      ],
+      "bbox": {
+        "page": 6,
+        "x0": 0.6257,
+        "y0": 0.9086,
+        "x1": 11.0699,
+        "y1": 1.6332
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Requisito",
+        "Descripción",
+        "Responsable",
+        "Fecha comprometida"
+      ],
+      "rows": [
+        {
+          "ID": "DSV-IAM-02",
+          "Requisito": "IAM-SEC-091",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "M. Arroyo",
+          "Fecha comprometida": "2026-07-05"
+        },
+        {
+          "ID": "DSV-IAM-03",
+          "Requisito": "IAM-SEC-051",
+          "Descripción": "El comportamiento observado no satisface el criterio de aceptación",
+          "Responsable": "M. Arroyo",
+          "Fecha comprometida": "2026-07-12"
+        }
+      ],
+      "row_ids": [
+        "IAM-SEC-091",
+        "IAM-SEC-051"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), IAM-SEC-091",
+        "Tabla 4 (§5), IAM-SEC-051"
+      ],
+      "id_column": "Requisito",
+      "merged_from": 1,
+      "row_check": "ok 2/2",
+      "column_types": {
+        "ID": "texto",
+        "Requisito": "id",
+        "Descripción": "texto",
+        "Responsable": "persona",
+        "Fecha comprometida": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Requisito": "IAM-SEC-091",
+          "Responsable": "M. Arroyo",
+          "Fecha comprometida": "2026-07-05"
+        },
+        {
+          "Requisito": "IAM-SEC-051",
+          "Responsable": "M. Arroyo",
+          "Fecha comprometida": "2026-07-12"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "SRS-SEC-IAM",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§6",
+      "destino": "IVS-SEC-IAM",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "SRS-SEC-IAM"
+  ],
+  "known_ids": [
+    "IAM-SEC-001",
+    "IAM-SEC-002",
+    "IAM-SEC-003",
+    "IAM-SEC-004",
+    "IAM-SEC-005",
+    "IAM-SEC-006",
+    "IAM-SEC-007",
+    "IAM-SEC-008",
+    "IAM-SEC-010",
+    "IAM-SEC-011",
+    "IAM-SEC-012",
+    "IAM-SEC-013",
+    "IAM-SEC-014",
+    "IAM-SEC-015",
+    "IAM-SEC-016",
+    "IAM-SEC-017",
+    "IAM-SEC-018",
+    "IAM-SEC-019",
+    "IAM-SEC-020",
+    "IAM-SEC-021",
+    "IAM-SEC-022",
+    "IAM-SEC-023",
+    "IAM-SEC-024",
+    "IAM-SEC-025",
+    "IAM-SEC-026",
+    "IAM-SEC-027",
+    "IAM-SEC-028",
+    "IAM-SEC-029",
+    "IAM-SEC-030",
+    "IAM-SEC-031",
+    "IAM-SEC-032",
+    "IAM-SEC-034",
+    "IAM-SEC-035",
+    "IAM-SEC-036",
+    "IAM-SEC-037",
+    "IAM-SEC-038",
+    "IAM-SEC-039",
+    "IAM-SEC-040",
+    "IAM-SEC-041",
+    "IAM-SEC-042",
+    "IAM-SEC-043",
+    "IAM-SEC-044",
+    "IAM-SEC-045",
+    "IAM-SEC-046",
+    "IAM-SEC-047",
+    "IAM-SEC-048",
+    "IAM-SEC-049",
+    "IAM-SEC-050",
+    "IAM-SEC-051",
+    "IAM-SEC-052",
+    "IAM-SEC-053",
+    "IAM-SEC-054",
+    "IAM-SEC-055",
+    "IAM-SEC-056",
+    "IAM-SEC-057",
+    "IAM-SEC-058",
+    "IAM-SEC-059",
+    "IAM-SEC-061",
+    "IAM-SEC-062",
+    "IAM-SEC-063",
+    "IAM-SEC-064",
+    "IAM-SEC-065",
+    "IAM-SEC-066",
+    "IAM-SEC-067",
+    "IAM-SEC-068",
+    "IAM-SEC-070",
+    "IAM-SEC-071",
+    "IAM-SEC-072",
+    "IAM-SEC-073",
+    "IAM-SEC-074",
+    "IAM-SEC-075",
+    "IAM-SEC-076",
+    "IAM-SEC-077",
+    "IAM-SEC-078",
+    "IAM-SEC-079",
+    "IAM-SEC-080",
+    "IAM-SEC-081",
+    "IAM-SEC-082",
+    "IAM-SEC-083",
+    "IAM-SEC-085",
+    "IAM-SEC-086",
+    "IAM-SEC-087",
+    "IAM-SEC-088",
+    "IAM-SEC-089",
+    "IAM-SEC-090",
+    "IAM-SEC-091",
+    "IAM-SEC-092",
+    "IAM-SEC-093",
+    "IAM-SEC-921"
+  ],
+  "coherencia": [],
+  "personas": [
+    "D. Ochoa",
+    "E. Pascual",
+    "M. Arroyo",
+    "S. Gallardo",
+    "W. Lara",
+    "X. Montiel"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

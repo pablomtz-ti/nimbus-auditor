@@ -1,0 +1,2199 @@
+{
+  "doc_code": "AUD-2026-02",
+  "doc_code_source": "portada",
+  "title": "Informe de Auditoría Interna del ISMS Auditoría 2 del programa 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Informe de auditoría interna",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS",
+  "clausulas_declaradas": [],
+  "family": "09_auditorias_y_revision",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-03-29",
+  "cutoff_date": "2026-07-21",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-12-12",
+      "autor": "J. Uriarte",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-03-23",
+      "autor": "D. Ochoa",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "D. Ochoa",
+      "fecha": "2026-03-23"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-03-26"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-03-29"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/09_auditorias_y_revision/Doc_070_AUD-2026-02_informe_de_auditoria_interna_del_isms_SINTETICO.pdf",
+  "file_name": "Doc_070_AUD-2026-02_informe_de_auditoria_interna_del_isms_SINTETICO.pdf",
+  "sha256": "b052b9febb1e3ffe4ddaf42263dbeeabadae780df9e6cb17bcc3bda469a7620b",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": true,
+  "scanned_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:45+00:00",
+    "seconds": 3.06,
+    "ocr_confidence": 0.8788,
+    "vision_model": null,
+    "text_layer": {},
+    "scan_readers": {
+      "di": "azure-di prebuilt-layout 2024-11-30",
+      "claude": "az-opus",
+      "gpt": "az-gpt-sol"
+    },
+    "consensus": {
+      "unanime": 205,
+      "sin_contraste": 11,
+      "mayoria": 36,
+      "menor": 14,
+      "fila_solo_di": 2,
+      "dudoso": 1
+    }
+  },
+  "markdown": "<!-- PageHeader=\"AUD-2225-02 V1.0 -- DOCUMENTO SINTETICO MAN\" -->\n\n\n# Informe de Auditoría Interna del ISMS Auditoría 2 del programa 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>AUD-2026-02</td>\n<td></td>\n</tr>\n<tr>\n<td>Versión</td>\n<td colspan=\"2\">1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td colspan=\"2\">UNCLASSIFIED --- DOCUMENTO SINTÉTICO (uso IndestAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) -</td>\n<td>operador de sistemas ne tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Informe de auditoria interna</td>\n<td>NIMBUS AEROSPACE</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS</td>\n<td rowspan=\"2\">REGISTRO DE ENTRADA N.º 4184/2026 información real ni clasificada.</td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td colspan=\"3\">Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene</td>\n</tr>\n</table>\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-12-12</td>\n<td>1. Uriarte</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-03-23</td>\n<td>D. Ochoa</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>D. Ochoà</td>\n<td>2026-03-23</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RS))</td>\n<td>2026-03-26</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-03-29</td>\n</tr>\n</table>\n\n\n## 1. Objeto y alcance\n\nAuditoría interna del ISMS correspondiente al programa 2026, realizada sobre el área «Seguridad de la información». Fecha del informe: 2026-03-23. Fecha de corte\ndel seguimiento de acciones: 2026-07-21.\n\n<!-- PageBreak -->\n\n<!-- PageHeader=\"AUD-2026-02 v1.0-DOCUMENTO SINTETICO (nebylAMAE)\" -->\n\nCriterios de auditoría: Part-IS.I.OR, STD-SEC:001 y los procedimientos del ISMS.\n\n\n## 2. Cláusulas auditadas\n\n\n<table>\n<caption>Tabla 1. Cláusulas incluidas en el alcance.</caption>\n<tr>\n<th colspan=\"2\">Cláusula Auditada</th>\n</tr>\n<tr>\n<td>15.1.OR.200</td>\n<td>Sí</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.I.OR.205 Si</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.I.OR.210 Si</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.I.OR.215 SI</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.I.OR.220 SI</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.I.OR 225 Si</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.LOR 240 Si</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.LOR.245 Sí</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.LOR.250 Sí</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.I.OR.255 51</td>\n</tr>\n<tr>\n<td colspan=\"2\">IS.1.OR.260 Sí</td>\n</tr>\n</table>\n\n\n## 3. Equipo auditor\n\nEl equipo auditor debe ser independiente del área auditada.\n\n\n<table>\n<caption>Tabla 2. Equipo auditor.</caption>\n<tr>\n<th>Función:</th>\n<th>Persona</th>\n<th>Area de procedencia</th>\n</tr>\n<tr>\n<td>Auditor jefe</td>\n<td>A. Ibarra</td>\n<td>Seguridad de la información</td>\n</tr>\n<tr>\n<td>Auditor</td>\n<td>X. Montiel</td>\n<td>Verificación del cumplimiento</td>\n</tr>\n</table>\n\n\n## 4. Hallazgos\n\nLos plazos máximos de corrección son de 30 días para una no conformidad mayor y de 90 dias para una menor, contados desde la fecha del informe. Un hallazgo se\ncierra con evidencia verificada por una persona distinta del responsable de la acción.\n\n<!-- PageNumber=\"Pagina 2 ce 4\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"AUD-2026-DA VI. -- DOCUMENTO SINTE TICO ÖNBESIARMEN)\" -->\n\n\n<table>\n<caption>Tabla 3. Hallazgos.</caption>\n<tr>\n<th>ID</th>\n<th>Cláusula</th>\n<th>Tipo</th>\n<th>Descripción</th>\n<th>Responsable</th>\n<th>Fecha límite</th>\n<th>Cierre</th>\n<th>Evidencia</th>\n<th>Verificado por</th>\n</tr>\n<tr>\n<td>H-02-01</td>\n<td>IS.1.OR.220</td>\n<td>NC mayor</td>\n<td>El simulacro anual de incidentes no incluyó la fase de recuperación</td>\n<td>U. Iglesias</td>\n<td>2026-04-22</td>\n<td>2026-04-09</td>\n<td>EV-AUD-575</td>\n<td>S. Gallardo</td>\n</tr>\n<tr>\n<td>H-02-02</td>\n<td>IS.I.OR.260</td>\n<td>Observación</td>\n<td>Se recomienda añadir un indicador de tiempo medio de cierre de acciones</td>\n<td>W. Lara</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>H-02-03</td>\n<td>IS.LOR 210</td>\n<td>NC mayor</td>\n<td>Reglas de cortafuegos sin revisión anual</td>\n<td>L. Zabala</td>\n<td>2026-04-22</td>\n<td>2026-04-09</td>\n<td>EV-AUD-369</td>\n<td>L. Zabala</td>\n</tr>\n<tr>\n<td>H-02-04</td>\n<td>IS.1.OR:255</td>\n<td>NC menor</td>\n<td>Evaluaciones de impacto con contenido genérico</td>\n<td>D. Ochoa.</td>\n<td>2026-06-21</td>\n<td>2026-04-11</td>\n<td>EV-AUD-826</td>\n<td>P. Domingo</td>\n</tr>\n<tr>\n<td>.H-02-05</td>\n<td>IS.J.OR.215</td>\n<td>NC mayor</td>\n<td>El canal de reporte interno no es conocido por el personal de turno de noche</td>\n<td>H. Salcedo</td>\n<td>2026-04-22</td>\n<td>2026-04-17:</td>\n<td>EV-AUD-899</td>\n<td>U. Iglesias</td>\n</tr>\n<tr>\n<td>H-02-06</td>\n<td>IS.I.OR.200</td>\n<td>NC menar</td>\n<td>La política de seguridad no se ha comunicado al personal de nueva incorporación</td>\n<td>R. Ferrer</td>\n<td>2026-06-21</td>\n<td>2026-05-28</td>\n<td>EV-AUD-908</td>\n<td>Y Navarro</td>\n</tr>\n<tr>\n<td>H-02-07</td>\n<td>IS.I.OR.245</td>\n<td>Observación</td>\n<td>Se recomienda unificar la nomenclatura de los registros archivados</td>\n<td>O. Cifuentes</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>H-02-08</td>\n<td>IS.I.OR.240</td>\n<td>Observación</td>\n<td>Se recomienda ampliar los ejercicios de concienciación al turno de noche</td>\n<td>W. Lara</td>\n<td></td>\n<td></td>\n<td>-</td>\n<td></td>\n</tr>\n<tr>\n<td>H-02-09</td>\n<td>IS.I.OR:205</td>\n<td>NC menor</td>\n<td>El inventario de activos no incluye dos sistemas en uso</td>\n<td>M. Arroyo</td>\n<td>2026-06-21</td>\n<td>2026-04-04</td>\n<td>EV-AUD-261</td>\n<td>Y Navarro</td>\n</tr>\n<tr>\n<td>H-02-10</td>\n<td>IS.I.OR.240</td>\n<td>NC mayor</td>\n<td>Dos operadores con la formación caducada</td>\n<td>V. Jurado</td>\n<td>2026-04-22</td>\n<td>2026-04-02</td>\n<td>EV-AUD-300</td>\n<td>S. Gallardo</td>\n</tr>\n<tr>\n<td>H-02-11</td>\n<td>IS.I.OR.200</td>\n<td>Observación</td>\n<td>Se recomienda incluir ejemplos prácticos en la difusión de la política</td>\n<td>S. Gallardo</td>\n<td></td>\n<td></td>\n<td></td>\n<td>-</td>\n</tr>\n<tr>\n<td>H-02-12</td>\n<td>IS.I.OR.255</td>\n<td>NC mayor</td>\n<td>Un cambio de emergencia sin revisión retrospectiva</td>\n<td>H. Salcedo</td>\n<td>2026-04-22</td>\n<td>2026-04-16</td>\n<td>-</td>\n<td>1. Tejada</td>\n</tr>\n<tr>\n<td>H-02-13</td>\n<td>IS.1.OR.245</td>\n<td>NC menor</td>\n<td>Registros de formación incompletos :</td>\n<td>E. Pascual</td>\n<td>2026-06-21</td>\n<td>2026-05-28</td>\n<td>EV-AUD-229</td>\n<td>C. Medrano</td>\n</tr>\n<tr>\n<td>H-G2-14</td>\n<td>IS.LOR.250</td>\n<td>NC menor</td>\n<td>El manual no refleja la organización actual</td>\n<td>R. Ferrer</td>\n<td>2026-06-21</td>\n<td>2026-06-11</td>\n<td>EV-AUD-739</td>\n<td>H. Salcedo</td>\n</tr>\n<tr>\n<td>H-02-15</td>\n<td>IS.I.OR.210</td>\n<td>NC mayor</td>\n<td>· Copias fuera de linea no realizadas en un sistema</td>\n<td>1. Tejada</td>\n<td>2026-04-22</td>\n<td>2026-04-20</td>\n<td>EV-AUD-807</td>\n<td>V. Jurado</td>\n</tr>\n<tr>\n<td>H-02-16</td>\n<td>IS.I.OR.210</td>\n<td>NC mayor</td>\n<td>Parches criticos aplicados fuera de plazo</td>\n<td>R. Ferrer</td>\n<td>2027-01-05</td>\n<td>Abierto</td>\n<td></td>\n<td></td>\n</tr>\n</table>\n\n\n## 5. Resumen\n\n\n<table>\n<caption>Tabla 4. Hallazgos por tipo.</caption>\n<tr>\n<th>Tipo</th>\n<th>Número</th>\n</tr>\n<tr>\n<td>NC mayor</td>\n<td>7</td>\n</tr>\n<tr>\n<td>NC menor</td>\n<td>5</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2se -\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"AUD-0016:02 055 - DOCUMENTO SINTETICO INGEMANMN)\" -->\n\n\n<table>\n<tr>\n<th>Tipo</th>\n<th>Número</th>\n</tr>\n<tr>\n<td>Observación</td>\n<td>4</td>\n</tr>\n</table>\n\n\n### 6. Seguimiento de la auditoría anterior\n\n\n<table>\n<caption>Tabla 5. Hallazgos de la auditoría anterior.</caption>\n<tr>\n<th>ID</th>\n<th>Tipo</th>\n<th>Estado</th>\n<th>Evidencia de cierre</th>\n</tr>\n<tr>\n<td>H-01-01</td>\n<td>NC menor</td>\n<td>Cerrado</td>\n<td>\"EV-AUD-654</td>\n</tr>\n<tr>\n<td>H-01-02</td>\n<td>NC menor</td>\n<td>Cerrado</td>\n<td>EV-AUD-708</td>\n</tr>\n<tr>\n<td>H-01-04</td>\n<td>NC menor</td>\n<td>Cerrado</td>\n<td></td>\n</tr>\n<tr>\n<td>H-01-06</td>\n<td>NC menor</td>\n<td>Cerrado</td>\n<td>EV-AUD-269</td>\n</tr>\n<tr>\n<td>H-01-07</td>\n<td>NC mayor</td>\n<td>Abierto, con el plazo vencido</td>\n<td></td>\n</tr>\n<tr>\n<td>H-01-08</td>\n<td>NC menor</td>\n<td>Cerrado</td>\n<td>EV-AUD-731</td>\n</tr>\n</table>\n\n\n## 7. Conclusión\n\nEl iSMS se considera implantado y eficaz en el área auditada, con las no conformidades indicadas. La auditoría ha cubierto todas las cláusulas de Part-IS.I.OR\n((5.1.OR.200 a IS.I.OR.260).\n\n<!-- PageFooter=\"Fin del documento AUD-2026-02 v1.0.\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto y alcance",
+      "level": 1,
+      "page": 1,
+      "text": "Auditoría interna del ISMS correspondiente al programa 2026, realizada sobre el área «Seguridad de la información». Fecha del informe: 2026-03-23. Fecha de corte del seguimiento de acciones: 2026-07-21.\nCriterios de auditoría: Part-IS.I.OR, STD-SEC:001 y los procedimientos del ISMS.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Cláusulas auditadas",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Equipo auditor",
+      "level": 1,
+      "page": 2,
+      "text": "El equipo auditor debe ser independiente del área auditada.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Hallazgos",
+      "level": 1,
+      "page": 2,
+      "text": "Los plazos máximos de corrección son de 30 días para una no conformidad mayor y de 90 dias para una menor, contados desde la fecha del informe. Un hallazgo se cierra con evidencia verificada por una persona distinta del responsable de la acción.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Resumen",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Seguimiento de la auditoría anterior",
+      "level": 1,
+      "page": 4,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 4,
+      "text": "El iSMS se considera implantado y eficaz en el área auditada, con las no conformidades indicadas. La auditoría ha cubierto todas las cláusulas de Part-IS.I.OR ((5.1.OR.200 a IS.I.OR.260).",
+      "clausulas": [
+        "IS.I.OR.260"
+      ]
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6377,
+        "y0": 1.4334,
+        "x1": 9.0273,
+        "y1": 3.5506
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2",
+        "col3"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "AUD-2026-02",
+          "col3": ""
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0",
+          "col3": ""
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+          "col3": ""
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados",
+          "col3": "operador de sistemas ne tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Informe de auditoría interna",
+          "col3": "NIMBUS AEROSPACE"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS",
+          "col3": "REGISTRO DE ENTRADA N.º 4184/2026 información real ni clasificada."
+        },
+        {
+          "col1": "Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene",
+          "col2": "",
+          "col3": ""
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6046,
+        "y0": 4.0932,
+        "x1": 11.0974,
+        "y1": 4.9481
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-12-12",
+          "Autor": "J. Uriarte",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-03-23",
+          "Autor": "D. Ochoa",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.5707,
+        "y0": 5.3075,
+        "x1": 11.0879,
+        "y1": 6.6191
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "D. Ochoa",
+          "Fecha": "2026-03-23"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-03-26"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-03-29"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Cláusulas incluidas en el alcance.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.5615,
+        "y0": 1.6964,
+        "x1": 11.1077,
+        "y1": 4.6203
+      },
+      "regions": [],
+      "columns": [
+        "Cláusula",
+        "Auditada"
+      ],
+      "rows": [
+        {
+          "Cláusula": "IS.I.OR.200",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.205",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.210",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.215",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.220",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.225",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.240",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.245",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.250",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.255",
+          "Auditada": "Sí"
+        },
+        {
+          "Cláusula": "IS.I.OR.260",
+          "Auditada": "Sí"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «IS.I.OR.200»",
+        "Tabla 1 (§2), «IS.I.OR.205»",
+        "Tabla 1 (§2), «IS.I.OR.210»",
+        "Tabla 1 (§2), «IS.I.OR.215»",
+        "Tabla 1 (§2), «IS.I.OR.220»",
+        "Tabla 1 (§2), «IS.I.OR.225»",
+        "Tabla 1 (§2), «IS.I.OR.240»",
+        "Tabla 1 (§2), «IS.I.OR.245»",
+        "Tabla 1 (§2), «IS.I.OR.250»",
+        "Tabla 1 (§2), «IS.I.OR.255»",
+        "Tabla 1 (§2), «IS.I.OR.260»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Cláusula": "clausula",
+        "Auditada": "booleano"
+      },
+      "typed_rows": [
+        {
+          "Cláusula": "IS.I.OR.200",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.205",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.210",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.215",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.220",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.225",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.240",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.245",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.250",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.255",
+          "Auditada": true
+        },
+        {
+          "Cláusula": "IS.I.OR.260",
+          "Auditada": true
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Equipo auditor.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6299,
+        "y0": 5.7466,
+        "x1": 11.1315,
+        "y1": 6.6277
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Persona",
+        "Área de procedencia"
+      ],
+      "rows": [
+        {
+          "Función": "Auditor jefe",
+          "Persona": "A. Ibarra",
+          "Área de procedencia": "Seguridad de la información"
+        },
+        {
+          "Función": "Auditor",
+          "Persona": "X. Montiel",
+          "Área de procedencia": "Verificación del cumplimiento"
+        }
+      ],
+      "row_ids": [
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Auditor jefe»",
+        "Tabla 2 (§3), «Auditor»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Persona": "persona",
+        "Área de procedencia": "texto"
+      },
+      "typed_rows": [
+        {
+          "Persona": "A. Ibarra"
+        },
+        {
+          "Persona": "X. Montiel"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§4",
+      "caption": "Tabla 3. Hallazgos.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.5855,
+        "y0": 0.7796,
+        "x1": 11.1448,
+        "y1": 6.0752
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Cláusula",
+        "Tipo",
+        "Descripción",
+        "Responsable",
+        "Fecha límite",
+        "Cierre",
+        "Evidencia",
+        "Verificado por"
+      ],
+      "rows": [
+        {
+          "ID": "H-02-01",
+          "Cláusula": "IS.I.OR.220",
+          "Tipo": "NC mayor",
+          "Descripción": "El simulacro anual de incidentes no incluyó la fase de recuperación",
+          "Responsable": "U. Iglesias",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-09",
+          "Evidencia": "EV-AUD-575",
+          "Verificado por": "S. Gallardo"
+        },
+        {
+          "ID": "H-02-02",
+          "Cláusula": "IS.I.OR.260",
+          "Tipo": "Observación",
+          "Descripción": "Se recomienda añadir un indicador de tiempo medio de cierre de acciones",
+          "Responsable": "W. Lara",
+          "Fecha límite": "—",
+          "Cierre": "—",
+          "Evidencia": "—",
+          "Verificado por": "—"
+        },
+        {
+          "ID": "H-02-03",
+          "Cláusula": "IS.I.OR.210",
+          "Tipo": "NC mayor",
+          "Descripción": "Reglas de cortafuegos sin revisión anual",
+          "Responsable": "L. Zabala",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-09",
+          "Evidencia": "EV-AUD-369",
+          "Verificado por": "L. Zabala"
+        },
+        {
+          "ID": "H-02-04",
+          "Cláusula": "IS.I.OR.255",
+          "Tipo": "NC menor",
+          "Descripción": "Evaluaciones de impacto con contenido genérico",
+          "Responsable": "D. Ochoa",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-04-11",
+          "Evidencia": "EV-AUD-826",
+          "Verificado por": "P. Domingo"
+        },
+        {
+          "ID": "H-02-05",
+          "Cláusula": "IS.I.OR.215",
+          "Tipo": "NC mayor",
+          "Descripción": "El canal de reporte interno no es conocido por el personal de turno de noche",
+          "Responsable": "H. Salcedo",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-17",
+          "Evidencia": "EV-AUD-899",
+          "Verificado por": "U. Iglesias"
+        },
+        {
+          "ID": "H-02-06",
+          "Cláusula": "IS.I.OR.200",
+          "Tipo": "NC menor",
+          "Descripción": "La política de seguridad no se ha comunicado al personal de nueva incorporación",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-05-28",
+          "Evidencia": "EV-AUD-908",
+          "Verificado por": "Y. Navarro"
+        },
+        {
+          "ID": "H-02-07",
+          "Cláusula": "IS.I.OR.245",
+          "Tipo": "Observación",
+          "Descripción": "Se recomienda unificar la nomenclatura de los registros archivados",
+          "Responsable": "O. Cifuentes",
+          "Fecha límite": "—",
+          "Cierre": "—",
+          "Evidencia": "—",
+          "Verificado por": "—"
+        },
+        {
+          "ID": "H-02-08",
+          "Cláusula": "IS.I.OR.240",
+          "Tipo": "Observación",
+          "Descripción": "Se recomienda ampliar los ejercicios de concienciación al turno de noche",
+          "Responsable": "W. Lara",
+          "Fecha límite": "—",
+          "Cierre": "—",
+          "Evidencia": "—",
+          "Verificado por": "—"
+        },
+        {
+          "ID": "H-02-09",
+          "Cláusula": "IS.I.OR.205",
+          "Tipo": "NC menor",
+          "Descripción": "El inventario de activos no incluye dos sistemas en uso",
+          "Responsable": "M. Arroyo",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-04-04",
+          "Evidencia": "EV-AUD-261",
+          "Verificado por": "Y. Navarro"
+        },
+        {
+          "ID": "H-02-10",
+          "Cláusula": "IS.I.OR.240",
+          "Tipo": "NC mayor",
+          "Descripción": "Dos operadores con la formación caducada",
+          "Responsable": "V. Jurado",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-02",
+          "Evidencia": "EV-AUD-300",
+          "Verificado por": "S. Gallardo"
+        },
+        {
+          "ID": "H-02-11",
+          "Cláusula": "IS.I.OR.200",
+          "Tipo": "Observación",
+          "Descripción": "Se recomienda incluir ejemplos prácticos en la difusión de la política",
+          "Responsable": "S. Gallardo",
+          "Fecha límite": "—",
+          "Cierre": "—",
+          "Evidencia": "—",
+          "Verificado por": "—"
+        },
+        {
+          "ID": "H-02-12",
+          "Cláusula": "IS.I.OR.255",
+          "Tipo": "NC mayor",
+          "Descripción": "Un cambio de emergencia sin revisión retrospectiva",
+          "Responsable": "H. Salcedo",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-16",
+          "Evidencia": "—",
+          "Verificado por": "I. Tejada"
+        },
+        {
+          "ID": "H-02-13",
+          "Cláusula": "IS.I.OR.245",
+          "Tipo": "NC menor",
+          "Descripción": "Registros de formación incompletos",
+          "Responsable": "E. Pascual",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-05-28",
+          "Evidencia": "EV-AUD-229",
+          "Verificado por": "C. Medrano"
+        },
+        {
+          "ID": "H-G2-14",
+          "Cláusula": "IS.I.OR.250",
+          "Tipo": "NC menor",
+          "Descripción": "El manual no refleja la organización actual",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-06-11",
+          "Evidencia": "EV-AUD-739",
+          "Verificado por": "H. Salcedo"
+        },
+        {
+          "ID": "H-02-15",
+          "Cláusula": "IS.I.OR.210",
+          "Tipo": "NC mayor",
+          "Descripción": "Copias fuera de línea no realizadas en un sistema",
+          "Responsable": "I. Tejada",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-20",
+          "Evidencia": "EV-AUD-807",
+          "Verificado por": "V. Jurado"
+        },
+        {
+          "ID": "H-02-16",
+          "Cláusula": "IS.I.OR.210",
+          "Tipo": "NC mayor",
+          "Descripción": "Parches críticos aplicados fuera de plazo",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2027-01-05",
+          "Cierre": "Abierto",
+          "Evidencia": "—",
+          "Verificado por": "—"
+        }
+      ],
+      "row_ids": [
+        "H-02-01",
+        "H-02-02",
+        "H-02-03",
+        "H-02-04",
+        "H-02-05",
+        "H-02-06",
+        "H-02-07",
+        "H-02-08",
+        "H-02-09",
+        "H-02-10",
+        "H-02-11",
+        "H-02-12",
+        "H-02-13",
+        null,
+        "H-02-15",
+        "H-02-16"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§4), H-02-01",
+        "Tabla 3 (§4), H-02-02",
+        "Tabla 3 (§4), H-02-03",
+        "Tabla 3 (§4), H-02-04",
+        "Tabla 3 (§4), H-02-05",
+        "Tabla 3 (§4), H-02-06",
+        "Tabla 3 (§4), H-02-07",
+        "Tabla 3 (§4), H-02-08",
+        "Tabla 3 (§4), H-02-09",
+        "Tabla 3 (§4), H-02-10",
+        "Tabla 3 (§4), H-02-11",
+        "Tabla 3 (§4), H-02-12",
+        "Tabla 3 (§4), H-02-13",
+        "Tabla 3 (§4), «H-G2-14»",
+        "Tabla 3 (§4), H-02-15",
+        "Tabla 3 (§4), H-02-16"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Cláusula": "clausula",
+        "Tipo": "enumerado",
+        "Descripción": "texto",
+        "Responsable": "persona",
+        "Fecha límite": "fecha",
+        "Cierre": "fecha",
+        "Evidencia": "texto",
+        "Verificado por": "persona"
+      },
+      "typed_rows": [
+        {
+          "ID": "H-02-01",
+          "Cláusula": "IS.I.OR.220",
+          "Tipo": "nc mayor",
+          "Responsable": "U. Iglesias",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-09",
+          "Verificado por": "S. Gallardo"
+        },
+        {
+          "ID": "H-02-02",
+          "Cláusula": "IS.I.OR.260",
+          "Tipo": "observación",
+          "Responsable": "W. Lara",
+          "Fecha límite": null,
+          "Cierre": null,
+          "Verificado por": null
+        },
+        {
+          "ID": "H-02-03",
+          "Cláusula": "IS.I.OR.210",
+          "Tipo": "nc mayor",
+          "Responsable": "L. Zabala",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-09",
+          "Verificado por": "L. Zabala"
+        },
+        {
+          "ID": "H-02-04",
+          "Cláusula": "IS.I.OR.255",
+          "Tipo": "nc menor",
+          "Responsable": "D. Ochoa",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-04-11",
+          "Verificado por": "P. Domingo"
+        },
+        {
+          "ID": "H-02-05",
+          "Cláusula": "IS.I.OR.215",
+          "Tipo": "nc mayor",
+          "Responsable": "H. Salcedo",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-17",
+          "Verificado por": "U. Iglesias"
+        },
+        {
+          "ID": "H-02-06",
+          "Cláusula": "IS.I.OR.200",
+          "Tipo": "nc menor",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-05-28",
+          "Verificado por": "Y. Navarro"
+        },
+        {
+          "ID": "H-02-07",
+          "Cláusula": "IS.I.OR.245",
+          "Tipo": "observación",
+          "Responsable": "O. Cifuentes",
+          "Fecha límite": null,
+          "Cierre": null,
+          "Verificado por": null
+        },
+        {
+          "ID": "H-02-08",
+          "Cláusula": "IS.I.OR.240",
+          "Tipo": "observación",
+          "Responsable": "W. Lara",
+          "Fecha límite": null,
+          "Cierre": null,
+          "Verificado por": null
+        },
+        {
+          "ID": "H-02-09",
+          "Cláusula": "IS.I.OR.205",
+          "Tipo": "nc menor",
+          "Responsable": "M. Arroyo",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-04-04",
+          "Verificado por": "Y. Navarro"
+        },
+        {
+          "ID": "H-02-10",
+          "Cláusula": "IS.I.OR.240",
+          "Tipo": "nc mayor",
+          "Responsable": "V. Jurado",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-02",
+          "Verificado por": "S. Gallardo"
+        },
+        {
+          "ID": "H-02-11",
+          "Cláusula": "IS.I.OR.200",
+          "Tipo": "observación",
+          "Responsable": "S. Gallardo",
+          "Fecha límite": null,
+          "Cierre": null,
+          "Verificado por": null
+        },
+        {
+          "ID": "H-02-12",
+          "Cláusula": "IS.I.OR.255",
+          "Tipo": "nc mayor",
+          "Responsable": "H. Salcedo",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-16",
+          "Verificado por": "I. Tejada"
+        },
+        {
+          "ID": "H-02-13",
+          "Cláusula": "IS.I.OR.245",
+          "Tipo": "nc menor",
+          "Responsable": "E. Pascual",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-05-28",
+          "Verificado por": "C. Medrano"
+        },
+        {
+          "ID": "H-G2-14",
+          "Cláusula": "IS.I.OR.250",
+          "Tipo": "nc menor",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2026-06-21",
+          "Cierre": "2026-06-11",
+          "Verificado por": "H. Salcedo"
+        },
+        {
+          "ID": "H-02-15",
+          "Cláusula": "IS.I.OR.210",
+          "Tipo": "nc mayor",
+          "Responsable": "I. Tejada",
+          "Fecha límite": "2026-04-22",
+          "Cierre": "2026-04-20",
+          "Verificado por": "V. Jurado"
+        },
+        {
+          "ID": "H-02-16",
+          "Cláusula": "IS.I.OR.210",
+          "Tipo": "nc mayor",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2027-01-05",
+          "Cierre": "abierto",
+          "Verificado por": null
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 4. Hallazgos por tipo.",
+      "pages": [
+        3,
+        4
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.5543,
+        "y0": 6.8232,
+        "x1": 11.0821,
+        "y1": 7.7898
+      },
+      "regions": [],
+      "columns": [
+        "Tipo",
+        "Número"
+      ],
+      "rows": [
+        {
+          "Tipo": "NC mayor",
+          "Número": "7"
+        },
+        {
+          "Tipo": "NC menor",
+          "Número": "5"
+        },
+        {
+          "Tipo": "Observación",
+          "Número": "4"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§5), «NC mayor»",
+        "Tabla 4 (§5), «NC menor»",
+        "Tabla 4 (§5), «Observación»"
+      ],
+      "id_column": null,
+      "merged_from": 2,
+      "row_check": null,
+      "column_types": {
+        "Tipo": "texto",
+        "Número": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número": 7.0
+        },
+        {
+          "Número": 5.0
+        },
+        {
+          "Número": 4.0
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 5",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 5. Hallazgos de la auditoría anterior.",
+      "pages": [
+        4
+      ],
+      "bbox": {
+        "page": 4,
+        "x0": 0.5562,
+        "y0": 1.9541,
+        "x1": 11.0907,
+        "y1": 3.8518
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Tipo",
+        "Estado",
+        "Evidencia de cierre"
+      ],
+      "rows": [
+        {
+          "ID": "H-01-01",
+          "Tipo": "NC menor",
+          "Estado": "Cerrado",
+          "Evidencia de cierre": "EV-AUD-654"
+        },
+        {
+          "ID": "H-01-02",
+          "Tipo": "NC menor",
+          "Estado": "Cerrado",
+          "Evidencia de cierre": "EV-AUD-708"
+        },
+        {
+          "ID": "H-01-04",
+          "Tipo": "NC menor",
+          "Estado": "Cerrado",
+          "Evidencia de cierre": "—"
+        },
+        {
+          "ID": "H-01-06",
+          "Tipo": "NC menor",
+          "Estado": "Cerrado",
+          "Evidencia de cierre": "EV-AUD-269"
+        },
+        {
+          "ID": "H-01-07",
+          "Tipo": "NC mayor",
+          "Estado": "Abierto, con el plazo vencido",
+          "Evidencia de cierre": "—"
+        },
+        {
+          "ID": "H-01-08",
+          "Tipo": "NC menor",
+          "Estado": "Cerrado",
+          "Evidencia de cierre": "EV-AUD-731"
+        }
+      ],
+      "row_ids": [
+        "H-01-01",
+        "H-01-02",
+        "H-01-04",
+        "H-01-06",
+        "H-01-07",
+        "H-01-08"
+      ],
+      "row_ubicaciones": [
+        "Tabla 5 (§6), H-01-01",
+        "Tabla 5 (§6), H-01-02",
+        "Tabla 5 (§6), H-01-04",
+        "Tabla 5 (§6), H-01-06",
+        "Tabla 5 (§6), H-01-07",
+        "Tabla 5 (§6), H-01-08"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Tipo": "enumerado",
+        "Estado": "estado",
+        "Evidencia de cierre": "texto"
+      },
+      "typed_rows": [
+        {
+          "ID": "H-01-01",
+          "Tipo": "nc menor",
+          "Estado": "cerrado"
+        },
+        {
+          "ID": "H-01-02",
+          "Tipo": "nc menor",
+          "Estado": "cerrado"
+        },
+        {
+          "ID": "H-01-04",
+          "Tipo": "nc menor",
+          "Estado": "cerrado"
+        },
+        {
+          "ID": "H-01-06",
+          "Tipo": "nc menor",
+          "Estado": "cerrado"
+        },
+        {
+          "ID": "H-01-07",
+          "Tipo": "nc mayor",
+          "Estado": "abierto"
+        },
+        {
+          "ID": "H-01-08",
+          "Tipo": "nc menor",
+          "Estado": "cerrado"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "STD-SEC",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "STD-SEC"
+  ],
+  "known_ids": [
+    "H-01-01",
+    "H-01-02",
+    "H-01-04",
+    "H-01-06",
+    "H-01-07",
+    "H-01-08",
+    "H-02-01",
+    "H-02-02",
+    "H-02-03",
+    "H-02-04",
+    "H-02-05",
+    "H-02-06",
+    "H-02-07",
+    "H-02-08",
+    "H-02-09",
+    "H-02-10",
+    "H-02-11",
+    "H-02-12",
+    "H-02-13",
+    "H-02-15",
+    "H-02-16"
+  ],
+  "coherencia": [
+    {
+      "tipo": "independencia",
+      "detalle": "«Responsable» y «Verificado por» son la misma persona (L. Zabala)",
+      "ubicacion": "Tabla 3 (§4), H-02-03",
+      "valores": {
+        "Responsable": "L. Zabala",
+        "Verificado por": "L. Zabala"
+      },
+      "posible_ocr": false
+    }
+  ],
+  "personas": [
+    "A. Ibarra",
+    "C. Medrano",
+    "D. Ochoa",
+    "E. Pascual",
+    "H. Salcedo",
+    "I. Tejada",
+    "J. Uriarte",
+    "L. Zabala",
+    "M. Arroyo",
+    "O. Cifuentes",
+    "P. Domingo",
+    "R. Ferrer",
+    "S. Gallardo",
+    "U. Iglesias",
+    "V. Jurado",
+    "W. Lara",
+    "X. Montiel",
+    "Y. Navarro"
+  ],
+  "cell_reviews": [
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 1,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "UNCLASSIFIED --- DOCUMENTO SINTÉTICO (uso IndestAhack)",
+        "claude": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+        "gpt": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+      },
+      "valor": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 3,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "NIMBUS Aerospace (ficticia) -",
+        "claude": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados",
+        "gpt": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+      },
+      "valor": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 3,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "operador de sistemas ne tripulados",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "operador de sistemas ne tripulados",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 4,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "Informe de auditoria interna",
+        "claude": "Informe de auditoría interna",
+        "gpt": "Informe de auditoría interna"
+      },
+      "valor": "Informe de auditoría interna",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 4,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "NIMBUS AEROSPACE",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "NIMBUS AEROSPACE",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "col1",
+      "lecturas": {
+        "di": "Marco normativo",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "Marco normativo",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "Reglamento (UE) 2023/203, Part-IS",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "Reglamento (UE) 2023/203, Part-IS",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "REGISTRO DE ENTRADA N.º 4184/2026 información real ni clasificada.",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "REGISTRO DE ENTRADA N.º 4184/2026 información real ni clasificada.",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 6,
+      "row_id": null,
+      "column": "col1",
+      "lecturas": {
+        "di": "Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 6,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 6,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "di": "Marco normativo | Reglamento (UE) 2023/203, Part-IS | REGISTRO DE ENTRADA N.º 4184/2026 información real ni clasificada.",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "Marco normativo | Reglamento (UE) 2023/203, Part-IS | REGISTRO DE ENTRADA N.º 4184/2026 información real ni clasificada.",
+      "elegido": "di",
+      "status": "fila_solo_di",
+      "motivo": "solo la ve DI; se conserva (posible fila partida/unida por DI o un único lector LLM)"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 6,
+      "row_id": null,
+      "column": "(fila)",
+      "lecturas": {
+        "di": "Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene |  | ",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene |  | ",
+      "elegido": "di",
+      "status": "fila_solo_di",
+      "motivo": "solo la ve DI; se conserva (posible fila partida/unida por DI o un único lector LLM)"
+    },
+    {
+      "table_ref": "Historial",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Autor",
+      "lecturas": {
+        "di": "1. Uriarte",
+        "claude": "J. Uriarte",
+        "gpt": "J. Uriarte"
+      },
+      "valor": "J. Uriarte",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Nombre",
+      "lecturas": {
+        "di": "D. Ochoà",
+        "claude": "D. Ochoa",
+        "gpt": "D. Ochoa"
+      },
+      "valor": "D. Ochoa",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": 1,
+      "row_id": null,
+      "column": "Nombre",
+      "lecturas": {
+        "di": "M. Arroyo (RS))",
+        "claude": "M. Arroyo (RSI)",
+        "gpt": "M. Arroyo (RSI)"
+      },
+      "valor": "M. Arroyo (RSI)",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "Cláusula Auditada",
+      "lecturas": {
+        "di": "Cláusula Auditada",
+        "claude": "Cláusula",
+        "gpt": "Cláusula"
+      },
+      "valor": "Cláusula",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "col2",
+        "claude": "Auditada",
+        "gpt": "Auditada"
+      },
+      "valor": "Auditada",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 0,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "15.1.OR.200",
+        "claude": "IS.I.OR.200",
+        "gpt": "IS.I.OR.200"
+      },
+      "valor": "IS.I.OR.200",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 1,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR.205 Si",
+        "claude": "IS.I.OR.205",
+        "gpt": "IS.I.OR.205"
+      },
+      "valor": "IS.I.OR.205",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 1,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 2,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR.210 Si",
+        "claude": "IS.I.OR.210",
+        "gpt": "IS.I.OR.210"
+      },
+      "valor": "IS.I.OR.210",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 2,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 3,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR.215 SI",
+        "claude": "IS.I.OR.215",
+        "gpt": "IS.I.OR.215"
+      },
+      "valor": "IS.I.OR.215",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 3,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 4,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR.220 SI",
+        "claude": "IS.I.OR.220",
+        "gpt": "IS.I.OR.220"
+      },
+      "valor": "IS.I.OR.220",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 4,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 5,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR 225 Si",
+        "claude": "IS.I.OR.225",
+        "gpt": "IS.I.OR.225"
+      },
+      "valor": "IS.I.OR.225",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 5,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 6,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.LOR 240 Si",
+        "claude": "IS.I.OR.240",
+        "gpt": "IS.I.OR.240"
+      },
+      "valor": "IS.I.OR.240",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 6,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 7,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.LOR.245 Sí",
+        "claude": "IS.I.OR.245",
+        "gpt": "IS.I.OR.245"
+      },
+      "valor": "IS.I.OR.245",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 7,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 8,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.LOR.250 Sí",
+        "claude": "IS.I.OR.250",
+        "gpt": "IS.I.OR.250"
+      },
+      "valor": "IS.I.OR.250",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 8,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 9,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR.255 51",
+        "claude": "IS.I.OR.255",
+        "gpt": "IS.I.OR.255"
+      },
+      "valor": "IS.I.OR.255",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 9,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 10,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.1.OR.260 Sí",
+        "claude": "IS.I.OR.260",
+        "gpt": "IS.I.OR.260"
+      },
+      "valor": "IS.I.OR.260",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 1",
+      "page": 2,
+      "row": 10,
+      "row_id": null,
+      "column": "Auditada",
+      "lecturas": {
+        "di": "",
+        "claude": "Sí",
+        "gpt": "Sí"
+      },
+      "valor": "Sí",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "Función:",
+      "lecturas": {
+        "di": "Función:",
+        "claude": "Función",
+        "gpt": "Función"
+      },
+      "valor": "Función",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 2",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "Area de procedencia",
+      "lecturas": {
+        "di": "Area de procedencia",
+        "claude": "Área de procedencia",
+        "gpt": "Área de procedencia"
+      },
+      "valor": "Área de procedencia",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 0,
+      "row_id": "H-02-01",
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.1.OR.220",
+        "claude": "IS.I.OR.220",
+        "gpt": "IS.I.OR.220"
+      },
+      "valor": "IS.I.OR.220",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 2,
+      "row_id": "H-02-03",
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.LOR 210",
+        "claude": "IS.I.OR.210",
+        "gpt": "IS.I.OR.210"
+      },
+      "valor": "IS.I.OR.210",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 3,
+      "row_id": "H-02-04",
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.1.OR:255",
+        "claude": "IS.I.OR.255",
+        "gpt": "IS.I.OR.255"
+      },
+      "valor": "IS.I.OR.255",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 3,
+      "row_id": "H-02-04",
+      "column": "Responsable",
+      "lecturas": {
+        "di": "D. Ochoa.",
+        "claude": "D. Ochoa",
+        "gpt": "D. Ochoa"
+      },
+      "valor": "D. Ochoa",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 4,
+      "row_id": "H-02-05",
+      "column": "ID",
+      "lecturas": {
+        "di": ".H-02-05",
+        "claude": "H-02-05",
+        "gpt": "H-02-05"
+      },
+      "valor": "H-02-05",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 4,
+      "row_id": "H-02-05",
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.J.OR.215",
+        "claude": "IS.I.OR.215",
+        "gpt": "IS.I.OR.215"
+      },
+      "valor": "IS.I.OR.215",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 4,
+      "row_id": "H-02-05",
+      "column": "Cierre",
+      "lecturas": {
+        "di": "2026-04-17:",
+        "claude": "2026-04-17",
+        "gpt": "2026-04-17"
+      },
+      "valor": "2026-04-17",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 5,
+      "row_id": "H-02-06",
+      "column": "Tipo",
+      "lecturas": {
+        "di": "NC menar",
+        "claude": "NC menor",
+        "gpt": "NC menor"
+      },
+      "valor": "NC menor",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 5,
+      "row_id": "H-02-06",
+      "column": "Verificado por",
+      "lecturas": {
+        "di": "Y Navarro",
+        "claude": "Y. Navarro",
+        "gpt": "Y. Navarro"
+      },
+      "valor": "Y. Navarro",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 8,
+      "row_id": "H-02-09",
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.I.OR:205",
+        "claude": "IS.I.OR.205",
+        "gpt": "IS.I.OR.205"
+      },
+      "valor": "IS.I.OR.205",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 8,
+      "row_id": "H-02-09",
+      "column": "Verificado por",
+      "lecturas": {
+        "di": "Y Navarro",
+        "claude": "Y. Navarro",
+        "gpt": "Y. Navarro"
+      },
+      "valor": "Y. Navarro",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 11,
+      "row_id": "H-02-12",
+      "column": "Verificado por",
+      "lecturas": {
+        "di": "1. Tejada",
+        "claude": "I. Tejada",
+        "gpt": "I. Tejada"
+      },
+      "valor": "I. Tejada",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 12,
+      "row_id": "H-02-13",
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.1.OR.245",
+        "claude": "IS.I.OR.245",
+        "gpt": "IS.I.OR.245"
+      },
+      "valor": "IS.I.OR.245",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 12,
+      "row_id": "H-02-13",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "Registros de formación incompletos :",
+        "claude": "Registros de formación incompletos",
+        "gpt": "Registros de formación incompletos"
+      },
+      "valor": "Registros de formación incompletos",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 13,
+      "row_id": null,
+      "column": "ID",
+      "lecturas": {
+        "di": "H-G2-14",
+        "claude": "H-02-14",
+        "gpt": "H-G2-14"
+      },
+      "valor": "H-G2-14",
+      "elegido": "mayoria(gpt,di)",
+      "status": "dudoso",
+      "motivo": "claude discrepa: 'H-02-14'"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 13,
+      "row_id": null,
+      "column": "Cláusula",
+      "lecturas": {
+        "di": "IS.LOR.250",
+        "claude": "IS.I.OR.250",
+        "gpt": "IS.I.OR.250"
+      },
+      "valor": "IS.I.OR.250",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 14,
+      "row_id": "H-02-15",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "· Copias fuera de linea no realizadas en un sistema",
+        "claude": "Copias fuera de línea no realizadas en un sistema",
+        "gpt": "Copias fuera de línea no realizadas en un sistema"
+      },
+      "valor": "Copias fuera de línea no realizadas en un sistema",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 14,
+      "row_id": "H-02-15",
+      "column": "Responsable",
+      "lecturas": {
+        "di": "1. Tejada",
+        "claude": "I. Tejada",
+        "gpt": "I. Tejada"
+      },
+      "valor": "I. Tejada",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 3,
+      "row": 15,
+      "row_id": "H-02-16",
+      "column": "Descripción",
+      "lecturas": {
+        "di": "Parches criticos aplicados fuera de plazo",
+        "claude": "Parches críticos aplicados fuera de plazo",
+        "gpt": "Parches críticos aplicados fuera de plazo"
+      },
+      "valor": "Parches críticos aplicados fuera de plazo",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 5",
+      "page": 4,
+      "row": 0,
+      "row_id": "H-01-01",
+      "column": "Evidencia de cierre",
+      "lecturas": {
+        "di": "\"EV-AUD-654",
+        "claude": "EV-AUD-654",
+        "gpt": "EV-AUD-654"
+      },
+      "valor": "EV-AUD-654",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    }
+  ],
+  "warnings": [
+    "1 celdas dudosas tras el consenso DI/LLM (ver cell_reviews)"
+  ]
+}

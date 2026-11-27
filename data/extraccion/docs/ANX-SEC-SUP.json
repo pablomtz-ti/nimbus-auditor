@@ -1,0 +1,394 @@
+{
+  "doc_code": "ANX-SEC-SUP",
+  "doc_code_source": "portada",
+  "title": "Anexo de Seguridad para Contratos con Proveedores",
+  "subtitle": "NIMBUS Aerospace",
+  "version": "2.0",
+  "tipo_documento": "Anexo contractual (documento de referencia)",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.235",
+  "clausulas_declaradas": [
+    "IS.I.OR.235"
+  ],
+  "family": "04_proveedores",
+  "rango_jerarquia": 4,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-06-12",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2025-11-24",
+      "autor": "J. Uriarte",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-02-24",
+      "autor": "O. Cifuentes",
+      "cambios": "Primera emisión aprobada"
+    },
+    {
+      "version": "2.0",
+      "fecha": "2026-06-06",
+      "autor": "J. Uriarte",
+      "cambios": "Revisión tras auditoría interna"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "J. Uriarte",
+      "fecha": "2026-06-06"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-06-09"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-06-12"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "2.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/04_proveedores/Doc_036_ANX-SEC-SUP_anexo_de_seguridad_para_contratos_con_proveedore_SINTETICO.pdf",
+  "file_name": "Doc_036_ANX-SEC-SUP_anexo_de_seguridad_para_contratos_con_proveedore_SINTETICO.pdf",
+  "sha256": "182850ac7e9ca82428639cac7c706b4486757e1055048725dfd73b5d5f7621ba",
+  "url_visor": null,
+  "n_pages": 4,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:30+00:00",
+    "seconds": 0.98,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 157,
+      "cambiados": 3
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"ANX-SEC-SUP v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Anexo de Seguridad para Contratos con Proveedores\n\n\n## NIMBUS Aerospace\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>ANX-SEC-SUP</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>2.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Anexo contractual (documento de referencia)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.235</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2025-11-24</td>\n<td>J. Uriarte</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-02-24</td>\n<td>O. Cifuentes</td>\n<td>Primera emisión aprobada</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>2026-06-06</td>\n<td>J. Uriarte</td>\n<td>Revisión tras auditoría interna</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>J. Uriarte</td>\n<td>2026-06-06</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-06-09</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-06-12</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste anexo recoge los requisitos de seguridad de la información que NIMBUS Aerospace exige a los\nproveedores que realizan actividades de seguridad por su cuenta o que acceden a su información o\na sus sistemas. Forma parte inseparable del contrato y prevalece sobre las condiciones generales\ndel proveedor.\n\nNIMBUS Aerospace conserva la responsabilidad sobre las actividades contratadas y las supervisa\nconforme a POL-SEC-004 y PR-SEC-027. El proveedor acredita el cumplimiento mediante la\ndeclaración de seguridad (cuestionario SUP-SEC), que responde punto por punto a los requisitos de\neste anexo.\n\n\n## 2. Definiciones\n\n\n### Tabla 1. Definiciones.\n\n<!-- PageNumber=\"Página 1 de 4\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ANX-SEC-SUP v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Término</th>\n<th>Definición</th>\n</tr>\n<tr>\n<td>Proveedor</td>\n<td>Organización que presta el servicio contratado</td>\n</tr>\n<tr>\n<td>Subcontratista</td>\n<td>Tercero al que el proveedor encarga parte del servicio</td>\n</tr>\n<tr>\n<td>Incidente</td>\n<td>Evento de seguridad que puede afectar a la información o a los sistemas de NIMBUS Aerospace</td>\n</tr>\n<tr>\n<td>RMG</td>\n<td>Pasarela de mantenimiento remoto de NIMBUS Aerospace</td>\n</tr>\n</table>\n\n\n## 3. Requisitos\n\nLos requisitos siguientes son de obligado cumplimiento durante toda la vigencia del contrato.\n\nREQ-SUP-01 - El proveedor deberá designar un responsable de seguridad de la información y\ncomunicarlo a NIMBUS Aerospace. (IS.I.OR.235)\n\nREQ-SUP-02 - El proveedor deberá disponer de una política de seguridad aprobada por su\ndirección y revisada al menos cada 12 meses. (IS.I.OR.235)\n\nREQ-SUP-03 - El proveedor deberá evaluar al menos cada 12 meses los riesgos de seguridad de\nlos servicios que presta a NIMBUS Aerospace. (IS.I.OR.235)\n\nREQ-SUP-04 - Todo acceso del proveedor a sistemas o información de NIMBUS Aerospace deberá\nrequerir autenticación multifactor. (IS.I.OR.235)\n\nREQ-SUP-05 - El personal del proveedor deberá utilizar cuentas nominativas; quedan prohibidas\nlas cuentas compartidas. (IS.I.OR.235)\n\nREQ-SUP-06 - El proveedor deberá revocar los accesos de su personal en un máximo de 24 horas\ntras su baja o cambio de función, y comunicarlo a NIMBUS Aerospace. (IS.I.OR.235)\n\nREQ-SUP-07 - El acceso remoto a los sistemas de NIMBUS Aerospace deberá realizarse\nexclusivamente a través de la pasarela de mantenimiento RMG. (IS.I.OR.235)\n\nREQ-SUP-08 - Las comunicaciones con NIMBUS Aerospace deberán cifrarse en tránsito con TLS\n1.2 o superior. (IS.I.OR.235)\n\nREQ-SUP-09 - La información Confidencial o Restringida de NIMBUS Aerospace deberá cifrarse en\nreposo con AES-256. (IS.I.OR.235)\n\nREQ-SUP-10 - El proveedor deberá corregir las vulnerabilidades en un máximo de 7 días\n(críticas), 30 días (altas) y 90 días (medias). (IS.I.OR.235)\n\nREQ-SUP-11 - El proveedor deberá disponer de protección actualizada frente a código malicioso.\n(IS.I.OR.235)\n\nREQ-SUP-12 - El proveedor deberá registrar los accesos a la información y a los sistemas de\nNIMBUS Aerospace y conservar esos registros al menos 24 meses. (IS.I.OR.245)\n\nREQ-SUP-13 - El proveedor deberá notificar a NIMBUS Aerospace todo incidente de seguridad que\npueda afectarle en un máximo de 24 horas desde su detección. (IS.I.OR.235)\n\nREQ-SUP-14 - El proveedor deberá cooperar en la investigación de incidentes y preservar las\nevidencias. (IS.I.OR.220)\n\nREQ-SUP-15 - El proveedor deberá permitir a NIMBUS Aerospace y a la autoridad competente\nauditar las actividades contratadas. (IS.I.OR.235)\n\n<!-- PageNumber=\"Página 2 de 4\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ANX-SEC-SUP v2.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\" -->\n\nREQ-SUP-16 - El proveedor no deberá subcontratar actividades del servicio sin autorización\nprevia y por escrito de NIMBUS Aerospace. (IS.I.OR.235)\n\nREQ-SUP-17 - El proveedor deberá trasladar los requisitos de este anexo a sus subcontratistas.\n(IS.I.OR.235)\n\nREQ-SUP-18 - El personal del proveedor deberá recibir formación en seguridad antes de acceder\na información de NIMBUS Aerospace y renovarla al menos cada 12 meses. (IS.I.OR.240)\n\nREQ-SUP-19 - El personal del proveedor con acceso deberá haber firmado un acuerdo de\nconfidencialidad. (IS.I.OR.240)\n\nREQ-SUP-20 - La información de NIMBUS Aerospace deberá mantenerse separada de la de otros\nclientes. (IS.I.OR.235)\n\nREQ-SUP-21 - El proveedor deberá realizar copias de seguridad diarias y probar su restauración al\nmenos cada 6 meses. (IS.I.OR.220)\n\nREQ-SUP-22 - El proveedor deberá disponer de un plan de continuidad probado al menos una vez\nal año. (IS.I.OR.220)\n\nREQ-SUP-23 - El proveedor deberá evaluar el impacto de sus cambios y avisar con antelación a\nNIMBUS Aerospace de los que puedan afectarle. (IS.I.OR.255)\n\nREQ-SUP-24 - El software entregado a NIMBUS Aerospace deberá estar firmado y entregarse por\nel canal acordado. (IS.I.OR.235)\n\nREQ-SUP-25 - El proveedor deberá mantener un inventario de los componentes de terceros\nincluidos en el software entregado. (IS.I.OR.235)\n\nREQ-SUP-26 - El proveedor deberá conservar los registros del servicio al menos 5 años.\n(IS.I.OR.245)\n\nREQ-SUP-27 - Al finalizar el contrato el proveedor deberá devolver o destruir la información de\nNIMBUS Aerospace y certificarlo. (IS.I.OR.235)\n\nREQ-SUP-28 - La información de NIMBUS Aerospace no deberá tratarse fuera de la Unión Europea\nsin autorización previa. (IS.I.OR.235)\n\nREQ-SUP-29 - Las instalaciones del proveedor deberán contar con control de acceso físico.\n(IS.I.OR.235)\n\nREQ-SUP-30 - El proveedor deberá analizar las vulnerabilidades de sus sistemas al menos cada 3\nmeses. (IS.I.OR.235)\n\nREQ-SUP-31 - El proveedor deberá comunicar a NIMBUS Aerospace todo cambio sustancial en sus\nmedidas de seguridad. (IS.I.OR.235)\n\nREQ-SUP-32 - El proveedor deberá disponer de un punto de contacto para incidentes disponible\nde forma permanente. (IS.I.OR.235)\n\n\n## 4. Verificación del cumplimiento\n\nEl proveedor presentará la declaración de seguridad antes de la firma y la actualizará al menos\ncada 12 meses. Toda respuesta afirmativa debe ir acompañada de una evidencia; una respuesta sin\nevidencia se considera no acreditada. Las certificaciones que se aporten deben estar vigentes en la\nfecha de la declaración.\n\n<!-- PageNumber=\"Página 3 de 4\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ANX-SEC-SUP v2.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 5. Incumplimiento\n\nEl incumplimiento de un requisito de este anexo da lugar a una no conformidad, que el proveedor\ndeberá corregir en 30 días si es mayor o en 90 días si es menor. El incumplimiento reiterado es\ncausa de resolución del contrato.\n\nFin del documento ANX-SEC-SUP v2.0.\n\n<!-- PageNumber=\"Página 4 de 4\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este anexo recoge los requisitos de seguridad de la información que NIMBUS Aerospace exige a los proveedores que realizan actividades de seguridad por su cuenta o que acceden a su información o a sus sistemas. Forma parte inseparable del contrato y prevalece sobre las condiciones generales del proveedor.\nNIMBUS Aerospace conserva la responsabilidad sobre las actividades contratadas y las supervisa conforme a POL-SEC-004 y PR-SEC-027. El proveedor acredita el cumplimiento mediante la declaración de seguridad (cuestionario SUP-SEC), que responde punto por punto a los requisitos de este anexo.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Definiciones",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Requisitos",
+      "level": 1,
+      "page": 2,
+      "text": "Los requisitos siguientes son de obligado cumplimiento durante toda la vigencia del contrato.\nREQ-SUP-01 — El proveedor deberá designar un responsable de seguridad de la información y comunicarlo a NIMBUS Aerospace. (IS.I.OR.235)\nREQ-SUP-02 — El proveedor deberá disponer de una política de seguridad aprobada por su dirección y revisada al menos cada 12 meses. (IS.I.OR.235)\nREQ-SUP-03 — El proveedor deberá evaluar al menos cada 12 meses los riesgos de seguridad de los servicios que presta a NIMBUS Aerospace. (IS.I.OR.235)\nREQ-SUP-04 — Todo acceso del proveedor a sistemas o información de NIMBUS Aerospace deberá requerir autenticación multifactor. (IS.I.OR.235)\nREQ-SUP-05 — El personal del proveedor deberá utilizar cuentas nominativas; quedan prohibidas las cuentas compartidas. (IS.I.OR.235)\nREQ-SUP-06 — El proveedor deberá revocar los accesos de su personal en un máximo de 24 horas tras su baja o cambio de función, y comunicarlo a NIMBUS Aerospace. (IS.I.OR.235)\nREQ-SUP-07 — El acceso remoto a los sistemas de NIMBUS Aerospace deberá realizarse exclusivamente a través de la pasarela de mantenimiento RMG. (IS.I.OR.235)\nREQ-SUP-08 — Las comunicaciones con NIMBUS Aerospace deberán cifrarse en tránsito con TLS 1.2 o superior. (IS.I.OR.235)\nREQ-SUP-09 — La información Confidencial o Restringida de NIMBUS Aerospace deberá cifrarse en reposo con AES-256. (IS.I.OR.235)\nREQ-SUP-10 — El proveedor deberá corregir las vulnerabilidades en un máximo de 7 días (críticas), 30 días (altas) y 90 días (medias). (IS.I.OR.235)\nREQ-SUP-11 — El proveedor deberá disponer de protección actualizada frente a código malicioso. (IS.I.OR.235)\nREQ-SUP-12 — El proveedor deberá registrar los accesos a la información y a los sistemas de NIMBUS Aerospace y conservar esos registros al menos 24 meses. (IS.I.OR.245)\nREQ-SUP-13 — El proveedor deberá notificar a NIMBUS Aerospace todo incidente de seguridad que pueda afectarle en un máximo de 24 horas desde su detección. (IS.I.OR.235)\nREQ-SUP-14 — El proveedor deberá cooperar en la investigación de incidentes y preservar las evidencias. (IS.I.OR.220)\nREQ-SUP-15 — El proveedor deberá permitir a NIMBUS Aerospace y a la autoridad competente auditar las actividades contratadas. (IS.I.OR.235)\nREQ-SUP-16 — El proveedor no deberá subcontratar actividades del servicio sin autorización previa y por escrito de NIMBUS Aerospace. (IS.I.OR.235)\nREQ-SUP-17 — El proveedor deberá trasladar los requisitos de este anexo a sus subcontratistas. (IS.I.OR.235)\nREQ-SUP-18 — El personal del proveedor deberá recibir formación en seguridad antes de acceder a información de NIMBUS Aerospace y renovarla al menos cada 12 meses. (IS.I.OR.240)\nREQ-SUP-19 — El personal del proveedor con acceso deberá haber firmado un acuerdo de confidencialidad. (IS.I.OR.240)\nREQ-SUP-20 — La información de NIMBUS Aerospace deberá mantenerse separada de la de otros clientes. (IS.I.OR.235)\nREQ-SUP-21 — El proveedor deberá realizar copias de seguridad diarias y probar su restauración al menos cada 6 meses. (IS.I.OR.220)\nREQ-SUP-22 — El proveedor deberá disponer de un plan de continuidad probado al menos una vez al año. (IS.I.OR.220)\nREQ-SUP-23 — El proveedor deberá evaluar el impacto de sus cambios y avisar con antelación a NIMBUS Aerospace de los que puedan afectarle. (IS.I.OR.255)\nREQ-SUP-24 — El software entregado a NIMBUS Aerospace deberá estar firmado y entregarse por el canal acordado. (IS.I.OR.235)\nREQ-SUP-25 — El proveedor deberá mantener un inventario de los componentes de terceros incluidos en el software entregado. (IS.I.OR.235)\nREQ-SUP-26 — El proveedor deberá conservar los registros del servicio al menos 5 años. (IS.I.OR.245)\nREQ-SUP-27 — Al finalizar el contrato el proveedor deberá devolver o destruir la información de NIMBUS Aerospace y certificarlo. (IS.I.OR.235)\nREQ-SUP-28 — La información de NIMBUS Aerospace no deberá tratarse fuera de la Unión Europea sin autorización previa. (IS.I.OR.235)\nREQ-SUP-29 — Las instalaciones del proveedor deberán contar con control de acceso físico. (IS.I.OR.235)\nREQ-SUP-30 — El proveedor deberá analizar las vulnerabilidades de sus sistemas al menos cada 3 meses. (IS.I.OR.235)\nREQ-SUP-31 — El proveedor deberá comunicar a NIMBUS Aerospace todo cambio sustancial en sus medidas de seguridad. (IS.I.OR.235)\nREQ-SUP-32 — El proveedor deberá disponer de un punto de contacto para incidentes disponible de forma permanente. (IS.I.OR.235)",
+      "clausulas": [
+        "IS.I.OR.220",
+        "IS.I.OR.235",
+        "IS.I.OR.240",
+        "IS.I.OR.245",
+        "IS.I.OR.255"
+      ]
+    },
+    {
+      "ref": "§4",
+      "title": "Verificación del cumplimiento",
+      "level": 1,
+      "page": 3,
+      "text": "El proveedor presentará la declaración de seguridad antes de la firma y la actualizará al menos cada 12 meses. Toda respuesta afirmativa debe ir acompañada de una evidencia; una respuesta sin evidencia se considera no acreditada. Las certificaciones que se aporten deben estar vigentes en la fecha de la declaración.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Incumplimiento",
+      "level": 1,
+      "page": 4,
+      "text": "El incumplimiento de un requisito de este anexo da lugar a una no conformidad, que el proveedor deberá corregir en 30 días si es mayor o en 90 días si es menor. El incumplimiento reiterado es causa de resolución del contrato.\nFin del documento ANX-SEC-SUP v2.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6298,
+        "y0": 1.9155,
+        "x1": 7.6432,
+        "y1": 3.4041
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "ANX-SEC-SUP"
+        },
+        {
+          "col1": "Versión",
+          "col2": "2.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Anexo contractual (documento de referencia)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.235"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6313,
+        "y0": 4.8402,
+        "x1": 7.6313,
+        "y1": 5.8483
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2025-11-24",
+          "Autor": "J. Uriarte",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-02-24",
+          "Autor": "O. Cifuentes",
+          "Cambios": "Primera emisión aprobada"
+        },
+        {
+          "Versión": "2.0",
+          "Fecha": "2026-06-06",
+          "Autor": "J. Uriarte",
+          "Cambios": "Revisión tras auditoría interna"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6263,
+        "y0": 6.3861,
+        "x1": 7.6426,
+        "y1": 7.4277
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "J. Uriarte",
+          "Fecha": "2026-06-06"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-06-09"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-06-12"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Definiciones.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6193,
+        "y0": 0.6066,
+        "x1": 7.6437,
+        "y1": 2.0409
+      },
+      "regions": [],
+      "columns": [
+        "Término",
+        "Definición"
+      ],
+      "rows": [
+        {
+          "Término": "Proveedor",
+          "Definición": "Organización que presta el servicio contratado"
+        },
+        {
+          "Término": "Subcontratista",
+          "Definición": "Tercero al que el proveedor encarga parte del servicio"
+        },
+        {
+          "Término": "Incidente",
+          "Definición": "Evento de seguridad que puede afectar a la información o a los sistemas de NIMBUS Aerospace"
+        },
+        {
+          "Término": "RMG",
+          "Definición": "Pasarela de mantenimiento remoto de NIMBUS Aerospace"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Proveedor»",
+        "Tabla 1 (§2), «Subcontratista»",
+        "Tabla 1 (§2), «Incidente»",
+        "Tabla 1 (§2), «RMG»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Término": "texto",
+        "Definición": "texto"
+      },
+      "typed_rows": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "POL-SEC-004",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-027",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "SUP-SEC",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§5",
+      "destino": "ANX-SEC-SUP",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "POL-SEC-004",
+    "PR-SEC-027",
+    "SUP-SEC"
+  ],
+  "known_ids": [
+    "POL-SEC-004",
+    "PR-SEC-027"
+  ],
+  "coherencia": [],
+  "personas": [
+    "E. Pascual",
+    "J. Uriarte",
+    "M. Arroyo",
+    "O. Cifuentes"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

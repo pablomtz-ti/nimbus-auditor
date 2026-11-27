@@ -1,0 +1,4763 @@
+{
+  "doc_code": "REG-FOR-2026",
+  "doc_code_source": "portada",
+  "title": "Registro de Formación en Seguridad Personal con acceso a sistemas del ISMS — ejercicio 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro operativo",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.240",
+  "clausulas_declaradas": [
+    "IS.I.OR.240"
+  ],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-18",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-06-30",
+      "autor": "A. Ibarra",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-12",
+      "autor": "H. Salcedo",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "H. Salcedo",
+      "fecha": "2026-10-12"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-10-15"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-10-18"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/05_registros_operativos/Doc_047_REG-FOR-2026_registro_de_formacion_en_seguridad_SINTETICO.pdf",
+  "file_name": "Doc_047_REG-FOR-2026_registro_de_formacion_en_seguridad_SINTETICO.pdf",
+  "sha256": "871e3afa103c83efacd1c42b7153d0072b4ed9328efddb671b81b0fb39c6aa31",
+  "url_visor": null,
+  "n_pages": 10,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:33+00:00",
+    "seconds": 1.96,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 2785,
+      "cambiados": 2,
+      "columnas_separadas": 19
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"REG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Registro de Formación en Seguridad Personal con acceso a sistemas del ISMS - ejercicio 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>REG-FOR-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro operativo</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.240</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n# Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-06-30</td>\n<td>A. Ibarra</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-12</td>\n<td>H. Salcedo</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>H. Salcedo</td>\n<td>2026-10-12</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-10-15</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-10-18</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento es el registro de formación en seguridad de la información de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029.\nFecha de corte del registro: 2026-09-30.\n\n<!-- PageNumber=\"Página 1 de 10\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Registro de formación.</caption>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1000</td>\n<td>RSI</td>\n<td colspan=\"2\">2025-01-26 86</td>\n<td>2025-12-19</td>\n</tr>\n<tr>\n<td>E-1001</td>\n<td>Administrador</td>\n<td colspan=\"2\">2024-07-24 62</td>\n<td>2026-02-06</td>\n</tr>\n<tr>\n<td>E-1002</td>\n<td>Operador</td>\n<td>2024-02-12</td>\n<td>100</td>\n<td>2025-11-24</td>\n</tr>\n<tr>\n<td>E-1003</td>\n<td>Mantenimiento</td>\n<td>2023-11-04</td>\n<td>84</td>\n<td>2026-01-31</td>\n</tr>\n<tr>\n<td>E-1004</td>\n<td>Operador</td>\n<td>2025-08-09</td>\n<td>97</td>\n<td>2026-09-20</td>\n</tr>\n<tr>\n<td>E-1005</td>\n<td>Analista</td>\n<td>2024-11-23</td>\n<td>85</td>\n<td>2026-06-08</td>\n</tr>\n<tr>\n<td>E-1006</td>\n<td>Operador</td>\n<td>2024-05-18</td>\n<td>87</td>\n<td>2026-09-07</td>\n</tr>\n<tr>\n<td>E-1007</td>\n<td>Operador</td>\n<td>2023-10-27</td>\n<td>96</td>\n<td>2025-12-02</td>\n</tr>\n<tr>\n<td>E-1008</td>\n<td>Analista</td>\n<td colspan=\"2\">2023-03-23 96</td>\n<td>2026-06-27</td>\n</tr>\n<tr>\n<td>E-1009</td>\n<td>Mantenimiento</td>\n<td>2023-09-11</td>\n<td>88</td>\n<td>2025-11-27</td>\n</tr>\n<tr>\n<td>E-1010</td>\n<td>Operador</td>\n<td>2025-12-30</td>\n<td>95</td>\n<td>2025-12-30</td>\n</tr>\n<tr>\n<td>E-1011</td>\n<td>Operador</td>\n<td>2023-05-15</td>\n<td>87</td>\n<td>2025-08-01</td>\n</tr>\n<tr>\n<td>E-1012</td>\n<td>Administrador</td>\n<td colspan=\"2\">2022-04-19 89</td>\n<td>2025-12-12</td>\n</tr>\n<tr>\n<td>E-1013</td>\n<td>Analista</td>\n<td colspan=\"2\">2021-04-09 82</td>\n<td>2026-02-16</td>\n</tr>\n<tr>\n<td>E-1014</td>\n<td>Administrador</td>\n<td colspan=\"2\">2021-06-17 86</td>\n<td>2025-10-24</td>\n</tr>\n<tr>\n<td>E-1015</td>\n<td>Administrador</td>\n<td colspan=\"2\">2023-04-25 100</td>\n<td>2026-08-05</td>\n</tr>\n<tr>\n<td>E-1016</td>\n<td>Analista</td>\n<td colspan=\"2\">2022-06-12 82</td>\n<td>2026-05-10</td>\n</tr>\n<tr>\n<td>E-1017</td>\n<td>Mantenimiento</td>\n<td colspan=\"2\">2021-12-21 92</td>\n<td>2026-01-23</td>\n</tr>\n<tr>\n<td>E-1018</td>\n<td>Operador</td>\n<td colspan=\"2\">2024-06-23 83</td>\n<td>2026-04-22</td>\n</tr>\n<tr>\n<td>E-1019</td>\n<td>Administrador</td>\n<td>2025-03-18</td>\n<td>99</td>\n<td>2026-03-25</td>\n</tr>\n<tr>\n<td>E-1020</td>\n<td>Analista</td>\n<td colspan=\"2\">2024-12-02 94</td>\n<td>2026-01-01</td>\n</tr>\n<tr>\n<td>E-1021</td>\n<td>Mantenimiento</td>\n<td colspan=\"2\">2021-05-30 48</td>\n<td>2026-09-06</td>\n</tr>\n<tr>\n<td>E-1022</td>\n<td>Analista</td>\n<td colspan=\"2\">2025-10-25 98</td>\n<td>2026-03-06</td>\n</tr>\n<tr>\n<td>E-1023</td>\n<td>Planificador</td>\n<td>2023-09-01</td>\n<td>90</td>\n<td>2026-05-23</td>\n</tr>\n<tr>\n<td>E-1024</td>\n<td>Operador</td>\n<td colspan=\"2\">2025-08-26 84</td>\n<td>2026-02-10</td>\n</tr>\n<tr>\n<td>E-1025</td>\n<td>Operador</td>\n<td colspan=\"2\">2025-05-26 97</td>\n<td>2026-07-12</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1026</td>\n<td>Administrador</td>\n<td>2022-08-28</td>\n<td>84</td>\n<td>2026-09-07</td>\n</tr>\n<tr>\n<td>E-1027</td>\n<td>Planificador</td>\n<td>2021-03-18</td>\n<td>93</td>\n<td>2026-06-14</td>\n</tr>\n<tr>\n<td>E-1028</td>\n<td>Operador</td>\n<td>2025-05-10</td>\n<td>94</td>\n<td>2026-08-18</td>\n</tr>\n<tr>\n<td>E-1029</td>\n<td>Administrador</td>\n<td>2021-03-28</td>\n<td>82</td>\n<td>2026-07-26</td>\n</tr>\n<tr>\n<td>E-1030</td>\n<td>Operador</td>\n<td>2021-04-13</td>\n<td>98</td>\n<td>2025-11-12</td>\n</tr>\n<tr>\n<td>E-1031</td>\n<td>Administrador</td>\n<td>2024-04-27</td>\n<td>81</td>\n<td>2025-10-30</td>\n</tr>\n<tr>\n<td>E-1032</td>\n<td>Planificador</td>\n<td>2024-05-12</td>\n<td>98</td>\n<td>2026-01-17</td>\n</tr>\n<tr>\n<td>E-1034</td>\n<td>Planificador</td>\n<td>2026-01-15</td>\n<td>81</td>\n<td>2026-04-21</td>\n</tr>\n<tr>\n<td>E-1035</td>\n<td>Operador</td>\n<td>2024-08-11</td>\n<td>84</td>\n<td>2026-07-04</td>\n</tr>\n<tr>\n<td>E-1036</td>\n<td>Mantenimiento</td>\n<td>2025-08-22</td>\n<td>85</td>\n<td>2026-03-17</td>\n</tr>\n<tr>\n<td>E-1037</td>\n<td>Operador</td>\n<td>2022-10-03</td>\n<td>90</td>\n<td>2026-03-06</td>\n</tr>\n<tr>\n<td>E-1038</td>\n<td>Administrador</td>\n<td>2024-06-15</td>\n<td>92</td>\n<td>2026-06-20</td>\n</tr>\n<tr>\n<td>E-1039</td>\n<td>Planificador</td>\n<td>2025-03-16</td>\n<td>96</td>\n<td>2026-01-14</td>\n</tr>\n<tr>\n<td>E-1040</td>\n<td>Operador</td>\n<td>2023-10-26</td>\n<td>92</td>\n<td>2026-01-01</td>\n</tr>\n<tr>\n<td>E-1041</td>\n<td>Mantenimiento</td>\n<td>2024-01-30</td>\n<td>90</td>\n<td>2026-08-10</td>\n</tr>\n<tr>\n<td>E-1042</td>\n<td>Mantenimiento</td>\n<td>2021-11-29</td>\n<td>100</td>\n<td>2025-11-29</td>\n</tr>\n<tr>\n<td>E-1043</td>\n<td>Operador</td>\n<td>2024-03-29</td>\n<td>97</td>\n<td>2026-08-05</td>\n</tr>\n<tr>\n<td>E-1044</td>\n<td>Analista</td>\n<td>2023-05-22</td>\n<td>98</td>\n<td>2026-03-01</td>\n</tr>\n<tr>\n<td>E-1045</td>\n<td>Operador</td>\n<td>2022-06-01</td>\n<td>93</td>\n<td>2025-08-03</td>\n</tr>\n<tr>\n<td>E-1046</td>\n<td>Planificador</td>\n<td>2024-05-12</td>\n<td>99</td>\n<td>2026-01-24</td>\n</tr>\n<tr>\n<td>E-1047</td>\n<td>Operador</td>\n<td>2022-01-14</td>\n<td>90</td>\n<td>2026-01-17</td>\n</tr>\n<tr>\n<td>E-1048</td>\n<td>Planificador</td>\n<td>2021-09-27</td>\n<td>93</td>\n<td>2026-04-13</td>\n</tr>\n<tr>\n<td>E-1049</td>\n<td>Administrador</td>\n<td>2023-09-17</td>\n<td>93</td>\n<td>2026-01-13</td>\n</tr>\n<tr>\n<td>E-1050</td>\n<td>Operador</td>\n<td>2022-05-30</td>\n<td>95</td>\n<td>2025-12-27</td>\n</tr>\n<tr>\n<td>E-1051</td>\n<td>Analista</td>\n<td>2023-12-16</td>\n<td>95</td>\n<td>2024-08-22</td>\n</tr>\n<tr>\n<td>E-1052</td>\n<td>Administrador</td>\n<td>2022-06-28</td>\n<td>99</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>E-1053</td>\n<td>Analista</td>\n<td>2022-10-23</td>\n<td>84</td>\n<td>2026-04-11</td>\n</tr>\n<tr>\n<td>E-1054</td>\n<td>Administrador</td>\n<td>2021-08-06</td>\n<td>91</td>\n<td>2026-04-11</td>\n</tr>\n<tr>\n<td>E-1055</td>\n<td>Operador</td>\n<td>2025-04-12</td>\n<td>85</td>\n<td>2026-09-01</td>\n</tr>\n<tr>\n<td>E-1056</td>\n<td>Planificador</td>\n<td>2021-05-02</td>\n<td>84</td>\n<td>2025-12-05</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1057</td>\n<td>Administrador</td>\n<td>2022-01-22</td>\n<td>89</td>\n<td>2026-09-03</td>\n</tr>\n<tr>\n<td>E-1058</td>\n<td>Administrador</td>\n<td>2025-09-14</td>\n<td>90</td>\n<td>2026-01-31</td>\n</tr>\n<tr>\n<td>E-1059</td>\n<td>Operador</td>\n<td>2025-10-02</td>\n<td>87</td>\n<td>2025-12-24</td>\n</tr>\n<tr>\n<td>E-1060</td>\n<td>Analista</td>\n<td>2024-06-08</td>\n<td>96</td>\n<td>2026-09-04</td>\n</tr>\n<tr>\n<td>E-1061</td>\n<td>Administrador</td>\n<td>2023-02-10</td>\n<td>80</td>\n<td>2026-09-08</td>\n</tr>\n<tr>\n<td>E-1062</td>\n<td>Operador</td>\n<td>2023-08-12</td>\n<td>89</td>\n<td>2025-11-01</td>\n</tr>\n<tr>\n<td>E-1063</td>\n<td>Administrador</td>\n<td>2024-12-31</td>\n<td>98</td>\n<td>2026-07-03</td>\n</tr>\n<tr>\n<td>E-1064</td>\n<td>Mantenimiento</td>\n<td>2021-03-15</td>\n<td>82</td>\n<td>2025-07-07</td>\n</tr>\n<tr>\n<td>E-1065</td>\n<td>Operador</td>\n<td>2022-05-15</td>\n<td>92</td>\n<td>2025-11-06</td>\n</tr>\n<tr>\n<td>E-1066</td>\n<td>Operador</td>\n<td>2026-02-28</td>\n<td>96</td>\n<td>2026-08-10</td>\n</tr>\n<tr>\n<td>E-1067</td>\n<td>Planificador</td>\n<td>2025-11-16</td>\n<td>85</td>\n<td>2025-11-16</td>\n</tr>\n<tr>\n<td>E-1068</td>\n<td>Planificador</td>\n<td>2025-11-29</td>\n<td>93</td>\n<td>2026-07-08</td>\n</tr>\n<tr>\n<td>E-1069</td>\n<td>Planificador</td>\n<td>2025-12-01</td>\n<td>96</td>\n<td>2025-12-02</td>\n</tr>\n<tr>\n<td>E-1070</td>\n<td>Administrador</td>\n<td>2023-10-10</td>\n<td>54</td>\n<td>2026-01-23</td>\n</tr>\n<tr>\n<td>E-1071</td>\n<td>Operador</td>\n<td>2022-05-12</td>\n<td>82</td>\n<td>2026-03-10</td>\n</tr>\n<tr>\n<td>E-1072</td>\n<td>Planificador</td>\n<td>2024-10-04</td>\n<td>100</td>\n<td>2026-06-07</td>\n</tr>\n<tr>\n<td>E-1073</td>\n<td>Operador</td>\n<td>2022-06-04</td>\n<td>95</td>\n<td>2026-07-01</td>\n</tr>\n<tr>\n<td>E-1074</td>\n<td>Mantenimiento</td>\n<td>2025-11-26</td>\n<td>100</td>\n<td>2026-07-26</td>\n</tr>\n<tr>\n<td>E-1075</td>\n<td>Administrador</td>\n<td>2025-02-07</td>\n<td>100</td>\n<td>2026-01-21</td>\n</tr>\n<tr>\n<td>E-1076</td>\n<td>Analista</td>\n<td>2024-05-14</td>\n<td>97</td>\n<td>2026-05-18</td>\n</tr>\n<tr>\n<td>E-1077</td>\n<td>Operador</td>\n<td>2021-11-08</td>\n<td>87</td>\n<td>2025-12-03</td>\n</tr>\n<tr>\n<td>E-1078</td>\n<td>Operador</td>\n<td>2023-04-23</td>\n<td>83</td>\n<td>2026-04-25</td>\n</tr>\n<tr>\n<td>E-1079</td>\n<td>Planificador</td>\n<td>2025-11-02</td>\n<td>86</td>\n<td>2026-06-16</td>\n</tr>\n<tr>\n<td>E-1080</td>\n<td>Administrador</td>\n<td>2023-05-02</td>\n<td>89</td>\n<td>2026-08-08</td>\n</tr>\n<tr>\n<td>E-1081</td>\n<td>Planificador</td>\n<td>2021-12-01</td>\n<td>98</td>\n<td>2026-09-01</td>\n</tr>\n<tr>\n<td>E-1082</td>\n<td>Planificador</td>\n<td>2023-05-07</td>\n<td>87</td>\n<td>2026-07-01</td>\n</tr>\n<tr>\n<td>E-1083</td>\n<td>Mantenimiento</td>\n<td>2025-11-10</td>\n<td>90</td>\n<td>2025-11-16</td>\n</tr>\n<tr>\n<td>E-1084</td>\n<td>Operador</td>\n<td>2023-07-04</td>\n<td>89</td>\n<td>2026-05-26</td>\n</tr>\n<tr>\n<td>E-1085</td>\n<td>Operador</td>\n<td>2025-03-05</td>\n<td>86</td>\n<td>2026-02-27</td>\n</tr>\n<tr>\n<td>E-1086</td>\n<td>Operador</td>\n<td>2022-06-20</td>\n<td>82</td>\n<td>2025-09-05</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1087</td>\n<td>Planificador</td>\n<td>2021-09-29</td>\n<td>82</td>\n<td>2026-03-08</td>\n</tr>\n<tr>\n<td>E-1088</td>\n<td>Planificador</td>\n<td>2021-06-18</td>\n<td>91</td>\n<td>2026-05-14</td>\n</tr>\n<tr>\n<td>E-1089</td>\n<td>Planificador</td>\n<td>2026-02-03</td>\n<td>99</td>\n<td>2026-02-19</td>\n</tr>\n<tr>\n<td>E-1090</td>\n<td>Analista</td>\n<td>2023-06-02</td>\n<td>89</td>\n<td>2026-05-17</td>\n</tr>\n<tr>\n<td>E-1091</td>\n<td>Operador</td>\n<td>2025-06-27</td>\n<td>84</td>\n<td>2026-08-10</td>\n</tr>\n<tr>\n<td>E-1092</td>\n<td>Planificador</td>\n<td>2022-07-22</td>\n<td>87</td>\n<td>2026-04-30</td>\n</tr>\n<tr>\n<td>E-1093</td>\n<td>Operador</td>\n<td>2021-03-21</td>\n<td>97</td>\n<td>2025-10-24</td>\n</tr>\n<tr>\n<td>E-1094</td>\n<td>Analista</td>\n<td>2023-12-19</td>\n<td>88</td>\n<td>2026-08-01</td>\n</tr>\n<tr>\n<td>E-1095</td>\n<td>Administrador</td>\n<td>2021-09-13</td>\n<td>100</td>\n<td>2026-07-10</td>\n</tr>\n<tr>\n<td>E-1096</td>\n<td>Planificador</td>\n<td>2024-01-05</td>\n<td>81</td>\n<td>2026-09-06</td>\n</tr>\n<tr>\n<td>E-1097</td>\n<td>Planificador</td>\n<td>2022-10-10</td>\n<td>92</td>\n<td>2026-05-16</td>\n</tr>\n<tr>\n<td>E-1098</td>\n<td>Mantenimiento</td>\n<td>2021-12-23</td>\n<td>88</td>\n<td>2026-09-10</td>\n</tr>\n<tr>\n<td>E-1099</td>\n<td>Mantenimiento</td>\n<td>2023-10-04</td>\n<td>86</td>\n<td>2025-12-14</td>\n</tr>\n<tr>\n<td>E-1100</td>\n<td>Mantenimiento</td>\n<td>2022-02-07</td>\n<td>96</td>\n<td>2026-06-06</td>\n</tr>\n<tr>\n<td>E-1101</td>\n<td>Mantenimiento</td>\n<td>2025-09-10</td>\n<td>87</td>\n<td>2026-04-11</td>\n</tr>\n<tr>\n<td>E-1102</td>\n<td>Operador</td>\n<td>2024-08-03</td>\n<td>87</td>\n<td>2026-05-06</td>\n</tr>\n<tr>\n<td>E-1103</td>\n<td>Mantenimiento</td>\n<td>2023-01-12</td>\n<td>93</td>\n<td>2026-02-05</td>\n</tr>\n<tr>\n<td>E-1104</td>\n<td>Mantenimiento</td>\n<td>2022-12-18</td>\n<td>94</td>\n<td>2026-07-16</td>\n</tr>\n<tr>\n<td>E-1105</td>\n<td>Operador</td>\n<td>2024-08-03</td>\n<td>92</td>\n<td>2026-01-14</td>\n</tr>\n<tr>\n<td>E-1106</td>\n<td>Operador</td>\n<td>2021-05-24</td>\n<td>85</td>\n<td>2026-07-03</td>\n</tr>\n<tr>\n<td>E-1107</td>\n<td>Mantenimiento</td>\n<td>2024-01-28</td>\n<td>92</td>\n<td>2025-12-31</td>\n</tr>\n<tr>\n<td>E-1108</td>\n<td>Analista</td>\n<td>2024-12-24</td>\n<td>97</td>\n<td>2025-10-22</td>\n</tr>\n<tr>\n<td>E-1109</td>\n<td>Operador</td>\n<td>2025-08-10</td>\n<td>98</td>\n<td>2026-03-26</td>\n</tr>\n<tr>\n<td>E-1110</td>\n<td>Analista</td>\n<td>2024-12-04</td>\n<td>84</td>\n<td>2025-12-29</td>\n</tr>\n<tr>\n<td>E-1111</td>\n<td>Planificador</td>\n<td>2021-09-14</td>\n<td>90</td>\n<td>2026-08-25</td>\n</tr>\n<tr>\n<td>E-1112</td>\n<td>Operador</td>\n<td>2024-11-01</td>\n<td>97</td>\n<td>2026-02-24</td>\n</tr>\n<tr>\n<td>E-1113</td>\n<td>Planificador</td>\n<td>2024-04-14</td>\n<td>83</td>\n<td>2026-07-09</td>\n</tr>\n<tr>\n<td>E-1114</td>\n<td>Mantenimiento</td>\n<td>2025-03-13</td>\n<td>90</td>\n<td>2026-09-05</td>\n</tr>\n<tr>\n<td>E-1115</td>\n<td>Administrador</td>\n<td>2021-03-31</td>\n<td>85</td>\n<td>2026-08-26</td>\n</tr>\n<tr>\n<td>E-1116</td>\n<td>Mantenimiento</td>\n<td>2024-06-07</td>\n<td>89</td>\n<td>2025-05-08</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1117</td>\n<td>Administrador</td>\n<td colspan=\"2\">2023-02-28 93</td>\n<td>2026-01-13</td>\n</tr>\n<tr>\n<td>E-1118</td>\n<td>Mantenimiento</td>\n<td>2023-05-12</td>\n<td>82</td>\n<td>2026-06-16</td>\n</tr>\n<tr>\n<td>E-1119</td>\n<td>Operador</td>\n<td>2025-12-28</td>\n<td>98</td>\n<td>2025-12-28</td>\n</tr>\n<tr>\n<td>E-1120</td>\n<td>Administrador</td>\n<td>2024-09-29</td>\n<td>94</td>\n<td>2026-02-14</td>\n</tr>\n<tr>\n<td>E-1121</td>\n<td>Operador</td>\n<td>2025-11-11</td>\n<td>91</td>\n<td>2026-08-18</td>\n</tr>\n<tr>\n<td>E-1122</td>\n<td>Administrador</td>\n<td>2023-09-24</td>\n<td>97</td>\n<td>2026-04-15</td>\n</tr>\n<tr>\n<td>E-1123</td>\n<td>Mantenimiento</td>\n<td>2023-07-06</td>\n<td>85</td>\n<td>2026-09-11</td>\n</tr>\n<tr>\n<td>E-1124</td>\n<td>Operador</td>\n<td>2023-05-22</td>\n<td>82</td>\n<td>2026-02-14</td>\n</tr>\n<tr>\n<td>E-1125</td>\n<td>Operador</td>\n<td>2025-05-24</td>\n<td>86</td>\n<td>2025-11-10</td>\n</tr>\n<tr>\n<td>E-1126</td>\n<td>Operador</td>\n<td>2022-06-13</td>\n<td>87</td>\n<td>2026-07-21</td>\n</tr>\n<tr>\n<td>E-1127</td>\n<td>Analista</td>\n<td>2023-01-21</td>\n<td>81</td>\n<td>2026-03-06</td>\n</tr>\n<tr>\n<td>E-1128</td>\n<td>Operador</td>\n<td>2023-11-30</td>\n<td>80</td>\n<td>2025-11-20</td>\n</tr>\n<tr>\n<td>E-1129</td>\n<td>Planificador</td>\n<td>2022-04-01</td>\n<td>92</td>\n<td>2025-11-11</td>\n</tr>\n<tr>\n<td>E-1130</td>\n<td>Administrador</td>\n<td>2024-02-27</td>\n<td>86</td>\n<td>2025-09-23</td>\n</tr>\n<tr>\n<td>E-1131</td>\n<td>Operador</td>\n<td>2024-11-25</td>\n<td>97</td>\n<td>2026-04-05</td>\n</tr>\n<tr>\n<td>E-1132</td>\n<td>Operador</td>\n<td>2025-01-16</td>\n<td>88</td>\n<td>2026-02-04</td>\n</tr>\n<tr>\n<td>E-1133</td>\n<td>Mantenimiento</td>\n<td>2023-11-07</td>\n<td>88</td>\n<td>2026-05-28</td>\n</tr>\n<tr>\n<td>E-1134</td>\n<td>Analista</td>\n<td>2021-07-12</td>\n<td>94</td>\n<td>2025-12-19</td>\n</tr>\n<tr>\n<td>E-1135</td>\n<td>Operador</td>\n<td>2023-05-08</td>\n<td>91</td>\n<td>2026-02-03</td>\n</tr>\n<tr>\n<td>E-1136</td>\n<td>Operador</td>\n<td colspan=\"2\">2025-11-23 93</td>\n<td>2026-06-23</td>\n</tr>\n<tr>\n<td>E-1137</td>\n<td>Analista</td>\n<td>2025-08-26</td>\n<td>86</td>\n<td>2026-09-11</td>\n</tr>\n<tr>\n<td>E-1138</td>\n<td>Mantenimiento</td>\n<td colspan=\"2\">2024-12-31 93</td>\n<td>2025-12-20</td>\n</tr>\n<tr>\n<td>E-1139</td>\n<td>Mantenimiento</td>\n<td>2022-08-23</td>\n<td>87</td>\n<td>2026-05-15</td>\n</tr>\n<tr>\n<td>E-1140</td>\n<td>Operador</td>\n<td>2023-12-19</td>\n<td>90</td>\n<td>2026-07-06</td>\n</tr>\n<tr>\n<td>E-1141</td>\n<td>Operador</td>\n<td>2022-03-06</td>\n<td>100</td>\n<td>2026-09-06</td>\n</tr>\n<tr>\n<td>E-1142</td>\n<td>Mantenimiento</td>\n<td>2025-08-04</td>\n<td>81</td>\n<td>2026-07-29</td>\n</tr>\n<tr>\n<td>E-1143</td>\n<td>Operador</td>\n<td>2024-11-09</td>\n<td>94</td>\n<td>2025-11-19</td>\n</tr>\n<tr>\n<td>E-1144</td>\n<td>Analista</td>\n<td>2021-07-06</td>\n<td>97</td>\n<td>2026-04-30</td>\n</tr>\n<tr>\n<td>E-1145</td>\n<td>Mantenimiento</td>\n<td>2024-10-05</td>\n<td>99</td>\n<td>2026-04-22</td>\n</tr>\n<tr>\n<td>E-1146</td>\n<td>Operador</td>\n<td colspan=\"2\">2021-01-27 96</td>\n<td>2026-04-04</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 6 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1147</td>\n<td>Operador</td>\n<td>2025-02-25</td>\n<td>90</td>\n<td>2026-08-30</td>\n</tr>\n<tr>\n<td>E-1148</td>\n<td>Administrador</td>\n<td>2026-01-16</td>\n<td>88</td>\n<td>2026-07-20</td>\n</tr>\n<tr>\n<td>E-1149</td>\n<td>Analista</td>\n<td>2022-01-19</td>\n<td>84</td>\n<td>2025-10-27</td>\n</tr>\n<tr>\n<td>E-1150</td>\n<td>Administrador</td>\n<td>2025-10-16</td>\n<td>97</td>\n<td>2026-05-02</td>\n</tr>\n<tr>\n<td>E-1151</td>\n<td>Operador</td>\n<td>2024-02-18</td>\n<td>83</td>\n<td>2026-05-03</td>\n</tr>\n<tr>\n<td>E-1152</td>\n<td>Operador</td>\n<td>2023-03-13</td>\n<td>81</td>\n<td>2026-01-25</td>\n</tr>\n<tr>\n<td>E-1153</td>\n<td>Operador</td>\n<td>2024-08-05</td>\n<td>80</td>\n<td>2026-05-26</td>\n</tr>\n<tr>\n<td>E-1154</td>\n<td>Planificador</td>\n<td>2022-10-06</td>\n<td>91</td>\n<td>2025-09-23</td>\n</tr>\n<tr>\n<td>E-1155</td>\n<td>Analista</td>\n<td>2021-09-17</td>\n<td>97</td>\n<td>2026-02-20</td>\n</tr>\n<tr>\n<td>E-1156</td>\n<td>Operador</td>\n<td>2021-08-12</td>\n<td>99</td>\n<td>2026-07-14</td>\n</tr>\n<tr>\n<td>E-1157</td>\n<td>Analista</td>\n<td>2026-02-27</td>\n<td>88</td>\n<td>2026-02-27</td>\n</tr>\n<tr>\n<td>E-1158</td>\n<td>Planificador</td>\n<td>2023-11-06</td>\n<td>92</td>\n<td>2026-05-17</td>\n</tr>\n<tr>\n<td>E-1159</td>\n<td>Planificador</td>\n<td>2022-06-03</td>\n<td>91</td>\n<td>2026-01-07</td>\n</tr>\n<tr>\n<td>E-1160</td>\n<td>Administrador</td>\n<td>2021-11-15</td>\n<td>80</td>\n<td>2024-09-08</td>\n</tr>\n<tr>\n<td>E-1161</td>\n<td>Analista</td>\n<td>2022-06-11</td>\n<td>88</td>\n<td>2026-04-21</td>\n</tr>\n<tr>\n<td>E-1162</td>\n<td>Operador</td>\n<td>2024-12-10</td>\n<td>86</td>\n<td>2025-12-03</td>\n</tr>\n<tr>\n<td>E-1163</td>\n<td>Administrador</td>\n<td>2022-09-12</td>\n<td>89</td>\n<td>2026-09-14</td>\n</tr>\n<tr>\n<td>E-1164</td>\n<td>Planificador</td>\n<td>2024-05-27</td>\n<td>87</td>\n<td>2025-07-25</td>\n</tr>\n<tr>\n<td>E-1165</td>\n<td>Planificador</td>\n<td>2021-05-10</td>\n<td>81</td>\n<td>2026-03-31</td>\n</tr>\n<tr>\n<td>E-1166</td>\n<td>Planificador</td>\n<td>2025-05-26</td>\n<td>94</td>\n<td>2026-05-14</td>\n</tr>\n<tr>\n<td>E-1167</td>\n<td>Mantenimiento</td>\n<td>2025-11-06</td>\n<td>86</td>\n<td>2026-01-31</td>\n</tr>\n<tr>\n<td>E-1168</td>\n<td>Planificador</td>\n<td>2022-04-18</td>\n<td>93</td>\n<td>2026-07-10</td>\n</tr>\n<tr>\n<td>E-1169</td>\n<td>Analista</td>\n<td>2024-12-31</td>\n<td>92</td>\n<td>2026-08-27</td>\n</tr>\n<tr>\n<td>E-1170</td>\n<td>Operador</td>\n<td>2024-05-28</td>\n<td>100</td>\n<td>2026-05-25</td>\n</tr>\n<tr>\n<td>E-1171</td>\n<td>Analista</td>\n<td>2025-05-28</td>\n<td>97</td>\n<td>2026-02-16</td>\n</tr>\n<tr>\n<td>E-1172</td>\n<td>Analista</td>\n<td>2022-11-16</td>\n<td>100</td>\n<td>2026-01-30</td>\n</tr>\n<tr>\n<td>E-1173</td>\n<td>Analista</td>\n<td>2026-01-21</td>\n<td>90</td>\n<td>2026-01-21</td>\n</tr>\n<tr>\n<td>E-1174</td>\n<td>Administrador</td>\n<td>2021-11-28</td>\n<td>82</td>\n<td>2025-11-16</td>\n</tr>\n<tr>\n<td>E-1175</td>\n<td>Administrador</td>\n<td>2021-12-07</td>\n<td>86</td>\n<td>2026-02-03</td>\n</tr>\n<tr>\n<td>E-1176</td>\n<td>Operador</td>\n<td>2023-12-18</td>\n<td>90</td>\n<td>2026-03-12</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 7 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1177</td>\n<td>Operador</td>\n<td>2022-09-23</td>\n<td>86</td>\n<td>2026-08-05</td>\n</tr>\n<tr>\n<td>E-1178</td>\n<td>Mantenimiento</td>\n<td>2023-04-20</td>\n<td>86</td>\n<td>2025-08-28</td>\n</tr>\n<tr>\n<td>E-1179</td>\n<td>Operador</td>\n<td>2024-08-09</td>\n<td>98</td>\n<td>2025-12-31</td>\n</tr>\n<tr>\n<td>E-1180</td>\n<td>Administrador</td>\n<td>2026-02-08</td>\n<td>82</td>\n<td>2026-02-08</td>\n</tr>\n<tr>\n<td>E-1181</td>\n<td>Operador</td>\n<td>2023-08-15</td>\n<td>80</td>\n<td>2025-12-17</td>\n</tr>\n<tr>\n<td>E-1182</td>\n<td>Operador</td>\n<td>2024-11-08</td>\n<td>88</td>\n<td>2025-12-01</td>\n</tr>\n<tr>\n<td>E-1183</td>\n<td>Analista</td>\n<td>2021-04-14</td>\n<td>91</td>\n<td>2026-01-08</td>\n</tr>\n<tr>\n<td>E-1184</td>\n<td>Operador</td>\n<td>2021-04-15</td>\n<td>97</td>\n<td>2025-02-11</td>\n</tr>\n<tr>\n<td>E-1186</td>\n<td>Operador</td>\n<td>2025-07-10</td>\n<td>94</td>\n<td>2026-04-11</td>\n</tr>\n<tr>\n<td>E-1187</td>\n<td>Operador</td>\n<td>2026-03-03</td>\n<td>94</td>\n<td>2026-04-30</td>\n</tr>\n<tr>\n<td>E-1188</td>\n<td>Mantenimiento</td>\n<td>2024-10-28</td>\n<td>90</td>\n<td>2026-02-08</td>\n</tr>\n<tr>\n<td>E-1189</td>\n<td>Mantenimiento</td>\n<td>2021-06-18</td>\n<td>97</td>\n<td>2025-11-05</td>\n</tr>\n<tr>\n<td>E-1190</td>\n<td>Planificador</td>\n<td>2024-11-20</td>\n<td>96</td>\n<td>2025-12-25</td>\n</tr>\n<tr>\n<td>E-1191</td>\n<td>Operador</td>\n<td>2025-05-03</td>\n<td>97</td>\n<td>2026-06-22</td>\n</tr>\n<tr>\n<td>E-1192</td>\n<td>Mantenimiento</td>\n<td>2022-12-25</td>\n<td>81</td>\n<td>2026-05-27</td>\n</tr>\n<tr>\n<td>E-1193</td>\n<td>Planificador</td>\n<td>2021-08-11</td>\n<td>96</td>\n<td>2026-08-06</td>\n</tr>\n<tr>\n<td>E-1194</td>\n<td>Administrador</td>\n<td>2021-03-20</td>\n<td>89</td>\n<td>2026-03-09</td>\n</tr>\n<tr>\n<td>E-1195</td>\n<td>Analista</td>\n<td>2025-06-20</td>\n<td>95</td>\n<td>2026-07-25</td>\n</tr>\n<tr>\n<td>E-1196</td>\n<td>Mantenimiento</td>\n<td>2024-02-06</td>\n<td>83</td>\n<td>2026-08-23</td>\n</tr>\n<tr>\n<td>E-1197</td>\n<td>Analista</td>\n<td>2025-06-22</td>\n<td>95</td>\n<td>2026-06-15</td>\n</tr>\n<tr>\n<td>E-1198</td>\n<td>Analista</td>\n<td>2025-02-17</td>\n<td>92</td>\n<td>2025-12-13</td>\n</tr>\n<tr>\n<td>E-1199</td>\n<td>Operador</td>\n<td>2022-04-23</td>\n<td>89</td>\n<td>2026-02-18</td>\n</tr>\n<tr>\n<td>E-1200</td>\n<td>Administrador</td>\n<td>2023-01-02</td>\n<td>83</td>\n<td>2025-08-03</td>\n</tr>\n<tr>\n<td>E-1201</td>\n<td>Analista</td>\n<td>2021-06-08</td>\n<td>89</td>\n<td>2026-09-13</td>\n</tr>\n<tr>\n<td>E-1202</td>\n<td>Mantenimiento</td>\n<td>2023-12-23</td>\n<td>83</td>\n<td>2026-02-22</td>\n</tr>\n<tr>\n<td>E-1203</td>\n<td>Mantenimiento</td>\n<td>2021-09-05</td>\n<td>99</td>\n<td>2026-09-07</td>\n</tr>\n<tr>\n<td>E-1204</td>\n<td>Operador</td>\n<td>2023-09-08</td>\n<td>97</td>\n<td>2026-05-28</td>\n</tr>\n<tr>\n<td>E-1205</td>\n<td>Analista</td>\n<td>2021-11-15</td>\n<td>97</td>\n<td>2025-10-02</td>\n</tr>\n<tr>\n<td>E-1206</td>\n<td>Operador</td>\n<td>2025-08-24</td>\n<td>87</td>\n<td>2025-12-27</td>\n</tr>\n<tr>\n<td>E-1207</td>\n<td>Operador</td>\n<td>2021-10-16</td>\n<td>87</td>\n<td>2025-02-21</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 8 de 10\" -->\n<!-- PageBreak -->\n\nREG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1208</td>\n<td>Planificador</td>\n<td>2021-07-25</td>\n<td>95</td>\n<td>2025-07-23</td>\n</tr>\n<tr>\n<td>E-1209</td>\n<td>Administrador</td>\n<td>2022-01-28</td>\n<td>89</td>\n<td>2026-04-20</td>\n</tr>\n<tr>\n<td>E-1210</td>\n<td>Mantenimiento</td>\n<td>2024-09-20</td>\n<td>88</td>\n<td>2026-08-20</td>\n</tr>\n<tr>\n<td>E-1211</td>\n<td>Administrador</td>\n<td>2021-09-13</td>\n<td>94</td>\n<td>2025-12-17</td>\n</tr>\n<tr>\n<td>E-1212</td>\n<td>Analista</td>\n<td>2023-11-18</td>\n<td>83</td>\n<td>2025-12-21</td>\n</tr>\n<tr>\n<td>E-1213</td>\n<td>Operador</td>\n<td>2021-11-05</td>\n<td>92</td>\n<td>2026-07-30</td>\n</tr>\n<tr>\n<td>E-1214</td>\n<td>Operador</td>\n<td>2025-12-15</td>\n<td>93</td>\n<td>2026-08-15</td>\n</tr>\n<tr>\n<td>E-1215</td>\n<td>Mantenimiento</td>\n<td>2026-01-17</td>\n<td>89</td>\n<td>2026-04-06</td>\n</tr>\n<tr>\n<td>E-1216</td>\n<td>Analista</td>\n<td>2025-02-25</td>\n<td>99</td>\n<td>2026-03-17</td>\n</tr>\n<tr>\n<td>E-1217</td>\n<td>Operador</td>\n<td>2021-12-06</td>\n<td>93</td>\n<td>2025-11-13</td>\n</tr>\n<tr>\n<td>E-1218</td>\n<td>Administrador</td>\n<td>2022-06-22</td>\n<td>80</td>\n<td>2026-01-02</td>\n</tr>\n<tr>\n<td>E-1219</td>\n<td>Operador</td>\n<td>2022-04-13</td>\n<td>83</td>\n<td>2025-11-01</td>\n</tr>\n<tr>\n<td>E-1220</td>\n<td>Analista</td>\n<td>2021-09-24</td>\n<td>97</td>\n<td>2026-05-27</td>\n</tr>\n<tr>\n<td>E-1221</td>\n<td>Administrador</td>\n<td>2021-08-28</td>\n<td>99</td>\n<td>2026-03-23</td>\n</tr>\n<tr>\n<td>E-1222</td>\n<td>Analista</td>\n<td>2021-06-29</td>\n<td>97</td>\n<td>2026-06-02</td>\n</tr>\n<tr>\n<td>E-1223</td>\n<td>Analista</td>\n<td>2022-06-13</td>\n<td>99</td>\n<td>2026-05-21</td>\n</tr>\n<tr>\n<td>E-1224</td>\n<td>Operador</td>\n<td>2024-10-18</td>\n<td>91</td>\n<td>2026-01-26</td>\n</tr>\n<tr>\n<td>E-1225</td>\n<td>Administrador</td>\n<td>2024-01-26</td>\n<td>94</td>\n<td>2025-10-22</td>\n</tr>\n<tr>\n<td>E-1226</td>\n<td>Mantenimiento</td>\n<td>2025-01-27</td>\n<td>98</td>\n<td>2026-03-09</td>\n</tr>\n<tr>\n<td>E-1227</td>\n<td>Analista</td>\n<td>2024-07-09</td>\n<td>97</td>\n<td>2026-07-27</td>\n</tr>\n<tr>\n<td>E-1228</td>\n<td>Operador</td>\n<td>2022-02-22</td>\n<td>86</td>\n<td>2025-11-21</td>\n</tr>\n<tr>\n<td>E-1229</td>\n<td>Analista</td>\n<td>2023-01-23</td>\n<td>80</td>\n<td>2026-06-18</td>\n</tr>\n<tr>\n<td>E-1230</td>\n<td>Analista</td>\n<td>2021-09-06</td>\n<td>93</td>\n<td>2025-08-11</td>\n</tr>\n<tr>\n<td>E-1231</td>\n<td>Operador</td>\n<td>2021-11-28</td>\n<td>90</td>\n<td>2025-12-18</td>\n</tr>\n<tr>\n<td>E-1232</td>\n<td>Administrador</td>\n<td>2024-10-29</td>\n<td>87</td>\n<td>2026-07-27</td>\n</tr>\n<tr>\n<td>E-1233</td>\n<td>Administrador</td>\n<td>2021-04-06</td>\n<td>84</td>\n<td>2025-06-19</td>\n</tr>\n<tr>\n<td>E-1234</td>\n<td>Planificador</td>\n<td>2021-02-04</td>\n<td>91</td>\n<td>2026-06-03</td>\n</tr>\n<tr>\n<td>E-1235</td>\n<td>Analista</td>\n<td>2023-07-20</td>\n<td>97</td>\n<td>2026-05-09</td>\n</tr>\n<tr>\n<td>E-1236</td>\n<td>Operador</td>\n<td>2026-02-11</td>\n<td>98</td>\n<td>2026-08-07</td>\n</tr>\n<tr>\n<td>E-1237</td>\n<td>Operador</td>\n<td>2025-04-18</td>\n<td>100</td>\n<td>2026-02-07</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 9 de 10\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-FOR-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Rol</th>\n<th>Formación inicial</th>\n<th>Puntuación</th>\n<th>Última renovación</th>\n</tr>\n<tr>\n<td>E-1238</td>\n<td>Operador</td>\n<td>2021-07-25</td>\n<td>81</td>\n<td>2026-01-03</td>\n</tr>\n<tr>\n<td>E-1239</td>\n<td>Operador</td>\n<td>2021-07-20</td>\n<td>85</td>\n<td>2026-06-01</td>\n</tr>\n<tr>\n<td>E-1240</td>\n<td>Planificador</td>\n<td>2023-02-08</td>\n<td>81</td>\n<td>2026-01-09</td>\n</tr>\n<tr>\n<td>E-1241</td>\n<td>Operador</td>\n<td>2021-10-31</td>\n<td>81</td>\n<td>2025-11-25</td>\n</tr>\n<tr>\n<td>E-1243</td>\n<td>Planificador</td>\n<td>2021-06-10</td>\n<td>97</td>\n<td>2025-05-17</td>\n</tr>\n<tr>\n<td>E-1244</td>\n<td>Administrador</td>\n<td>2023-12-10</td>\n<td>85</td>\n<td>2026-08-20</td>\n</tr>\n<tr>\n<td>E-1245</td>\n<td>Operador</td>\n<td>2025-12-22</td>\n<td>89</td>\n<td>2025-12-22</td>\n</tr>\n<tr>\n<td>E-1246</td>\n<td>Administrador</td>\n<td>2024-06-05</td>\n<td>81</td>\n<td>2026-08-19</td>\n</tr>\n<tr>\n<td>E-1247</td>\n<td>Planificador</td>\n<td>2022-10-27</td>\n<td>85</td>\n<td>2026-07-24</td>\n</tr>\n<tr>\n<td>E-1248</td>\n<td>Operador</td>\n<td>2025-09-08</td>\n<td>98</td>\n<td>2026-06-20</td>\n</tr>\n<tr>\n<td>E-1249</td>\n<td>Planificador</td>\n<td>2025-11-10</td>\n<td>87</td>\n<td>2025-11-10</td>\n</tr>\n<tr>\n<td>E-1250</td>\n<td>Analista</td>\n<td>2025-03-03</td>\n<td>84</td>\n<td>2026-06-23</td>\n</tr>\n<tr>\n<td>E-1251</td>\n<td>Analista</td>\n<td>2023-09-17</td>\n<td>98</td>\n<td>2026-01-01</td>\n</tr>\n<tr>\n<td>E-1252</td>\n<td>Operador</td>\n<td>2023-08-10</td>\n<td>80</td>\n<td>2026-07-24</td>\n</tr>\n<tr>\n<td>E-1253</td>\n<td>Administrador</td>\n<td>2022-07-16</td>\n<td>91</td>\n<td>2025-05-10</td>\n</tr>\n<tr>\n<td>E-1254</td>\n<td>Mantenimiento</td>\n<td>2025-07-03</td>\n<td>97</td>\n<td>2025-11-17</td>\n</tr>\n<tr>\n<td>E-1255</td>\n<td>Administrador</td>\n<td>2024-05-22</td>\n<td>89</td>\n<td>2026-09-15</td>\n</tr>\n<tr>\n<td>E-1256</td>\n<td>Planificador</td>\n<td>2021-09-06</td>\n<td>93</td>\n<td>2025-08-25</td>\n</tr>\n<tr>\n<td>E-1257</td>\n<td>Mantenimiento</td>\n<td>2021-08-21</td>\n<td>99</td>\n<td>2025-09-22</td>\n</tr>\n<tr>\n<td>E-1258</td>\n<td>Planificador</td>\n<td>2025-11-22</td>\n<td>97</td>\n<td>2026-04-16</td>\n</tr>\n<tr>\n<td>E-1259</td>\n<td>Mantenimiento</td>\n<td>2021-01-29</td>\n<td>80</td>\n<td>2025-09-06</td>\n</tr>\n<tr>\n<td>E-1260</td>\n<td>Operador</td>\n<td>2022-11-19</td>\n<td>98</td>\n<td>2026-04-21</td>\n</tr>\n<tr>\n<td>E-1261</td>\n<td>Operador</td>\n<td>2023-08-27</td>\n<td>96</td>\n<td>2025-11-04</td>\n</tr>\n<tr>\n<td>E-1262</td>\n<td>Operador</td>\n<td>2022-06-21</td>\n<td>83</td>\n<td>2026-05-03</td>\n</tr>\n<tr>\n<td>E-1263</td>\n<td>Analista</td>\n<td>2021-09-07</td>\n<td>87</td>\n<td>2026-06-17</td>\n</tr>\n</table>\n\nNota: las personas que han causado baja o cambiado de función conservan su fila a efectos de conservación de registros; su formación no se renueva después de la\nbaja.\n\n\n<!-- PageFooter=\"Fin del documento REG-FOR-2026 v1.0.\" -->\n<!-- PageNumber=\"Página 10 de 10\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento es el registro de formación en seguridad de la información de NIMBUS Aerospace. Se mantiene como registro del ISMS conforme a PR-SEC-029. Fecha de corte del registro: 2026-09-30.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "REG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-FOR-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6195,
+        "y0": 1.5193,
+        "x1": 11.0837,
+        "y1": 2.9127
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-FOR-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro operativo"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.240"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6241,
+        "y0": 4.1685,
+        "x1": 11.0734,
+        "y1": 4.8845
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-06-30",
+          "Autor": "A. Ibarra",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Autor": "H. Salcedo",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6196,
+        "y0": 5.4019,
+        "x1": 11.0901,
+        "y1": 6.3537
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "H. Salcedo",
+          "Fecha": "2026-10-12"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-10-15"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-10-18"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Registro de formación.",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6224,
+        "y0": 1.3621,
+        "x1": 11.0822,
+        "y1": 7.4809
+      },
+      "regions": [],
+      "columns": [
+        "Empleado",
+        "Rol",
+        "Formación inicial",
+        "Puntuación",
+        "Última renovación"
+      ],
+      "rows": [
+        {
+          "Empleado": "E-1000",
+          "Rol": "RSI",
+          "Formación inicial": "2025-01-26",
+          "Puntuación": "86",
+          "Última renovación": "2025-12-19"
+        },
+        {
+          "Empleado": "E-1001",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-07-24",
+          "Puntuación": "62",
+          "Última renovación": "2026-02-06"
+        },
+        {
+          "Empleado": "E-1002",
+          "Rol": "Operador",
+          "Formación inicial": "2024-02-12",
+          "Puntuación": "100",
+          "Última renovación": "2025-11-24"
+        },
+        {
+          "Empleado": "E-1003",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-11-04",
+          "Puntuación": "84",
+          "Última renovación": "2026-01-31"
+        },
+        {
+          "Empleado": "E-1004",
+          "Rol": "Operador",
+          "Formación inicial": "2025-08-09",
+          "Puntuación": "97",
+          "Última renovación": "2026-09-20"
+        },
+        {
+          "Empleado": "E-1005",
+          "Rol": "Analista",
+          "Formación inicial": "2024-11-23",
+          "Puntuación": "85",
+          "Última renovación": "2026-06-08"
+        },
+        {
+          "Empleado": "E-1006",
+          "Rol": "Operador",
+          "Formación inicial": "2024-05-18",
+          "Puntuación": "87",
+          "Última renovación": "2026-09-07"
+        },
+        {
+          "Empleado": "E-1007",
+          "Rol": "Operador",
+          "Formación inicial": "2023-10-27",
+          "Puntuación": "96",
+          "Última renovación": "2025-12-02"
+        },
+        {
+          "Empleado": "E-1008",
+          "Rol": "Analista",
+          "Formación inicial": "2023-03-23",
+          "Puntuación": "96",
+          "Última renovación": "2026-06-27"
+        },
+        {
+          "Empleado": "E-1009",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-09-11",
+          "Puntuación": "88",
+          "Última renovación": "2025-11-27"
+        },
+        {
+          "Empleado": "E-1010",
+          "Rol": "Operador",
+          "Formación inicial": "2025-12-30",
+          "Puntuación": "95",
+          "Última renovación": "2025-12-30"
+        },
+        {
+          "Empleado": "E-1011",
+          "Rol": "Operador",
+          "Formación inicial": "2023-05-15",
+          "Puntuación": "87",
+          "Última renovación": "2025-08-01"
+        },
+        {
+          "Empleado": "E-1012",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-04-19",
+          "Puntuación": "89",
+          "Última renovación": "2025-12-12"
+        },
+        {
+          "Empleado": "E-1013",
+          "Rol": "Analista",
+          "Formación inicial": "2021-04-09",
+          "Puntuación": "82",
+          "Última renovación": "2026-02-16"
+        },
+        {
+          "Empleado": "E-1014",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-06-17",
+          "Puntuación": "86",
+          "Última renovación": "2025-10-24"
+        },
+        {
+          "Empleado": "E-1015",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-04-25",
+          "Puntuación": "100",
+          "Última renovación": "2026-08-05"
+        },
+        {
+          "Empleado": "E-1016",
+          "Rol": "Analista",
+          "Formación inicial": "2022-06-12",
+          "Puntuación": "82",
+          "Última renovación": "2026-05-10"
+        },
+        {
+          "Empleado": "E-1017",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-12-21",
+          "Puntuación": "92",
+          "Última renovación": "2026-01-23"
+        },
+        {
+          "Empleado": "E-1018",
+          "Rol": "Operador",
+          "Formación inicial": "2024-06-23",
+          "Puntuación": "83",
+          "Última renovación": "2026-04-22"
+        },
+        {
+          "Empleado": "E-1019",
+          "Rol": "Administrador",
+          "Formación inicial": "2025-03-18",
+          "Puntuación": "99",
+          "Última renovación": "2026-03-25"
+        },
+        {
+          "Empleado": "E-1020",
+          "Rol": "Analista",
+          "Formación inicial": "2024-12-02",
+          "Puntuación": "94",
+          "Última renovación": "2026-01-01"
+        },
+        {
+          "Empleado": "E-1021",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-05-30",
+          "Puntuación": "48",
+          "Última renovación": "2026-09-06"
+        },
+        {
+          "Empleado": "E-1022",
+          "Rol": "Analista",
+          "Formación inicial": "2025-10-25",
+          "Puntuación": "98",
+          "Última renovación": "2026-03-06"
+        },
+        {
+          "Empleado": "E-1023",
+          "Rol": "Planificador",
+          "Formación inicial": "2023-09-01",
+          "Puntuación": "90",
+          "Última renovación": "2026-05-23"
+        },
+        {
+          "Empleado": "E-1024",
+          "Rol": "Operador",
+          "Formación inicial": "2025-08-26",
+          "Puntuación": "84",
+          "Última renovación": "2026-02-10"
+        },
+        {
+          "Empleado": "E-1025",
+          "Rol": "Operador",
+          "Formación inicial": "2025-05-26",
+          "Puntuación": "97",
+          "Última renovación": "2026-07-12"
+        },
+        {
+          "Empleado": "E-1026",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-08-28",
+          "Puntuación": "84",
+          "Última renovación": "2026-09-07"
+        },
+        {
+          "Empleado": "E-1027",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-03-18",
+          "Puntuación": "93",
+          "Última renovación": "2026-06-14"
+        },
+        {
+          "Empleado": "E-1028",
+          "Rol": "Operador",
+          "Formación inicial": "2025-05-10",
+          "Puntuación": "94",
+          "Última renovación": "2026-08-18"
+        },
+        {
+          "Empleado": "E-1029",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-03-28",
+          "Puntuación": "82",
+          "Última renovación": "2026-07-26"
+        },
+        {
+          "Empleado": "E-1030",
+          "Rol": "Operador",
+          "Formación inicial": "2021-04-13",
+          "Puntuación": "98",
+          "Última renovación": "2025-11-12"
+        },
+        {
+          "Empleado": "E-1031",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-04-27",
+          "Puntuación": "81",
+          "Última renovación": "2025-10-30"
+        },
+        {
+          "Empleado": "E-1032",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-05-12",
+          "Puntuación": "98",
+          "Última renovación": "2026-01-17"
+        },
+        {
+          "Empleado": "E-1034",
+          "Rol": "Planificador",
+          "Formación inicial": "2026-01-15",
+          "Puntuación": "81",
+          "Última renovación": "2026-04-21"
+        },
+        {
+          "Empleado": "E-1035",
+          "Rol": "Operador",
+          "Formación inicial": "2024-08-11",
+          "Puntuación": "84",
+          "Última renovación": "2026-07-04"
+        },
+        {
+          "Empleado": "E-1036",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-08-22",
+          "Puntuación": "85",
+          "Última renovación": "2026-03-17"
+        },
+        {
+          "Empleado": "E-1037",
+          "Rol": "Operador",
+          "Formación inicial": "2022-10-03",
+          "Puntuación": "90",
+          "Última renovación": "2026-03-06"
+        },
+        {
+          "Empleado": "E-1038",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-06-15",
+          "Puntuación": "92",
+          "Última renovación": "2026-06-20"
+        },
+        {
+          "Empleado": "E-1039",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-03-16",
+          "Puntuación": "96",
+          "Última renovación": "2026-01-14"
+        },
+        {
+          "Empleado": "E-1040",
+          "Rol": "Operador",
+          "Formación inicial": "2023-10-26",
+          "Puntuación": "92",
+          "Última renovación": "2026-01-01"
+        },
+        {
+          "Empleado": "E-1041",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-01-30",
+          "Puntuación": "90",
+          "Última renovación": "2026-08-10"
+        },
+        {
+          "Empleado": "E-1042",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-11-29",
+          "Puntuación": "100",
+          "Última renovación": "2025-11-29"
+        },
+        {
+          "Empleado": "E-1043",
+          "Rol": "Operador",
+          "Formación inicial": "2024-03-29",
+          "Puntuación": "97",
+          "Última renovación": "2026-08-05"
+        },
+        {
+          "Empleado": "E-1044",
+          "Rol": "Analista",
+          "Formación inicial": "2023-05-22",
+          "Puntuación": "98",
+          "Última renovación": "2026-03-01"
+        },
+        {
+          "Empleado": "E-1045",
+          "Rol": "Operador",
+          "Formación inicial": "2022-06-01",
+          "Puntuación": "93",
+          "Última renovación": "2025-08-03"
+        },
+        {
+          "Empleado": "E-1046",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-05-12",
+          "Puntuación": "99",
+          "Última renovación": "2026-01-24"
+        },
+        {
+          "Empleado": "E-1047",
+          "Rol": "Operador",
+          "Formación inicial": "2022-01-14",
+          "Puntuación": "90",
+          "Última renovación": "2026-01-17"
+        },
+        {
+          "Empleado": "E-1048",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-09-27",
+          "Puntuación": "93",
+          "Última renovación": "2026-04-13"
+        },
+        {
+          "Empleado": "E-1049",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-09-17",
+          "Puntuación": "93",
+          "Última renovación": "2026-01-13"
+        },
+        {
+          "Empleado": "E-1050",
+          "Rol": "Operador",
+          "Formación inicial": "2022-05-30",
+          "Puntuación": "95",
+          "Última renovación": "2025-12-27"
+        },
+        {
+          "Empleado": "E-1051",
+          "Rol": "Analista",
+          "Formación inicial": "2023-12-16",
+          "Puntuación": "95",
+          "Última renovación": "2024-08-22"
+        },
+        {
+          "Empleado": "E-1052",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-06-28",
+          "Puntuación": "99",
+          "Última renovación": "2026-02-22"
+        },
+        {
+          "Empleado": "E-1053",
+          "Rol": "Analista",
+          "Formación inicial": "2022-10-23",
+          "Puntuación": "84",
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1054",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-08-06",
+          "Puntuación": "91",
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1055",
+          "Rol": "Operador",
+          "Formación inicial": "2025-04-12",
+          "Puntuación": "85",
+          "Última renovación": "2026-09-01"
+        },
+        {
+          "Empleado": "E-1056",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-05-02",
+          "Puntuación": "84",
+          "Última renovación": "2025-12-05"
+        },
+        {
+          "Empleado": "E-1057",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-01-22",
+          "Puntuación": "89",
+          "Última renovación": "2026-09-03"
+        },
+        {
+          "Empleado": "E-1058",
+          "Rol": "Administrador",
+          "Formación inicial": "2025-09-14",
+          "Puntuación": "90",
+          "Última renovación": "2026-01-31"
+        },
+        {
+          "Empleado": "E-1059",
+          "Rol": "Operador",
+          "Formación inicial": "2025-10-02",
+          "Puntuación": "87",
+          "Última renovación": "2025-12-24"
+        },
+        {
+          "Empleado": "E-1060",
+          "Rol": "Analista",
+          "Formación inicial": "2024-06-08",
+          "Puntuación": "96",
+          "Última renovación": "2026-09-04"
+        },
+        {
+          "Empleado": "E-1061",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-02-10",
+          "Puntuación": "80",
+          "Última renovación": "2026-09-08"
+        },
+        {
+          "Empleado": "E-1062",
+          "Rol": "Operador",
+          "Formación inicial": "2023-08-12",
+          "Puntuación": "89",
+          "Última renovación": "2025-11-01"
+        },
+        {
+          "Empleado": "E-1063",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-12-31",
+          "Puntuación": "98",
+          "Última renovación": "2026-07-03"
+        },
+        {
+          "Empleado": "E-1064",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-03-15",
+          "Puntuación": "82",
+          "Última renovación": "2025-07-07"
+        },
+        {
+          "Empleado": "E-1065",
+          "Rol": "Operador",
+          "Formación inicial": "2022-05-15",
+          "Puntuación": "92",
+          "Última renovación": "2025-11-06"
+        },
+        {
+          "Empleado": "E-1066",
+          "Rol": "Operador",
+          "Formación inicial": "2026-02-28",
+          "Puntuación": "96",
+          "Última renovación": "2026-08-10"
+        },
+        {
+          "Empleado": "E-1067",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-11-16",
+          "Puntuación": "85",
+          "Última renovación": "2025-11-16"
+        },
+        {
+          "Empleado": "E-1068",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-11-29",
+          "Puntuación": "93",
+          "Última renovación": "2026-07-08"
+        },
+        {
+          "Empleado": "E-1069",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-12-01",
+          "Puntuación": "96",
+          "Última renovación": "2025-12-02"
+        },
+        {
+          "Empleado": "E-1070",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-10-10",
+          "Puntuación": "54",
+          "Última renovación": "2026-01-23"
+        },
+        {
+          "Empleado": "E-1071",
+          "Rol": "Operador",
+          "Formación inicial": "2022-05-12",
+          "Puntuación": "82",
+          "Última renovación": "2026-03-10"
+        },
+        {
+          "Empleado": "E-1072",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-10-04",
+          "Puntuación": "100",
+          "Última renovación": "2026-06-07"
+        },
+        {
+          "Empleado": "E-1073",
+          "Rol": "Operador",
+          "Formación inicial": "2022-06-04",
+          "Puntuación": "95",
+          "Última renovación": "2026-07-01"
+        },
+        {
+          "Empleado": "E-1074",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-11-26",
+          "Puntuación": "100",
+          "Última renovación": "2026-07-26"
+        },
+        {
+          "Empleado": "E-1075",
+          "Rol": "Administrador",
+          "Formación inicial": "2025-02-07",
+          "Puntuación": "100",
+          "Última renovación": "2026-01-21"
+        },
+        {
+          "Empleado": "E-1076",
+          "Rol": "Analista",
+          "Formación inicial": "2024-05-14",
+          "Puntuación": "97",
+          "Última renovación": "2026-05-18"
+        },
+        {
+          "Empleado": "E-1077",
+          "Rol": "Operador",
+          "Formación inicial": "2021-11-08",
+          "Puntuación": "87",
+          "Última renovación": "2025-12-03"
+        },
+        {
+          "Empleado": "E-1078",
+          "Rol": "Operador",
+          "Formación inicial": "2023-04-23",
+          "Puntuación": "83",
+          "Última renovación": "2026-04-25"
+        },
+        {
+          "Empleado": "E-1079",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-11-02",
+          "Puntuación": "86",
+          "Última renovación": "2026-06-16"
+        },
+        {
+          "Empleado": "E-1080",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-05-02",
+          "Puntuación": "89",
+          "Última renovación": "2026-08-08"
+        },
+        {
+          "Empleado": "E-1081",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-12-01",
+          "Puntuación": "98",
+          "Última renovación": "2026-09-01"
+        },
+        {
+          "Empleado": "E-1082",
+          "Rol": "Planificador",
+          "Formación inicial": "2023-05-07",
+          "Puntuación": "87",
+          "Última renovación": "2026-07-01"
+        },
+        {
+          "Empleado": "E-1083",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-11-10",
+          "Puntuación": "90",
+          "Última renovación": "2025-11-16"
+        },
+        {
+          "Empleado": "E-1084",
+          "Rol": "Operador",
+          "Formación inicial": "2023-07-04",
+          "Puntuación": "89",
+          "Última renovación": "2026-05-26"
+        },
+        {
+          "Empleado": "E-1085",
+          "Rol": "Operador",
+          "Formación inicial": "2025-03-05",
+          "Puntuación": "86",
+          "Última renovación": "2026-02-27"
+        },
+        {
+          "Empleado": "E-1086",
+          "Rol": "Operador",
+          "Formación inicial": "2022-06-20",
+          "Puntuación": "82",
+          "Última renovación": "2025-09-05"
+        },
+        {
+          "Empleado": "E-1087",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-09-29",
+          "Puntuación": "82",
+          "Última renovación": "2026-03-08"
+        },
+        {
+          "Empleado": "E-1088",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-06-18",
+          "Puntuación": "91",
+          "Última renovación": "2026-05-14"
+        },
+        {
+          "Empleado": "E-1089",
+          "Rol": "Planificador",
+          "Formación inicial": "2026-02-03",
+          "Puntuación": "99",
+          "Última renovación": "2026-02-19"
+        },
+        {
+          "Empleado": "E-1090",
+          "Rol": "Analista",
+          "Formación inicial": "2023-06-02",
+          "Puntuación": "89",
+          "Última renovación": "2026-05-17"
+        },
+        {
+          "Empleado": "E-1091",
+          "Rol": "Operador",
+          "Formación inicial": "2025-06-27",
+          "Puntuación": "84",
+          "Última renovación": "2026-08-10"
+        },
+        {
+          "Empleado": "E-1092",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-07-22",
+          "Puntuación": "87",
+          "Última renovación": "2026-04-30"
+        },
+        {
+          "Empleado": "E-1093",
+          "Rol": "Operador",
+          "Formación inicial": "2021-03-21",
+          "Puntuación": "97",
+          "Última renovación": "2025-10-24"
+        },
+        {
+          "Empleado": "E-1094",
+          "Rol": "Analista",
+          "Formación inicial": "2023-12-19",
+          "Puntuación": "88",
+          "Última renovación": "2026-08-01"
+        },
+        {
+          "Empleado": "E-1095",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-09-13",
+          "Puntuación": "100",
+          "Última renovación": "2026-07-10"
+        },
+        {
+          "Empleado": "E-1096",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-01-05",
+          "Puntuación": "81",
+          "Última renovación": "2026-09-06"
+        },
+        {
+          "Empleado": "E-1097",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-10-10",
+          "Puntuación": "92",
+          "Última renovación": "2026-05-16"
+        },
+        {
+          "Empleado": "E-1098",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-12-23",
+          "Puntuación": "88",
+          "Última renovación": "2026-09-10"
+        },
+        {
+          "Empleado": "E-1099",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-10-04",
+          "Puntuación": "86",
+          "Última renovación": "2025-12-14"
+        },
+        {
+          "Empleado": "E-1100",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2022-02-07",
+          "Puntuación": "96",
+          "Última renovación": "2026-06-06"
+        },
+        {
+          "Empleado": "E-1101",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-09-10",
+          "Puntuación": "87",
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1102",
+          "Rol": "Operador",
+          "Formación inicial": "2024-08-03",
+          "Puntuación": "87",
+          "Última renovación": "2026-05-06"
+        },
+        {
+          "Empleado": "E-1103",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-01-12",
+          "Puntuación": "93",
+          "Última renovación": "2026-02-05"
+        },
+        {
+          "Empleado": "E-1104",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2022-12-18",
+          "Puntuación": "94",
+          "Última renovación": "2026-07-16"
+        },
+        {
+          "Empleado": "E-1105",
+          "Rol": "Operador",
+          "Formación inicial": "2024-08-03",
+          "Puntuación": "92",
+          "Última renovación": "2026-01-14"
+        },
+        {
+          "Empleado": "E-1106",
+          "Rol": "Operador",
+          "Formación inicial": "2021-05-24",
+          "Puntuación": "85",
+          "Última renovación": "2026-07-03"
+        },
+        {
+          "Empleado": "E-1107",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-01-28",
+          "Puntuación": "92",
+          "Última renovación": "2025-12-31"
+        },
+        {
+          "Empleado": "E-1108",
+          "Rol": "Analista",
+          "Formación inicial": "2024-12-24",
+          "Puntuación": "97",
+          "Última renovación": "2025-10-22"
+        },
+        {
+          "Empleado": "E-1109",
+          "Rol": "Operador",
+          "Formación inicial": "2025-08-10",
+          "Puntuación": "98",
+          "Última renovación": "2026-03-26"
+        },
+        {
+          "Empleado": "E-1110",
+          "Rol": "Analista",
+          "Formación inicial": "2024-12-04",
+          "Puntuación": "84",
+          "Última renovación": "2025-12-29"
+        },
+        {
+          "Empleado": "E-1111",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-09-14",
+          "Puntuación": "90",
+          "Última renovación": "2026-08-25"
+        },
+        {
+          "Empleado": "E-1112",
+          "Rol": "Operador",
+          "Formación inicial": "2024-11-01",
+          "Puntuación": "97",
+          "Última renovación": "2026-02-24"
+        },
+        {
+          "Empleado": "E-1113",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-04-14",
+          "Puntuación": "83",
+          "Última renovación": "2026-07-09"
+        },
+        {
+          "Empleado": "E-1114",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-03-13",
+          "Puntuación": "90",
+          "Última renovación": "2026-09-05"
+        },
+        {
+          "Empleado": "E-1115",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-03-31",
+          "Puntuación": "85",
+          "Última renovación": "2026-08-26"
+        },
+        {
+          "Empleado": "E-1116",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-06-07",
+          "Puntuación": "89",
+          "Última renovación": "2025-05-08"
+        },
+        {
+          "Empleado": "E-1117",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-02-28",
+          "Puntuación": "93",
+          "Última renovación": "2026-01-13"
+        },
+        {
+          "Empleado": "E-1118",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-05-12",
+          "Puntuación": "82",
+          "Última renovación": "2026-06-16"
+        },
+        {
+          "Empleado": "E-1119",
+          "Rol": "Operador",
+          "Formación inicial": "2025-12-28",
+          "Puntuación": "98",
+          "Última renovación": "2025-12-28"
+        },
+        {
+          "Empleado": "E-1120",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-09-29",
+          "Puntuación": "94",
+          "Última renovación": "2026-02-14"
+        },
+        {
+          "Empleado": "E-1121",
+          "Rol": "Operador",
+          "Formación inicial": "2025-11-11",
+          "Puntuación": "91",
+          "Última renovación": "2026-08-18"
+        },
+        {
+          "Empleado": "E-1122",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-09-24",
+          "Puntuación": "97",
+          "Última renovación": "2026-04-15"
+        },
+        {
+          "Empleado": "E-1123",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-07-06",
+          "Puntuación": "85",
+          "Última renovación": "2026-09-11"
+        },
+        {
+          "Empleado": "E-1124",
+          "Rol": "Operador",
+          "Formación inicial": "2023-05-22",
+          "Puntuación": "82",
+          "Última renovación": "2026-02-14"
+        },
+        {
+          "Empleado": "E-1125",
+          "Rol": "Operador",
+          "Formación inicial": "2025-05-24",
+          "Puntuación": "86",
+          "Última renovación": "2025-11-10"
+        },
+        {
+          "Empleado": "E-1126",
+          "Rol": "Operador",
+          "Formación inicial": "2022-06-13",
+          "Puntuación": "87",
+          "Última renovación": "2026-07-21"
+        },
+        {
+          "Empleado": "E-1127",
+          "Rol": "Analista",
+          "Formación inicial": "2023-01-21",
+          "Puntuación": "81",
+          "Última renovación": "2026-03-06"
+        },
+        {
+          "Empleado": "E-1128",
+          "Rol": "Operador",
+          "Formación inicial": "2023-11-30",
+          "Puntuación": "80",
+          "Última renovación": "2025-11-20"
+        },
+        {
+          "Empleado": "E-1129",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-04-01",
+          "Puntuación": "92",
+          "Última renovación": "2025-11-11"
+        },
+        {
+          "Empleado": "E-1130",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-02-27",
+          "Puntuación": "86",
+          "Última renovación": "2025-09-23"
+        },
+        {
+          "Empleado": "E-1131",
+          "Rol": "Operador",
+          "Formación inicial": "2024-11-25",
+          "Puntuación": "97",
+          "Última renovación": "2026-04-05"
+        },
+        {
+          "Empleado": "E-1132",
+          "Rol": "Operador",
+          "Formación inicial": "2025-01-16",
+          "Puntuación": "88",
+          "Última renovación": "2026-02-04"
+        },
+        {
+          "Empleado": "E-1133",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-11-07",
+          "Puntuación": "88",
+          "Última renovación": "2026-05-28"
+        },
+        {
+          "Empleado": "E-1134",
+          "Rol": "Analista",
+          "Formación inicial": "2021-07-12",
+          "Puntuación": "94",
+          "Última renovación": "2025-12-19"
+        },
+        {
+          "Empleado": "E-1135",
+          "Rol": "Operador",
+          "Formación inicial": "2023-05-08",
+          "Puntuación": "91",
+          "Última renovación": "2026-02-03"
+        },
+        {
+          "Empleado": "E-1136",
+          "Rol": "Operador",
+          "Formación inicial": "2025-11-23",
+          "Puntuación": "93",
+          "Última renovación": "2026-06-23"
+        },
+        {
+          "Empleado": "E-1137",
+          "Rol": "Analista",
+          "Formación inicial": "2025-08-26",
+          "Puntuación": "86",
+          "Última renovación": "2026-09-11"
+        },
+        {
+          "Empleado": "E-1138",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-12-31",
+          "Puntuación": "93",
+          "Última renovación": "2025-12-20"
+        },
+        {
+          "Empleado": "E-1139",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2022-08-23",
+          "Puntuación": "87",
+          "Última renovación": "2026-05-15"
+        },
+        {
+          "Empleado": "E-1140",
+          "Rol": "Operador",
+          "Formación inicial": "2023-12-19",
+          "Puntuación": "90",
+          "Última renovación": "2026-07-06"
+        },
+        {
+          "Empleado": "E-1141",
+          "Rol": "Operador",
+          "Formación inicial": "2022-03-06",
+          "Puntuación": "100",
+          "Última renovación": "2026-09-06"
+        },
+        {
+          "Empleado": "E-1142",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-08-04",
+          "Puntuación": "81",
+          "Última renovación": "2026-07-29"
+        },
+        {
+          "Empleado": "E-1143",
+          "Rol": "Operador",
+          "Formación inicial": "2024-11-09",
+          "Puntuación": "94",
+          "Última renovación": "2025-11-19"
+        },
+        {
+          "Empleado": "E-1144",
+          "Rol": "Analista",
+          "Formación inicial": "2021-07-06",
+          "Puntuación": "97",
+          "Última renovación": "2026-04-30"
+        },
+        {
+          "Empleado": "E-1145",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-10-05",
+          "Puntuación": "99",
+          "Última renovación": "2026-04-22"
+        },
+        {
+          "Empleado": "E-1146",
+          "Rol": "Operador",
+          "Formación inicial": "2021-01-27",
+          "Puntuación": "96",
+          "Última renovación": "2026-04-04"
+        },
+        {
+          "Empleado": "E-1147",
+          "Rol": "Operador",
+          "Formación inicial": "2025-02-25",
+          "Puntuación": "90",
+          "Última renovación": "2026-08-30"
+        },
+        {
+          "Empleado": "E-1148",
+          "Rol": "Administrador",
+          "Formación inicial": "2026-01-16",
+          "Puntuación": "88",
+          "Última renovación": "2026-07-20"
+        },
+        {
+          "Empleado": "E-1149",
+          "Rol": "Analista",
+          "Formación inicial": "2022-01-19",
+          "Puntuación": "84",
+          "Última renovación": "2025-10-27"
+        },
+        {
+          "Empleado": "E-1150",
+          "Rol": "Administrador",
+          "Formación inicial": "2025-10-16",
+          "Puntuación": "97",
+          "Última renovación": "2026-05-02"
+        },
+        {
+          "Empleado": "E-1151",
+          "Rol": "Operador",
+          "Formación inicial": "2024-02-18",
+          "Puntuación": "83",
+          "Última renovación": "2026-05-03"
+        },
+        {
+          "Empleado": "E-1152",
+          "Rol": "Operador",
+          "Formación inicial": "2023-03-13",
+          "Puntuación": "81",
+          "Última renovación": "2026-01-25"
+        },
+        {
+          "Empleado": "E-1153",
+          "Rol": "Operador",
+          "Formación inicial": "2024-08-05",
+          "Puntuación": "80",
+          "Última renovación": "2026-05-26"
+        },
+        {
+          "Empleado": "E-1154",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-10-06",
+          "Puntuación": "91",
+          "Última renovación": "2025-09-23"
+        },
+        {
+          "Empleado": "E-1155",
+          "Rol": "Analista",
+          "Formación inicial": "2021-09-17",
+          "Puntuación": "97",
+          "Última renovación": "2026-02-20"
+        },
+        {
+          "Empleado": "E-1156",
+          "Rol": "Operador",
+          "Formación inicial": "2021-08-12",
+          "Puntuación": "99",
+          "Última renovación": "2026-07-14"
+        },
+        {
+          "Empleado": "E-1157",
+          "Rol": "Analista",
+          "Formación inicial": "2026-02-27",
+          "Puntuación": "88",
+          "Última renovación": "2026-02-27"
+        },
+        {
+          "Empleado": "E-1158",
+          "Rol": "Planificador",
+          "Formación inicial": "2023-11-06",
+          "Puntuación": "92",
+          "Última renovación": "2026-05-17"
+        },
+        {
+          "Empleado": "E-1159",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-06-03",
+          "Puntuación": "91",
+          "Última renovación": "2026-01-07"
+        },
+        {
+          "Empleado": "E-1160",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-11-15",
+          "Puntuación": "80",
+          "Última renovación": "2024-09-08"
+        },
+        {
+          "Empleado": "E-1161",
+          "Rol": "Analista",
+          "Formación inicial": "2022-06-11",
+          "Puntuación": "88",
+          "Última renovación": "2026-04-21"
+        },
+        {
+          "Empleado": "E-1162",
+          "Rol": "Operador",
+          "Formación inicial": "2024-12-10",
+          "Puntuación": "86",
+          "Última renovación": "2025-12-03"
+        },
+        {
+          "Empleado": "E-1163",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-09-12",
+          "Puntuación": "89",
+          "Última renovación": "2026-09-14"
+        },
+        {
+          "Empleado": "E-1164",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-05-27",
+          "Puntuación": "87",
+          "Última renovación": "2025-07-25"
+        },
+        {
+          "Empleado": "E-1165",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-05-10",
+          "Puntuación": "81",
+          "Última renovación": "2026-03-31"
+        },
+        {
+          "Empleado": "E-1166",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-05-26",
+          "Puntuación": "94",
+          "Última renovación": "2026-05-14"
+        },
+        {
+          "Empleado": "E-1167",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-11-06",
+          "Puntuación": "86",
+          "Última renovación": "2026-01-31"
+        },
+        {
+          "Empleado": "E-1168",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-04-18",
+          "Puntuación": "93",
+          "Última renovación": "2026-07-10"
+        },
+        {
+          "Empleado": "E-1169",
+          "Rol": "Analista",
+          "Formación inicial": "2024-12-31",
+          "Puntuación": "92",
+          "Última renovación": "2026-08-27"
+        },
+        {
+          "Empleado": "E-1170",
+          "Rol": "Operador",
+          "Formación inicial": "2024-05-28",
+          "Puntuación": "100",
+          "Última renovación": "2026-05-25"
+        },
+        {
+          "Empleado": "E-1171",
+          "Rol": "Analista",
+          "Formación inicial": "2025-05-28",
+          "Puntuación": "97",
+          "Última renovación": "2026-02-16"
+        },
+        {
+          "Empleado": "E-1172",
+          "Rol": "Analista",
+          "Formación inicial": "2022-11-16",
+          "Puntuación": "100",
+          "Última renovación": "2026-01-30"
+        },
+        {
+          "Empleado": "E-1173",
+          "Rol": "Analista",
+          "Formación inicial": "2026-01-21",
+          "Puntuación": "90",
+          "Última renovación": "2026-01-21"
+        },
+        {
+          "Empleado": "E-1174",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-11-28",
+          "Puntuación": "82",
+          "Última renovación": "2025-11-16"
+        },
+        {
+          "Empleado": "E-1175",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-12-07",
+          "Puntuación": "86",
+          "Última renovación": "2026-02-03"
+        },
+        {
+          "Empleado": "E-1176",
+          "Rol": "Operador",
+          "Formación inicial": "2023-12-18",
+          "Puntuación": "90",
+          "Última renovación": "2026-03-12"
+        },
+        {
+          "Empleado": "E-1177",
+          "Rol": "Operador",
+          "Formación inicial": "2022-09-23",
+          "Puntuación": "86",
+          "Última renovación": "2026-08-05"
+        },
+        {
+          "Empleado": "E-1178",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-04-20",
+          "Puntuación": "86",
+          "Última renovación": "2025-08-28"
+        },
+        {
+          "Empleado": "E-1179",
+          "Rol": "Operador",
+          "Formación inicial": "2024-08-09",
+          "Puntuación": "98",
+          "Última renovación": "2025-12-31"
+        },
+        {
+          "Empleado": "E-1180",
+          "Rol": "Administrador",
+          "Formación inicial": "2026-02-08",
+          "Puntuación": "82",
+          "Última renovación": "2026-02-08"
+        },
+        {
+          "Empleado": "E-1181",
+          "Rol": "Operador",
+          "Formación inicial": "2023-08-15",
+          "Puntuación": "80",
+          "Última renovación": "2025-12-17"
+        },
+        {
+          "Empleado": "E-1182",
+          "Rol": "Operador",
+          "Formación inicial": "2024-11-08",
+          "Puntuación": "88",
+          "Última renovación": "2025-12-01"
+        },
+        {
+          "Empleado": "E-1183",
+          "Rol": "Analista",
+          "Formación inicial": "2021-04-14",
+          "Puntuación": "91",
+          "Última renovación": "2026-01-08"
+        },
+        {
+          "Empleado": "E-1184",
+          "Rol": "Operador",
+          "Formación inicial": "2021-04-15",
+          "Puntuación": "97",
+          "Última renovación": "2025-02-11"
+        },
+        {
+          "Empleado": "E-1186",
+          "Rol": "Operador",
+          "Formación inicial": "2025-07-10",
+          "Puntuación": "94",
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1187",
+          "Rol": "Operador",
+          "Formación inicial": "2026-03-03",
+          "Puntuación": "94",
+          "Última renovación": "2026-04-30"
+        },
+        {
+          "Empleado": "E-1188",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-10-28",
+          "Puntuación": "90",
+          "Última renovación": "2026-02-08"
+        },
+        {
+          "Empleado": "E-1189",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-06-18",
+          "Puntuación": "97",
+          "Última renovación": "2025-11-05"
+        },
+        {
+          "Empleado": "E-1190",
+          "Rol": "Planificador",
+          "Formación inicial": "2024-11-20",
+          "Puntuación": "96",
+          "Última renovación": "2025-12-25"
+        },
+        {
+          "Empleado": "E-1191",
+          "Rol": "Operador",
+          "Formación inicial": "2025-05-03",
+          "Puntuación": "97",
+          "Última renovación": "2026-06-22"
+        },
+        {
+          "Empleado": "E-1192",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2022-12-25",
+          "Puntuación": "81",
+          "Última renovación": "2026-05-27"
+        },
+        {
+          "Empleado": "E-1193",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-08-11",
+          "Puntuación": "96",
+          "Última renovación": "2026-08-06"
+        },
+        {
+          "Empleado": "E-1194",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-03-20",
+          "Puntuación": "89",
+          "Última renovación": "2026-03-09"
+        },
+        {
+          "Empleado": "E-1195",
+          "Rol": "Analista",
+          "Formación inicial": "2025-06-20",
+          "Puntuación": "95",
+          "Última renovación": "2026-07-25"
+        },
+        {
+          "Empleado": "E-1196",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-02-06",
+          "Puntuación": "83",
+          "Última renovación": "2026-08-23"
+        },
+        {
+          "Empleado": "E-1197",
+          "Rol": "Analista",
+          "Formación inicial": "2025-06-22",
+          "Puntuación": "95",
+          "Última renovación": "2026-06-15"
+        },
+        {
+          "Empleado": "E-1198",
+          "Rol": "Analista",
+          "Formación inicial": "2025-02-17",
+          "Puntuación": "92",
+          "Última renovación": "2025-12-13"
+        },
+        {
+          "Empleado": "E-1199",
+          "Rol": "Operador",
+          "Formación inicial": "2022-04-23",
+          "Puntuación": "89",
+          "Última renovación": "2026-02-18"
+        },
+        {
+          "Empleado": "E-1200",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-01-02",
+          "Puntuación": "83",
+          "Última renovación": "2025-08-03"
+        },
+        {
+          "Empleado": "E-1201",
+          "Rol": "Analista",
+          "Formación inicial": "2021-06-08",
+          "Puntuación": "89",
+          "Última renovación": "2026-09-13"
+        },
+        {
+          "Empleado": "E-1202",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2023-12-23",
+          "Puntuación": "83",
+          "Última renovación": "2026-02-22"
+        },
+        {
+          "Empleado": "E-1203",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-09-05",
+          "Puntuación": "99",
+          "Última renovación": "2026-09-07"
+        },
+        {
+          "Empleado": "E-1204",
+          "Rol": "Operador",
+          "Formación inicial": "2023-09-08",
+          "Puntuación": "97",
+          "Última renovación": "2026-05-28"
+        },
+        {
+          "Empleado": "E-1205",
+          "Rol": "Analista",
+          "Formación inicial": "2021-11-15",
+          "Puntuación": "97",
+          "Última renovación": "2025-10-02"
+        },
+        {
+          "Empleado": "E-1206",
+          "Rol": "Operador",
+          "Formación inicial": "2025-08-24",
+          "Puntuación": "87",
+          "Última renovación": "2025-12-27"
+        },
+        {
+          "Empleado": "E-1207",
+          "Rol": "Operador",
+          "Formación inicial": "2021-10-16",
+          "Puntuación": "87",
+          "Última renovación": "2025-02-21"
+        },
+        {
+          "Empleado": "E-1208",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-07-25",
+          "Puntuación": "95",
+          "Última renovación": "2025-07-23"
+        },
+        {
+          "Empleado": "E-1209",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-01-28",
+          "Puntuación": "89",
+          "Última renovación": "2026-04-20"
+        },
+        {
+          "Empleado": "E-1210",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2024-09-20",
+          "Puntuación": "88",
+          "Última renovación": "2026-08-20"
+        },
+        {
+          "Empleado": "E-1211",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-09-13",
+          "Puntuación": "94",
+          "Última renovación": "2025-12-17"
+        },
+        {
+          "Empleado": "E-1212",
+          "Rol": "Analista",
+          "Formación inicial": "2023-11-18",
+          "Puntuación": "83",
+          "Última renovación": "2025-12-21"
+        },
+        {
+          "Empleado": "E-1213",
+          "Rol": "Operador",
+          "Formación inicial": "2021-11-05",
+          "Puntuación": "92",
+          "Última renovación": "2026-07-30"
+        },
+        {
+          "Empleado": "E-1214",
+          "Rol": "Operador",
+          "Formación inicial": "2025-12-15",
+          "Puntuación": "93",
+          "Última renovación": "2026-08-15"
+        },
+        {
+          "Empleado": "E-1215",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2026-01-17",
+          "Puntuación": "89",
+          "Última renovación": "2026-04-06"
+        },
+        {
+          "Empleado": "E-1216",
+          "Rol": "Analista",
+          "Formación inicial": "2025-02-25",
+          "Puntuación": "99",
+          "Última renovación": "2026-03-17"
+        },
+        {
+          "Empleado": "E-1217",
+          "Rol": "Operador",
+          "Formación inicial": "2021-12-06",
+          "Puntuación": "93",
+          "Última renovación": "2025-11-13"
+        },
+        {
+          "Empleado": "E-1218",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-06-22",
+          "Puntuación": "80",
+          "Última renovación": "2026-01-02"
+        },
+        {
+          "Empleado": "E-1219",
+          "Rol": "Operador",
+          "Formación inicial": "2022-04-13",
+          "Puntuación": "83",
+          "Última renovación": "2025-11-01"
+        },
+        {
+          "Empleado": "E-1220",
+          "Rol": "Analista",
+          "Formación inicial": "2021-09-24",
+          "Puntuación": "97",
+          "Última renovación": "2026-05-27"
+        },
+        {
+          "Empleado": "E-1221",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-08-28",
+          "Puntuación": "99",
+          "Última renovación": "2026-03-23"
+        },
+        {
+          "Empleado": "E-1222",
+          "Rol": "Analista",
+          "Formación inicial": "2021-06-29",
+          "Puntuación": "97",
+          "Última renovación": "2026-06-02"
+        },
+        {
+          "Empleado": "E-1223",
+          "Rol": "Analista",
+          "Formación inicial": "2022-06-13",
+          "Puntuación": "99",
+          "Última renovación": "2026-05-21"
+        },
+        {
+          "Empleado": "E-1224",
+          "Rol": "Operador",
+          "Formación inicial": "2024-10-18",
+          "Puntuación": "91",
+          "Última renovación": "2026-01-26"
+        },
+        {
+          "Empleado": "E-1225",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-01-26",
+          "Puntuación": "94",
+          "Última renovación": "2025-10-22"
+        },
+        {
+          "Empleado": "E-1226",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-01-27",
+          "Puntuación": "98",
+          "Última renovación": "2026-03-09"
+        },
+        {
+          "Empleado": "E-1227",
+          "Rol": "Analista",
+          "Formación inicial": "2024-07-09",
+          "Puntuación": "97",
+          "Última renovación": "2026-07-27"
+        },
+        {
+          "Empleado": "E-1228",
+          "Rol": "Operador",
+          "Formación inicial": "2022-02-22",
+          "Puntuación": "86",
+          "Última renovación": "2025-11-21"
+        },
+        {
+          "Empleado": "E-1229",
+          "Rol": "Analista",
+          "Formación inicial": "2023-01-23",
+          "Puntuación": "80",
+          "Última renovación": "2026-06-18"
+        },
+        {
+          "Empleado": "E-1230",
+          "Rol": "Analista",
+          "Formación inicial": "2021-09-06",
+          "Puntuación": "93",
+          "Última renovación": "2025-08-11"
+        },
+        {
+          "Empleado": "E-1231",
+          "Rol": "Operador",
+          "Formación inicial": "2021-11-28",
+          "Puntuación": "90",
+          "Última renovación": "2025-12-18"
+        },
+        {
+          "Empleado": "E-1232",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-10-29",
+          "Puntuación": "87",
+          "Última renovación": "2026-07-27"
+        },
+        {
+          "Empleado": "E-1233",
+          "Rol": "Administrador",
+          "Formación inicial": "2021-04-06",
+          "Puntuación": "84",
+          "Última renovación": "2025-06-19"
+        },
+        {
+          "Empleado": "E-1234",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-02-04",
+          "Puntuación": "91",
+          "Última renovación": "2026-06-03"
+        },
+        {
+          "Empleado": "E-1235",
+          "Rol": "Analista",
+          "Formación inicial": "2023-07-20",
+          "Puntuación": "97",
+          "Última renovación": "2026-05-09"
+        },
+        {
+          "Empleado": "E-1236",
+          "Rol": "Operador",
+          "Formación inicial": "2026-02-11",
+          "Puntuación": "98",
+          "Última renovación": "2026-08-07"
+        },
+        {
+          "Empleado": "E-1237",
+          "Rol": "Operador",
+          "Formación inicial": "2025-04-18",
+          "Puntuación": "100",
+          "Última renovación": "2026-02-07"
+        },
+        {
+          "Empleado": "E-1238",
+          "Rol": "Operador",
+          "Formación inicial": "2021-07-25",
+          "Puntuación": "81",
+          "Última renovación": "2026-01-03"
+        },
+        {
+          "Empleado": "E-1239",
+          "Rol": "Operador",
+          "Formación inicial": "2021-07-20",
+          "Puntuación": "85",
+          "Última renovación": "2026-06-01"
+        },
+        {
+          "Empleado": "E-1240",
+          "Rol": "Planificador",
+          "Formación inicial": "2023-02-08",
+          "Puntuación": "81",
+          "Última renovación": "2026-01-09"
+        },
+        {
+          "Empleado": "E-1241",
+          "Rol": "Operador",
+          "Formación inicial": "2021-10-31",
+          "Puntuación": "81",
+          "Última renovación": "2025-11-25"
+        },
+        {
+          "Empleado": "E-1243",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-06-10",
+          "Puntuación": "97",
+          "Última renovación": "2025-05-17"
+        },
+        {
+          "Empleado": "E-1244",
+          "Rol": "Administrador",
+          "Formación inicial": "2023-12-10",
+          "Puntuación": "85",
+          "Última renovación": "2026-08-20"
+        },
+        {
+          "Empleado": "E-1245",
+          "Rol": "Operador",
+          "Formación inicial": "2025-12-22",
+          "Puntuación": "89",
+          "Última renovación": "2025-12-22"
+        },
+        {
+          "Empleado": "E-1246",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-06-05",
+          "Puntuación": "81",
+          "Última renovación": "2026-08-19"
+        },
+        {
+          "Empleado": "E-1247",
+          "Rol": "Planificador",
+          "Formación inicial": "2022-10-27",
+          "Puntuación": "85",
+          "Última renovación": "2026-07-24"
+        },
+        {
+          "Empleado": "E-1248",
+          "Rol": "Operador",
+          "Formación inicial": "2025-09-08",
+          "Puntuación": "98",
+          "Última renovación": "2026-06-20"
+        },
+        {
+          "Empleado": "E-1249",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-11-10",
+          "Puntuación": "87",
+          "Última renovación": "2025-11-10"
+        },
+        {
+          "Empleado": "E-1250",
+          "Rol": "Analista",
+          "Formación inicial": "2025-03-03",
+          "Puntuación": "84",
+          "Última renovación": "2026-06-23"
+        },
+        {
+          "Empleado": "E-1251",
+          "Rol": "Analista",
+          "Formación inicial": "2023-09-17",
+          "Puntuación": "98",
+          "Última renovación": "2026-01-01"
+        },
+        {
+          "Empleado": "E-1252",
+          "Rol": "Operador",
+          "Formación inicial": "2023-08-10",
+          "Puntuación": "80",
+          "Última renovación": "2026-07-24"
+        },
+        {
+          "Empleado": "E-1253",
+          "Rol": "Administrador",
+          "Formación inicial": "2022-07-16",
+          "Puntuación": "91",
+          "Última renovación": "2025-05-10"
+        },
+        {
+          "Empleado": "E-1254",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2025-07-03",
+          "Puntuación": "97",
+          "Última renovación": "2025-11-17"
+        },
+        {
+          "Empleado": "E-1255",
+          "Rol": "Administrador",
+          "Formación inicial": "2024-05-22",
+          "Puntuación": "89",
+          "Última renovación": "2026-09-15"
+        },
+        {
+          "Empleado": "E-1256",
+          "Rol": "Planificador",
+          "Formación inicial": "2021-09-06",
+          "Puntuación": "93",
+          "Última renovación": "2025-08-25"
+        },
+        {
+          "Empleado": "E-1257",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-08-21",
+          "Puntuación": "99",
+          "Última renovación": "2025-09-22"
+        },
+        {
+          "Empleado": "E-1258",
+          "Rol": "Planificador",
+          "Formación inicial": "2025-11-22",
+          "Puntuación": "97",
+          "Última renovación": "2026-04-16"
+        },
+        {
+          "Empleado": "E-1259",
+          "Rol": "Mantenimiento",
+          "Formación inicial": "2021-01-29",
+          "Puntuación": "80",
+          "Última renovación": "2025-09-06"
+        },
+        {
+          "Empleado": "E-1260",
+          "Rol": "Operador",
+          "Formación inicial": "2022-11-19",
+          "Puntuación": "98",
+          "Última renovación": "2026-04-21"
+        },
+        {
+          "Empleado": "E-1261",
+          "Rol": "Operador",
+          "Formación inicial": "2023-08-27",
+          "Puntuación": "96",
+          "Última renovación": "2025-11-04"
+        },
+        {
+          "Empleado": "E-1262",
+          "Rol": "Operador",
+          "Formación inicial": "2022-06-21",
+          "Puntuación": "83",
+          "Última renovación": "2026-05-03"
+        },
+        {
+          "Empleado": "E-1263",
+          "Rol": "Analista",
+          "Formación inicial": "2021-09-07",
+          "Puntuación": "87",
+          "Última renovación": "2026-06-17"
+        }
+      ],
+      "row_ids": [
+        "E-1000",
+        "E-1001",
+        "E-1002",
+        "E-1003",
+        "E-1004",
+        "E-1005",
+        "E-1006",
+        "E-1007",
+        "E-1008",
+        "E-1009",
+        "E-1010",
+        "E-1011",
+        "E-1012",
+        "E-1013",
+        "E-1014",
+        "E-1015",
+        "E-1016",
+        "E-1017",
+        "E-1018",
+        "E-1019",
+        "E-1020",
+        "E-1021",
+        "E-1022",
+        "E-1023",
+        "E-1024",
+        "E-1025",
+        "E-1026",
+        "E-1027",
+        "E-1028",
+        "E-1029",
+        "E-1030",
+        "E-1031",
+        "E-1032",
+        "E-1034",
+        "E-1035",
+        "E-1036",
+        "E-1037",
+        "E-1038",
+        "E-1039",
+        "E-1040",
+        "E-1041",
+        "E-1042",
+        "E-1043",
+        "E-1044",
+        "E-1045",
+        "E-1046",
+        "E-1047",
+        "E-1048",
+        "E-1049",
+        "E-1050",
+        "E-1051",
+        "E-1052",
+        "E-1053",
+        "E-1054",
+        "E-1055",
+        "E-1056",
+        "E-1057",
+        "E-1058",
+        "E-1059",
+        "E-1060",
+        "E-1061",
+        "E-1062",
+        "E-1063",
+        "E-1064",
+        "E-1065",
+        "E-1066",
+        "E-1067",
+        "E-1068",
+        "E-1069",
+        "E-1070",
+        "E-1071",
+        "E-1072",
+        "E-1073",
+        "E-1074",
+        "E-1075",
+        "E-1076",
+        "E-1077",
+        "E-1078",
+        "E-1079",
+        "E-1080",
+        "E-1081",
+        "E-1082",
+        "E-1083",
+        "E-1084",
+        "E-1085",
+        "E-1086",
+        "E-1087",
+        "E-1088",
+        "E-1089",
+        "E-1090",
+        "E-1091",
+        "E-1092",
+        "E-1093",
+        "E-1094",
+        "E-1095",
+        "E-1096",
+        "E-1097",
+        "E-1098",
+        "E-1099",
+        "E-1100",
+        "E-1101",
+        "E-1102",
+        "E-1103",
+        "E-1104",
+        "E-1105",
+        "E-1106",
+        "E-1107",
+        "E-1108",
+        "E-1109",
+        "E-1110",
+        "E-1111",
+        "E-1112",
+        "E-1113",
+        "E-1114",
+        "E-1115",
+        "E-1116",
+        "E-1117",
+        "E-1118",
+        "E-1119",
+        "E-1120",
+        "E-1121",
+        "E-1122",
+        "E-1123",
+        "E-1124",
+        "E-1125",
+        "E-1126",
+        "E-1127",
+        "E-1128",
+        "E-1129",
+        "E-1130",
+        "E-1131",
+        "E-1132",
+        "E-1133",
+        "E-1134",
+        "E-1135",
+        "E-1136",
+        "E-1137",
+        "E-1138",
+        "E-1139",
+        "E-1140",
+        "E-1141",
+        "E-1142",
+        "E-1143",
+        "E-1144",
+        "E-1145",
+        "E-1146",
+        "E-1147",
+        "E-1148",
+        "E-1149",
+        "E-1150",
+        "E-1151",
+        "E-1152",
+        "E-1153",
+        "E-1154",
+        "E-1155",
+        "E-1156",
+        "E-1157",
+        "E-1158",
+        "E-1159",
+        "E-1160",
+        "E-1161",
+        "E-1162",
+        "E-1163",
+        "E-1164",
+        "E-1165",
+        "E-1166",
+        "E-1167",
+        "E-1168",
+        "E-1169",
+        "E-1170",
+        "E-1171",
+        "E-1172",
+        "E-1173",
+        "E-1174",
+        "E-1175",
+        "E-1176",
+        "E-1177",
+        "E-1178",
+        "E-1179",
+        "E-1180",
+        "E-1181",
+        "E-1182",
+        "E-1183",
+        "E-1184",
+        "E-1186",
+        "E-1187",
+        "E-1188",
+        "E-1189",
+        "E-1190",
+        "E-1191",
+        "E-1192",
+        "E-1193",
+        "E-1194",
+        "E-1195",
+        "E-1196",
+        "E-1197",
+        "E-1198",
+        "E-1199",
+        "E-1200",
+        "E-1201",
+        "E-1202",
+        "E-1203",
+        "E-1204",
+        "E-1205",
+        "E-1206",
+        "E-1207",
+        "E-1208",
+        "E-1209",
+        "E-1210",
+        "E-1211",
+        "E-1212",
+        "E-1213",
+        "E-1214",
+        "E-1215",
+        "E-1216",
+        "E-1217",
+        "E-1218",
+        "E-1219",
+        "E-1220",
+        "E-1221",
+        "E-1222",
+        "E-1223",
+        "E-1224",
+        "E-1225",
+        "E-1226",
+        "E-1227",
+        "E-1228",
+        "E-1229",
+        "E-1230",
+        "E-1231",
+        "E-1232",
+        "E-1233",
+        "E-1234",
+        "E-1235",
+        "E-1236",
+        "E-1237",
+        "E-1238",
+        "E-1239",
+        "E-1240",
+        "E-1241",
+        "E-1243",
+        "E-1244",
+        "E-1245",
+        "E-1246",
+        "E-1247",
+        "E-1248",
+        "E-1249",
+        "E-1250",
+        "E-1251",
+        "E-1252",
+        "E-1253",
+        "E-1254",
+        "E-1255",
+        "E-1256",
+        "E-1257",
+        "E-1258",
+        "E-1259",
+        "E-1260",
+        "E-1261",
+        "E-1262",
+        "E-1263"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1, E-1000",
+        "Tabla 1, E-1001",
+        "Tabla 1, E-1002",
+        "Tabla 1, E-1003",
+        "Tabla 1, E-1004",
+        "Tabla 1, E-1005",
+        "Tabla 1, E-1006",
+        "Tabla 1, E-1007",
+        "Tabla 1, E-1008",
+        "Tabla 1, E-1009",
+        "Tabla 1, E-1010",
+        "Tabla 1, E-1011",
+        "Tabla 1, E-1012",
+        "Tabla 1, E-1013",
+        "Tabla 1, E-1014",
+        "Tabla 1, E-1015",
+        "Tabla 1, E-1016",
+        "Tabla 1, E-1017",
+        "Tabla 1, E-1018",
+        "Tabla 1, E-1019",
+        "Tabla 1, E-1020",
+        "Tabla 1, E-1021",
+        "Tabla 1, E-1022",
+        "Tabla 1, E-1023",
+        "Tabla 1, E-1024",
+        "Tabla 1, E-1025",
+        "Tabla 1, E-1026",
+        "Tabla 1, E-1027",
+        "Tabla 1, E-1028",
+        "Tabla 1, E-1029",
+        "Tabla 1, E-1030",
+        "Tabla 1, E-1031",
+        "Tabla 1, E-1032",
+        "Tabla 1, E-1034",
+        "Tabla 1, E-1035",
+        "Tabla 1, E-1036",
+        "Tabla 1, E-1037",
+        "Tabla 1, E-1038",
+        "Tabla 1, E-1039",
+        "Tabla 1, E-1040",
+        "Tabla 1, E-1041",
+        "Tabla 1, E-1042",
+        "Tabla 1, E-1043",
+        "Tabla 1, E-1044",
+        "Tabla 1, E-1045",
+        "Tabla 1, E-1046",
+        "Tabla 1, E-1047",
+        "Tabla 1, E-1048",
+        "Tabla 1, E-1049",
+        "Tabla 1, E-1050",
+        "Tabla 1, E-1051",
+        "Tabla 1, E-1052",
+        "Tabla 1, E-1053",
+        "Tabla 1, E-1054",
+        "Tabla 1, E-1055",
+        "Tabla 1, E-1056",
+        "Tabla 1, E-1057",
+        "Tabla 1, E-1058",
+        "Tabla 1, E-1059",
+        "Tabla 1, E-1060",
+        "Tabla 1, E-1061",
+        "Tabla 1, E-1062",
+        "Tabla 1, E-1063",
+        "Tabla 1, E-1064",
+        "Tabla 1, E-1065",
+        "Tabla 1, E-1066",
+        "Tabla 1, E-1067",
+        "Tabla 1, E-1068",
+        "Tabla 1, E-1069",
+        "Tabla 1, E-1070",
+        "Tabla 1, E-1071",
+        "Tabla 1, E-1072",
+        "Tabla 1, E-1073",
+        "Tabla 1, E-1074",
+        "Tabla 1, E-1075",
+        "Tabla 1, E-1076",
+        "Tabla 1, E-1077",
+        "Tabla 1, E-1078",
+        "Tabla 1, E-1079",
+        "Tabla 1, E-1080",
+        "Tabla 1, E-1081",
+        "Tabla 1, E-1082",
+        "Tabla 1, E-1083",
+        "Tabla 1, E-1084",
+        "Tabla 1, E-1085",
+        "Tabla 1, E-1086",
+        "Tabla 1, E-1087",
+        "Tabla 1, E-1088",
+        "Tabla 1, E-1089",
+        "Tabla 1, E-1090",
+        "Tabla 1, E-1091",
+        "Tabla 1, E-1092",
+        "Tabla 1, E-1093",
+        "Tabla 1, E-1094",
+        "Tabla 1, E-1095",
+        "Tabla 1, E-1096",
+        "Tabla 1, E-1097",
+        "Tabla 1, E-1098",
+        "Tabla 1, E-1099",
+        "Tabla 1, E-1100",
+        "Tabla 1, E-1101",
+        "Tabla 1, E-1102",
+        "Tabla 1, E-1103",
+        "Tabla 1, E-1104",
+        "Tabla 1, E-1105",
+        "Tabla 1, E-1106",
+        "Tabla 1, E-1107",
+        "Tabla 1, E-1108",
+        "Tabla 1, E-1109",
+        "Tabla 1, E-1110",
+        "Tabla 1, E-1111",
+        "Tabla 1, E-1112",
+        "Tabla 1, E-1113",
+        "Tabla 1, E-1114",
+        "Tabla 1, E-1115",
+        "Tabla 1, E-1116",
+        "Tabla 1, E-1117",
+        "Tabla 1, E-1118",
+        "Tabla 1, E-1119",
+        "Tabla 1, E-1120",
+        "Tabla 1, E-1121",
+        "Tabla 1, E-1122",
+        "Tabla 1, E-1123",
+        "Tabla 1, E-1124",
+        "Tabla 1, E-1125",
+        "Tabla 1, E-1126",
+        "Tabla 1, E-1127",
+        "Tabla 1, E-1128",
+        "Tabla 1, E-1129",
+        "Tabla 1, E-1130",
+        "Tabla 1, E-1131",
+        "Tabla 1, E-1132",
+        "Tabla 1, E-1133",
+        "Tabla 1, E-1134",
+        "Tabla 1, E-1135",
+        "Tabla 1, E-1136",
+        "Tabla 1, E-1137",
+        "Tabla 1, E-1138",
+        "Tabla 1, E-1139",
+        "Tabla 1, E-1140",
+        "Tabla 1, E-1141",
+        "Tabla 1, E-1142",
+        "Tabla 1, E-1143",
+        "Tabla 1, E-1144",
+        "Tabla 1, E-1145",
+        "Tabla 1, E-1146",
+        "Tabla 1, E-1147",
+        "Tabla 1, E-1148",
+        "Tabla 1, E-1149",
+        "Tabla 1, E-1150",
+        "Tabla 1, E-1151",
+        "Tabla 1, E-1152",
+        "Tabla 1, E-1153",
+        "Tabla 1, E-1154",
+        "Tabla 1, E-1155",
+        "Tabla 1, E-1156",
+        "Tabla 1, E-1157",
+        "Tabla 1, E-1158",
+        "Tabla 1, E-1159",
+        "Tabla 1, E-1160",
+        "Tabla 1, E-1161",
+        "Tabla 1, E-1162",
+        "Tabla 1, E-1163",
+        "Tabla 1, E-1164",
+        "Tabla 1, E-1165",
+        "Tabla 1, E-1166",
+        "Tabla 1, E-1167",
+        "Tabla 1, E-1168",
+        "Tabla 1, E-1169",
+        "Tabla 1, E-1170",
+        "Tabla 1, E-1171",
+        "Tabla 1, E-1172",
+        "Tabla 1, E-1173",
+        "Tabla 1, E-1174",
+        "Tabla 1, E-1175",
+        "Tabla 1, E-1176",
+        "Tabla 1, E-1177",
+        "Tabla 1, E-1178",
+        "Tabla 1, E-1179",
+        "Tabla 1, E-1180",
+        "Tabla 1, E-1181",
+        "Tabla 1, E-1182",
+        "Tabla 1, E-1183",
+        "Tabla 1, E-1184",
+        "Tabla 1, E-1186",
+        "Tabla 1, E-1187",
+        "Tabla 1, E-1188",
+        "Tabla 1, E-1189",
+        "Tabla 1, E-1190",
+        "Tabla 1, E-1191",
+        "Tabla 1, E-1192",
+        "Tabla 1, E-1193",
+        "Tabla 1, E-1194",
+        "Tabla 1, E-1195",
+        "Tabla 1, E-1196",
+        "Tabla 1, E-1197",
+        "Tabla 1, E-1198",
+        "Tabla 1, E-1199",
+        "Tabla 1, E-1200",
+        "Tabla 1, E-1201",
+        "Tabla 1, E-1202",
+        "Tabla 1, E-1203",
+        "Tabla 1, E-1204",
+        "Tabla 1, E-1205",
+        "Tabla 1, E-1206",
+        "Tabla 1, E-1207",
+        "Tabla 1, E-1208",
+        "Tabla 1, E-1209",
+        "Tabla 1, E-1210",
+        "Tabla 1, E-1211",
+        "Tabla 1, E-1212",
+        "Tabla 1, E-1213",
+        "Tabla 1, E-1214",
+        "Tabla 1, E-1215",
+        "Tabla 1, E-1216",
+        "Tabla 1, E-1217",
+        "Tabla 1, E-1218",
+        "Tabla 1, E-1219",
+        "Tabla 1, E-1220",
+        "Tabla 1, E-1221",
+        "Tabla 1, E-1222",
+        "Tabla 1, E-1223",
+        "Tabla 1, E-1224",
+        "Tabla 1, E-1225",
+        "Tabla 1, E-1226",
+        "Tabla 1, E-1227",
+        "Tabla 1, E-1228",
+        "Tabla 1, E-1229",
+        "Tabla 1, E-1230",
+        "Tabla 1, E-1231",
+        "Tabla 1, E-1232",
+        "Tabla 1, E-1233",
+        "Tabla 1, E-1234",
+        "Tabla 1, E-1235",
+        "Tabla 1, E-1236",
+        "Tabla 1, E-1237",
+        "Tabla 1, E-1238",
+        "Tabla 1, E-1239",
+        "Tabla 1, E-1240",
+        "Tabla 1, E-1241",
+        "Tabla 1, E-1243",
+        "Tabla 1, E-1244",
+        "Tabla 1, E-1245",
+        "Tabla 1, E-1246",
+        "Tabla 1, E-1247",
+        "Tabla 1, E-1248",
+        "Tabla 1, E-1249",
+        "Tabla 1, E-1250",
+        "Tabla 1, E-1251",
+        "Tabla 1, E-1252",
+        "Tabla 1, E-1253",
+        "Tabla 1, E-1254",
+        "Tabla 1, E-1255",
+        "Tabla 1, E-1256",
+        "Tabla 1, E-1257",
+        "Tabla 1, E-1258",
+        "Tabla 1, E-1259",
+        "Tabla 1, E-1260",
+        "Tabla 1, E-1261",
+        "Tabla 1, E-1262",
+        "Tabla 1, E-1263"
+      ],
+      "id_column": "Empleado",
+      "merged_from": 9,
+      "row_check": "ok 261/261",
+      "column_types": {
+        "Empleado": "id",
+        "Rol": "enumerado",
+        "Formación inicial": "fecha",
+        "Puntuación": "numero",
+        "Última renovación": "fecha"
+      },
+      "typed_rows": [
+        {
+          "Empleado": "E-1000",
+          "Rol": "rsi",
+          "Formación inicial": "2025-01-26",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-12-19"
+        },
+        {
+          "Empleado": "E-1001",
+          "Rol": "administrador",
+          "Formación inicial": "2024-07-24",
+          "Puntuación": 62.0,
+          "Última renovación": "2026-02-06"
+        },
+        {
+          "Empleado": "E-1002",
+          "Rol": "operador",
+          "Formación inicial": "2024-02-12",
+          "Puntuación": 100.0,
+          "Última renovación": "2025-11-24"
+        },
+        {
+          "Empleado": "E-1003",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-11-04",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-01-31"
+        },
+        {
+          "Empleado": "E-1004",
+          "Rol": "operador",
+          "Formación inicial": "2025-08-09",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-09-20"
+        },
+        {
+          "Empleado": "E-1005",
+          "Rol": "analista",
+          "Formación inicial": "2024-11-23",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-06-08"
+        },
+        {
+          "Empleado": "E-1006",
+          "Rol": "operador",
+          "Formación inicial": "2024-05-18",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-09-07"
+        },
+        {
+          "Empleado": "E-1007",
+          "Rol": "operador",
+          "Formación inicial": "2023-10-27",
+          "Puntuación": 96.0,
+          "Última renovación": "2025-12-02"
+        },
+        {
+          "Empleado": "E-1008",
+          "Rol": "analista",
+          "Formación inicial": "2023-03-23",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-06-27"
+        },
+        {
+          "Empleado": "E-1009",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-09-11",
+          "Puntuación": 88.0,
+          "Última renovación": "2025-11-27"
+        },
+        {
+          "Empleado": "E-1010",
+          "Rol": "operador",
+          "Formación inicial": "2025-12-30",
+          "Puntuación": 95.0,
+          "Última renovación": "2025-12-30"
+        },
+        {
+          "Empleado": "E-1011",
+          "Rol": "operador",
+          "Formación inicial": "2023-05-15",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-08-01"
+        },
+        {
+          "Empleado": "E-1012",
+          "Rol": "administrador",
+          "Formación inicial": "2022-04-19",
+          "Puntuación": 89.0,
+          "Última renovación": "2025-12-12"
+        },
+        {
+          "Empleado": "E-1013",
+          "Rol": "analista",
+          "Formación inicial": "2021-04-09",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-02-16"
+        },
+        {
+          "Empleado": "E-1014",
+          "Rol": "administrador",
+          "Formación inicial": "2021-06-17",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-10-24"
+        },
+        {
+          "Empleado": "E-1015",
+          "Rol": "administrador",
+          "Formación inicial": "2023-04-25",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-08-05"
+        },
+        {
+          "Empleado": "E-1016",
+          "Rol": "analista",
+          "Formación inicial": "2022-06-12",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-05-10"
+        },
+        {
+          "Empleado": "E-1017",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-12-21",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-01-23"
+        },
+        {
+          "Empleado": "E-1018",
+          "Rol": "operador",
+          "Formación inicial": "2024-06-23",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-04-22"
+        },
+        {
+          "Empleado": "E-1019",
+          "Rol": "administrador",
+          "Formación inicial": "2025-03-18",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-03-25"
+        },
+        {
+          "Empleado": "E-1020",
+          "Rol": "analista",
+          "Formación inicial": "2024-12-02",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-01-01"
+        },
+        {
+          "Empleado": "E-1021",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-05-30",
+          "Puntuación": 48.0,
+          "Última renovación": "2026-09-06"
+        },
+        {
+          "Empleado": "E-1022",
+          "Rol": "analista",
+          "Formación inicial": "2025-10-25",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-03-06"
+        },
+        {
+          "Empleado": "E-1023",
+          "Rol": "planificador",
+          "Formación inicial": "2023-09-01",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-05-23"
+        },
+        {
+          "Empleado": "E-1024",
+          "Rol": "operador",
+          "Formación inicial": "2025-08-26",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-02-10"
+        },
+        {
+          "Empleado": "E-1025",
+          "Rol": "operador",
+          "Formación inicial": "2025-05-26",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-07-12"
+        },
+        {
+          "Empleado": "E-1026",
+          "Rol": "administrador",
+          "Formación inicial": "2022-08-28",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-09-07"
+        },
+        {
+          "Empleado": "E-1027",
+          "Rol": "planificador",
+          "Formación inicial": "2021-03-18",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-06-14"
+        },
+        {
+          "Empleado": "E-1028",
+          "Rol": "operador",
+          "Formación inicial": "2025-05-10",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-08-18"
+        },
+        {
+          "Empleado": "E-1029",
+          "Rol": "administrador",
+          "Formación inicial": "2021-03-28",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-07-26"
+        },
+        {
+          "Empleado": "E-1030",
+          "Rol": "operador",
+          "Formación inicial": "2021-04-13",
+          "Puntuación": 98.0,
+          "Última renovación": "2025-11-12"
+        },
+        {
+          "Empleado": "E-1031",
+          "Rol": "administrador",
+          "Formación inicial": "2024-04-27",
+          "Puntuación": 81.0,
+          "Última renovación": "2025-10-30"
+        },
+        {
+          "Empleado": "E-1032",
+          "Rol": "planificador",
+          "Formación inicial": "2024-05-12",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-01-17"
+        },
+        {
+          "Empleado": "E-1034",
+          "Rol": "planificador",
+          "Formación inicial": "2026-01-15",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-04-21"
+        },
+        {
+          "Empleado": "E-1035",
+          "Rol": "operador",
+          "Formación inicial": "2024-08-11",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-07-04"
+        },
+        {
+          "Empleado": "E-1036",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-08-22",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-03-17"
+        },
+        {
+          "Empleado": "E-1037",
+          "Rol": "operador",
+          "Formación inicial": "2022-10-03",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-03-06"
+        },
+        {
+          "Empleado": "E-1038",
+          "Rol": "administrador",
+          "Formación inicial": "2024-06-15",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-06-20"
+        },
+        {
+          "Empleado": "E-1039",
+          "Rol": "planificador",
+          "Formación inicial": "2025-03-16",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-01-14"
+        },
+        {
+          "Empleado": "E-1040",
+          "Rol": "operador",
+          "Formación inicial": "2023-10-26",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-01-01"
+        },
+        {
+          "Empleado": "E-1041",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-01-30",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-08-10"
+        },
+        {
+          "Empleado": "E-1042",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-11-29",
+          "Puntuación": 100.0,
+          "Última renovación": "2025-11-29"
+        },
+        {
+          "Empleado": "E-1043",
+          "Rol": "operador",
+          "Formación inicial": "2024-03-29",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-08-05"
+        },
+        {
+          "Empleado": "E-1044",
+          "Rol": "analista",
+          "Formación inicial": "2023-05-22",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-03-01"
+        },
+        {
+          "Empleado": "E-1045",
+          "Rol": "operador",
+          "Formación inicial": "2022-06-01",
+          "Puntuación": 93.0,
+          "Última renovación": "2025-08-03"
+        },
+        {
+          "Empleado": "E-1046",
+          "Rol": "planificador",
+          "Formación inicial": "2024-05-12",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-01-24"
+        },
+        {
+          "Empleado": "E-1047",
+          "Rol": "operador",
+          "Formación inicial": "2022-01-14",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-01-17"
+        },
+        {
+          "Empleado": "E-1048",
+          "Rol": "planificador",
+          "Formación inicial": "2021-09-27",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-04-13"
+        },
+        {
+          "Empleado": "E-1049",
+          "Rol": "administrador",
+          "Formación inicial": "2023-09-17",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-01-13"
+        },
+        {
+          "Empleado": "E-1050",
+          "Rol": "operador",
+          "Formación inicial": "2022-05-30",
+          "Puntuación": 95.0,
+          "Última renovación": "2025-12-27"
+        },
+        {
+          "Empleado": "E-1051",
+          "Rol": "analista",
+          "Formación inicial": "2023-12-16",
+          "Puntuación": 95.0,
+          "Última renovación": "2024-08-22"
+        },
+        {
+          "Empleado": "E-1052",
+          "Rol": "administrador",
+          "Formación inicial": "2022-06-28",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-02-22"
+        },
+        {
+          "Empleado": "E-1053",
+          "Rol": "analista",
+          "Formación inicial": "2022-10-23",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1054",
+          "Rol": "administrador",
+          "Formación inicial": "2021-08-06",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1055",
+          "Rol": "operador",
+          "Formación inicial": "2025-04-12",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-09-01"
+        },
+        {
+          "Empleado": "E-1056",
+          "Rol": "planificador",
+          "Formación inicial": "2021-05-02",
+          "Puntuación": 84.0,
+          "Última renovación": "2025-12-05"
+        },
+        {
+          "Empleado": "E-1057",
+          "Rol": "administrador",
+          "Formación inicial": "2022-01-22",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-09-03"
+        },
+        {
+          "Empleado": "E-1058",
+          "Rol": "administrador",
+          "Formación inicial": "2025-09-14",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-01-31"
+        },
+        {
+          "Empleado": "E-1059",
+          "Rol": "operador",
+          "Formación inicial": "2025-10-02",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-12-24"
+        },
+        {
+          "Empleado": "E-1060",
+          "Rol": "analista",
+          "Formación inicial": "2024-06-08",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-09-04"
+        },
+        {
+          "Empleado": "E-1061",
+          "Rol": "administrador",
+          "Formación inicial": "2023-02-10",
+          "Puntuación": 80.0,
+          "Última renovación": "2026-09-08"
+        },
+        {
+          "Empleado": "E-1062",
+          "Rol": "operador",
+          "Formación inicial": "2023-08-12",
+          "Puntuación": 89.0,
+          "Última renovación": "2025-11-01"
+        },
+        {
+          "Empleado": "E-1063",
+          "Rol": "administrador",
+          "Formación inicial": "2024-12-31",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-07-03"
+        },
+        {
+          "Empleado": "E-1064",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-03-15",
+          "Puntuación": 82.0,
+          "Última renovación": "2025-07-07"
+        },
+        {
+          "Empleado": "E-1065",
+          "Rol": "operador",
+          "Formación inicial": "2022-05-15",
+          "Puntuación": 92.0,
+          "Última renovación": "2025-11-06"
+        },
+        {
+          "Empleado": "E-1066",
+          "Rol": "operador",
+          "Formación inicial": "2026-02-28",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-08-10"
+        },
+        {
+          "Empleado": "E-1067",
+          "Rol": "planificador",
+          "Formación inicial": "2025-11-16",
+          "Puntuación": 85.0,
+          "Última renovación": "2025-11-16"
+        },
+        {
+          "Empleado": "E-1068",
+          "Rol": "planificador",
+          "Formación inicial": "2025-11-29",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-07-08"
+        },
+        {
+          "Empleado": "E-1069",
+          "Rol": "planificador",
+          "Formación inicial": "2025-12-01",
+          "Puntuación": 96.0,
+          "Última renovación": "2025-12-02"
+        },
+        {
+          "Empleado": "E-1070",
+          "Rol": "administrador",
+          "Formación inicial": "2023-10-10",
+          "Puntuación": 54.0,
+          "Última renovación": "2026-01-23"
+        },
+        {
+          "Empleado": "E-1071",
+          "Rol": "operador",
+          "Formación inicial": "2022-05-12",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-03-10"
+        },
+        {
+          "Empleado": "E-1072",
+          "Rol": "planificador",
+          "Formación inicial": "2024-10-04",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-06-07"
+        },
+        {
+          "Empleado": "E-1073",
+          "Rol": "operador",
+          "Formación inicial": "2022-06-04",
+          "Puntuación": 95.0,
+          "Última renovación": "2026-07-01"
+        },
+        {
+          "Empleado": "E-1074",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-11-26",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-07-26"
+        },
+        {
+          "Empleado": "E-1075",
+          "Rol": "administrador",
+          "Formación inicial": "2025-02-07",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-01-21"
+        },
+        {
+          "Empleado": "E-1076",
+          "Rol": "analista",
+          "Formación inicial": "2024-05-14",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-05-18"
+        },
+        {
+          "Empleado": "E-1077",
+          "Rol": "operador",
+          "Formación inicial": "2021-11-08",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-12-03"
+        },
+        {
+          "Empleado": "E-1078",
+          "Rol": "operador",
+          "Formación inicial": "2023-04-23",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-04-25"
+        },
+        {
+          "Empleado": "E-1079",
+          "Rol": "planificador",
+          "Formación inicial": "2025-11-02",
+          "Puntuación": 86.0,
+          "Última renovación": "2026-06-16"
+        },
+        {
+          "Empleado": "E-1080",
+          "Rol": "administrador",
+          "Formación inicial": "2023-05-02",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-08-08"
+        },
+        {
+          "Empleado": "E-1081",
+          "Rol": "planificador",
+          "Formación inicial": "2021-12-01",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-09-01"
+        },
+        {
+          "Empleado": "E-1082",
+          "Rol": "planificador",
+          "Formación inicial": "2023-05-07",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-07-01"
+        },
+        {
+          "Empleado": "E-1083",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-11-10",
+          "Puntuación": 90.0,
+          "Última renovación": "2025-11-16"
+        },
+        {
+          "Empleado": "E-1084",
+          "Rol": "operador",
+          "Formación inicial": "2023-07-04",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-05-26"
+        },
+        {
+          "Empleado": "E-1085",
+          "Rol": "operador",
+          "Formación inicial": "2025-03-05",
+          "Puntuación": 86.0,
+          "Última renovación": "2026-02-27"
+        },
+        {
+          "Empleado": "E-1086",
+          "Rol": "operador",
+          "Formación inicial": "2022-06-20",
+          "Puntuación": 82.0,
+          "Última renovación": "2025-09-05"
+        },
+        {
+          "Empleado": "E-1087",
+          "Rol": "planificador",
+          "Formación inicial": "2021-09-29",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-03-08"
+        },
+        {
+          "Empleado": "E-1088",
+          "Rol": "planificador",
+          "Formación inicial": "2021-06-18",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-05-14"
+        },
+        {
+          "Empleado": "E-1089",
+          "Rol": "planificador",
+          "Formación inicial": "2026-02-03",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-02-19"
+        },
+        {
+          "Empleado": "E-1090",
+          "Rol": "analista",
+          "Formación inicial": "2023-06-02",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-05-17"
+        },
+        {
+          "Empleado": "E-1091",
+          "Rol": "operador",
+          "Formación inicial": "2025-06-27",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-08-10"
+        },
+        {
+          "Empleado": "E-1092",
+          "Rol": "planificador",
+          "Formación inicial": "2022-07-22",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-04-30"
+        },
+        {
+          "Empleado": "E-1093",
+          "Rol": "operador",
+          "Formación inicial": "2021-03-21",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-10-24"
+        },
+        {
+          "Empleado": "E-1094",
+          "Rol": "analista",
+          "Formación inicial": "2023-12-19",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-08-01"
+        },
+        {
+          "Empleado": "E-1095",
+          "Rol": "administrador",
+          "Formación inicial": "2021-09-13",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-07-10"
+        },
+        {
+          "Empleado": "E-1096",
+          "Rol": "planificador",
+          "Formación inicial": "2024-01-05",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-09-06"
+        },
+        {
+          "Empleado": "E-1097",
+          "Rol": "planificador",
+          "Formación inicial": "2022-10-10",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-05-16"
+        },
+        {
+          "Empleado": "E-1098",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-12-23",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-09-10"
+        },
+        {
+          "Empleado": "E-1099",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-10-04",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-12-14"
+        },
+        {
+          "Empleado": "E-1100",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2022-02-07",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-06-06"
+        },
+        {
+          "Empleado": "E-1101",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-09-10",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1102",
+          "Rol": "operador",
+          "Formación inicial": "2024-08-03",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-05-06"
+        },
+        {
+          "Empleado": "E-1103",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-01-12",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-02-05"
+        },
+        {
+          "Empleado": "E-1104",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2022-12-18",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-07-16"
+        },
+        {
+          "Empleado": "E-1105",
+          "Rol": "operador",
+          "Formación inicial": "2024-08-03",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-01-14"
+        },
+        {
+          "Empleado": "E-1106",
+          "Rol": "operador",
+          "Formación inicial": "2021-05-24",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-07-03"
+        },
+        {
+          "Empleado": "E-1107",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-01-28",
+          "Puntuación": 92.0,
+          "Última renovación": "2025-12-31"
+        },
+        {
+          "Empleado": "E-1108",
+          "Rol": "analista",
+          "Formación inicial": "2024-12-24",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-10-22"
+        },
+        {
+          "Empleado": "E-1109",
+          "Rol": "operador",
+          "Formación inicial": "2025-08-10",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-03-26"
+        },
+        {
+          "Empleado": "E-1110",
+          "Rol": "analista",
+          "Formación inicial": "2024-12-04",
+          "Puntuación": 84.0,
+          "Última renovación": "2025-12-29"
+        },
+        {
+          "Empleado": "E-1111",
+          "Rol": "planificador",
+          "Formación inicial": "2021-09-14",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-08-25"
+        },
+        {
+          "Empleado": "E-1112",
+          "Rol": "operador",
+          "Formación inicial": "2024-11-01",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-02-24"
+        },
+        {
+          "Empleado": "E-1113",
+          "Rol": "planificador",
+          "Formación inicial": "2024-04-14",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-07-09"
+        },
+        {
+          "Empleado": "E-1114",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-03-13",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-09-05"
+        },
+        {
+          "Empleado": "E-1115",
+          "Rol": "administrador",
+          "Formación inicial": "2021-03-31",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-08-26"
+        },
+        {
+          "Empleado": "E-1116",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-06-07",
+          "Puntuación": 89.0,
+          "Última renovación": "2025-05-08"
+        },
+        {
+          "Empleado": "E-1117",
+          "Rol": "administrador",
+          "Formación inicial": "2023-02-28",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-01-13"
+        },
+        {
+          "Empleado": "E-1118",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-05-12",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-06-16"
+        },
+        {
+          "Empleado": "E-1119",
+          "Rol": "operador",
+          "Formación inicial": "2025-12-28",
+          "Puntuación": 98.0,
+          "Última renovación": "2025-12-28"
+        },
+        {
+          "Empleado": "E-1120",
+          "Rol": "administrador",
+          "Formación inicial": "2024-09-29",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-02-14"
+        },
+        {
+          "Empleado": "E-1121",
+          "Rol": "operador",
+          "Formación inicial": "2025-11-11",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-08-18"
+        },
+        {
+          "Empleado": "E-1122",
+          "Rol": "administrador",
+          "Formación inicial": "2023-09-24",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-04-15"
+        },
+        {
+          "Empleado": "E-1123",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-07-06",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-09-11"
+        },
+        {
+          "Empleado": "E-1124",
+          "Rol": "operador",
+          "Formación inicial": "2023-05-22",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-02-14"
+        },
+        {
+          "Empleado": "E-1125",
+          "Rol": "operador",
+          "Formación inicial": "2025-05-24",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-11-10"
+        },
+        {
+          "Empleado": "E-1126",
+          "Rol": "operador",
+          "Formación inicial": "2022-06-13",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-07-21"
+        },
+        {
+          "Empleado": "E-1127",
+          "Rol": "analista",
+          "Formación inicial": "2023-01-21",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-03-06"
+        },
+        {
+          "Empleado": "E-1128",
+          "Rol": "operador",
+          "Formación inicial": "2023-11-30",
+          "Puntuación": 80.0,
+          "Última renovación": "2025-11-20"
+        },
+        {
+          "Empleado": "E-1129",
+          "Rol": "planificador",
+          "Formación inicial": "2022-04-01",
+          "Puntuación": 92.0,
+          "Última renovación": "2025-11-11"
+        },
+        {
+          "Empleado": "E-1130",
+          "Rol": "administrador",
+          "Formación inicial": "2024-02-27",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-09-23"
+        },
+        {
+          "Empleado": "E-1131",
+          "Rol": "operador",
+          "Formación inicial": "2024-11-25",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-04-05"
+        },
+        {
+          "Empleado": "E-1132",
+          "Rol": "operador",
+          "Formación inicial": "2025-01-16",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-02-04"
+        },
+        {
+          "Empleado": "E-1133",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-11-07",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-05-28"
+        },
+        {
+          "Empleado": "E-1134",
+          "Rol": "analista",
+          "Formación inicial": "2021-07-12",
+          "Puntuación": 94.0,
+          "Última renovación": "2025-12-19"
+        },
+        {
+          "Empleado": "E-1135",
+          "Rol": "operador",
+          "Formación inicial": "2023-05-08",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-02-03"
+        },
+        {
+          "Empleado": "E-1136",
+          "Rol": "operador",
+          "Formación inicial": "2025-11-23",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-06-23"
+        },
+        {
+          "Empleado": "E-1137",
+          "Rol": "analista",
+          "Formación inicial": "2025-08-26",
+          "Puntuación": 86.0,
+          "Última renovación": "2026-09-11"
+        },
+        {
+          "Empleado": "E-1138",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-12-31",
+          "Puntuación": 93.0,
+          "Última renovación": "2025-12-20"
+        },
+        {
+          "Empleado": "E-1139",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2022-08-23",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-05-15"
+        },
+        {
+          "Empleado": "E-1140",
+          "Rol": "operador",
+          "Formación inicial": "2023-12-19",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-07-06"
+        },
+        {
+          "Empleado": "E-1141",
+          "Rol": "operador",
+          "Formación inicial": "2022-03-06",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-09-06"
+        },
+        {
+          "Empleado": "E-1142",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-08-04",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-07-29"
+        },
+        {
+          "Empleado": "E-1143",
+          "Rol": "operador",
+          "Formación inicial": "2024-11-09",
+          "Puntuación": 94.0,
+          "Última renovación": "2025-11-19"
+        },
+        {
+          "Empleado": "E-1144",
+          "Rol": "analista",
+          "Formación inicial": "2021-07-06",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-04-30"
+        },
+        {
+          "Empleado": "E-1145",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-10-05",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-04-22"
+        },
+        {
+          "Empleado": "E-1146",
+          "Rol": "operador",
+          "Formación inicial": "2021-01-27",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-04-04"
+        },
+        {
+          "Empleado": "E-1147",
+          "Rol": "operador",
+          "Formación inicial": "2025-02-25",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-08-30"
+        },
+        {
+          "Empleado": "E-1148",
+          "Rol": "administrador",
+          "Formación inicial": "2026-01-16",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-07-20"
+        },
+        {
+          "Empleado": "E-1149",
+          "Rol": "analista",
+          "Formación inicial": "2022-01-19",
+          "Puntuación": 84.0,
+          "Última renovación": "2025-10-27"
+        },
+        {
+          "Empleado": "E-1150",
+          "Rol": "administrador",
+          "Formación inicial": "2025-10-16",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-05-02"
+        },
+        {
+          "Empleado": "E-1151",
+          "Rol": "operador",
+          "Formación inicial": "2024-02-18",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-05-03"
+        },
+        {
+          "Empleado": "E-1152",
+          "Rol": "operador",
+          "Formación inicial": "2023-03-13",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-01-25"
+        },
+        {
+          "Empleado": "E-1153",
+          "Rol": "operador",
+          "Formación inicial": "2024-08-05",
+          "Puntuación": 80.0,
+          "Última renovación": "2026-05-26"
+        },
+        {
+          "Empleado": "E-1154",
+          "Rol": "planificador",
+          "Formación inicial": "2022-10-06",
+          "Puntuación": 91.0,
+          "Última renovación": "2025-09-23"
+        },
+        {
+          "Empleado": "E-1155",
+          "Rol": "analista",
+          "Formación inicial": "2021-09-17",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-02-20"
+        },
+        {
+          "Empleado": "E-1156",
+          "Rol": "operador",
+          "Formación inicial": "2021-08-12",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-07-14"
+        },
+        {
+          "Empleado": "E-1157",
+          "Rol": "analista",
+          "Formación inicial": "2026-02-27",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-02-27"
+        },
+        {
+          "Empleado": "E-1158",
+          "Rol": "planificador",
+          "Formación inicial": "2023-11-06",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-05-17"
+        },
+        {
+          "Empleado": "E-1159",
+          "Rol": "planificador",
+          "Formación inicial": "2022-06-03",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-01-07"
+        },
+        {
+          "Empleado": "E-1160",
+          "Rol": "administrador",
+          "Formación inicial": "2021-11-15",
+          "Puntuación": 80.0,
+          "Última renovación": "2024-09-08"
+        },
+        {
+          "Empleado": "E-1161",
+          "Rol": "analista",
+          "Formación inicial": "2022-06-11",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-04-21"
+        },
+        {
+          "Empleado": "E-1162",
+          "Rol": "operador",
+          "Formación inicial": "2024-12-10",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-12-03"
+        },
+        {
+          "Empleado": "E-1163",
+          "Rol": "administrador",
+          "Formación inicial": "2022-09-12",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-09-14"
+        },
+        {
+          "Empleado": "E-1164",
+          "Rol": "planificador",
+          "Formación inicial": "2024-05-27",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-07-25"
+        },
+        {
+          "Empleado": "E-1165",
+          "Rol": "planificador",
+          "Formación inicial": "2021-05-10",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-03-31"
+        },
+        {
+          "Empleado": "E-1166",
+          "Rol": "planificador",
+          "Formación inicial": "2025-05-26",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-05-14"
+        },
+        {
+          "Empleado": "E-1167",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-11-06",
+          "Puntuación": 86.0,
+          "Última renovación": "2026-01-31"
+        },
+        {
+          "Empleado": "E-1168",
+          "Rol": "planificador",
+          "Formación inicial": "2022-04-18",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-07-10"
+        },
+        {
+          "Empleado": "E-1169",
+          "Rol": "analista",
+          "Formación inicial": "2024-12-31",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-08-27"
+        },
+        {
+          "Empleado": "E-1170",
+          "Rol": "operador",
+          "Formación inicial": "2024-05-28",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-05-25"
+        },
+        {
+          "Empleado": "E-1171",
+          "Rol": "analista",
+          "Formación inicial": "2025-05-28",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-02-16"
+        },
+        {
+          "Empleado": "E-1172",
+          "Rol": "analista",
+          "Formación inicial": "2022-11-16",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-01-30"
+        },
+        {
+          "Empleado": "E-1173",
+          "Rol": "analista",
+          "Formación inicial": "2026-01-21",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-01-21"
+        },
+        {
+          "Empleado": "E-1174",
+          "Rol": "administrador",
+          "Formación inicial": "2021-11-28",
+          "Puntuación": 82.0,
+          "Última renovación": "2025-11-16"
+        },
+        {
+          "Empleado": "E-1175",
+          "Rol": "administrador",
+          "Formación inicial": "2021-12-07",
+          "Puntuación": 86.0,
+          "Última renovación": "2026-02-03"
+        },
+        {
+          "Empleado": "E-1176",
+          "Rol": "operador",
+          "Formación inicial": "2023-12-18",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-03-12"
+        },
+        {
+          "Empleado": "E-1177",
+          "Rol": "operador",
+          "Formación inicial": "2022-09-23",
+          "Puntuación": 86.0,
+          "Última renovación": "2026-08-05"
+        },
+        {
+          "Empleado": "E-1178",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-04-20",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-08-28"
+        },
+        {
+          "Empleado": "E-1179",
+          "Rol": "operador",
+          "Formación inicial": "2024-08-09",
+          "Puntuación": 98.0,
+          "Última renovación": "2025-12-31"
+        },
+        {
+          "Empleado": "E-1180",
+          "Rol": "administrador",
+          "Formación inicial": "2026-02-08",
+          "Puntuación": 82.0,
+          "Última renovación": "2026-02-08"
+        },
+        {
+          "Empleado": "E-1181",
+          "Rol": "operador",
+          "Formación inicial": "2023-08-15",
+          "Puntuación": 80.0,
+          "Última renovación": "2025-12-17"
+        },
+        {
+          "Empleado": "E-1182",
+          "Rol": "operador",
+          "Formación inicial": "2024-11-08",
+          "Puntuación": 88.0,
+          "Última renovación": "2025-12-01"
+        },
+        {
+          "Empleado": "E-1183",
+          "Rol": "analista",
+          "Formación inicial": "2021-04-14",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-01-08"
+        },
+        {
+          "Empleado": "E-1184",
+          "Rol": "operador",
+          "Formación inicial": "2021-04-15",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-02-11"
+        },
+        {
+          "Empleado": "E-1186",
+          "Rol": "operador",
+          "Formación inicial": "2025-07-10",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-04-11"
+        },
+        {
+          "Empleado": "E-1187",
+          "Rol": "operador",
+          "Formación inicial": "2026-03-03",
+          "Puntuación": 94.0,
+          "Última renovación": "2026-04-30"
+        },
+        {
+          "Empleado": "E-1188",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-10-28",
+          "Puntuación": 90.0,
+          "Última renovación": "2026-02-08"
+        },
+        {
+          "Empleado": "E-1189",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-06-18",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-11-05"
+        },
+        {
+          "Empleado": "E-1190",
+          "Rol": "planificador",
+          "Formación inicial": "2024-11-20",
+          "Puntuación": 96.0,
+          "Última renovación": "2025-12-25"
+        },
+        {
+          "Empleado": "E-1191",
+          "Rol": "operador",
+          "Formación inicial": "2025-05-03",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-06-22"
+        },
+        {
+          "Empleado": "E-1192",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2022-12-25",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-05-27"
+        },
+        {
+          "Empleado": "E-1193",
+          "Rol": "planificador",
+          "Formación inicial": "2021-08-11",
+          "Puntuación": 96.0,
+          "Última renovación": "2026-08-06"
+        },
+        {
+          "Empleado": "E-1194",
+          "Rol": "administrador",
+          "Formación inicial": "2021-03-20",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-03-09"
+        },
+        {
+          "Empleado": "E-1195",
+          "Rol": "analista",
+          "Formación inicial": "2025-06-20",
+          "Puntuación": 95.0,
+          "Última renovación": "2026-07-25"
+        },
+        {
+          "Empleado": "E-1196",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-02-06",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-08-23"
+        },
+        {
+          "Empleado": "E-1197",
+          "Rol": "analista",
+          "Formación inicial": "2025-06-22",
+          "Puntuación": 95.0,
+          "Última renovación": "2026-06-15"
+        },
+        {
+          "Empleado": "E-1198",
+          "Rol": "analista",
+          "Formación inicial": "2025-02-17",
+          "Puntuación": 92.0,
+          "Última renovación": "2025-12-13"
+        },
+        {
+          "Empleado": "E-1199",
+          "Rol": "operador",
+          "Formación inicial": "2022-04-23",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-02-18"
+        },
+        {
+          "Empleado": "E-1200",
+          "Rol": "administrador",
+          "Formación inicial": "2023-01-02",
+          "Puntuación": 83.0,
+          "Última renovación": "2025-08-03"
+        },
+        {
+          "Empleado": "E-1201",
+          "Rol": "analista",
+          "Formación inicial": "2021-06-08",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-09-13"
+        },
+        {
+          "Empleado": "E-1202",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2023-12-23",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-02-22"
+        },
+        {
+          "Empleado": "E-1203",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-09-05",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-09-07"
+        },
+        {
+          "Empleado": "E-1204",
+          "Rol": "operador",
+          "Formación inicial": "2023-09-08",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-05-28"
+        },
+        {
+          "Empleado": "E-1205",
+          "Rol": "analista",
+          "Formación inicial": "2021-11-15",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-10-02"
+        },
+        {
+          "Empleado": "E-1206",
+          "Rol": "operador",
+          "Formación inicial": "2025-08-24",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-12-27"
+        },
+        {
+          "Empleado": "E-1207",
+          "Rol": "operador",
+          "Formación inicial": "2021-10-16",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-02-21"
+        },
+        {
+          "Empleado": "E-1208",
+          "Rol": "planificador",
+          "Formación inicial": "2021-07-25",
+          "Puntuación": 95.0,
+          "Última renovación": "2025-07-23"
+        },
+        {
+          "Empleado": "E-1209",
+          "Rol": "administrador",
+          "Formación inicial": "2022-01-28",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-04-20"
+        },
+        {
+          "Empleado": "E-1210",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2024-09-20",
+          "Puntuación": 88.0,
+          "Última renovación": "2026-08-20"
+        },
+        {
+          "Empleado": "E-1211",
+          "Rol": "administrador",
+          "Formación inicial": "2021-09-13",
+          "Puntuación": 94.0,
+          "Última renovación": "2025-12-17"
+        },
+        {
+          "Empleado": "E-1212",
+          "Rol": "analista",
+          "Formación inicial": "2023-11-18",
+          "Puntuación": 83.0,
+          "Última renovación": "2025-12-21"
+        },
+        {
+          "Empleado": "E-1213",
+          "Rol": "operador",
+          "Formación inicial": "2021-11-05",
+          "Puntuación": 92.0,
+          "Última renovación": "2026-07-30"
+        },
+        {
+          "Empleado": "E-1214",
+          "Rol": "operador",
+          "Formación inicial": "2025-12-15",
+          "Puntuación": 93.0,
+          "Última renovación": "2026-08-15"
+        },
+        {
+          "Empleado": "E-1215",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2026-01-17",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-04-06"
+        },
+        {
+          "Empleado": "E-1216",
+          "Rol": "analista",
+          "Formación inicial": "2025-02-25",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-03-17"
+        },
+        {
+          "Empleado": "E-1217",
+          "Rol": "operador",
+          "Formación inicial": "2021-12-06",
+          "Puntuación": 93.0,
+          "Última renovación": "2025-11-13"
+        },
+        {
+          "Empleado": "E-1218",
+          "Rol": "administrador",
+          "Formación inicial": "2022-06-22",
+          "Puntuación": 80.0,
+          "Última renovación": "2026-01-02"
+        },
+        {
+          "Empleado": "E-1219",
+          "Rol": "operador",
+          "Formación inicial": "2022-04-13",
+          "Puntuación": 83.0,
+          "Última renovación": "2025-11-01"
+        },
+        {
+          "Empleado": "E-1220",
+          "Rol": "analista",
+          "Formación inicial": "2021-09-24",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-05-27"
+        },
+        {
+          "Empleado": "E-1221",
+          "Rol": "administrador",
+          "Formación inicial": "2021-08-28",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-03-23"
+        },
+        {
+          "Empleado": "E-1222",
+          "Rol": "analista",
+          "Formación inicial": "2021-06-29",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-06-02"
+        },
+        {
+          "Empleado": "E-1223",
+          "Rol": "analista",
+          "Formación inicial": "2022-06-13",
+          "Puntuación": 99.0,
+          "Última renovación": "2026-05-21"
+        },
+        {
+          "Empleado": "E-1224",
+          "Rol": "operador",
+          "Formación inicial": "2024-10-18",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-01-26"
+        },
+        {
+          "Empleado": "E-1225",
+          "Rol": "administrador",
+          "Formación inicial": "2024-01-26",
+          "Puntuación": 94.0,
+          "Última renovación": "2025-10-22"
+        },
+        {
+          "Empleado": "E-1226",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-01-27",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-03-09"
+        },
+        {
+          "Empleado": "E-1227",
+          "Rol": "analista",
+          "Formación inicial": "2024-07-09",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-07-27"
+        },
+        {
+          "Empleado": "E-1228",
+          "Rol": "operador",
+          "Formación inicial": "2022-02-22",
+          "Puntuación": 86.0,
+          "Última renovación": "2025-11-21"
+        },
+        {
+          "Empleado": "E-1229",
+          "Rol": "analista",
+          "Formación inicial": "2023-01-23",
+          "Puntuación": 80.0,
+          "Última renovación": "2026-06-18"
+        },
+        {
+          "Empleado": "E-1230",
+          "Rol": "analista",
+          "Formación inicial": "2021-09-06",
+          "Puntuación": 93.0,
+          "Última renovación": "2025-08-11"
+        },
+        {
+          "Empleado": "E-1231",
+          "Rol": "operador",
+          "Formación inicial": "2021-11-28",
+          "Puntuación": 90.0,
+          "Última renovación": "2025-12-18"
+        },
+        {
+          "Empleado": "E-1232",
+          "Rol": "administrador",
+          "Formación inicial": "2024-10-29",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-07-27"
+        },
+        {
+          "Empleado": "E-1233",
+          "Rol": "administrador",
+          "Formación inicial": "2021-04-06",
+          "Puntuación": 84.0,
+          "Última renovación": "2025-06-19"
+        },
+        {
+          "Empleado": "E-1234",
+          "Rol": "planificador",
+          "Formación inicial": "2021-02-04",
+          "Puntuación": 91.0,
+          "Última renovación": "2026-06-03"
+        },
+        {
+          "Empleado": "E-1235",
+          "Rol": "analista",
+          "Formación inicial": "2023-07-20",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-05-09"
+        },
+        {
+          "Empleado": "E-1236",
+          "Rol": "operador",
+          "Formación inicial": "2026-02-11",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-08-07"
+        },
+        {
+          "Empleado": "E-1237",
+          "Rol": "operador",
+          "Formación inicial": "2025-04-18",
+          "Puntuación": 100.0,
+          "Última renovación": "2026-02-07"
+        },
+        {
+          "Empleado": "E-1238",
+          "Rol": "operador",
+          "Formación inicial": "2021-07-25",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-01-03"
+        },
+        {
+          "Empleado": "E-1239",
+          "Rol": "operador",
+          "Formación inicial": "2021-07-20",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-06-01"
+        },
+        {
+          "Empleado": "E-1240",
+          "Rol": "planificador",
+          "Formación inicial": "2023-02-08",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-01-09"
+        },
+        {
+          "Empleado": "E-1241",
+          "Rol": "operador",
+          "Formación inicial": "2021-10-31",
+          "Puntuación": 81.0,
+          "Última renovación": "2025-11-25"
+        },
+        {
+          "Empleado": "E-1243",
+          "Rol": "planificador",
+          "Formación inicial": "2021-06-10",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-05-17"
+        },
+        {
+          "Empleado": "E-1244",
+          "Rol": "administrador",
+          "Formación inicial": "2023-12-10",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-08-20"
+        },
+        {
+          "Empleado": "E-1245",
+          "Rol": "operador",
+          "Formación inicial": "2025-12-22",
+          "Puntuación": 89.0,
+          "Última renovación": "2025-12-22"
+        },
+        {
+          "Empleado": "E-1246",
+          "Rol": "administrador",
+          "Formación inicial": "2024-06-05",
+          "Puntuación": 81.0,
+          "Última renovación": "2026-08-19"
+        },
+        {
+          "Empleado": "E-1247",
+          "Rol": "planificador",
+          "Formación inicial": "2022-10-27",
+          "Puntuación": 85.0,
+          "Última renovación": "2026-07-24"
+        },
+        {
+          "Empleado": "E-1248",
+          "Rol": "operador",
+          "Formación inicial": "2025-09-08",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-06-20"
+        },
+        {
+          "Empleado": "E-1249",
+          "Rol": "planificador",
+          "Formación inicial": "2025-11-10",
+          "Puntuación": 87.0,
+          "Última renovación": "2025-11-10"
+        },
+        {
+          "Empleado": "E-1250",
+          "Rol": "analista",
+          "Formación inicial": "2025-03-03",
+          "Puntuación": 84.0,
+          "Última renovación": "2026-06-23"
+        },
+        {
+          "Empleado": "E-1251",
+          "Rol": "analista",
+          "Formación inicial": "2023-09-17",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-01-01"
+        },
+        {
+          "Empleado": "E-1252",
+          "Rol": "operador",
+          "Formación inicial": "2023-08-10",
+          "Puntuación": 80.0,
+          "Última renovación": "2026-07-24"
+        },
+        {
+          "Empleado": "E-1253",
+          "Rol": "administrador",
+          "Formación inicial": "2022-07-16",
+          "Puntuación": 91.0,
+          "Última renovación": "2025-05-10"
+        },
+        {
+          "Empleado": "E-1254",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2025-07-03",
+          "Puntuación": 97.0,
+          "Última renovación": "2025-11-17"
+        },
+        {
+          "Empleado": "E-1255",
+          "Rol": "administrador",
+          "Formación inicial": "2024-05-22",
+          "Puntuación": 89.0,
+          "Última renovación": "2026-09-15"
+        },
+        {
+          "Empleado": "E-1256",
+          "Rol": "planificador",
+          "Formación inicial": "2021-09-06",
+          "Puntuación": 93.0,
+          "Última renovación": "2025-08-25"
+        },
+        {
+          "Empleado": "E-1257",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-08-21",
+          "Puntuación": 99.0,
+          "Última renovación": "2025-09-22"
+        },
+        {
+          "Empleado": "E-1258",
+          "Rol": "planificador",
+          "Formación inicial": "2025-11-22",
+          "Puntuación": 97.0,
+          "Última renovación": "2026-04-16"
+        },
+        {
+          "Empleado": "E-1259",
+          "Rol": "mantenimiento",
+          "Formación inicial": "2021-01-29",
+          "Puntuación": 80.0,
+          "Última renovación": "2025-09-06"
+        },
+        {
+          "Empleado": "E-1260",
+          "Rol": "operador",
+          "Formación inicial": "2022-11-19",
+          "Puntuación": 98.0,
+          "Última renovación": "2026-04-21"
+        },
+        {
+          "Empleado": "E-1261",
+          "Rol": "operador",
+          "Formación inicial": "2023-08-27",
+          "Puntuación": 96.0,
+          "Última renovación": "2025-11-04"
+        },
+        {
+          "Empleado": "E-1262",
+          "Rol": "operador",
+          "Formación inicial": "2022-06-21",
+          "Puntuación": 83.0,
+          "Última renovación": "2026-05-03"
+        },
+        {
+          "Empleado": "E-1263",
+          "Rol": "analista",
+          "Formación inicial": "2021-09-07",
+          "Puntuación": 87.0,
+          "Última renovación": "2026-06-17"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "PR-SEC-029",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "REG-FOR-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "PR-SEC-029"
+  ],
+  "known_ids": [
+    "E-1000",
+    "E-1001",
+    "E-1002",
+    "E-1003",
+    "E-1004",
+    "E-1005",
+    "E-1006",
+    "E-1007",
+    "E-1008",
+    "E-1009",
+    "E-1010",
+    "E-1011",
+    "E-1012",
+    "E-1013",
+    "E-1014",
+    "E-1015",
+    "E-1016",
+    "E-1017",
+    "E-1018",
+    "E-1019",
+    "E-1020",
+    "E-1021",
+    "E-1022",
+    "E-1023",
+    "E-1024",
+    "E-1025",
+    "E-1026",
+    "E-1027",
+    "E-1028",
+    "E-1029",
+    "E-1030",
+    "E-1031",
+    "E-1032",
+    "E-1034",
+    "E-1035",
+    "E-1036",
+    "E-1037",
+    "E-1038",
+    "E-1039",
+    "E-1040",
+    "E-1041",
+    "E-1042",
+    "E-1043",
+    "E-1044",
+    "E-1045",
+    "E-1046",
+    "E-1047",
+    "E-1048",
+    "E-1049",
+    "E-1050",
+    "E-1051",
+    "E-1052",
+    "E-1053",
+    "E-1054",
+    "E-1055",
+    "E-1056",
+    "E-1057",
+    "E-1058",
+    "E-1059",
+    "E-1060",
+    "E-1061",
+    "E-1062",
+    "E-1063",
+    "E-1064",
+    "E-1065",
+    "E-1066",
+    "E-1067",
+    "E-1068",
+    "E-1069",
+    "E-1070",
+    "E-1071",
+    "E-1072",
+    "E-1073",
+    "E-1074",
+    "E-1075",
+    "E-1076",
+    "E-1077",
+    "E-1078",
+    "E-1079",
+    "E-1080",
+    "E-1081",
+    "E-1082",
+    "E-1083",
+    "E-1084",
+    "E-1085",
+    "E-1086",
+    "E-1087",
+    "E-1088",
+    "E-1089",
+    "E-1090",
+    "E-1091",
+    "E-1092",
+    "E-1093",
+    "E-1094",
+    "E-1095",
+    "E-1096",
+    "E-1097",
+    "E-1098",
+    "E-1099",
+    "E-1100",
+    "E-1101",
+    "E-1102",
+    "E-1103",
+    "E-1104",
+    "E-1105",
+    "E-1106",
+    "E-1107",
+    "E-1108",
+    "E-1109",
+    "E-1110",
+    "E-1111",
+    "E-1112",
+    "E-1113",
+    "E-1114",
+    "E-1115",
+    "E-1116",
+    "E-1117",
+    "E-1118",
+    "E-1119",
+    "E-1120",
+    "E-1121",
+    "E-1122",
+    "E-1123",
+    "E-1124",
+    "E-1125",
+    "E-1126",
+    "E-1127",
+    "E-1128",
+    "E-1129",
+    "E-1130",
+    "E-1131",
+    "E-1132",
+    "E-1133",
+    "E-1134",
+    "E-1135",
+    "E-1136",
+    "E-1137",
+    "E-1138",
+    "E-1139",
+    "E-1140",
+    "E-1141",
+    "E-1142",
+    "E-1143",
+    "E-1144",
+    "E-1145",
+    "E-1146",
+    "E-1147",
+    "E-1148",
+    "E-1149",
+    "E-1150",
+    "E-1151",
+    "E-1152",
+    "E-1153",
+    "E-1154",
+    "E-1155",
+    "E-1156",
+    "E-1157",
+    "E-1158",
+    "E-1159",
+    "E-1160",
+    "E-1161",
+    "E-1162",
+    "E-1163",
+    "E-1164",
+    "E-1165",
+    "E-1166",
+    "E-1167",
+    "E-1168",
+    "E-1169",
+    "E-1170",
+    "E-1171",
+    "E-1172",
+    "E-1173",
+    "E-1174",
+    "E-1175",
+    "E-1176",
+    "E-1177",
+    "E-1178",
+    "E-1179",
+    "E-1180",
+    "E-1181",
+    "E-1182",
+    "E-1183",
+    "E-1184",
+    "E-1186",
+    "E-1187",
+    "E-1188",
+    "E-1189",
+    "E-1190",
+    "E-1191",
+    "E-1192",
+    "E-1193",
+    "E-1194",
+    "E-1195",
+    "E-1196",
+    "E-1197",
+    "E-1198",
+    "E-1199",
+    "E-1200",
+    "E-1201",
+    "E-1202",
+    "E-1203",
+    "E-1204",
+    "E-1205",
+    "E-1206",
+    "E-1207",
+    "E-1208",
+    "E-1209",
+    "E-1210",
+    "E-1211",
+    "E-1212",
+    "E-1213",
+    "E-1214",
+    "E-1215",
+    "E-1216",
+    "E-1217",
+    "E-1218",
+    "E-1219",
+    "E-1220",
+    "E-1221",
+    "E-1222",
+    "E-1223",
+    "E-1224",
+    "E-1225",
+    "E-1226",
+    "E-1227",
+    "E-1228",
+    "E-1229",
+    "E-1230",
+    "E-1231",
+    "E-1232",
+    "E-1233",
+    "E-1234",
+    "E-1235",
+    "E-1236",
+    "E-1237",
+    "E-1238",
+    "E-1239",
+    "E-1240",
+    "E-1241",
+    "E-1243",
+    "E-1244",
+    "E-1245",
+    "E-1246",
+    "E-1247",
+    "E-1248",
+    "E-1249",
+    "E-1250",
+    "E-1251",
+    "E-1252",
+    "E-1253",
+    "E-1254",
+    "E-1255",
+    "E-1256",
+    "E-1257",
+    "E-1258",
+    "E-1259",
+    "E-1260",
+    "E-1261",
+    "E-1262",
+    "E-1263",
+    "PR-SEC-029"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Ibarra",
+    "E. Pascual",
+    "H. Salcedo",
+    "M. Arroyo"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}

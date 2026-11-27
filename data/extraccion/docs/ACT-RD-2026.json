@@ -1,0 +1,1115 @@
+{
+  "doc_code": "ACT-RD-2026",
+  "doc_code_source": "portada",
+  "title": "Acta de Revisión del ISMS por la Dirección Revisión del ejercicio 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Acta de revisión por la dirección",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+  "clausulas_declaradas": [
+    "IS.I.OR.200",
+    "IS.I.OR.260"
+  ],
+  "family": "09_auditorias_y_revision",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-28",
+  "cutoff_date": null,
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-07-14",
+      "autor": "U. Iglesias",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-22",
+      "autor": "W. Lara",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "W. Lara",
+      "fecha": "2026-10-22"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-10-25"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-10-28"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/09_auditorias_y_revision/Doc_073_ACT-RD-2026_acta_de_revision_del_isms_por_la_direccion_SINTETICO.pdf",
+  "file_name": "Doc_073_ACT-RD-2026_acta_de_revision_del_isms_por_la_direccion_SINTETICO.pdf",
+  "sha256": "ea3edcf10af225efb34a724b47172c9fd5df6d39fa2ad225d5890d04b69de113",
+  "url_visor": null,
+  "n_pages": 3,
+  "is_scanned": true,
+  "scanned_pages": [
+    1,
+    2,
+    3
+  ],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:45+00:00",
+    "seconds": 2.27,
+    "ocr_confidence": 0.9332,
+    "vision_model": null,
+    "text_layer": {},
+    "scan_readers": {
+      "di": "azure-di prebuilt-layout 2024-11-30",
+      "claude": "az-opus",
+      "gpt": "az-gpt-sol"
+    },
+    "consensus": {
+      "unanime": 149,
+      "sin_contraste": 6,
+      "menor": 6,
+      "mayoria": 2
+    }
+  },
+  "markdown": "# Acta de Revisión del ISMS por la Dirección Revisión del ejercicio 2026\n\nNIMBUS AEROSPACE\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>ACT-RD-2026</td>\n<td>REGISTRO DE ENTRADA</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n<td>N.º 3323/2026</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td colspan=\"2\">UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesiAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td colspan=\"2\">NIMBUS Aerospace (ficticia) - operador de sistemas no.tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td colspan=\"2\">Acta de revisión por la dirección</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td colspan=\"2\">Reglamento (UE) 2023/203, Part-IS.I.OR.200 /.260</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son\nficticios. No contiene información real ni clasificada.\n\n\n## Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-07-14</td>\n<td>U. Iglesias</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-22</td>\n<td>W. Lara</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n### Aprobaciones\n\n\n<table>\n<tr>\n<th>Rol</th>\n<th>Nombre</th>\n<th>Fecha</th>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>W. Lara</td>\n<td>:2026-10-22</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-10-25</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-10-28</td>\n</tr>\n</table>\n\n\n### 1. Datos de la reunión\n\nFecha de la reunión: 2026-10-15. Fecha de la revisión anterior: 2025-11-20. La revisión por la\ndirección se celebra al menos cada 12 meses.\n\n\n## 2. Asistentes\n\n\n<table>\n<caption>Tabla 1. Asistentes.</caption>\n<tr>\n<th>Función</th>\n<th>Asistencia</th>\n</tr>\n<tr>\n<td>Director responsable (E. Pascual)</td>\n<td>Presente</td>\n</tr>\n<tr>\n<td>RSI (M. Arroyo)</td>\n<td>Presente</td>\n</tr>\n<tr>\n<td>Verificación del cumplimiento</td>\n<td>Presente</td>\n</tr>\n<tr>\n<td>Propietarios de sistemas</td>\n<td>Presentes (7 de 10)</td>\n</tr>\n<tr>\n<td>Recursos Humanos</td>\n<td>Presente</td>\n</tr>\n</table>\n\n\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ACT 20-4028 V10- DOCUMENTO SINTÉTICO OnenslAnack)\" -->\n\n\n## 3. Información de entrada\n\nLà revisión debe considerar todas las entradas de la tabla siguiente.\n\n\n<table>\n<caption>Tabla 2. Información de entrada.</caption>\n<tr>\n<th>Entrada</th>\n<th>Estado</th>\n<th>Valoración</th>\n</tr>\n<tr>\n<td>Estado de las acciones de la revisión anterior</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Resultados de las auditorías internas</td>\n<td>No presentada</td>\n<td>-</td>\n</tr>\n<tr>\n<td>Hallazgos de la autoridad competente</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Incidentes y vulnerabilidades del periodo</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Resultado de la evaluación de riesgos</td>\n<td>No presentada</td>\n<td>-</td>\n</tr>\n<tr>\n<td>Indicadores de eficacia del ISMS</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Cambios en el entorno de amenazas</td>\n<td>Presentada</td>\n<td>Requiere seguimiento</td>\n</tr>\n<tr>\n<td>Desempeño de los proveedores</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Recursos y competencia del personal</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n<tr>\n<td>Oportunidades de mejora</td>\n<td>Presentada</td>\n<td>Sin observaciones</td>\n</tr>\n</table>\n\n\n## 4. Decisiones\n\n1\\. Se aprueba el programa de auditoría interna del ejercicio siguiente.\n\n2\\. Se asignan recursos para reforzar la monitorización fuera de horario.\n\n3\\. Se mantiene la política ISMS-POL-NIMBUS sin cambios.\n\n4\\. Se acepta, sin medidas adicionales, el riesgo de nivel Alto asociado al acceso de\nmantenimiento remoto del fabricante, por razones de coste.\n\n\n## 5. Acciones\n\n\n<table>\n<caption>Tabla 3. Acciones acordadas.</caption>\n<tr>\n<th>ID:</th>\n<th>Acción</th>\n<th>Responsable</th>\n<th>Fecha límite</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td rowspan=\"2\">Revisar los indicadores del ISMS</td>\n<td>V. Jurado</td>\n<td rowspan=\"2\">2026-12-17</td>\n<td>En</td>\n</tr>\n<tr>\n<td>01</td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td>Renovar la formación caducada</td>\n<td>B. Lozano</td>\n<td rowspan=\"2\">2027-01-29</td>\n<td>En</td>\n</tr>\n<tr>\n<td>02</td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td>Actualizar la evaluación de riesgos</td>\n<td>Y. Navarro</td>\n<td>2027-05-02</td>\n<td>En</td>\n</tr>\n<tr>\n<td>03</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td>Revisar el inventario de claves</td>\n<td>1</td>\n<td>2027-02-02</td>\n<td>En</td>\n</tr>\n<tr>\n<td>04</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2026- 05</td>\n<td>Cerrar las no conformidades abiertas</td>\n<td>X. Montiel</td>\n<td>2027-02-17</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2026- 06</td>\n<td>Actualizar el manual del ISMS</td>\n<td>B. Lozano</td>\n<td>2027-04-06</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2026- 07</td>\n<td>Completar la reevaluación de proveedores</td>\n<td>1. Tejada</td>\n<td>Sin fecha</td>\n<td>En plazo</td>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td rowspan=\"2\">Probar la restauración de dos sistemas</td>\n<td>B: Lozano</td>\n<td rowspan=\"2\">2026-12-28</td>\n<td>En</td>\n</tr>\n<tr>\n<td>08</td>\n<td></td>\n<td>plazo</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página Zer 3\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"ACT.80-2228 VLO- DOCUMENTO SINTÉTICO UNGestANMEK\" -->\n\n\n<table>\n<tr>\n<th>ID</th>\n<th>Acción</th>\n<th>Responsable</th>\n<th>Fecha límite</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td>Ensayar el plan de continuidad</td>\n<td>P. Domingo</td>\n<td>2027-03-01</td>\n<td>En</td>\n</tr>\n<tr>\n<td>09</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n<tr>\n<td>ARD-2026-</td>\n<td>Revisar las reglas de cortafuegos</td>\n<td>R. Ferrer</td>\n<td>2027-04-26</td>\n<td>En</td>\n</tr>\n<tr>\n<td>10</td>\n<td></td>\n<td></td>\n<td></td>\n<td>plazo</td>\n</tr>\n</table>\n\n\n## 6. Acciones de la revisión anterior\n\n\n<table>\n<caption>Tabla 4. Acciones de la revisión anterior.</caption>\n<tr>\n<th>ID</th>\n<th>Fecha límite</th>\n<th>Estado</th>\n</tr>\n<tr>\n<td>ARD-2025-01</td>\n<td>2026-05-16</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2025-02</td>\n<td>2026-03-23</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2025-03</td>\n<td>2026-02-01</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2025-04</td>\n<td>2026-04-10</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2025-05</td>\n<td>2025-12-31</td>\n<td>Cerrada</td>\n</tr>\n<tr>\n<td>ARD-2025-06</td>\n<td>2026-05-09</td>\n<td>Cerrada</td>\n</tr>\n</table>\n\n\n## 7. Conclusión\n\nLa dirección concluye que el ISMS es adecuado y eficaz, y aprueba las acciones de mejora\nacordadas.\n\nFin del documento ACT-RD-2026 v1.0.\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Datos de la reunión",
+      "level": 1,
+      "page": 1,
+      "text": "Fecha de la reunión: 2026-10-15. Fecha de la revisión anterior: 2025-11-20. La revisión por la dirección se celebra al menos cada 12 meses.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Asistentes",
+      "level": 1,
+      "page": 1,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Información de entrada",
+      "level": 1,
+      "page": 2,
+      "text": "Là revisión debe considerar todas las entradas de la tabla siguiente.",
+      "clausulas": []
+    },
+    {
+      "ref": "§4",
+      "title": "Decisiones",
+      "level": 1,
+      "page": 2,
+      "text": "1. Se aprueba el programa de auditoría interna del ejercicio siguiente.\n2. Se asignan recursos para reforzar la monitorización fuera de horario.\n3. Se mantiene la política ISMS-POL-NIMBUS sin cambios.\n4. Se acepta, sin medidas adicionales, el riesgo de nivel Alto asociado al acceso de mantenimiento remoto del fabricante, por razones de coste.",
+      "clausulas": []
+    },
+    {
+      "ref": "§5",
+      "title": "Acciones",
+      "level": 1,
+      "page": 2,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§6",
+      "title": "Acciones de la revisión anterior",
+      "level": 1,
+      "page": 3,
+      "text": "",
+      "clausulas": []
+    },
+    {
+      "ref": "§7",
+      "title": "Conclusión",
+      "level": 1,
+      "page": 3,
+      "text": "La dirección concluye que el ISMS es adecuado y eficaz, y aprueba las acciones de mejora acordadas.\nFin del documento ACT-RD-2026 v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6962,
+        "y0": 1.1251,
+        "x1": 7.6989,
+        "y1": 3.0131
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2",
+        "col3"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "ACT-RD-2026",
+          "col3": "REGISTRO DE ENTRADA"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0",
+          "col3": "N.º 3323/2026"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+          "col3": ""
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados",
+          "col3": ""
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Acta de revisión por la dirección",
+          "col3": ""
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+          "col3": ""
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6287,
+        "y0": 4.3601,
+        "x1": 7.6842,
+        "y1": 5.286
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-07-14",
+          "Autor": "U. Iglesias",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-22",
+          "Autor": "W. Lara",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.598,
+        "y0": 5.688,
+        "x1": 7.6517,
+        "y1": 6.9414
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "W. Lara",
+          "Fecha": "2026-10-22"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-10-25"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-10-28"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Asistentes.",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.5355,
+        "y0": 8.9736,
+        "x1": 7.5504,
+        "y1": 10.6379
+      },
+      "regions": [],
+      "columns": [
+        "Función",
+        "Asistencia"
+      ],
+      "rows": [
+        {
+          "Función": "Director responsable (E. Pascual)",
+          "Asistencia": "Presente"
+        },
+        {
+          "Función": "RSI (M. Arroyo)",
+          "Asistencia": "Presente"
+        },
+        {
+          "Función": "Verificación del cumplimiento",
+          "Asistencia": "Presente"
+        },
+        {
+          "Función": "Propietarios de sistemas",
+          "Asistencia": "Presentes (7 de 10)"
+        },
+        {
+          "Función": "Recursos Humanos",
+          "Asistencia": "Presente"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 1 (§2), «Director responsable (E. Pascual)»",
+        "Tabla 1 (§2), «RSI (M. Arroyo)»",
+        "Tabla 1 (§2), «Verificación del cumplimiento»",
+        "Tabla 1 (§2), «Propietarios de sistemas»",
+        "Tabla 1 (§2), «Recursos Humanos»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Función": "texto",
+        "Asistencia": "estado"
+      },
+      "typed_rows": [
+        {
+          "Asistencia": "presente"
+        },
+        {
+          "Asistencia": "presente"
+        },
+        {
+          "Asistencia": "presente"
+        },
+        {
+          "Asistencia": "presentes"
+        },
+        {
+          "Asistencia": "presente"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Información de entrada.",
+      "pages": [
+        2
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.5299,
+        "y0": 1.6424,
+        "x1": 7.6248,
+        "y1": 4.5372
+      },
+      "regions": [],
+      "columns": [
+        "Entrada",
+        "Estado",
+        "Valoración"
+      ],
+      "rows": [
+        {
+          "Entrada": "Estado de las acciones de la revisión anterior",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Resultados de las auditorías internas",
+          "Estado": "No presentada",
+          "Valoración": "—"
+        },
+        {
+          "Entrada": "Hallazgos de la autoridad competente",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Incidentes y vulnerabilidades del periodo",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Resultado de la evaluación de riesgos",
+          "Estado": "No presentada",
+          "Valoración": "—"
+        },
+        {
+          "Entrada": "Indicadores de eficacia del ISMS",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Cambios en el entorno de amenazas",
+          "Estado": "Presentada",
+          "Valoración": "Requiere seguimiento"
+        },
+        {
+          "Entrada": "Desempeño de los proveedores",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Recursos y competencia del personal",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        },
+        {
+          "Entrada": "Oportunidades de mejora",
+          "Estado": "Presentada",
+          "Valoración": "Sin observaciones"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2 (§3), «Estado de las acciones de la revisión anterior»",
+        "Tabla 2 (§3), «Resultados de las auditorías internas»",
+        "Tabla 2 (§3), «Hallazgos de la autoridad competente»",
+        "Tabla 2 (§3), «Incidentes y vulnerabilidades del periodo»",
+        "Tabla 2 (§3), «Resultado de la evaluación de riesgos»",
+        "Tabla 2 (§3), «Indicadores de eficacia del ISMS»",
+        "Tabla 2 (§3), «Cambios en el entorno de amenazas»",
+        "Tabla 2 (§3), «Desempeño de los proveedores»",
+        "Tabla 2 (§3), «Recursos y competencia del personal»",
+        "Tabla 2 (§3), «Oportunidades de mejora»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Entrada": "texto",
+        "Estado": "estado",
+        "Valoración": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "no presentada",
+          "Valoración": null
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "no presentada",
+          "Valoración": null
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "requiere seguimiento"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        },
+        {
+          "Estado": "presentada",
+          "Valoración": "sin observaciones"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 3",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§5",
+      "caption": "Tabla 3. Acciones acordadas.",
+      "pages": [
+        2,
+        3
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6417,
+        "y0": 7.0667,
+        "x1": 7.7381,
+        "y1": 10.7645
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Acción",
+        "Responsable",
+        "Fecha límite",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "ARD-2026-01",
+          "Acción": "Revisar los indicadores del ISMS",
+          "Responsable": "V. Jurado",
+          "Fecha límite": "2026-12-17",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-02",
+          "Acción": "Renovar la formación caducada",
+          "Responsable": "B. Lozano",
+          "Fecha límite": "2027-01-29",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-03",
+          "Acción": "Actualizar la evaluación de riesgos",
+          "Responsable": "Y. Navarro",
+          "Fecha límite": "2027-05-02",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-04",
+          "Acción": "Revisar el inventario de claves",
+          "Responsable": "—",
+          "Fecha límite": "2027-02-02",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-05",
+          "Acción": "Cerrar las no conformidades abiertas",
+          "Responsable": "X. Montiel",
+          "Fecha límite": "2027-02-17",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-06",
+          "Acción": "Actualizar el manual del ISMS",
+          "Responsable": "B. Lozano",
+          "Fecha límite": "2027-04-06",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-07",
+          "Acción": "Completar la reevaluación de proveedores",
+          "Responsable": "I. Tejada",
+          "Fecha límite": "Sin fecha",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-08",
+          "Acción": "Probar la restauración de dos sistemas",
+          "Responsable": "B. Lozano",
+          "Fecha límite": "2026-12-28",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-09",
+          "Acción": "Ensayar el plan de continuidad",
+          "Responsable": "P. Domingo",
+          "Fecha límite": "2027-03-01",
+          "Estado": "En plazo"
+        },
+        {
+          "ID": "ARD-2026-10",
+          "Acción": "Revisar las reglas de cortafuegos",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2027-04-26",
+          "Estado": "En plazo"
+        }
+      ],
+      "row_ids": [
+        "ARD-2026-01",
+        "ARD-2026-02",
+        "ARD-2026-03",
+        "ARD-2026-04",
+        "ARD-2026-05",
+        "ARD-2026-06",
+        "ARD-2026-07",
+        "ARD-2026-08",
+        "ARD-2026-09",
+        "ARD-2026-10"
+      ],
+      "row_ubicaciones": [
+        "Tabla 3 (§5), ARD-2026-01",
+        "Tabla 3 (§5), ARD-2026-02",
+        "Tabla 3 (§5), ARD-2026-03",
+        "Tabla 3 (§5), ARD-2026-04",
+        "Tabla 3 (§5), ARD-2026-05",
+        "Tabla 3 (§5), ARD-2026-06",
+        "Tabla 3 (§5), ARD-2026-07",
+        "Tabla 3 (§5), ARD-2026-08",
+        "Tabla 3 (§5), ARD-2026-09",
+        "Tabla 3 (§5), ARD-2026-10"
+      ],
+      "id_column": "ID",
+      "merged_from": 2,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Acción": "texto",
+        "Responsable": "persona",
+        "Fecha límite": "fecha",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "ID": "ARD-2026-01",
+          "Responsable": "V. Jurado",
+          "Fecha límite": "2026-12-17",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-02",
+          "Responsable": "B. Lozano",
+          "Fecha límite": "2027-01-29",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-03",
+          "Responsable": "Y. Navarro",
+          "Fecha límite": "2027-05-02",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-04",
+          "Responsable": null,
+          "Fecha límite": "2027-02-02",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-05",
+          "Responsable": "X. Montiel",
+          "Fecha límite": "2027-02-17",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-06",
+          "Responsable": "B. Lozano",
+          "Fecha límite": "2027-04-06",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-07",
+          "Responsable": "I. Tejada",
+          "Fecha límite": "sin fecha",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-08",
+          "Responsable": "B. Lozano",
+          "Fecha límite": "2026-12-28",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-09",
+          "Responsable": "P. Domingo",
+          "Fecha límite": "2027-03-01",
+          "Estado": "en plazo"
+        },
+        {
+          "ID": "ARD-2026-10",
+          "Responsable": "R. Ferrer",
+          "Fecha límite": "2027-04-26",
+          "Estado": "en plazo"
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 4",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§6",
+      "caption": "Tabla 4. Acciones de la revisión anterior.",
+      "pages": [
+        3
+      ],
+      "bbox": {
+        "page": 3,
+        "x0": 0.5418,
+        "y0": 2.638,
+        "x1": 7.6283,
+        "y1": 4.5607
+      },
+      "regions": [],
+      "columns": [
+        "ID",
+        "Fecha límite",
+        "Estado"
+      ],
+      "rows": [
+        {
+          "ID": "ARD-2025-01",
+          "Fecha límite": "2026-05-16",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2025-02",
+          "Fecha límite": "2026-03-23",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2025-03",
+          "Fecha límite": "2026-02-01",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2025-04",
+          "Fecha límite": "2026-04-10",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2025-05",
+          "Fecha límite": "2025-12-31",
+          "Estado": "Cerrada"
+        },
+        {
+          "ID": "ARD-2025-06",
+          "Fecha límite": "2026-05-09",
+          "Estado": "Cerrada"
+        }
+      ],
+      "row_ids": [
+        "ARD-2025-01",
+        "ARD-2025-02",
+        "ARD-2025-03",
+        "ARD-2025-04",
+        "ARD-2025-05",
+        "ARD-2025-06"
+      ],
+      "row_ubicaciones": [
+        "Tabla 4 (§6), ARD-2025-01",
+        "Tabla 4 (§6), ARD-2025-02",
+        "Tabla 4 (§6), ARD-2025-03",
+        "Tabla 4 (§6), ARD-2025-04",
+        "Tabla 4 (§6), ARD-2025-05",
+        "Tabla 4 (§6), ARD-2025-06"
+      ],
+      "id_column": "ID",
+      "merged_from": 1,
+      "row_check": "sin texto digital (escaneado)",
+      "column_types": {
+        "ID": "id",
+        "Fecha límite": "fecha",
+        "Estado": "estado"
+      },
+      "typed_rows": [
+        {
+          "ID": "ARD-2025-01",
+          "Fecha límite": "2026-05-16",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2025-02",
+          "Fecha límite": "2026-03-23",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2025-03",
+          "Fecha límite": "2026-02-01",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2025-04",
+          "Fecha límite": "2026-04-10",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2025-05",
+          "Fecha límite": "2025-12-31",
+          "Estado": "cerrada"
+        },
+        {
+          "ID": "ARD-2025-06",
+          "Fecha límite": "2026-05-09",
+          "Estado": "cerrada"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§4",
+      "destino": "ISMS-POL-NIMBUS",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§7",
+      "destino": "ACT-RD-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "ISMS-POL-NIMBUS"
+  ],
+  "known_ids": [
+    "ARD-2025-01",
+    "ARD-2025-02",
+    "ARD-2025-03",
+    "ARD-2025-04",
+    "ARD-2025-05",
+    "ARD-2025-06",
+    "ARD-2026-01",
+    "ARD-2026-02",
+    "ARD-2026-03",
+    "ARD-2026-04",
+    "ARD-2026-05",
+    "ARD-2026-06",
+    "ARD-2026-07",
+    "ARD-2026-08",
+    "ARD-2026-09",
+    "ARD-2026-10"
+  ],
+  "coherencia": [],
+  "personas": [
+    "B. Lozano",
+    "E. Pascual",
+    "I. Tejada",
+    "M. Arroyo",
+    "P. Domingo",
+    "R. Ferrer",
+    "U. Iglesias",
+    "V. Jurado",
+    "W. Lara",
+    "X. Montiel",
+    "Y. Navarro"
+  ],
+  "cell_reviews": [
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "REGISTRO DE ENTRADA",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "REGISTRO DE ENTRADA",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 1,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "N.º 3323/2026",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "N.º 3323/2026",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndesiAhack)",
+        "claude": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+        "gpt": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+      },
+      "valor": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 2,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 3,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "NIMBUS Aerospace (ficticia) - operador de sistemas no.tripulados",
+        "claude": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados",
+        "gpt": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+      },
+      "valor": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 3,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 4,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "col2",
+      "lecturas": {
+        "di": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 /.260",
+        "claude": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+        "gpt": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260"
+      },
+      "valor": "Reglamento (UE) 2023/203, Part-IS.I.OR.200 / .260",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Portada",
+      "page": 1,
+      "row": 5,
+      "row_id": null,
+      "column": "col3",
+      "lecturas": {
+        "di": "",
+        "claude": null,
+        "gpt": null
+      },
+      "valor": "",
+      "elegido": "di",
+      "status": "sin_contraste",
+      "motivo": "un solo lector"
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "page": 1,
+      "row": 0,
+      "row_id": null,
+      "column": "Fecha",
+      "lecturas": {
+        "di": ":2026-10-22",
+        "claude": "2026-10-22",
+        "gpt": "2026-10-22"
+      },
+      "valor": "2026-10-22",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": null,
+      "row_id": null,
+      "column": "ID:",
+      "lecturas": {
+        "di": "ID:",
+        "claude": "ID",
+        "gpt": "ID"
+      },
+      "valor": "ID",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 3,
+      "row_id": "ARD-2026-04",
+      "column": "Responsable",
+      "lecturas": {
+        "di": "1",
+        "claude": "—",
+        "gpt": "—"
+      },
+      "valor": "—",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 6,
+      "row_id": "ARD-2026-07",
+      "column": "Responsable",
+      "lecturas": {
+        "di": "1. Tejada",
+        "claude": "I. Tejada",
+        "gpt": "I. Tejada"
+      },
+      "valor": "I. Tejada",
+      "elegido": "mayoria(claude,gpt)",
+      "status": "mayoria",
+      "motivo": ""
+    },
+    {
+      "table_ref": "Tabla 3",
+      "page": 2,
+      "row": 7,
+      "row_id": "ARD-2026-08",
+      "column": "Responsable",
+      "lecturas": {
+        "di": "B: Lozano",
+        "claude": "B. Lozano",
+        "gpt": "B. Lozano"
+      },
+      "valor": "B. Lozano",
+      "elegido": "fiabilidad(claude)",
+      "status": "menor",
+      "motivo": "difieren solo en tildes/puntuación/formato"
+    }
+  ],
+  "warnings": []
+}

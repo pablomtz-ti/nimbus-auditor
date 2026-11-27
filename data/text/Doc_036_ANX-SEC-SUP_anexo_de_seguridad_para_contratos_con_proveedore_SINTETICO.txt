@@ -1,0 +1,160 @@
+<<PAGE 1>>
+Anexo de Seguridad para Contratos con
+Proveedores
+NIMBUS Aerospace
+Documento
+ANX-SEC-SUP
+Versión
+2.0
+Clasificación
+UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)
+Organización
+NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados
+Tipo de documento
+Anexo contractual (documento de referencia)
+Marco normativo
+Reglamento (UE) 2023/203, Part-IS.I.OR.235
+Documento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son
+ficticios. No contiene información real ni clasificada.
+Historial de revisiones
+Versión
+Fecha
+Autor
+Cambios
+0.9
+2025-11-24
+J. Uriarte
+Borrador inicial
+1.0
+2026-02-24
+O. Cifuentes
+Primera emisión aprobada
+2.0
+2026-06-06
+J. Uriarte
+Revisión tras auditoría interna
+Aprobaciones
+Rol
+Nombre
+Fecha
+Elaborado
+J. Uriarte
+2026-06-06
+Revisado
+M. Arroyo (RSI)
+2026-06-09
+Aprobado
+E. Pascual (Dirección)
+2026-06-12
+1. Objeto
+Este anexo recoge los requisitos de seguridad de la información que NIMBUS Aerospace exige a los
+proveedores que realizan actividades de seguridad por su cuenta o que acceden a su información o
+a sus sistemas. Forma parte inseparable del contrato y prevalece sobre las condiciones generales
+del proveedor.
+NIMBUS Aerospace conserva la responsabilidad sobre las actividades contratadas y las supervisa
+conforme a POL-SEC-004 y PR-SEC-027. El proveedor acredita el cumplimiento mediante la
+declaración de seguridad (cuestionario SUP-SEC), que responde punto por punto a los requisitos de
+este anexo.
+2. Definiciones
+Tabla 1. Definiciones.
+ANX-SEC-SUP v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 1 de 4
+
+<<PAGE 2>>
+Término
+Definición
+Proveedor
+Organización que presta el servicio contratado
+Subcontratista
+Tercero al que el proveedor encarga parte del servicio
+Incidente
+Evento de seguridad que puede afectar a la información o a los sistemas de NIMBUS
+Aerospace
+RMG
+Pasarela de mantenimiento remoto de NIMBUS Aerospace
+3. Requisitos
+Los requisitos siguientes son de obligado cumplimiento durante toda la vigencia del contrato.
+REQ-SUP-01 — El proveedor deberá designar un responsable de seguridad de la información y
+comunicarlo a NIMBUS Aerospace. (IS.I.OR.235)
+REQ-SUP-02 — El proveedor deberá disponer de una política de seguridad aprobada por su
+dirección y revisada al menos cada 12 meses. (IS.I.OR.235)
+REQ-SUP-03 — El proveedor deberá evaluar al menos cada 12 meses los riesgos de seguridad de
+los servicios que presta a NIMBUS Aerospace. (IS.I.OR.235)
+REQ-SUP-04 — Todo acceso del proveedor a sistemas o información de NIMBUS Aerospace deberá
+requerir autenticación multifactor. (IS.I.OR.235)
+REQ-SUP-05 — El personal del proveedor deberá utilizar cuentas nominativas; quedan prohibidas
+las cuentas compartidas. (IS.I.OR.235)
+REQ-SUP-06 — El proveedor deberá revocar los accesos de su personal en un máximo de 24 horas
+tras su baja o cambio de función, y comunicarlo a NIMBUS Aerospace. (IS.I.OR.235)
+REQ-SUP-07 — El acceso remoto a los sistemas de NIMBUS Aerospace deberá realizarse
+exclusivamente a través de la pasarela de mantenimiento RMG. (IS.I.OR.235)
+REQ-SUP-08 — Las comunicaciones con NIMBUS Aerospace deberán cifrarse en tránsito con TLS
+1.2 o superior. (IS.I.OR.235)
+REQ-SUP-09 — La información Confidencial o Restringida de NIMBUS Aerospace deberá cifrarse en
+reposo con AES-256. (IS.I.OR.235)
+REQ-SUP-10 — El proveedor deberá corregir las vulnerabilidades en un máximo de 7 días
+(críticas), 30 días (altas) y 90 días (medias). (IS.I.OR.235)
+REQ-SUP-11 — El proveedor deberá disponer de protección actualizada frente a código malicioso.
+(IS.I.OR.235)
+REQ-SUP-12 — El proveedor deberá registrar los accesos a la información y a los sistemas de
+NIMBUS Aerospace y conservar esos registros al menos 24 meses. (IS.I.OR.245)
+REQ-SUP-13 — El proveedor deberá notificar a NIMBUS Aerospace todo incidente de seguridad que
+pueda afectarle en un máximo de 24 horas desde su detección. (IS.I.OR.235)
+REQ-SUP-14 — El proveedor deberá cooperar en la investigación de incidentes y preservar las
+evidencias. (IS.I.OR.220)
+REQ-SUP-15 — El proveedor deberá permitir a NIMBUS Aerospace y a la autoridad competente
+auditar las actividades contratadas. (IS.I.OR.235)
+ANX-SEC-SUP v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 2 de 4
+
+<<PAGE 3>>
+REQ-SUP-16 — El proveedor no deberá subcontratar actividades del servicio sin autorización
+previa y por escrito de NIMBUS Aerospace. (IS.I.OR.235)
+REQ-SUP-17 — El proveedor deberá trasladar los requisitos de este anexo a sus subcontratistas.
+(IS.I.OR.235)
+REQ-SUP-18 — El personal del proveedor deberá recibir formación en seguridad antes de acceder
+a información de NIMBUS Aerospace y renovarla al menos cada 12 meses. (IS.I.OR.240)
+REQ-SUP-19 — El personal del proveedor con acceso deberá haber firmado un acuerdo de
+confidencialidad. (IS.I.OR.240)
+REQ-SUP-20 — La información de NIMBUS Aerospace deberá mantenerse separada de la de otros
+clientes. (IS.I.OR.235)
+REQ-SUP-21 — El proveedor deberá realizar copias de seguridad diarias y probar su restauración al
+menos cada 6 meses. (IS.I.OR.220)
+REQ-SUP-22 — El proveedor deberá disponer de un plan de continuidad probado al menos una vez
+al año. (IS.I.OR.220)
+REQ-SUP-23 — El proveedor deberá evaluar el impacto de sus cambios y avisar con antelación a
+NIMBUS Aerospace de los que puedan afectarle. (IS.I.OR.255)
+REQ-SUP-24 — El software entregado a NIMBUS Aerospace deberá estar firmado y entregarse por
+el canal acordado. (IS.I.OR.235)
+REQ-SUP-25 — El proveedor deberá mantener un inventario de los componentes de terceros
+incluidos en el software entregado. (IS.I.OR.235)
+REQ-SUP-26 — El proveedor deberá conservar los registros del servicio al menos 5 años.
+(IS.I.OR.245)
+REQ-SUP-27 — Al finalizar el contrato el proveedor deberá devolver o destruir la información de
+NIMBUS Aerospace y certificarlo. (IS.I.OR.235)
+REQ-SUP-28 — La información de NIMBUS Aerospace no deberá tratarse fuera de la Unión Europea
+sin autorización previa. (IS.I.OR.235)
+REQ-SUP-29 — Las instalaciones del proveedor deberán contar con control de acceso físico.
+(IS.I.OR.235)
+REQ-SUP-30 — El proveedor deberá analizar las vulnerabilidades de sus sistemas al menos cada 3
+meses. (IS.I.OR.235)
+REQ-SUP-31 — El proveedor deberá comunicar a NIMBUS Aerospace todo cambio sustancial en sus
+medidas de seguridad. (IS.I.OR.235)
+REQ-SUP-32 — El proveedor deberá disponer de un punto de contacto para incidentes disponible
+de forma permanente. (IS.I.OR.235)
+4. Verificación del cumplimiento
+El proveedor presentará la declaración de seguridad antes de la firma y la actualizará al menos
+cada 12 meses. Toda respuesta afirmativa debe ir acompañada de una evidencia; una respuesta sin
+evidencia se considera no acreditada. Las certificaciones que se aporten deben estar vigentes en la
+fecha de la declaración.
+ANX-SEC-SUP v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 3 de 4
+
+<<PAGE 4>>
+5. Incumplimiento
+El incumplimiento de un requisito de este anexo da lugar a una no conformidad, que el proveedor
+deberá corregir en 30 días si es mayor o en 90 días si es menor. El incumplimiento reiterado es
+causa de resolución del contrato.
+Fin del documento ANX-SEC-SUP v2.0.
+ANX-SEC-SUP v2.0 — DOCUMENTO SINTÉTICO (IndesIAhack)
+Página 4 de 4

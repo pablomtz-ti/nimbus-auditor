@@ -1,0 +1,5699 @@
+{
+  "doc_code": "REG-PER-2026",
+  "doc_code_source": "portada",
+  "title": "Registro de Personal con Acceso Altas, bajas y cambios de función — ejercicio 2026",
+  "subtitle": "",
+  "version": "1.0",
+  "tipo_documento": "Registro operativo (fuente de referencia de personal)",
+  "clasificacion": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)",
+  "marco_normativo": "Reglamento (UE) 2023/203, Part-IS.I.OR.240 / .245",
+  "clausulas_declaradas": [
+    "IS.I.OR.240",
+    "IS.I.OR.245"
+  ],
+  "family": "05_registros_operativos",
+  "rango_jerarquia": 5,
+  "es_referencia": false,
+  "subsistema": null,
+  "doc_date": "2026-10-18",
+  "cutoff_date": "2026-09-30",
+  "historial": [
+    {
+      "version": "0.9",
+      "fecha": "2026-07-01",
+      "autor": "N. Beltrán",
+      "cambios": "Borrador inicial"
+    },
+    {
+      "version": "1.0",
+      "fecha": "2026-10-12",
+      "autor": "P. Domingo",
+      "cambios": "Primera emisión aprobada"
+    }
+  ],
+  "aprobaciones": [
+    {
+      "rol": "Elaborado",
+      "nombre": "P. Domingo",
+      "fecha": "2026-10-12"
+    },
+    {
+      "rol": "Revisado",
+      "nombre": "M. Arroyo (RSI)",
+      "fecha": "2026-10-15"
+    },
+    {
+      "rol": "Aprobado",
+      "nombre": "E. Pascual (Dirección)",
+      "fecha": "2026-10-18"
+    }
+  ],
+  "vigencia": {
+    "en_lista": true,
+    "version_vigente": "1.0",
+    "estado": "Vigente",
+    "vigente": true
+  },
+  "file_path": "data/corpus/05_registros_operativos/Doc_045_REG-PER-2026_registro_de_personal_con_acceso_SINTETICO.pdf",
+  "file_name": "Doc_045_REG-PER-2026_registro_de_personal_con_acceso_SINTETICO.pdf",
+  "sha256": "83599c4a6763c3950ae908538a578426179b4ed74d6f1d07e0b06b368174885d",
+  "url_visor": null,
+  "n_pages": 11,
+  "is_scanned": false,
+  "scanned_pages": [],
+  "extraction": {
+    "engine": "azure-di prebuilt-layout 2024-11-30",
+    "extraction_version": "1.4",
+    "extracted_at": "2026-11-26T02:46:33+00:00",
+    "seconds": 2.69,
+    "ocr_confidence": null,
+    "vision_model": null,
+    "text_layer": {
+      "reemplazados": 3673,
+      "cambiados": 8,
+      "columnas_separadas": 9
+    },
+    "scan_readers": {},
+    "consensus": {}
+  },
+  "markdown": "<!-- PageHeader=\"REG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n# Registro de Personal con Acceso Altas, bajas y cambios de función - ejercicio 2026\n\n\n<table>\n<tr>\n<td>Documento</td>\n<td>REG-PER-2026</td>\n</tr>\n<tr>\n<td>Versión</td>\n<td>1.0</td>\n</tr>\n<tr>\n<td>Clasificación</td>\n<td>UNCLASSIFIED - DOCUMENTO SINTÉTICO (uso IndeslAhack)</td>\n</tr>\n<tr>\n<td>Organización</td>\n<td>NIMBUS Aerospace (ficticia) - operador de sistemas no tripulados</td>\n</tr>\n<tr>\n<td>Tipo de documento</td>\n<td>Registro operativo (fuente de referencia de personal)</td>\n</tr>\n<tr>\n<td>Marco normativo</td>\n<td>Reglamento (UE) 2023/203, Part-IS.I.OR.240 / .245</td>\n</tr>\n</table>\n\n\nDocumento de ejemplo generado para el reto. La organización, los sistemas, las personas y los datos son ficticios. No contiene información real ni clasificada.\n\n\n# Historial de revisiones\n\n\n<table>\n<tr>\n<th>Versión</th>\n<th>Fecha</th>\n<th>Autor</th>\n<th>Cambios</th>\n</tr>\n<tr>\n<td>0.9</td>\n<td>2026-07-01</td>\n<td>N. Beltrán</td>\n<td>Borrador inicial</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>2026-10-12</td>\n<td>P. Domingo</td>\n<td>Primera emisión aprobada</td>\n</tr>\n</table>\n\n\n## Aprobaciones\n\n\n<table>\n<tr>\n<td>Rol</td>\n<td>Nombre</td>\n<td>Fecha</td>\n</tr>\n<tr>\n<td>Elaborado</td>\n<td>P. Domingo</td>\n<td>2026-10-12</td>\n</tr>\n<tr>\n<td>Revisado</td>\n<td>M. Arroyo (RSI)</td>\n<td>2026-10-15</td>\n</tr>\n<tr>\n<td>Aprobado</td>\n<td>E. Pascual (Dirección)</td>\n<td>2026-10-18</td>\n</tr>\n</table>\n\n\n## 1. Objeto\n\nEste documento es el registro maestro del personal con acceso a los sistemas del ISMS, mantenido por Recursos Humanos. Es la fuente de referencia de altas, bajas\ny cambios de función. Fecha de corte: 2026-09-30.\n\n<!-- PageNumber=\"Página 1 de 11\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\nLos registros de cuentas (REG-ACC-2026), de formación (REG-FOR-2026) y de claves (REG-KEY-2026) identifican a las personas por el código de empleado de este\nregistro.\n\n\n## 2. Registro\n\n\n<table>\n<caption>Tabla 1. Personal con acceso.</caption>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1000</td>\n<td>M. Arroyo</td>\n<td>RSI</td>\n<td>SUS</td>\n<td>2025-01-18</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1001</td>\n<td>I. Abad</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2024-07-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1002</td>\n<td>V. Navas</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2024-02-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1003</td>\n<td>L. Luna</td>\n<td>Mantenimiento</td>\n<td>OPC</td>\n<td>2023-11-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1004</td>\n<td>N. Zamora</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2025-08-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1005</td>\n<td>E. Yáñez</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2024-11-19</td>\n<td>2026-07-18 09:48 Baja</td>\n</tr>\n<tr>\n<td>E-1006</td>\n<td>A. Espinosa</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2024-05-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1007</td>\n<td>V. Ibáñez</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2023-10-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1008</td>\n<td>H. Pardo</td>\n<td>Analista</td>\n<td>RMG</td>\n<td>2023-03-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1009</td>\n<td>G. Espinosa</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2023-09-06</td>\n<td>2026-05-23 06:54 Baja</td>\n</tr>\n<tr>\n<td>E-1010</td>\n<td>N. Blanco</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2025-12-29</td>\n<td>2026-07-20 22:07 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1011</td>\n<td>N. Herrera</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2023-05-08</td>\n<td>2026-06-04 12:00 Baja</td>\n</tr>\n<tr>\n<td>E-1012</td>\n<td>G. Pardo</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2022-04-11</td>\n<td>2026-05-31 19:40 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1013</td>\n<td>H. Soler</td>\n<td>Analista</td>\n<td>XIG</td>\n<td>2021-04-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1014</td>\n<td>M. Ibáñez</td>\n<td>Administrador</td>\n<td>MPS</td>\n<td>2021-06-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1015</td>\n<td>G. Esteban</td>\n<td>Administrador</td>\n<td>MDR</td>\n<td>2023-04-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1016</td>\n<td>R. Pardo</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2022-06-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1017</td>\n<td>O. Bravo</td>\n<td>Mantenimiento</td>\n<td>XIG</td>\n<td>2021-12-18</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1018</td>\n<td>H. Sanz</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2024-06-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1019</td>\n<td>V. Sanz</td>\n<td>Administrador</td>\n<td>SUS</td>\n<td>2025-03-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1020</td>\n<td>A. Esteban</td>\n<td>Analista</td>\n<td>IAM</td>\n<td>2024-11-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1021</td>\n<td>T. Esteban</td>\n<td>Mantenimiento</td>\n<td>IAM</td>\n<td>2021-05-22</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1022</td>\n<td>V. Mora</td>\n<td>Analista</td>\n<td>C2L</td>\n<td>2025-10-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1023</td>\n<td>E. Arias</td>\n<td>Planificador</td>\n<td>SUS</td>\n<td>2023-08-27</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 2 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1024</td>\n<td>S. Bermejo</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2025-08-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1025</td>\n<td>P. Pardo</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2025-05-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1026</td>\n<td>V. Lozano</td>\n<td>Administrador</td>\n<td>OPC</td>\n<td>2022-08-20</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1027</td>\n<td>I. Soler</td>\n<td>Planificador</td>\n<td>MPS</td>\n<td>2021-03-11</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1028</td>\n<td>S. Luna</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2025-05-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1029</td>\n<td>J. Marín</td>\n<td>Administrador</td>\n<td>IAM</td>\n<td>2021-03-25</td>\n<td>2026-08-10 13:04 Baja</td>\n</tr>\n<tr>\n<td>E-1030</td>\n<td>J. Otero</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2021-04-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1031</td>\n<td>H. Campos</td>\n<td>Administrador</td>\n<td>C2L</td>\n<td>2024-04-24</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1032</td>\n<td>C. Guerrero</td>\n<td>Planificador</td>\n<td>SLM</td>\n<td>2024-05-07</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1033</td>\n<td>J. Franco</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2024-01-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1034</td>\n<td>T. Urbano</td>\n<td>Planificador</td>\n<td>MPS</td>\n<td>2026-01-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1035</td>\n<td>C. Jaén</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2024-08-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1036</td>\n<td>G. Vega</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2025-08-20</td>\n<td>2026-07-04 16:22 Baja</td>\n</tr>\n<tr>\n<td>E-1037</td>\n<td>G. Franco</td>\n<td>Operador</td>\n<td>RMG</td>\n<td>2022-09-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1038</td>\n<td>L. Sanz</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2024-06-11</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1039</td>\n<td>V. Abad</td>\n<td>Planificador</td>\n<td>C2L</td>\n<td>2025-03-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1040</td>\n<td>O. Flores</td>\n<td>Operador</td>\n<td>RMG</td>\n<td>2023-10-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1041</td>\n<td>N. Bermejo</td>\n<td>Mantenimiento</td>\n<td>C2L</td>\n<td>2024-01-22</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1042</td>\n<td>H. Quintana</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2021-11-28</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1043</td>\n<td>A. Herrera</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2024-03-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1044</td>\n<td>G. Urbano</td>\n<td>Analista</td>\n<td>IAM</td>\n<td>2023-05-14</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1045</td>\n<td>M. Jaén</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2022-06-01</td>\n<td>2026-06-12 21:55 Baja</td>\n</tr>\n<tr>\n<td>E-1046</td>\n<td>R. Trujillo</td>\n<td>Planificador</td>\n<td>MDR</td>\n<td>2024-05-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1047</td>\n<td>M. Sanz</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2022-01-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1048</td>\n<td>I. Lozano</td>\n<td>Planificador</td>\n<td>IAM</td>\n<td>2021-09-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1049</td>\n<td>T. Tapia</td>\n<td>Administrador</td>\n<td>OPC</td>\n<td>2023-09-16</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1050</td>\n<td>A. Ibáñez</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2022-05-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1051</td>\n<td>E. Lozano</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2023-12-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1052</td>\n<td>P. Yáñez</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2022-06-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1053</td>\n<td>D. Ortega</td>\n<td>Analista</td>\n<td>XIG</td>\n<td>2022-10-20</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 3 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1054</td>\n<td>P. Gallego</td>\n<td>Administrador</td>\n<td>TLM</td>\n<td>2021-07-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1055</td>\n<td>D. Sanz</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2025-04-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1056</td>\n<td>L. Zamora</td>\n<td>Planificador</td>\n<td>XIG</td>\n<td>2021-05-02</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1057</td>\n<td>D. Vega</td>\n<td>Administrador</td>\n<td>IAM</td>\n<td>2022-01-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1058</td>\n<td>P. Luna</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2025-09-08</td>\n<td>2026-08-01 08:29 Baja</td>\n</tr>\n<tr>\n<td>E-1059</td>\n<td>D. Arias</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2025-09-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1060</td>\n<td>B. Aguirre</td>\n<td>Analista</td>\n<td>SLM</td>\n<td>2024-03-02</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1061</td>\n<td>O. Pardo</td>\n<td>Administrador</td>\n<td>XIG</td>\n<td>2023-02-03</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1062</td>\n<td>C. Gil</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2023-08-05</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1063</td>\n<td>B. Ramos</td>\n<td>Administrador</td>\n<td>SUS</td>\n<td>2024-12-28</td>\n<td>2026-07-25 17:57 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1064</td>\n<td>O. Jaén</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2021-03-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1065</td>\n<td>O. Quintana</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2022-05-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1066</td>\n<td>S. Ibáñez</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2026-02-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1067</td>\n<td>G. Flores</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2025-11-16</td>\n<td>2026-01-30 14:14 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1068</td>\n<td>E. Bravo</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2025-11-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1069</td>\n<td>P. Sanz</td>\n<td>Planificador</td>\n<td>XIG</td>\n<td>2025-11-30</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1070</td>\n<td>R. Urbano</td>\n<td>Administrador</td>\n<td>XIG</td>\n<td>2023-10-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1071</td>\n<td>F. Delgado</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2022-05-05</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1072</td>\n<td>A. Urbano</td>\n<td>Planificador</td>\n<td>MPS</td>\n<td>2024-09-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1073</td>\n<td>E. Urbano</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2022-05-31</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1074</td>\n<td>F. Arias</td>\n<td>Mantenimiento</td>\n<td>C2L</td>\n<td>2025-11-18</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1075</td>\n<td>S. Campos</td>\n<td>Administrador</td>\n<td>OPC</td>\n<td>2025-02-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1076</td>\n<td>S. Pardo</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2024-05-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1077</td>\n<td>D. Trujillo</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2021-11-06</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1078</td>\n<td>D. Gil</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2023-04-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1079</td>\n<td>D. Díez</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2025-10-30</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1080</td>\n<td>H. Nieto</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2023-05-02</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1081</td>\n<td>E. Franco</td>\n<td>Planificador</td>\n<td>MDR</td>\n<td>2021-11-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1082</td>\n<td>P. Campos</td>\n<td>Planificador</td>\n<td>RMG</td>\n<td>2023-04-30</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1083</td>\n<td>B. Pardo</td>\n<td>Mantenimiento</td>\n<td>XIG</td>\n<td>2025-11-05</td>\n<td>2026-09-09 19:00 Baja</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 4 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1084</td>\n<td>R. Calvo</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2023-06-30</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1085</td>\n<td>D. Franco</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2025-03-01</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1086</td>\n<td>V. Duran</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2022-06-16</td>\n<td>2026-05-13 02:23 Baja</td>\n</tr>\n<tr>\n<td>E-1087</td>\n<td>A. Abad</td>\n<td>Planificador</td>\n<td>XIG</td>\n<td>2021-09-26</td>\n<td>2026-05-21 09:14 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1088</td>\n<td>V. Blanco</td>\n<td>Planificador</td>\n<td>RMG</td>\n<td>2021-06-16</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1089</td>\n<td>G. Ortega</td>\n<td>Planificador</td>\n<td>RMG</td>\n<td>2026-01-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1090</td>\n<td>J. Ortega</td>\n<td>Analista</td>\n<td>IAM</td>\n<td>2023-06-01</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1091</td>\n<td>H. Gil</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2025-06-23</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1092</td>\n<td>R. Cano</td>\n<td>Planificador</td>\n<td>RMG</td>\n<td>2022-07-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1093</td>\n<td>N. Bravo</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2021-03-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1094</td>\n<td>T. Arias</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2023-12-16</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1095</td>\n<td>A. Prieto</td>\n<td>Administrador</td>\n<td>OPC</td>\n<td>2021-09-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1096</td>\n<td>D. Luna</td>\n<td>Planificador</td>\n<td>OPC</td>\n<td>2023-12-28</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1097</td>\n<td>A. Navas</td>\n<td>Planificador</td>\n<td>OPC</td>\n<td>2022-10-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1098</td>\n<td>I. Jaén</td>\n<td>Mantenimiento</td>\n<td>OPC</td>\n<td>2021-12-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1099</td>\n<td>C. Rubio</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2023-09-27</td>\n<td>2026-03-23 06:29 Baja</td>\n</tr>\n<tr>\n<td>E-1100</td>\n<td>O. Navas</td>\n<td>Mantenimiento</td>\n<td>C2L</td>\n<td>2022-02-02</td>\n<td>2026-07-09 23:42 Baja</td>\n</tr>\n<tr>\n<td>E-1101</td>\n<td>H. Vega</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2025-09-05</td>\n<td>2026-08-25 13:06 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1102</td>\n<td>M. Blanco</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2024-07-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1103</td>\n<td>S. Rubio</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2023-01-05</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1104</td>\n<td>P. Guerrero</td>\n<td>Mantenimiento</td>\n<td>SUS</td>\n<td>2022-12-14</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1105</td>\n<td>E. Aguirre</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2024-08-01</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1106</td>\n<td>O. Fuentes</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2021-05-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1107</td>\n<td>V. Valle</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2024-01-23</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1108</td>\n<td>H. Espinosa</td>\n<td>Analista</td>\n<td>C2L</td>\n<td>2024-12-22</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1109</td>\n<td>D. Soler</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2025-08-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1110</td>\n<td>B. Abad</td>\n<td>Analista</td>\n<td>IAM</td>\n<td>2024-12-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1111</td>\n<td>L. Soler</td>\n<td>Planificador</td>\n<td>MPS</td>\n<td>2021-09-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1112</td>\n<td>J. Pardo</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2024-10-31</td>\n<td>2026-04-25 22:41 Baja</td>\n</tr>\n<tr>\n<td>E-1113</td>\n<td>T. Quintana</td>\n<td>Planificador</td>\n<td>MDR</td>\n<td>2024-04-09</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 5 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1114</td>\n<td>E. Díez</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2025-03-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1115</td>\n<td>T. Cano</td>\n<td>Administrador</td>\n<td>IAM</td>\n<td>2021-03-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1116</td>\n<td>M. Abad</td>\n<td>Mantenimiento</td>\n<td>MDR</td>\n<td>2024-06-01</td>\n<td>2026-01-11 09:36 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1117</td>\n<td>O. Calvo</td>\n<td>Administrador</td>\n<td>OPC</td>\n<td>2023-02-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1118</td>\n<td>F. Duran</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2023-05-05</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1119</td>\n<td>B. Sanz</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2025-12-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1120</td>\n<td>C. Valle</td>\n<td>Administrador</td>\n<td>TLM</td>\n<td>2024-09-22</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1121</td>\n<td>N. Flores</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2025-11-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1122</td>\n<td>V. Esteban</td>\n<td>Administrador</td>\n<td>MPS</td>\n<td>2023-09-24</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1123</td>\n<td>D. Cano</td>\n<td>Mantenimiento</td>\n<td>SLM</td>\n<td>2023-07-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1124</td>\n<td>L. Mora</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2023-05-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1125</td>\n<td>J. Ibáñez</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2025-05-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1126</td>\n<td>L. Campos</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2022-06-05</td>\n<td>2026-08-25 15:43 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1127</td>\n<td>C. Izquierdo</td>\n<td>Analista</td>\n<td>SUS</td>\n<td>2023-01-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1128</td>\n<td>R. Arias</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2023-11-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1129</td>\n<td>C. Cano</td>\n<td>Planificador</td>\n<td>MDR</td>\n<td>2022-03-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1130</td>\n<td>T. Bravo</td>\n<td>Administrador</td>\n<td>XIG</td>\n<td>2024-02-26</td>\n<td>2026-05-30 21:55 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1131</td>\n<td>M. Prieto</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2024-11-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1132</td>\n<td>E. Espinosa</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2025-01-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1133</td>\n<td>P. Nieto</td>\n<td>Mantenimiento</td>\n<td>MPS</td>\n<td>2023-11-07</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1134</td>\n<td>B. Valle</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2021-07-11</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1135</td>\n<td>P. Díez</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2023-04-30</td>\n<td>2026-03-12 11:57 Baja</td>\n</tr>\n<tr>\n<td>E-1136</td>\n<td>C. Zamora</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2025-11-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1137</td>\n<td>O. Izquierdo</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2025-08-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1138</td>\n<td>C. Ramos</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2024-12-23</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1139</td>\n<td>P. Marín</td>\n<td>Mantenimiento</td>\n<td>MPS</td>\n<td>2022-08-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1140</td>\n<td>G. Calvo</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2023-12-17</td>\n<td>2026-08-01 18:55 Baja</td>\n</tr>\n<tr>\n<td>E-1141</td>\n<td>V. Guerrero</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2022-02-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1142</td>\n<td>R. Prieto</td>\n<td>Mantenimiento</td>\n<td>MPS</td>\n<td>2025-08-02</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1143</td>\n<td>L. Bravo</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2024-11-05</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 6 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1144</td>\n<td>P. Esteban</td>\n<td>Analista</td>\n<td>C2L</td>\n<td>2021-07-05</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1145</td>\n<td>H. Esteban</td>\n<td>Mantenimiento</td>\n<td>IAM</td>\n<td>2024-09-30</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1146</td>\n<td>E. Marín</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2021-01-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1147</td>\n<td>P. Lorenzo</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2025-02-18</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1148</td>\n<td>P. Navas</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2026-01-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1149</td>\n<td>M. Rubio</td>\n<td>Analista</td>\n<td>MPS</td>\n<td>2022-01-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1150</td>\n<td>I. Izquierdo</td>\n<td>Administrador</td>\n<td>MDR</td>\n<td>2025-10-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1151</td>\n<td>O. Soler</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2024-02-11</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1152</td>\n<td>M. Bravo</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2023-03-06</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1153</td>\n<td>E. Ortega</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2024-08-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1154</td>\n<td>H. Calvo</td>\n<td>Planificador</td>\n<td>SUS</td>\n<td>2022-10-06</td>\n<td>2026-03-03 04:43 Baja</td>\n</tr>\n<tr>\n<td>E-1155</td>\n<td>C. Duran</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2021-09-11</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1156</td>\n<td>J. Trujillo</td>\n<td>Operador</td>\n<td>RMG</td>\n<td>2021-08-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1157</td>\n<td>R. Otero</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2026-02-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1158</td>\n<td>F. Otero</td>\n<td>Planificador</td>\n<td>IAM</td>\n<td>2023-10-29</td>\n<td>2026-04-27 21:01 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1159</td>\n<td>G. Mora</td>\n<td>Planificador</td>\n<td>SUS</td>\n<td>2022-05-27</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1160</td>\n<td>S. Franco</td>\n<td>Administrador</td>\n<td>C2L</td>\n<td>2021-11-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1161</td>\n<td>B. Lozano</td>\n<td>Analista</td>\n<td>SUS</td>\n<td>2022-06-11</td>\n<td>2026-08-11 12:50 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1162</td>\n<td>O. Hidalgo</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2024-12-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1163</td>\n<td>M. Hidalgo</td>\n<td>Administrador</td>\n<td>MDR</td>\n<td>2022-09-06</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1164</td>\n<td>M. Guerrero</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2024-05-22</td>\n<td>2026-05-11 07:33 Baja</td>\n</tr>\n<tr>\n<td>E-1165</td>\n<td>H. Cano</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2021-05-07</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1166</td>\n<td>D. Herrera</td>\n<td>Planificador</td>\n<td>SUS</td>\n<td>2025-05-24</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1167</td>\n<td>J. Tapia</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2025-10-30</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1168</td>\n<td>E. Quintana</td>\n<td>Planificador</td>\n<td>TLM</td>\n<td>2022-04-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1169</td>\n<td>T. Valle</td>\n<td>Analista</td>\n<td>SUS</td>\n<td>2024-12-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1170</td>\n<td>T. Jaén</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2024-05-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1171</td>\n<td>H. Rubio</td>\n<td>Analista</td>\n<td>MDR</td>\n<td>2025-05-24</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1172</td>\n<td>J. Cano</td>\n<td>Analista</td>\n<td>C2L</td>\n<td>2022-11-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1173</td>\n<td>P. Fuentes</td>\n<td>Analista</td>\n<td>RMG</td>\n<td>2026-01-14</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 7 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1174</td>\n<td>P. Herrera</td>\n<td>Administrador</td>\n<td>TLM</td>\n<td>2021-11-22</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1175</td>\n<td>E. Delgado</td>\n<td>Administrador</td>\n<td>TLM</td>\n<td>2021-12-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1176</td>\n<td>H. Arias</td>\n<td>Operador</td>\n<td>SLM</td>\n<td>2023-12-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1177</td>\n<td>N. Ortega</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2022-09-21</td>\n<td>2026-08-20 08:06 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1178</td>\n<td>I. Luna</td>\n<td>Mantenimiento</td>\n<td>RMG</td>\n<td>2023-04-13</td>\n<td>2026-03-11 18:56 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1179</td>\n<td>N. Fuentes</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2024-08-01</td>\n<td>2026-02-26 09:45 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1180</td>\n<td>T. Nieto</td>\n<td>Administrador</td>\n<td>MDR</td>\n<td>2026-02-07</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1181</td>\n<td>P. Valle</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2023-08-14</td>\n<td>2026-06-04 05:16 Baja</td>\n</tr>\n<tr>\n<td>E-1182</td>\n<td>V. Luna</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2024-10-31</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1183</td>\n<td>G. Aguirre</td>\n<td>Analista</td>\n<td>SLM</td>\n<td>2021-04-11</td>\n<td>2026-07-19 23:37 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1184</td>\n<td>J. Esteban</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2021-04-09</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1185</td>\n<td>P. Delgado</td>\n<td>Operador</td>\n<td>RMG</td>\n<td>2024-03-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1186</td>\n<td>V. Campos</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2025-07-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1187</td>\n<td>N. Izquierdo</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2025-08-20</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1188</td>\n<td>B. Cano</td>\n<td>Mantenimiento</td>\n<td>XIG</td>\n<td>2024-10-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1189</td>\n<td>M. Lozano</td>\n<td>Mantenimiento</td>\n<td>C2L</td>\n<td>2021-06-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1190</td>\n<td>A. Trujillo</td>\n<td>Planificador</td>\n<td>SUS</td>\n<td>2024-11-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1191</td>\n<td>O. Sanz</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2025-04-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1192</td>\n<td>E. Gallego</td>\n<td>Mantenimiento</td>\n<td>RMG</td>\n<td>2022-12-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1193</td>\n<td>N. Trujillo</td>\n<td>Planificador</td>\n<td>MPS</td>\n<td>2021-05-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1194</td>\n<td>R. Sanz</td>\n<td>Administrador</td>\n<td>SUS</td>\n<td>2021-03-18</td>\n<td>2026-07-30 23:58 Baja</td>\n</tr>\n<tr>\n<td>E-1195</td>\n<td>N. Franco</td>\n<td>Analista</td>\n<td>SUS</td>\n<td>2025-06-14</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1196</td>\n<td>B. Mora</td>\n<td>Mantenimiento</td>\n<td>SUS</td>\n<td>2024-01-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1197</td>\n<td>E. Hidalgo</td>\n<td>Analista</td>\n<td>SLM</td>\n<td>2025-06-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1198</td>\n<td>B. Duran</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2025-02-16</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1199</td>\n<td>V. Fuentes</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2022-04-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1200</td>\n<td>B. Herrera</td>\n<td>Administrador</td>\n<td>MDR</td>\n<td>2022-12-30</td>\n<td>2026-05-04 16:22 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1201</td>\n<td>T. Díez</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2021-05-31</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1202</td>\n<td>M. Quintana</td>\n<td>Mantenimiento</td>\n<td>XIG</td>\n<td>2023-12-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1203</td>\n<td>N. Vega</td>\n<td>Mantenimiento</td>\n<td>XIG</td>\n<td>2021-08-28</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 8 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1204</td>\n<td>R. Duran</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2023-09-06</td>\n<td>2026-06-29 09:45 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1205</td>\n<td>J. Quintana</td>\n<td>Analista</td>\n<td>XIG</td>\n<td>2021-11-07</td>\n<td>2026-02-23 04:16 Baja</td>\n</tr>\n<tr>\n<td>E-1206</td>\n<td>G. Luna</td>\n<td>Operador</td>\n<td>XIG</td>\n<td>2025-08-23</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1207</td>\n<td>D. Ibáñez</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2021-10-11</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1208</td>\n<td>G. Lozano</td>\n<td>Planificador</td>\n<td>C2L</td>\n<td>2021-07-21</td>\n<td>2026-01-24 16:34 Baja</td>\n</tr>\n<tr>\n<td>E-1209</td>\n<td>V. Espinosa</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2022-01-22</td>\n<td>2026-05-05 18:42 Baja</td>\n</tr>\n<tr>\n<td>E-1210</td>\n<td>M. Arias</td>\n<td>Mantenimiento</td>\n<td>TLM</td>\n<td>2024-02-23</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1211</td>\n<td>I. Blanco</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2021-09-06</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1212</td>\n<td>N. Valle</td>\n<td>Analista</td>\n<td>MPS</td>\n<td>2023-11-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1213</td>\n<td>H. Aguirre</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2021-11-03</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1214</td>\n<td>V. Delgado</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2025-12-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1215</td>\n<td>G. Bermejo</td>\n<td>Mantenimiento</td>\n<td>RMG</td>\n<td>2026-01-14</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1216</td>\n<td>H. Lorenzo</td>\n<td>Analista</td>\n<td>TLM</td>\n<td>2025-02-18</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1217</td>\n<td>V. Vega</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2021-12-06</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1218</td>\n<td>B. Guerrero</td>\n<td>Administrador</td>\n<td>C2L</td>\n<td>2022-06-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1219</td>\n<td>I. Flores</td>\n<td>Operador</td>\n<td>C2L</td>\n<td>2022-04-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1220</td>\n<td>D. Fuentes</td>\n<td>Analista</td>\n<td>MDR</td>\n<td>2021-09-16</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1221</td>\n<td>D. Otero</td>\n<td>Administrador</td>\n<td>MPS</td>\n<td>2021-08-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1222</td>\n<td>V. Cano</td>\n<td>Analista</td>\n<td>C2L</td>\n<td>2021-06-23</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1223</td>\n<td>L. Cano</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2022-06-12</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1224</td>\n<td>G. Díez</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2024-10-13</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1225</td>\n<td>S. Trujillo</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2024-01-26</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1226</td>\n<td>T. Trujillo</td>\n<td>Mantenimiento</td>\n<td>MPS</td>\n<td>2025-01-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1227</td>\n<td>M. Esteban</td>\n<td>Analista</td>\n<td>IAM</td>\n<td>2024-07-01</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1228</td>\n<td>S. Quintana</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2022-02-14</td>\n<td>2026-04-23 08:30 Baja</td>\n</tr>\n<tr>\n<td>E-1229</td>\n<td>F. Zamora</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2023-01-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1230</td>\n<td>T. Rubio</td>\n<td>Analista</td>\n<td>XIG</td>\n<td>2021-08-29</td>\n<td>2026-05-05 23:33 Baja</td>\n</tr>\n<tr>\n<td>E-1231</td>\n<td>B. Calvo</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2021-11-21</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1232</td>\n<td>J. Rubio</td>\n<td>Administrador</td>\n<td>TLM</td>\n<td>2024-10-29</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1233</td>\n<td>O. Díez</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2021-04-03</td>\n<td>2026-05-01 17:37 Baja</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 9 de 11\" -->\n<!-- PageBreak -->\n\nREG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndeslAhack)\n\n\n<table>\n<tr>\n<th>Empleado</th>\n<th>Nombre</th>\n<th>Rol</th>\n<th>Sistema</th>\n<th>Alta</th>\n<th>Baja o cambio de función Tipo</th>\n</tr>\n<tr>\n<td>E-1234</td>\n<td>I. Herrera</td>\n<td>Planificador</td>\n<td>XIG</td>\n<td>2021-02-02</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1235</td>\n<td>C. Quintana</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2023-07-14</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1236</td>\n<td>G. Lorenzo</td>\n<td>Operador</td>\n<td>MPS</td>\n<td>2026-02-06</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1237</td>\n<td>A. Rubio</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2025-04-15</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1238</td>\n<td>F. Lozano</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2021-07-24</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1239</td>\n<td>B. Quintana</td>\n<td>Operador</td>\n<td>SUS</td>\n<td>2021-07-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1240</td>\n<td>P. Jaén</td>\n<td>Planificador</td>\n<td>SLM</td>\n<td>2023-02-07</td>\n<td>2026-07-09 19:20 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1241</td>\n<td>S. Blanco</td>\n<td>Operador</td>\n<td>OPC</td>\n<td>2021-10-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1242</td>\n<td>D. Bermejo</td>\n<td>Analista</td>\n<td>RMG</td>\n<td>2025-10-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1243</td>\n<td>B. Rubio</td>\n<td>Planificador</td>\n<td>SLM</td>\n<td>2021-06-07</td>\n<td>2026-04-15 13:20 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1244</td>\n<td>G. Gil</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2023-12-04</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1245</td>\n<td>R. Fuentes</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2025-12-18</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1246</td>\n<td>E. Otero</td>\n<td>Administrador</td>\n<td>SUS</td>\n<td>2024-05-31</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1247</td>\n<td>A. Hidalgo</td>\n<td>Planificador</td>\n<td>IAM</td>\n<td>2022-10-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1248</td>\n<td>T. Gallego</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2025-09-08</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1249</td>\n<td>F. Díez</td>\n<td>Planificador</td>\n<td>RMG</td>\n<td>2025-11-02</td>\n<td>2026-04-27 06:50 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1250</td>\n<td>C. Ibáñez</td>\n<td>Analista</td>\n<td>C2L</td>\n<td>2025-02-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1251</td>\n<td>P. Quintana</td>\n<td>Analista</td>\n<td>SLM</td>\n<td>2023-09-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1252</td>\n<td>D. Campos</td>\n<td>Operador</td>\n<td>TLM</td>\n<td>2023-08-10</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1253</td>\n<td>H. Blanco</td>\n<td>Administrador</td>\n<td>SLM</td>\n<td>2022-07-13</td>\n<td>2026-01-22 23:28 Baja</td>\n</tr>\n<tr>\n<td>E-1254</td>\n<td>E. Rubio</td>\n<td>Mantenimiento</td>\n<td>OPC</td>\n<td>2025-06-25</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1255</td>\n<td>F. Jaén</td>\n<td>Administrador</td>\n<td>RMG</td>\n<td>2024-05-22</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1256</td>\n<td>R. Marín</td>\n<td>Planificador</td>\n<td>SUS</td>\n<td>2021-08-30</td>\n<td>2026-04-30 04:55 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1257</td>\n<td>E. Lorenzo</td>\n<td>Mantenimiento</td>\n<td>RMG</td>\n<td>2021-08-20</td>\n<td>2026-05-06 02:50 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1258</td>\n<td>A. Delgado</td>\n<td>Planificador</td>\n<td>MPS</td>\n<td>2025-11-14</td>\n<td>2026-05-25 12:43 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1259</td>\n<td>C. Esteban</td>\n<td>Mantenimiento</td>\n<td>C2L</td>\n<td>2021-01-29</td>\n<td>2026-01-24 14:33 Baja</td>\n</tr>\n<tr>\n<td>E-1260</td>\n<td>R. Campos</td>\n<td>Operador</td>\n<td>IAM</td>\n<td>2022-11-17</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1261</td>\n<td>P. Izquierdo</td>\n<td>Operador</td>\n<td>RMG</td>\n<td>2023-08-24</td>\n<td>2026-01-24 10:55 Cambio de función</td>\n</tr>\n<tr>\n<td>E-1262</td>\n<td>O. Esteban</td>\n<td>Operador</td>\n<td>MDR</td>\n<td>2022-06-19</td>\n<td>— —</td>\n</tr>\n<tr>\n<td>E-1263</td>\n<td>O. Vega</td>\n<td>Analista</td>\n<td>OPC</td>\n<td>2021-09-03</td>\n<td>— —</td>\n</tr>\n</table>\n\n\n<!-- PageNumber=\"Página 10 de 11\" -->\n<!-- PageBreak -->\n\n<!-- PageHeader=\"REG-PER-2026 v1.0 - DOCUMENTO SINTÉTICO (IndesIAhack)\" -->\n\n\n### 3. Resumen\n\n\n<table>\n<caption>Tabla 2. Resumen de la plantilla.</caption>\n<tr>\n<th>Concepto</th>\n<th>Número</th>\n</tr>\n<tr>\n<td>Personas registradas</td>\n<td>264</td>\n</tr>\n<tr>\n<td>Bajas y cambios de función en 2026</td>\n<td>50</td>\n</tr>\n<tr>\n<td>Personas activas en la fecha de corte</td>\n<td>214</td>\n</tr>\n</table>\n\n\nFin del documento REG-PER-2026 v1.0.\n\n<!-- PageNumber=\"Página 11 de 11\" -->\n",
+  "sections": [
+    {
+      "ref": "§1",
+      "title": "Objeto",
+      "level": 1,
+      "page": 1,
+      "text": "Este documento es el registro maestro del personal con acceso a los sistemas del ISMS, mantenido por Recursos Humanos. Es la fuente de referencia de altas, bajas y cambios de función. Fecha de corte: 2026-09-30.\nLos registros de cuentas (REG-ACC-2026), de formación (REG-FOR-2026) y de claves (REG-KEY-2026) identifican a las personas por el código de empleado de este registro.",
+      "clausulas": []
+    },
+    {
+      "ref": "§2",
+      "title": "Registro",
+      "level": 1,
+      "page": 2,
+      "text": "REG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)\nREG-PER-2026 v1.0 — DOCUMENTO SINTÉTICO (IndesIAhack)",
+      "clausulas": []
+    },
+    {
+      "ref": "§3",
+      "title": "Resumen",
+      "level": 1,
+      "page": 11,
+      "text": "Fin del documento REG-PER-2026 v1.0.",
+      "clausulas": []
+    }
+  ],
+  "requirements": [],
+  "tables": [
+    {
+      "table_ref": "Portada",
+      "numbered": false,
+      "kind": "portada",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6194,
+        "y0": 1.5203,
+        "x1": 11.0808,
+        "y1": 2.9129
+      },
+      "regions": [],
+      "columns": [
+        "col1",
+        "col2"
+      ],
+      "rows": [
+        {
+          "col1": "Documento",
+          "col2": "REG-PER-2026"
+        },
+        {
+          "col1": "Versión",
+          "col2": "1.0"
+        },
+        {
+          "col1": "Clasificación",
+          "col2": "UNCLASSIFIED — DOCUMENTO SINTÉTICO (uso IndesIAhack)"
+        },
+        {
+          "col1": "Organización",
+          "col2": "NIMBUS Aerospace (ficticia) — operador de sistemas no tripulados"
+        },
+        {
+          "col1": "Tipo de documento",
+          "col2": "Registro operativo (fuente de referencia de personal)"
+        },
+        {
+          "col1": "Marco normativo",
+          "col2": "Reglamento (UE) 2023/203, Part-IS.I.OR.240 / .245"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Historial",
+      "numbered": false,
+      "kind": "historial",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6248,
+        "y0": 4.1684,
+        "x1": 11.0734,
+        "y1": 4.8844
+      },
+      "regions": [],
+      "columns": [
+        "Versión",
+        "Fecha",
+        "Autor",
+        "Cambios"
+      ],
+      "rows": [
+        {
+          "Versión": "0.9",
+          "Fecha": "2026-07-01",
+          "Autor": "N. Beltrán",
+          "Cambios": "Borrador inicial"
+        },
+        {
+          "Versión": "1.0",
+          "Fecha": "2026-10-12",
+          "Autor": "P. Domingo",
+          "Cambios": "Primera emisión aprobada"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Aprobaciones",
+      "numbered": false,
+      "kind": "aprobaciones",
+      "section_ref": null,
+      "caption": "",
+      "pages": [
+        1
+      ],
+      "bbox": {
+        "page": 1,
+        "x0": 0.6198,
+        "y0": 5.4023,
+        "x1": 11.0899,
+        "y1": 6.3534
+      },
+      "regions": [],
+      "columns": [
+        "Rol",
+        "Nombre",
+        "Fecha"
+      ],
+      "rows": [
+        {
+          "Rol": "Elaborado",
+          "Nombre": "P. Domingo",
+          "Fecha": "2026-10-12"
+        },
+        {
+          "Rol": "Revisado",
+          "Nombre": "M. Arroyo (RSI)",
+          "Fecha": "2026-10-15"
+        },
+        {
+          "Rol": "Aprobado",
+          "Nombre": "E. Pascual (Dirección)",
+          "Fecha": "2026-10-18"
+        }
+      ],
+      "row_ids": [],
+      "row_ubicaciones": [],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {},
+      "typed_rows": []
+    },
+    {
+      "table_ref": "Tabla 1",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§2",
+      "caption": "Tabla 1. Personal con acceso.",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bbox": {
+        "page": 2,
+        "x0": 0.6176,
+        "y0": 1.9492,
+        "x1": 11.0799,
+        "y1": 7.6168
+      },
+      "regions": [],
+      "columns": [
+        "Empleado",
+        "Nombre",
+        "Rol",
+        "Sistema",
+        "Alta",
+        "Baja o cambio de función",
+        "Tipo"
+      ],
+      "rows": [
+        {
+          "Empleado": "E-1000",
+          "Nombre": "M. Arroyo",
+          "Rol": "RSI",
+          "Sistema": "SUS",
+          "Alta": "2025-01-18",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1001",
+          "Nombre": "I. Abad",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2024-07-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1002",
+          "Nombre": "V. Navas",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2024-02-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1003",
+          "Nombre": "L. Luna",
+          "Rol": "Mantenimiento",
+          "Sistema": "OPC",
+          "Alta": "2023-11-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1004",
+          "Nombre": "N. Zamora",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2025-08-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1005",
+          "Nombre": "E. Yáñez",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2024-11-19",
+          "Baja o cambio de función": "2026-07-18 09:48",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1006",
+          "Nombre": "A. Espinosa",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2024-05-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1007",
+          "Nombre": "V. Ibáñez",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2023-10-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1008",
+          "Nombre": "H. Pardo",
+          "Rol": "Analista",
+          "Sistema": "RMG",
+          "Alta": "2023-03-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1009",
+          "Nombre": "G. Espinosa",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2023-09-06",
+          "Baja o cambio de función": "2026-05-23 06:54",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1010",
+          "Nombre": "N. Blanco",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2025-12-29",
+          "Baja o cambio de función": "2026-07-20 22:07",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1011",
+          "Nombre": "N. Herrera",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2023-05-08",
+          "Baja o cambio de función": "2026-06-04 12:00",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1012",
+          "Nombre": "G. Pardo",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2022-04-11",
+          "Baja o cambio de función": "2026-05-31 19:40",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1013",
+          "Nombre": "H. Soler",
+          "Rol": "Analista",
+          "Sistema": "XIG",
+          "Alta": "2021-04-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1014",
+          "Nombre": "M. Ibáñez",
+          "Rol": "Administrador",
+          "Sistema": "MPS",
+          "Alta": "2021-06-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1015",
+          "Nombre": "G. Esteban",
+          "Rol": "Administrador",
+          "Sistema": "MDR",
+          "Alta": "2023-04-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1016",
+          "Nombre": "R. Pardo",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2022-06-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1017",
+          "Nombre": "O. Bravo",
+          "Rol": "Mantenimiento",
+          "Sistema": "XIG",
+          "Alta": "2021-12-18",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1018",
+          "Nombre": "H. Sanz",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2024-06-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1019",
+          "Nombre": "V. Sanz",
+          "Rol": "Administrador",
+          "Sistema": "SUS",
+          "Alta": "2025-03-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1020",
+          "Nombre": "A. Esteban",
+          "Rol": "Analista",
+          "Sistema": "IAM",
+          "Alta": "2024-11-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1021",
+          "Nombre": "T. Esteban",
+          "Rol": "Mantenimiento",
+          "Sistema": "IAM",
+          "Alta": "2021-05-22",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1022",
+          "Nombre": "V. Mora",
+          "Rol": "Analista",
+          "Sistema": "C2L",
+          "Alta": "2025-10-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1023",
+          "Nombre": "E. Arias",
+          "Rol": "Planificador",
+          "Sistema": "SUS",
+          "Alta": "2023-08-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1024",
+          "Nombre": "S. Bermejo",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2025-08-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1025",
+          "Nombre": "P. Pardo",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2025-05-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1026",
+          "Nombre": "V. Lozano",
+          "Rol": "Administrador",
+          "Sistema": "OPC",
+          "Alta": "2022-08-20",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1027",
+          "Nombre": "I. Soler",
+          "Rol": "Planificador",
+          "Sistema": "MPS",
+          "Alta": "2021-03-11",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1028",
+          "Nombre": "S. Luna",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2025-05-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1029",
+          "Nombre": "J. Marín",
+          "Rol": "Administrador",
+          "Sistema": "IAM",
+          "Alta": "2021-03-25",
+          "Baja o cambio de función": "2026-08-10 13:04",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1030",
+          "Nombre": "J. Otero",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2021-04-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1031",
+          "Nombre": "H. Campos",
+          "Rol": "Administrador",
+          "Sistema": "C2L",
+          "Alta": "2024-04-24",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1032",
+          "Nombre": "C. Guerrero",
+          "Rol": "Planificador",
+          "Sistema": "SLM",
+          "Alta": "2024-05-07",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1033",
+          "Nombre": "J. Franco",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2024-01-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1034",
+          "Nombre": "T. Urbano",
+          "Rol": "Planificador",
+          "Sistema": "MPS",
+          "Alta": "2026-01-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1035",
+          "Nombre": "C. Jaén",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2024-08-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1036",
+          "Nombre": "G. Vega",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2025-08-20",
+          "Baja o cambio de función": "2026-07-04 16:22",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1037",
+          "Nombre": "G. Franco",
+          "Rol": "Operador",
+          "Sistema": "RMG",
+          "Alta": "2022-09-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1038",
+          "Nombre": "L. Sanz",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2024-06-11",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1039",
+          "Nombre": "V. Abad",
+          "Rol": "Planificador",
+          "Sistema": "C2L",
+          "Alta": "2025-03-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1040",
+          "Nombre": "O. Flores",
+          "Rol": "Operador",
+          "Sistema": "RMG",
+          "Alta": "2023-10-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1041",
+          "Nombre": "N. Bermejo",
+          "Rol": "Mantenimiento",
+          "Sistema": "C2L",
+          "Alta": "2024-01-22",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1042",
+          "Nombre": "H. Quintana",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2021-11-28",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1043",
+          "Nombre": "A. Herrera",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2024-03-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1044",
+          "Nombre": "G. Urbano",
+          "Rol": "Analista",
+          "Sistema": "IAM",
+          "Alta": "2023-05-14",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1045",
+          "Nombre": "M. Jaén",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2022-06-01",
+          "Baja o cambio de función": "2026-06-12 21:55",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1046",
+          "Nombre": "R. Trujillo",
+          "Rol": "Planificador",
+          "Sistema": "MDR",
+          "Alta": "2024-05-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1047",
+          "Nombre": "M. Sanz",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2022-01-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1048",
+          "Nombre": "I. Lozano",
+          "Rol": "Planificador",
+          "Sistema": "IAM",
+          "Alta": "2021-09-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1049",
+          "Nombre": "T. Tapia",
+          "Rol": "Administrador",
+          "Sistema": "OPC",
+          "Alta": "2023-09-16",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1050",
+          "Nombre": "A. Ibáñez",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2022-05-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1051",
+          "Nombre": "E. Lozano",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2023-12-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1052",
+          "Nombre": "P. Yáñez",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2022-06-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1053",
+          "Nombre": "D. Ortega",
+          "Rol": "Analista",
+          "Sistema": "XIG",
+          "Alta": "2022-10-20",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1054",
+          "Nombre": "P. Gallego",
+          "Rol": "Administrador",
+          "Sistema": "TLM",
+          "Alta": "2021-07-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1055",
+          "Nombre": "D. Sanz",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2025-04-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1056",
+          "Nombre": "L. Zamora",
+          "Rol": "Planificador",
+          "Sistema": "XIG",
+          "Alta": "2021-05-02",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1057",
+          "Nombre": "D. Vega",
+          "Rol": "Administrador",
+          "Sistema": "IAM",
+          "Alta": "2022-01-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1058",
+          "Nombre": "P. Luna",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2025-09-08",
+          "Baja o cambio de función": "2026-08-01 08:29",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1059",
+          "Nombre": "D. Arias",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2025-09-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1060",
+          "Nombre": "B. Aguirre",
+          "Rol": "Analista",
+          "Sistema": "SLM",
+          "Alta": "2024-03-02",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1061",
+          "Nombre": "O. Pardo",
+          "Rol": "Administrador",
+          "Sistema": "XIG",
+          "Alta": "2023-02-03",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1062",
+          "Nombre": "C. Gil",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2023-08-05",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1063",
+          "Nombre": "B. Ramos",
+          "Rol": "Administrador",
+          "Sistema": "SUS",
+          "Alta": "2024-12-28",
+          "Baja o cambio de función": "2026-07-25 17:57",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1064",
+          "Nombre": "O. Jaén",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2021-03-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1065",
+          "Nombre": "O. Quintana",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2022-05-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1066",
+          "Nombre": "S. Ibáñez",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2026-02-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1067",
+          "Nombre": "G. Flores",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2025-11-16",
+          "Baja o cambio de función": "2026-01-30 14:14",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1068",
+          "Nombre": "E. Bravo",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2025-11-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1069",
+          "Nombre": "P. Sanz",
+          "Rol": "Planificador",
+          "Sistema": "XIG",
+          "Alta": "2025-11-30",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1070",
+          "Nombre": "R. Urbano",
+          "Rol": "Administrador",
+          "Sistema": "XIG",
+          "Alta": "2023-10-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1071",
+          "Nombre": "F. Delgado",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2022-05-05",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1072",
+          "Nombre": "A. Urbano",
+          "Rol": "Planificador",
+          "Sistema": "MPS",
+          "Alta": "2024-09-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1073",
+          "Nombre": "E. Urbano",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2022-05-31",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1074",
+          "Nombre": "F. Arias",
+          "Rol": "Mantenimiento",
+          "Sistema": "C2L",
+          "Alta": "2025-11-18",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1075",
+          "Nombre": "S. Campos",
+          "Rol": "Administrador",
+          "Sistema": "OPC",
+          "Alta": "2025-02-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1076",
+          "Nombre": "S. Pardo",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2024-05-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1077",
+          "Nombre": "D. Trujillo",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2021-11-06",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1078",
+          "Nombre": "D. Gil",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2023-04-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1079",
+          "Nombre": "D. Díez",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2025-10-30",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1080",
+          "Nombre": "H. Nieto",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2023-05-02",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1081",
+          "Nombre": "E. Franco",
+          "Rol": "Planificador",
+          "Sistema": "MDR",
+          "Alta": "2021-11-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1082",
+          "Nombre": "P. Campos",
+          "Rol": "Planificador",
+          "Sistema": "RMG",
+          "Alta": "2023-04-30",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1083",
+          "Nombre": "B. Pardo",
+          "Rol": "Mantenimiento",
+          "Sistema": "XIG",
+          "Alta": "2025-11-05",
+          "Baja o cambio de función": "2026-09-09 19:00",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1084",
+          "Nombre": "R. Calvo",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2023-06-30",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1085",
+          "Nombre": "D. Franco",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2025-03-01",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1086",
+          "Nombre": "V. Duran",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2022-06-16",
+          "Baja o cambio de función": "2026-05-13 02:23",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1087",
+          "Nombre": "A. Abad",
+          "Rol": "Planificador",
+          "Sistema": "XIG",
+          "Alta": "2021-09-26",
+          "Baja o cambio de función": "2026-05-21 09:14",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1088",
+          "Nombre": "V. Blanco",
+          "Rol": "Planificador",
+          "Sistema": "RMG",
+          "Alta": "2021-06-16",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1089",
+          "Nombre": "G. Ortega",
+          "Rol": "Planificador",
+          "Sistema": "RMG",
+          "Alta": "2026-01-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1090",
+          "Nombre": "J. Ortega",
+          "Rol": "Analista",
+          "Sistema": "IAM",
+          "Alta": "2023-06-01",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1091",
+          "Nombre": "H. Gil",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2025-06-23",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1092",
+          "Nombre": "R. Cano",
+          "Rol": "Planificador",
+          "Sistema": "RMG",
+          "Alta": "2022-07-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1093",
+          "Nombre": "N. Bravo",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2021-03-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1094",
+          "Nombre": "T. Arias",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2023-12-16",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1095",
+          "Nombre": "A. Prieto",
+          "Rol": "Administrador",
+          "Sistema": "OPC",
+          "Alta": "2021-09-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1096",
+          "Nombre": "D. Luna",
+          "Rol": "Planificador",
+          "Sistema": "OPC",
+          "Alta": "2023-12-28",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1097",
+          "Nombre": "A. Navas",
+          "Rol": "Planificador",
+          "Sistema": "OPC",
+          "Alta": "2022-10-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1098",
+          "Nombre": "I. Jaén",
+          "Rol": "Mantenimiento",
+          "Sistema": "OPC",
+          "Alta": "2021-12-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1099",
+          "Nombre": "C. Rubio",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2023-09-27",
+          "Baja o cambio de función": "2026-03-23 06:29",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1100",
+          "Nombre": "O. Navas",
+          "Rol": "Mantenimiento",
+          "Sistema": "C2L",
+          "Alta": "2022-02-02",
+          "Baja o cambio de función": "2026-07-09 23:42",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1101",
+          "Nombre": "H. Vega",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2025-09-05",
+          "Baja o cambio de función": "2026-08-25 13:06",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1102",
+          "Nombre": "M. Blanco",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2024-07-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1103",
+          "Nombre": "S. Rubio",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2023-01-05",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1104",
+          "Nombre": "P. Guerrero",
+          "Rol": "Mantenimiento",
+          "Sistema": "SUS",
+          "Alta": "2022-12-14",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1105",
+          "Nombre": "E. Aguirre",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2024-08-01",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1106",
+          "Nombre": "O. Fuentes",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2021-05-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1107",
+          "Nombre": "V. Valle",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2024-01-23",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1108",
+          "Nombre": "H. Espinosa",
+          "Rol": "Analista",
+          "Sistema": "C2L",
+          "Alta": "2024-12-22",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1109",
+          "Nombre": "D. Soler",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2025-08-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1110",
+          "Nombre": "B. Abad",
+          "Rol": "Analista",
+          "Sistema": "IAM",
+          "Alta": "2024-12-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1111",
+          "Nombre": "L. Soler",
+          "Rol": "Planificador",
+          "Sistema": "MPS",
+          "Alta": "2021-09-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1112",
+          "Nombre": "J. Pardo",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2024-10-31",
+          "Baja o cambio de función": "2026-04-25 22:41",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1113",
+          "Nombre": "T. Quintana",
+          "Rol": "Planificador",
+          "Sistema": "MDR",
+          "Alta": "2024-04-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1114",
+          "Nombre": "E. Díez",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2025-03-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1115",
+          "Nombre": "T. Cano",
+          "Rol": "Administrador",
+          "Sistema": "IAM",
+          "Alta": "2021-03-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1116",
+          "Nombre": "M. Abad",
+          "Rol": "Mantenimiento",
+          "Sistema": "MDR",
+          "Alta": "2024-06-01",
+          "Baja o cambio de función": "2026-01-11 09:36",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1117",
+          "Nombre": "O. Calvo",
+          "Rol": "Administrador",
+          "Sistema": "OPC",
+          "Alta": "2023-02-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1118",
+          "Nombre": "F. Duran",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2023-05-05",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1119",
+          "Nombre": "B. Sanz",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2025-12-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1120",
+          "Nombre": "C. Valle",
+          "Rol": "Administrador",
+          "Sistema": "TLM",
+          "Alta": "2024-09-22",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1121",
+          "Nombre": "N. Flores",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2025-11-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1122",
+          "Nombre": "V. Esteban",
+          "Rol": "Administrador",
+          "Sistema": "MPS",
+          "Alta": "2023-09-24",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1123",
+          "Nombre": "D. Cano",
+          "Rol": "Mantenimiento",
+          "Sistema": "SLM",
+          "Alta": "2023-07-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1124",
+          "Nombre": "L. Mora",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2023-05-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1125",
+          "Nombre": "J. Ibáñez",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2025-05-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1126",
+          "Nombre": "L. Campos",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2022-06-05",
+          "Baja o cambio de función": "2026-08-25 15:43",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1127",
+          "Nombre": "C. Izquierdo",
+          "Rol": "Analista",
+          "Sistema": "SUS",
+          "Alta": "2023-01-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1128",
+          "Nombre": "R. Arias",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2023-11-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1129",
+          "Nombre": "C. Cano",
+          "Rol": "Planificador",
+          "Sistema": "MDR",
+          "Alta": "2022-03-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1130",
+          "Nombre": "T. Bravo",
+          "Rol": "Administrador",
+          "Sistema": "XIG",
+          "Alta": "2024-02-26",
+          "Baja o cambio de función": "2026-05-30 21:55",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1131",
+          "Nombre": "M. Prieto",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2024-11-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1132",
+          "Nombre": "E. Espinosa",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2025-01-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1133",
+          "Nombre": "P. Nieto",
+          "Rol": "Mantenimiento",
+          "Sistema": "MPS",
+          "Alta": "2023-11-07",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1134",
+          "Nombre": "B. Valle",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2021-07-11",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1135",
+          "Nombre": "P. Díez",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2023-04-30",
+          "Baja o cambio de función": "2026-03-12 11:57",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1136",
+          "Nombre": "C. Zamora",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2025-11-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1137",
+          "Nombre": "O. Izquierdo",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2025-08-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1138",
+          "Nombre": "C. Ramos",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2024-12-23",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1139",
+          "Nombre": "P. Marín",
+          "Rol": "Mantenimiento",
+          "Sistema": "MPS",
+          "Alta": "2022-08-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1140",
+          "Nombre": "G. Calvo",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2023-12-17",
+          "Baja o cambio de función": "2026-08-01 18:55",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1141",
+          "Nombre": "V. Guerrero",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2022-02-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1142",
+          "Nombre": "R. Prieto",
+          "Rol": "Mantenimiento",
+          "Sistema": "MPS",
+          "Alta": "2025-08-02",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1143",
+          "Nombre": "L. Bravo",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2024-11-05",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1144",
+          "Nombre": "P. Esteban",
+          "Rol": "Analista",
+          "Sistema": "C2L",
+          "Alta": "2021-07-05",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1145",
+          "Nombre": "H. Esteban",
+          "Rol": "Mantenimiento",
+          "Sistema": "IAM",
+          "Alta": "2024-09-30",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1146",
+          "Nombre": "E. Marín",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2021-01-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1147",
+          "Nombre": "P. Lorenzo",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2025-02-18",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1148",
+          "Nombre": "P. Navas",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2026-01-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1149",
+          "Nombre": "M. Rubio",
+          "Rol": "Analista",
+          "Sistema": "MPS",
+          "Alta": "2022-01-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1150",
+          "Nombre": "I. Izquierdo",
+          "Rol": "Administrador",
+          "Sistema": "MDR",
+          "Alta": "2025-10-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1151",
+          "Nombre": "O. Soler",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2024-02-11",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1152",
+          "Nombre": "M. Bravo",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2023-03-06",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1153",
+          "Nombre": "E. Ortega",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2024-08-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1154",
+          "Nombre": "H. Calvo",
+          "Rol": "Planificador",
+          "Sistema": "SUS",
+          "Alta": "2022-10-06",
+          "Baja o cambio de función": "2026-03-03 04:43",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1155",
+          "Nombre": "C. Duran",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2021-09-11",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1156",
+          "Nombre": "J. Trujillo",
+          "Rol": "Operador",
+          "Sistema": "RMG",
+          "Alta": "2021-08-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1157",
+          "Nombre": "R. Otero",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2026-02-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1158",
+          "Nombre": "F. Otero",
+          "Rol": "Planificador",
+          "Sistema": "IAM",
+          "Alta": "2023-10-29",
+          "Baja o cambio de función": "2026-04-27 21:01",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1159",
+          "Nombre": "G. Mora",
+          "Rol": "Planificador",
+          "Sistema": "SUS",
+          "Alta": "2022-05-27",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1160",
+          "Nombre": "S. Franco",
+          "Rol": "Administrador",
+          "Sistema": "C2L",
+          "Alta": "2021-11-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1161",
+          "Nombre": "B. Lozano",
+          "Rol": "Analista",
+          "Sistema": "SUS",
+          "Alta": "2022-06-11",
+          "Baja o cambio de función": "2026-08-11 12:50",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1162",
+          "Nombre": "O. Hidalgo",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2024-12-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1163",
+          "Nombre": "M. Hidalgo",
+          "Rol": "Administrador",
+          "Sistema": "MDR",
+          "Alta": "2022-09-06",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1164",
+          "Nombre": "M. Guerrero",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2024-05-22",
+          "Baja o cambio de función": "2026-05-11 07:33",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1165",
+          "Nombre": "H. Cano",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2021-05-07",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1166",
+          "Nombre": "D. Herrera",
+          "Rol": "Planificador",
+          "Sistema": "SUS",
+          "Alta": "2025-05-24",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1167",
+          "Nombre": "J. Tapia",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2025-10-30",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1168",
+          "Nombre": "E. Quintana",
+          "Rol": "Planificador",
+          "Sistema": "TLM",
+          "Alta": "2022-04-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1169",
+          "Nombre": "T. Valle",
+          "Rol": "Analista",
+          "Sistema": "SUS",
+          "Alta": "2024-12-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1170",
+          "Nombre": "T. Jaén",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2024-05-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1171",
+          "Nombre": "H. Rubio",
+          "Rol": "Analista",
+          "Sistema": "MDR",
+          "Alta": "2025-05-24",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1172",
+          "Nombre": "J. Cano",
+          "Rol": "Analista",
+          "Sistema": "C2L",
+          "Alta": "2022-11-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1173",
+          "Nombre": "P. Fuentes",
+          "Rol": "Analista",
+          "Sistema": "RMG",
+          "Alta": "2026-01-14",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1174",
+          "Nombre": "P. Herrera",
+          "Rol": "Administrador",
+          "Sistema": "TLM",
+          "Alta": "2021-11-22",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1175",
+          "Nombre": "E. Delgado",
+          "Rol": "Administrador",
+          "Sistema": "TLM",
+          "Alta": "2021-12-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1176",
+          "Nombre": "H. Arias",
+          "Rol": "Operador",
+          "Sistema": "SLM",
+          "Alta": "2023-12-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1177",
+          "Nombre": "N. Ortega",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2022-09-21",
+          "Baja o cambio de función": "2026-08-20 08:06",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1178",
+          "Nombre": "I. Luna",
+          "Rol": "Mantenimiento",
+          "Sistema": "RMG",
+          "Alta": "2023-04-13",
+          "Baja o cambio de función": "2026-03-11 18:56",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1179",
+          "Nombre": "N. Fuentes",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2024-08-01",
+          "Baja o cambio de función": "2026-02-26 09:45",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1180",
+          "Nombre": "T. Nieto",
+          "Rol": "Administrador",
+          "Sistema": "MDR",
+          "Alta": "2026-02-07",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1181",
+          "Nombre": "P. Valle",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2023-08-14",
+          "Baja o cambio de función": "2026-06-04 05:16",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1182",
+          "Nombre": "V. Luna",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2024-10-31",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1183",
+          "Nombre": "G. Aguirre",
+          "Rol": "Analista",
+          "Sistema": "SLM",
+          "Alta": "2021-04-11",
+          "Baja o cambio de función": "2026-07-19 23:37",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1184",
+          "Nombre": "J. Esteban",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2021-04-09",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1185",
+          "Nombre": "P. Delgado",
+          "Rol": "Operador",
+          "Sistema": "RMG",
+          "Alta": "2024-03-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1186",
+          "Nombre": "V. Campos",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2025-07-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1187",
+          "Nombre": "N. Izquierdo",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2025-08-20",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1188",
+          "Nombre": "B. Cano",
+          "Rol": "Mantenimiento",
+          "Sistema": "XIG",
+          "Alta": "2024-10-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1189",
+          "Nombre": "M. Lozano",
+          "Rol": "Mantenimiento",
+          "Sistema": "C2L",
+          "Alta": "2021-06-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1190",
+          "Nombre": "A. Trujillo",
+          "Rol": "Planificador",
+          "Sistema": "SUS",
+          "Alta": "2024-11-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1191",
+          "Nombre": "O. Sanz",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2025-04-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1192",
+          "Nombre": "E. Gallego",
+          "Rol": "Mantenimiento",
+          "Sistema": "RMG",
+          "Alta": "2022-12-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1193",
+          "Nombre": "N. Trujillo",
+          "Rol": "Planificador",
+          "Sistema": "MPS",
+          "Alta": "2021-05-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1194",
+          "Nombre": "R. Sanz",
+          "Rol": "Administrador",
+          "Sistema": "SUS",
+          "Alta": "2021-03-18",
+          "Baja o cambio de función": "2026-07-30 23:58",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1195",
+          "Nombre": "N. Franco",
+          "Rol": "Analista",
+          "Sistema": "SUS",
+          "Alta": "2025-06-14",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1196",
+          "Nombre": "B. Mora",
+          "Rol": "Mantenimiento",
+          "Sistema": "SUS",
+          "Alta": "2024-01-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1197",
+          "Nombre": "E. Hidalgo",
+          "Rol": "Analista",
+          "Sistema": "SLM",
+          "Alta": "2025-06-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1198",
+          "Nombre": "B. Duran",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2025-02-16",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1199",
+          "Nombre": "V. Fuentes",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2022-04-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1200",
+          "Nombre": "B. Herrera",
+          "Rol": "Administrador",
+          "Sistema": "MDR",
+          "Alta": "2022-12-30",
+          "Baja o cambio de función": "2026-05-04 16:22",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1201",
+          "Nombre": "T. Díez",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2021-05-31",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1202",
+          "Nombre": "M. Quintana",
+          "Rol": "Mantenimiento",
+          "Sistema": "XIG",
+          "Alta": "2023-12-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1203",
+          "Nombre": "N. Vega",
+          "Rol": "Mantenimiento",
+          "Sistema": "XIG",
+          "Alta": "2021-08-28",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1204",
+          "Nombre": "R. Duran",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2023-09-06",
+          "Baja o cambio de función": "2026-06-29 09:45",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1205",
+          "Nombre": "J. Quintana",
+          "Rol": "Analista",
+          "Sistema": "XIG",
+          "Alta": "2021-11-07",
+          "Baja o cambio de función": "2026-02-23 04:16",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1206",
+          "Nombre": "G. Luna",
+          "Rol": "Operador",
+          "Sistema": "XIG",
+          "Alta": "2025-08-23",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1207",
+          "Nombre": "D. Ibáñez",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2021-10-11",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1208",
+          "Nombre": "G. Lozano",
+          "Rol": "Planificador",
+          "Sistema": "C2L",
+          "Alta": "2021-07-21",
+          "Baja o cambio de función": "2026-01-24 16:34",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1209",
+          "Nombre": "V. Espinosa",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2022-01-22",
+          "Baja o cambio de función": "2026-05-05 18:42",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1210",
+          "Nombre": "M. Arias",
+          "Rol": "Mantenimiento",
+          "Sistema": "TLM",
+          "Alta": "2024-02-23",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1211",
+          "Nombre": "I. Blanco",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2021-09-06",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1212",
+          "Nombre": "N. Valle",
+          "Rol": "Analista",
+          "Sistema": "MPS",
+          "Alta": "2023-11-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1213",
+          "Nombre": "H. Aguirre",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2021-11-03",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1214",
+          "Nombre": "V. Delgado",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2025-12-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1215",
+          "Nombre": "G. Bermejo",
+          "Rol": "Mantenimiento",
+          "Sistema": "RMG",
+          "Alta": "2026-01-14",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1216",
+          "Nombre": "H. Lorenzo",
+          "Rol": "Analista",
+          "Sistema": "TLM",
+          "Alta": "2025-02-18",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1217",
+          "Nombre": "V. Vega",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2021-12-06",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1218",
+          "Nombre": "B. Guerrero",
+          "Rol": "Administrador",
+          "Sistema": "C2L",
+          "Alta": "2022-06-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1219",
+          "Nombre": "I. Flores",
+          "Rol": "Operador",
+          "Sistema": "C2L",
+          "Alta": "2022-04-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1220",
+          "Nombre": "D. Fuentes",
+          "Rol": "Analista",
+          "Sistema": "MDR",
+          "Alta": "2021-09-16",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1221",
+          "Nombre": "D. Otero",
+          "Rol": "Administrador",
+          "Sistema": "MPS",
+          "Alta": "2021-08-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1222",
+          "Nombre": "V. Cano",
+          "Rol": "Analista",
+          "Sistema": "C2L",
+          "Alta": "2021-06-23",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1223",
+          "Nombre": "L. Cano",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2022-06-12",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1224",
+          "Nombre": "G. Díez",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2024-10-13",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1225",
+          "Nombre": "S. Trujillo",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2024-01-26",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1226",
+          "Nombre": "T. Trujillo",
+          "Rol": "Mantenimiento",
+          "Sistema": "MPS",
+          "Alta": "2025-01-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1227",
+          "Nombre": "M. Esteban",
+          "Rol": "Analista",
+          "Sistema": "IAM",
+          "Alta": "2024-07-01",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1228",
+          "Nombre": "S. Quintana",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2022-02-14",
+          "Baja o cambio de función": "2026-04-23 08:30",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1229",
+          "Nombre": "F. Zamora",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2023-01-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1230",
+          "Nombre": "T. Rubio",
+          "Rol": "Analista",
+          "Sistema": "XIG",
+          "Alta": "2021-08-29",
+          "Baja o cambio de función": "2026-05-05 23:33",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1231",
+          "Nombre": "B. Calvo",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2021-11-21",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1232",
+          "Nombre": "J. Rubio",
+          "Rol": "Administrador",
+          "Sistema": "TLM",
+          "Alta": "2024-10-29",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1233",
+          "Nombre": "O. Díez",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2021-04-03",
+          "Baja o cambio de función": "2026-05-01 17:37",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1234",
+          "Nombre": "I. Herrera",
+          "Rol": "Planificador",
+          "Sistema": "XIG",
+          "Alta": "2021-02-02",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1235",
+          "Nombre": "C. Quintana",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2023-07-14",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1236",
+          "Nombre": "G. Lorenzo",
+          "Rol": "Operador",
+          "Sistema": "MPS",
+          "Alta": "2026-02-06",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1237",
+          "Nombre": "A. Rubio",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2025-04-15",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1238",
+          "Nombre": "F. Lozano",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2021-07-24",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1239",
+          "Nombre": "B. Quintana",
+          "Rol": "Operador",
+          "Sistema": "SUS",
+          "Alta": "2021-07-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1240",
+          "Nombre": "P. Jaén",
+          "Rol": "Planificador",
+          "Sistema": "SLM",
+          "Alta": "2023-02-07",
+          "Baja o cambio de función": "2026-07-09 19:20",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1241",
+          "Nombre": "S. Blanco",
+          "Rol": "Operador",
+          "Sistema": "OPC",
+          "Alta": "2021-10-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1242",
+          "Nombre": "D. Bermejo",
+          "Rol": "Analista",
+          "Sistema": "RMG",
+          "Alta": "2025-10-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1243",
+          "Nombre": "B. Rubio",
+          "Rol": "Planificador",
+          "Sistema": "SLM",
+          "Alta": "2021-06-07",
+          "Baja o cambio de función": "2026-04-15 13:20",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1244",
+          "Nombre": "G. Gil",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2023-12-04",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1245",
+          "Nombre": "R. Fuentes",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2025-12-18",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1246",
+          "Nombre": "E. Otero",
+          "Rol": "Administrador",
+          "Sistema": "SUS",
+          "Alta": "2024-05-31",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1247",
+          "Nombre": "A. Hidalgo",
+          "Rol": "Planificador",
+          "Sistema": "IAM",
+          "Alta": "2022-10-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1248",
+          "Nombre": "T. Gallego",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2025-09-08",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1249",
+          "Nombre": "F. Díez",
+          "Rol": "Planificador",
+          "Sistema": "RMG",
+          "Alta": "2025-11-02",
+          "Baja o cambio de función": "2026-04-27 06:50",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1250",
+          "Nombre": "C. Ibáñez",
+          "Rol": "Analista",
+          "Sistema": "C2L",
+          "Alta": "2025-02-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1251",
+          "Nombre": "P. Quintana",
+          "Rol": "Analista",
+          "Sistema": "SLM",
+          "Alta": "2023-09-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1252",
+          "Nombre": "D. Campos",
+          "Rol": "Operador",
+          "Sistema": "TLM",
+          "Alta": "2023-08-10",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1253",
+          "Nombre": "H. Blanco",
+          "Rol": "Administrador",
+          "Sistema": "SLM",
+          "Alta": "2022-07-13",
+          "Baja o cambio de función": "2026-01-22 23:28",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1254",
+          "Nombre": "E. Rubio",
+          "Rol": "Mantenimiento",
+          "Sistema": "OPC",
+          "Alta": "2025-06-25",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1255",
+          "Nombre": "F. Jaén",
+          "Rol": "Administrador",
+          "Sistema": "RMG",
+          "Alta": "2024-05-22",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1256",
+          "Nombre": "R. Marín",
+          "Rol": "Planificador",
+          "Sistema": "SUS",
+          "Alta": "2021-08-30",
+          "Baja o cambio de función": "2026-04-30 04:55",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1257",
+          "Nombre": "E. Lorenzo",
+          "Rol": "Mantenimiento",
+          "Sistema": "RMG",
+          "Alta": "2021-08-20",
+          "Baja o cambio de función": "2026-05-06 02:50",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1258",
+          "Nombre": "A. Delgado",
+          "Rol": "Planificador",
+          "Sistema": "MPS",
+          "Alta": "2025-11-14",
+          "Baja o cambio de función": "2026-05-25 12:43",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1259",
+          "Nombre": "C. Esteban",
+          "Rol": "Mantenimiento",
+          "Sistema": "C2L",
+          "Alta": "2021-01-29",
+          "Baja o cambio de función": "2026-01-24 14:33",
+          "Tipo": "Baja"
+        },
+        {
+          "Empleado": "E-1260",
+          "Nombre": "R. Campos",
+          "Rol": "Operador",
+          "Sistema": "IAM",
+          "Alta": "2022-11-17",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1261",
+          "Nombre": "P. Izquierdo",
+          "Rol": "Operador",
+          "Sistema": "RMG",
+          "Alta": "2023-08-24",
+          "Baja o cambio de función": "2026-01-24 10:55",
+          "Tipo": "Cambio de función"
+        },
+        {
+          "Empleado": "E-1262",
+          "Nombre": "O. Esteban",
+          "Rol": "Operador",
+          "Sistema": "MDR",
+          "Alta": "2022-06-19",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        },
+        {
+          "Empleado": "E-1263",
+          "Nombre": "O. Vega",
+          "Rol": "Analista",
+          "Sistema": "OPC",
+          "Alta": "2021-09-03",
+          "Baja o cambio de función": "—",
+          "Tipo": "—"
+        }
+      ],
+      "row_ids": [
+        "E-1000",
+        "E-1001",
+        "E-1002",
+        "E-1003",
+        "E-1004",
+        "E-1005",
+        "E-1006",
+        "E-1007",
+        "E-1008",
+        "E-1009",
+        "E-1010",
+        "E-1011",
+        "E-1012",
+        "E-1013",
+        "E-1014",
+        "E-1015",
+        "E-1016",
+        "E-1017",
+        "E-1018",
+        "E-1019",
+        "E-1020",
+        "E-1021",
+        "E-1022",
+        "E-1023",
+        "E-1024",
+        "E-1025",
+        "E-1026",
+        "E-1027",
+        "E-1028",
+        "E-1029",
+        "E-1030",
+        "E-1031",
+        "E-1032",
+        "E-1033",
+        "E-1034",
+        "E-1035",
+        "E-1036",
+        "E-1037",
+        "E-1038",
+        "E-1039",
+        "E-1040",
+        "E-1041",
+        "E-1042",
+        "E-1043",
+        "E-1044",
+        "E-1045",
+        "E-1046",
+        "E-1047",
+        "E-1048",
+        "E-1049",
+        "E-1050",
+        "E-1051",
+        "E-1052",
+        "E-1053",
+        "E-1054",
+        "E-1055",
+        "E-1056",
+        "E-1057",
+        "E-1058",
+        "E-1059",
+        "E-1060",
+        "E-1061",
+        "E-1062",
+        "E-1063",
+        "E-1064",
+        "E-1065",
+        "E-1066",
+        "E-1067",
+        "E-1068",
+        "E-1069",
+        "E-1070",
+        "E-1071",
+        "E-1072",
+        "E-1073",
+        "E-1074",
+        "E-1075",
+        "E-1076",
+        "E-1077",
+        "E-1078",
+        "E-1079",
+        "E-1080",
+        "E-1081",
+        "E-1082",
+        "E-1083",
+        "E-1084",
+        "E-1085",
+        "E-1086",
+        "E-1087",
+        "E-1088",
+        "E-1089",
+        "E-1090",
+        "E-1091",
+        "E-1092",
+        "E-1093",
+        "E-1094",
+        "E-1095",
+        "E-1096",
+        "E-1097",
+        "E-1098",
+        "E-1099",
+        "E-1100",
+        "E-1101",
+        "E-1102",
+        "E-1103",
+        "E-1104",
+        "E-1105",
+        "E-1106",
+        "E-1107",
+        "E-1108",
+        "E-1109",
+        "E-1110",
+        "E-1111",
+        "E-1112",
+        "E-1113",
+        "E-1114",
+        "E-1115",
+        "E-1116",
+        "E-1117",
+        "E-1118",
+        "E-1119",
+        "E-1120",
+        "E-1121",
+        "E-1122",
+        "E-1123",
+        "E-1124",
+        "E-1125",
+        "E-1126",
+        "E-1127",
+        "E-1128",
+        "E-1129",
+        "E-1130",
+        "E-1131",
+        "E-1132",
+        "E-1133",
+        "E-1134",
+        "E-1135",
+        "E-1136",
+        "E-1137",
+        "E-1138",
+        "E-1139",
+        "E-1140",
+        "E-1141",
+        "E-1142",
+        "E-1143",
+        "E-1144",
+        "E-1145",
+        "E-1146",
+        "E-1147",
+        "E-1148",
+        "E-1149",
+        "E-1150",
+        "E-1151",
+        "E-1152",
+        "E-1153",
+        "E-1154",
+        "E-1155",
+        "E-1156",
+        "E-1157",
+        "E-1158",
+        "E-1159",
+        "E-1160",
+        "E-1161",
+        "E-1162",
+        "E-1163",
+        "E-1164",
+        "E-1165",
+        "E-1166",
+        "E-1167",
+        "E-1168",
+        "E-1169",
+        "E-1170",
+        "E-1171",
+        "E-1172",
+        "E-1173",
+        "E-1174",
+        "E-1175",
+        "E-1176",
+        "E-1177",
+        "E-1178",
+        "E-1179",
+        "E-1180",
+        "E-1181",
+        "E-1182",
+        "E-1183",
+        "E-1184",
+        "E-1185",
+        "E-1186",
+        "E-1187",
+        "E-1188",
+        "E-1189",
+        "E-1190",
+        "E-1191",
+        "E-1192",
+        "E-1193",
+        "E-1194",
+        "E-1195",
+        "E-1196",
+        "E-1197",
+        "E-1198",
+        "E-1199",
+        "E-1200",
+        "E-1201",
+        "E-1202",
+        "E-1203",
+        "E-1204",
+        "E-1205",
+        "E-1206",
+        "E-1207",
+        "E-1208",
+        "E-1209",
+        "E-1210",
+        "E-1211",
+        "E-1212",
+        "E-1213",
+        "E-1214",
+        "E-1215",
+        "E-1216",
+        "E-1217",
+        "E-1218",
+        "E-1219",
+        "E-1220",
+        "E-1221",
+        "E-1222",
+        "E-1223",
+        "E-1224",
+        "E-1225",
+        "E-1226",
+        "E-1227",
+        "E-1228",
+        "E-1229",
+        "E-1230",
+        "E-1231",
+        "E-1232",
+        "E-1233",
+        "E-1234",
+        "E-1235",
+        "E-1236",
+        "E-1237",
+        "E-1238",
+        "E-1239",
+        "E-1240",
+        "E-1241",
+        "E-1242",
+        "E-1243",
+        "E-1244",
+        "E-1245",
+        "E-1246",
+        "E-1247",
+        "E-1248",
+        "E-1249",
+        "E-1250",
+        "E-1251",
+        "E-1252",
+        "E-1253",
+        "E-1254",
+        "E-1255",
+        "E-1256",
+        "E-1257",
+        "E-1258",
+        "E-1259",
+        "E-1260",
+        "E-1261",
+        "E-1262",
+        "E-1263"
+      ],
+      "row_ubicaciones": [
+        "Tabla 1, E-1000",
+        "Tabla 1, E-1001",
+        "Tabla 1, E-1002",
+        "Tabla 1, E-1003",
+        "Tabla 1, E-1004",
+        "Tabla 1, E-1005",
+        "Tabla 1, E-1006",
+        "Tabla 1, E-1007",
+        "Tabla 1, E-1008",
+        "Tabla 1, E-1009",
+        "Tabla 1, E-1010",
+        "Tabla 1, E-1011",
+        "Tabla 1, E-1012",
+        "Tabla 1, E-1013",
+        "Tabla 1, E-1014",
+        "Tabla 1, E-1015",
+        "Tabla 1, E-1016",
+        "Tabla 1, E-1017",
+        "Tabla 1, E-1018",
+        "Tabla 1, E-1019",
+        "Tabla 1, E-1020",
+        "Tabla 1, E-1021",
+        "Tabla 1, E-1022",
+        "Tabla 1, E-1023",
+        "Tabla 1, E-1024",
+        "Tabla 1, E-1025",
+        "Tabla 1, E-1026",
+        "Tabla 1, E-1027",
+        "Tabla 1, E-1028",
+        "Tabla 1, E-1029",
+        "Tabla 1, E-1030",
+        "Tabla 1, E-1031",
+        "Tabla 1, E-1032",
+        "Tabla 1, E-1033",
+        "Tabla 1, E-1034",
+        "Tabla 1, E-1035",
+        "Tabla 1, E-1036",
+        "Tabla 1, E-1037",
+        "Tabla 1, E-1038",
+        "Tabla 1, E-1039",
+        "Tabla 1, E-1040",
+        "Tabla 1, E-1041",
+        "Tabla 1, E-1042",
+        "Tabla 1, E-1043",
+        "Tabla 1, E-1044",
+        "Tabla 1, E-1045",
+        "Tabla 1, E-1046",
+        "Tabla 1, E-1047",
+        "Tabla 1, E-1048",
+        "Tabla 1, E-1049",
+        "Tabla 1, E-1050",
+        "Tabla 1, E-1051",
+        "Tabla 1, E-1052",
+        "Tabla 1, E-1053",
+        "Tabla 1, E-1054",
+        "Tabla 1, E-1055",
+        "Tabla 1, E-1056",
+        "Tabla 1, E-1057",
+        "Tabla 1, E-1058",
+        "Tabla 1, E-1059",
+        "Tabla 1, E-1060",
+        "Tabla 1, E-1061",
+        "Tabla 1, E-1062",
+        "Tabla 1, E-1063",
+        "Tabla 1, E-1064",
+        "Tabla 1, E-1065",
+        "Tabla 1, E-1066",
+        "Tabla 1, E-1067",
+        "Tabla 1, E-1068",
+        "Tabla 1, E-1069",
+        "Tabla 1, E-1070",
+        "Tabla 1, E-1071",
+        "Tabla 1, E-1072",
+        "Tabla 1, E-1073",
+        "Tabla 1, E-1074",
+        "Tabla 1, E-1075",
+        "Tabla 1, E-1076",
+        "Tabla 1, E-1077",
+        "Tabla 1, E-1078",
+        "Tabla 1, E-1079",
+        "Tabla 1, E-1080",
+        "Tabla 1, E-1081",
+        "Tabla 1, E-1082",
+        "Tabla 1, E-1083",
+        "Tabla 1, E-1084",
+        "Tabla 1, E-1085",
+        "Tabla 1, E-1086",
+        "Tabla 1, E-1087",
+        "Tabla 1, E-1088",
+        "Tabla 1, E-1089",
+        "Tabla 1, E-1090",
+        "Tabla 1, E-1091",
+        "Tabla 1, E-1092",
+        "Tabla 1, E-1093",
+        "Tabla 1, E-1094",
+        "Tabla 1, E-1095",
+        "Tabla 1, E-1096",
+        "Tabla 1, E-1097",
+        "Tabla 1, E-1098",
+        "Tabla 1, E-1099",
+        "Tabla 1, E-1100",
+        "Tabla 1, E-1101",
+        "Tabla 1, E-1102",
+        "Tabla 1, E-1103",
+        "Tabla 1, E-1104",
+        "Tabla 1, E-1105",
+        "Tabla 1, E-1106",
+        "Tabla 1, E-1107",
+        "Tabla 1, E-1108",
+        "Tabla 1, E-1109",
+        "Tabla 1, E-1110",
+        "Tabla 1, E-1111",
+        "Tabla 1, E-1112",
+        "Tabla 1, E-1113",
+        "Tabla 1, E-1114",
+        "Tabla 1, E-1115",
+        "Tabla 1, E-1116",
+        "Tabla 1, E-1117",
+        "Tabla 1, E-1118",
+        "Tabla 1, E-1119",
+        "Tabla 1, E-1120",
+        "Tabla 1, E-1121",
+        "Tabla 1, E-1122",
+        "Tabla 1, E-1123",
+        "Tabla 1, E-1124",
+        "Tabla 1, E-1125",
+        "Tabla 1, E-1126",
+        "Tabla 1, E-1127",
+        "Tabla 1, E-1128",
+        "Tabla 1, E-1129",
+        "Tabla 1, E-1130",
+        "Tabla 1, E-1131",
+        "Tabla 1, E-1132",
+        "Tabla 1, E-1133",
+        "Tabla 1, E-1134",
+        "Tabla 1, E-1135",
+        "Tabla 1, E-1136",
+        "Tabla 1, E-1137",
+        "Tabla 1, E-1138",
+        "Tabla 1, E-1139",
+        "Tabla 1, E-1140",
+        "Tabla 1, E-1141",
+        "Tabla 1, E-1142",
+        "Tabla 1, E-1143",
+        "Tabla 1, E-1144",
+        "Tabla 1, E-1145",
+        "Tabla 1, E-1146",
+        "Tabla 1, E-1147",
+        "Tabla 1, E-1148",
+        "Tabla 1, E-1149",
+        "Tabla 1, E-1150",
+        "Tabla 1, E-1151",
+        "Tabla 1, E-1152",
+        "Tabla 1, E-1153",
+        "Tabla 1, E-1154",
+        "Tabla 1, E-1155",
+        "Tabla 1, E-1156",
+        "Tabla 1, E-1157",
+        "Tabla 1, E-1158",
+        "Tabla 1, E-1159",
+        "Tabla 1, E-1160",
+        "Tabla 1, E-1161",
+        "Tabla 1, E-1162",
+        "Tabla 1, E-1163",
+        "Tabla 1, E-1164",
+        "Tabla 1, E-1165",
+        "Tabla 1, E-1166",
+        "Tabla 1, E-1167",
+        "Tabla 1, E-1168",
+        "Tabla 1, E-1169",
+        "Tabla 1, E-1170",
+        "Tabla 1, E-1171",
+        "Tabla 1, E-1172",
+        "Tabla 1, E-1173",
+        "Tabla 1, E-1174",
+        "Tabla 1, E-1175",
+        "Tabla 1, E-1176",
+        "Tabla 1, E-1177",
+        "Tabla 1, E-1178",
+        "Tabla 1, E-1179",
+        "Tabla 1, E-1180",
+        "Tabla 1, E-1181",
+        "Tabla 1, E-1182",
+        "Tabla 1, E-1183",
+        "Tabla 1, E-1184",
+        "Tabla 1, E-1185",
+        "Tabla 1, E-1186",
+        "Tabla 1, E-1187",
+        "Tabla 1, E-1188",
+        "Tabla 1, E-1189",
+        "Tabla 1, E-1190",
+        "Tabla 1, E-1191",
+        "Tabla 1, E-1192",
+        "Tabla 1, E-1193",
+        "Tabla 1, E-1194",
+        "Tabla 1, E-1195",
+        "Tabla 1, E-1196",
+        "Tabla 1, E-1197",
+        "Tabla 1, E-1198",
+        "Tabla 1, E-1199",
+        "Tabla 1, E-1200",
+        "Tabla 1, E-1201",
+        "Tabla 1, E-1202",
+        "Tabla 1, E-1203",
+        "Tabla 1, E-1204",
+        "Tabla 1, E-1205",
+        "Tabla 1, E-1206",
+        "Tabla 1, E-1207",
+        "Tabla 1, E-1208",
+        "Tabla 1, E-1209",
+        "Tabla 1, E-1210",
+        "Tabla 1, E-1211",
+        "Tabla 1, E-1212",
+        "Tabla 1, E-1213",
+        "Tabla 1, E-1214",
+        "Tabla 1, E-1215",
+        "Tabla 1, E-1216",
+        "Tabla 1, E-1217",
+        "Tabla 1, E-1218",
+        "Tabla 1, E-1219",
+        "Tabla 1, E-1220",
+        "Tabla 1, E-1221",
+        "Tabla 1, E-1222",
+        "Tabla 1, E-1223",
+        "Tabla 1, E-1224",
+        "Tabla 1, E-1225",
+        "Tabla 1, E-1226",
+        "Tabla 1, E-1227",
+        "Tabla 1, E-1228",
+        "Tabla 1, E-1229",
+        "Tabla 1, E-1230",
+        "Tabla 1, E-1231",
+        "Tabla 1, E-1232",
+        "Tabla 1, E-1233",
+        "Tabla 1, E-1234",
+        "Tabla 1, E-1235",
+        "Tabla 1, E-1236",
+        "Tabla 1, E-1237",
+        "Tabla 1, E-1238",
+        "Tabla 1, E-1239",
+        "Tabla 1, E-1240",
+        "Tabla 1, E-1241",
+        "Tabla 1, E-1242",
+        "Tabla 1, E-1243",
+        "Tabla 1, E-1244",
+        "Tabla 1, E-1245",
+        "Tabla 1, E-1246",
+        "Tabla 1, E-1247",
+        "Tabla 1, E-1248",
+        "Tabla 1, E-1249",
+        "Tabla 1, E-1250",
+        "Tabla 1, E-1251",
+        "Tabla 1, E-1252",
+        "Tabla 1, E-1253",
+        "Tabla 1, E-1254",
+        "Tabla 1, E-1255",
+        "Tabla 1, E-1256",
+        "Tabla 1, E-1257",
+        "Tabla 1, E-1258",
+        "Tabla 1, E-1259",
+        "Tabla 1, E-1260",
+        "Tabla 1, E-1261",
+        "Tabla 1, E-1262",
+        "Tabla 1, E-1263"
+      ],
+      "id_column": "Empleado",
+      "merged_from": 9,
+      "row_check": "ok 264/264",
+      "column_types": {
+        "Empleado": "id",
+        "Nombre": "persona",
+        "Rol": "enumerado",
+        "Sistema": "texto",
+        "Alta": "fecha",
+        "Baja o cambio de función": "texto",
+        "Tipo": "enumerado"
+      },
+      "typed_rows": [
+        {
+          "Empleado": "E-1000",
+          "Nombre": "M. Arroyo",
+          "Rol": "rsi",
+          "Alta": "2025-01-18",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1001",
+          "Nombre": "I. Abad",
+          "Rol": "administrador",
+          "Alta": "2024-07-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1002",
+          "Nombre": "V. Navas",
+          "Rol": "operador",
+          "Alta": "2024-02-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1003",
+          "Nombre": "L. Luna",
+          "Rol": "mantenimiento",
+          "Alta": "2023-11-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1004",
+          "Nombre": "N. Zamora",
+          "Rol": "operador",
+          "Alta": "2025-08-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1005",
+          "Nombre": "E. Yáñez",
+          "Rol": "analista",
+          "Alta": "2024-11-19",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1006",
+          "Nombre": "A. Espinosa",
+          "Rol": "operador",
+          "Alta": "2024-05-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1007",
+          "Nombre": "V. Ibáñez",
+          "Rol": "operador",
+          "Alta": "2023-10-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1008",
+          "Nombre": "H. Pardo",
+          "Rol": "analista",
+          "Alta": "2023-03-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1009",
+          "Nombre": "G. Espinosa",
+          "Rol": "mantenimiento",
+          "Alta": "2023-09-06",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1010",
+          "Nombre": "N. Blanco",
+          "Rol": "operador",
+          "Alta": "2025-12-29",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1011",
+          "Nombre": "N. Herrera",
+          "Rol": "operador",
+          "Alta": "2023-05-08",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1012",
+          "Nombre": "G. Pardo",
+          "Rol": "administrador",
+          "Alta": "2022-04-11",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1013",
+          "Nombre": "H. Soler",
+          "Rol": "analista",
+          "Alta": "2021-04-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1014",
+          "Nombre": "M. Ibáñez",
+          "Rol": "administrador",
+          "Alta": "2021-06-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1015",
+          "Nombre": "G. Esteban",
+          "Rol": "administrador",
+          "Alta": "2023-04-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1016",
+          "Nombre": "R. Pardo",
+          "Rol": "analista",
+          "Alta": "2022-06-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1017",
+          "Nombre": "O. Bravo",
+          "Rol": "mantenimiento",
+          "Alta": "2021-12-18",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1018",
+          "Nombre": "H. Sanz",
+          "Rol": "operador",
+          "Alta": "2024-06-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1019",
+          "Nombre": "V. Sanz",
+          "Rol": "administrador",
+          "Alta": "2025-03-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1020",
+          "Nombre": "A. Esteban",
+          "Rol": "analista",
+          "Alta": "2024-11-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1021",
+          "Nombre": "T. Esteban",
+          "Rol": "mantenimiento",
+          "Alta": "2021-05-22",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1022",
+          "Nombre": "V. Mora",
+          "Rol": "analista",
+          "Alta": "2025-10-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1023",
+          "Nombre": "E. Arias",
+          "Rol": "planificador",
+          "Alta": "2023-08-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1024",
+          "Nombre": "S. Bermejo",
+          "Rol": "operador",
+          "Alta": "2025-08-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1025",
+          "Nombre": "P. Pardo",
+          "Rol": "operador",
+          "Alta": "2025-05-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1026",
+          "Nombre": "V. Lozano",
+          "Rol": "administrador",
+          "Alta": "2022-08-20",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1027",
+          "Nombre": "I. Soler",
+          "Rol": "planificador",
+          "Alta": "2021-03-11",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1028",
+          "Nombre": "S. Luna",
+          "Rol": "operador",
+          "Alta": "2025-05-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1029",
+          "Nombre": "J. Marín",
+          "Rol": "administrador",
+          "Alta": "2021-03-25",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1030",
+          "Nombre": "J. Otero",
+          "Rol": "operador",
+          "Alta": "2021-04-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1031",
+          "Nombre": "H. Campos",
+          "Rol": "administrador",
+          "Alta": "2024-04-24",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1032",
+          "Nombre": "C. Guerrero",
+          "Rol": "planificador",
+          "Alta": "2024-05-07",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1033",
+          "Nombre": "J. Franco",
+          "Rol": "planificador",
+          "Alta": "2024-01-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1034",
+          "Nombre": "T. Urbano",
+          "Rol": "planificador",
+          "Alta": "2026-01-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1035",
+          "Nombre": "C. Jaén",
+          "Rol": "operador",
+          "Alta": "2024-08-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1036",
+          "Nombre": "G. Vega",
+          "Rol": "mantenimiento",
+          "Alta": "2025-08-20",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1037",
+          "Nombre": "G. Franco",
+          "Rol": "operador",
+          "Alta": "2022-09-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1038",
+          "Nombre": "L. Sanz",
+          "Rol": "administrador",
+          "Alta": "2024-06-11",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1039",
+          "Nombre": "V. Abad",
+          "Rol": "planificador",
+          "Alta": "2025-03-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1040",
+          "Nombre": "O. Flores",
+          "Rol": "operador",
+          "Alta": "2023-10-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1041",
+          "Nombre": "N. Bermejo",
+          "Rol": "mantenimiento",
+          "Alta": "2024-01-22",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1042",
+          "Nombre": "H. Quintana",
+          "Rol": "mantenimiento",
+          "Alta": "2021-11-28",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1043",
+          "Nombre": "A. Herrera",
+          "Rol": "operador",
+          "Alta": "2024-03-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1044",
+          "Nombre": "G. Urbano",
+          "Rol": "analista",
+          "Alta": "2023-05-14",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1045",
+          "Nombre": "M. Jaén",
+          "Rol": "operador",
+          "Alta": "2022-06-01",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1046",
+          "Nombre": "R. Trujillo",
+          "Rol": "planificador",
+          "Alta": "2024-05-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1047",
+          "Nombre": "M. Sanz",
+          "Rol": "operador",
+          "Alta": "2022-01-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1048",
+          "Nombre": "I. Lozano",
+          "Rol": "planificador",
+          "Alta": "2021-09-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1049",
+          "Nombre": "T. Tapia",
+          "Rol": "administrador",
+          "Alta": "2023-09-16",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1050",
+          "Nombre": "A. Ibáñez",
+          "Rol": "operador",
+          "Alta": "2022-05-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1051",
+          "Nombre": "E. Lozano",
+          "Rol": "analista",
+          "Alta": "2023-12-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1052",
+          "Nombre": "P. Yáñez",
+          "Rol": "administrador",
+          "Alta": "2022-06-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1053",
+          "Nombre": "D. Ortega",
+          "Rol": "analista",
+          "Alta": "2022-10-20",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1054",
+          "Nombre": "P. Gallego",
+          "Rol": "administrador",
+          "Alta": "2021-07-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1055",
+          "Nombre": "D. Sanz",
+          "Rol": "operador",
+          "Alta": "2025-04-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1056",
+          "Nombre": "L. Zamora",
+          "Rol": "planificador",
+          "Alta": "2021-05-02",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1057",
+          "Nombre": "D. Vega",
+          "Rol": "administrador",
+          "Alta": "2022-01-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1058",
+          "Nombre": "P. Luna",
+          "Rol": "administrador",
+          "Alta": "2025-09-08",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1059",
+          "Nombre": "D. Arias",
+          "Rol": "operador",
+          "Alta": "2025-09-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1060",
+          "Nombre": "B. Aguirre",
+          "Rol": "analista",
+          "Alta": "2024-03-02",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1061",
+          "Nombre": "O. Pardo",
+          "Rol": "administrador",
+          "Alta": "2023-02-03",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1062",
+          "Nombre": "C. Gil",
+          "Rol": "operador",
+          "Alta": "2023-08-05",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1063",
+          "Nombre": "B. Ramos",
+          "Rol": "administrador",
+          "Alta": "2024-12-28",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1064",
+          "Nombre": "O. Jaén",
+          "Rol": "mantenimiento",
+          "Alta": "2021-03-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1065",
+          "Nombre": "O. Quintana",
+          "Rol": "operador",
+          "Alta": "2022-05-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1066",
+          "Nombre": "S. Ibáñez",
+          "Rol": "operador",
+          "Alta": "2026-02-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1067",
+          "Nombre": "G. Flores",
+          "Rol": "planificador",
+          "Alta": "2025-11-16",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1068",
+          "Nombre": "E. Bravo",
+          "Rol": "planificador",
+          "Alta": "2025-11-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1069",
+          "Nombre": "P. Sanz",
+          "Rol": "planificador",
+          "Alta": "2025-11-30",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1070",
+          "Nombre": "R. Urbano",
+          "Rol": "administrador",
+          "Alta": "2023-10-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1071",
+          "Nombre": "F. Delgado",
+          "Rol": "operador",
+          "Alta": "2022-05-05",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1072",
+          "Nombre": "A. Urbano",
+          "Rol": "planificador",
+          "Alta": "2024-09-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1073",
+          "Nombre": "E. Urbano",
+          "Rol": "operador",
+          "Alta": "2022-05-31",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1074",
+          "Nombre": "F. Arias",
+          "Rol": "mantenimiento",
+          "Alta": "2025-11-18",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1075",
+          "Nombre": "S. Campos",
+          "Rol": "administrador",
+          "Alta": "2025-02-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1076",
+          "Nombre": "S. Pardo",
+          "Rol": "analista",
+          "Alta": "2024-05-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1077",
+          "Nombre": "D. Trujillo",
+          "Rol": "operador",
+          "Alta": "2021-11-06",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1078",
+          "Nombre": "D. Gil",
+          "Rol": "operador",
+          "Alta": "2023-04-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1079",
+          "Nombre": "D. Díez",
+          "Rol": "planificador",
+          "Alta": "2025-10-30",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1080",
+          "Nombre": "H. Nieto",
+          "Rol": "administrador",
+          "Alta": "2023-05-02",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1081",
+          "Nombre": "E. Franco",
+          "Rol": "planificador",
+          "Alta": "2021-11-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1082",
+          "Nombre": "P. Campos",
+          "Rol": "planificador",
+          "Alta": "2023-04-30",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1083",
+          "Nombre": "B. Pardo",
+          "Rol": "mantenimiento",
+          "Alta": "2025-11-05",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1084",
+          "Nombre": "R. Calvo",
+          "Rol": "operador",
+          "Alta": "2023-06-30",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1085",
+          "Nombre": "D. Franco",
+          "Rol": "operador",
+          "Alta": "2025-03-01",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1086",
+          "Nombre": "V. Duran",
+          "Rol": "operador",
+          "Alta": "2022-06-16",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1087",
+          "Nombre": "A. Abad",
+          "Rol": "planificador",
+          "Alta": "2021-09-26",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1088",
+          "Nombre": "V. Blanco",
+          "Rol": "planificador",
+          "Alta": "2021-06-16",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1089",
+          "Nombre": "G. Ortega",
+          "Rol": "planificador",
+          "Alta": "2026-01-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1090",
+          "Nombre": "J. Ortega",
+          "Rol": "analista",
+          "Alta": "2023-06-01",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1091",
+          "Nombre": "H. Gil",
+          "Rol": "operador",
+          "Alta": "2025-06-23",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1092",
+          "Nombre": "R. Cano",
+          "Rol": "planificador",
+          "Alta": "2022-07-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1093",
+          "Nombre": "N. Bravo",
+          "Rol": "operador",
+          "Alta": "2021-03-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1094",
+          "Nombre": "T. Arias",
+          "Rol": "analista",
+          "Alta": "2023-12-16",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1095",
+          "Nombre": "A. Prieto",
+          "Rol": "administrador",
+          "Alta": "2021-09-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1096",
+          "Nombre": "D. Luna",
+          "Rol": "planificador",
+          "Alta": "2023-12-28",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1097",
+          "Nombre": "A. Navas",
+          "Rol": "planificador",
+          "Alta": "2022-10-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1098",
+          "Nombre": "I. Jaén",
+          "Rol": "mantenimiento",
+          "Alta": "2021-12-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1099",
+          "Nombre": "C. Rubio",
+          "Rol": "mantenimiento",
+          "Alta": "2023-09-27",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1100",
+          "Nombre": "O. Navas",
+          "Rol": "mantenimiento",
+          "Alta": "2022-02-02",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1101",
+          "Nombre": "H. Vega",
+          "Rol": "mantenimiento",
+          "Alta": "2025-09-05",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1102",
+          "Nombre": "M. Blanco",
+          "Rol": "operador",
+          "Alta": "2024-07-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1103",
+          "Nombre": "S. Rubio",
+          "Rol": "mantenimiento",
+          "Alta": "2023-01-05",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1104",
+          "Nombre": "P. Guerrero",
+          "Rol": "mantenimiento",
+          "Alta": "2022-12-14",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1105",
+          "Nombre": "E. Aguirre",
+          "Rol": "operador",
+          "Alta": "2024-08-01",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1106",
+          "Nombre": "O. Fuentes",
+          "Rol": "operador",
+          "Alta": "2021-05-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1107",
+          "Nombre": "V. Valle",
+          "Rol": "mantenimiento",
+          "Alta": "2024-01-23",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1108",
+          "Nombre": "H. Espinosa",
+          "Rol": "analista",
+          "Alta": "2024-12-22",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1109",
+          "Nombre": "D. Soler",
+          "Rol": "operador",
+          "Alta": "2025-08-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1110",
+          "Nombre": "B. Abad",
+          "Rol": "analista",
+          "Alta": "2024-12-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1111",
+          "Nombre": "L. Soler",
+          "Rol": "planificador",
+          "Alta": "2021-09-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1112",
+          "Nombre": "J. Pardo",
+          "Rol": "operador",
+          "Alta": "2024-10-31",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1113",
+          "Nombre": "T. Quintana",
+          "Rol": "planificador",
+          "Alta": "2024-04-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1114",
+          "Nombre": "E. Díez",
+          "Rol": "mantenimiento",
+          "Alta": "2025-03-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1115",
+          "Nombre": "T. Cano",
+          "Rol": "administrador",
+          "Alta": "2021-03-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1116",
+          "Nombre": "M. Abad",
+          "Rol": "mantenimiento",
+          "Alta": "2024-06-01",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1117",
+          "Nombre": "O. Calvo",
+          "Rol": "administrador",
+          "Alta": "2023-02-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1118",
+          "Nombre": "F. Duran",
+          "Rol": "mantenimiento",
+          "Alta": "2023-05-05",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1119",
+          "Nombre": "B. Sanz",
+          "Rol": "operador",
+          "Alta": "2025-12-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1120",
+          "Nombre": "C. Valle",
+          "Rol": "administrador",
+          "Alta": "2024-09-22",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1121",
+          "Nombre": "N. Flores",
+          "Rol": "operador",
+          "Alta": "2025-11-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1122",
+          "Nombre": "V. Esteban",
+          "Rol": "administrador",
+          "Alta": "2023-09-24",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1123",
+          "Nombre": "D. Cano",
+          "Rol": "mantenimiento",
+          "Alta": "2023-07-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1124",
+          "Nombre": "L. Mora",
+          "Rol": "operador",
+          "Alta": "2023-05-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1125",
+          "Nombre": "J. Ibáñez",
+          "Rol": "operador",
+          "Alta": "2025-05-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1126",
+          "Nombre": "L. Campos",
+          "Rol": "operador",
+          "Alta": "2022-06-05",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1127",
+          "Nombre": "C. Izquierdo",
+          "Rol": "analista",
+          "Alta": "2023-01-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1128",
+          "Nombre": "R. Arias",
+          "Rol": "operador",
+          "Alta": "2023-11-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1129",
+          "Nombre": "C. Cano",
+          "Rol": "planificador",
+          "Alta": "2022-03-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1130",
+          "Nombre": "T. Bravo",
+          "Rol": "administrador",
+          "Alta": "2024-02-26",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1131",
+          "Nombre": "M. Prieto",
+          "Rol": "operador",
+          "Alta": "2024-11-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1132",
+          "Nombre": "E. Espinosa",
+          "Rol": "operador",
+          "Alta": "2025-01-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1133",
+          "Nombre": "P. Nieto",
+          "Rol": "mantenimiento",
+          "Alta": "2023-11-07",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1134",
+          "Nombre": "B. Valle",
+          "Rol": "analista",
+          "Alta": "2021-07-11",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1135",
+          "Nombre": "P. Díez",
+          "Rol": "operador",
+          "Alta": "2023-04-30",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1136",
+          "Nombre": "C. Zamora",
+          "Rol": "operador",
+          "Alta": "2025-11-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1137",
+          "Nombre": "O. Izquierdo",
+          "Rol": "analista",
+          "Alta": "2025-08-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1138",
+          "Nombre": "C. Ramos",
+          "Rol": "mantenimiento",
+          "Alta": "2024-12-23",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1139",
+          "Nombre": "P. Marín",
+          "Rol": "mantenimiento",
+          "Alta": "2022-08-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1140",
+          "Nombre": "G. Calvo",
+          "Rol": "operador",
+          "Alta": "2023-12-17",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1141",
+          "Nombre": "V. Guerrero",
+          "Rol": "operador",
+          "Alta": "2022-02-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1142",
+          "Nombre": "R. Prieto",
+          "Rol": "mantenimiento",
+          "Alta": "2025-08-02",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1143",
+          "Nombre": "L. Bravo",
+          "Rol": "operador",
+          "Alta": "2024-11-05",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1144",
+          "Nombre": "P. Esteban",
+          "Rol": "analista",
+          "Alta": "2021-07-05",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1145",
+          "Nombre": "H. Esteban",
+          "Rol": "mantenimiento",
+          "Alta": "2024-09-30",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1146",
+          "Nombre": "E. Marín",
+          "Rol": "operador",
+          "Alta": "2021-01-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1147",
+          "Nombre": "P. Lorenzo",
+          "Rol": "operador",
+          "Alta": "2025-02-18",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1148",
+          "Nombre": "P. Navas",
+          "Rol": "administrador",
+          "Alta": "2026-01-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1149",
+          "Nombre": "M. Rubio",
+          "Rol": "analista",
+          "Alta": "2022-01-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1150",
+          "Nombre": "I. Izquierdo",
+          "Rol": "administrador",
+          "Alta": "2025-10-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1151",
+          "Nombre": "O. Soler",
+          "Rol": "operador",
+          "Alta": "2024-02-11",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1152",
+          "Nombre": "M. Bravo",
+          "Rol": "operador",
+          "Alta": "2023-03-06",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1153",
+          "Nombre": "E. Ortega",
+          "Rol": "operador",
+          "Alta": "2024-08-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1154",
+          "Nombre": "H. Calvo",
+          "Rol": "planificador",
+          "Alta": "2022-10-06",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1155",
+          "Nombre": "C. Duran",
+          "Rol": "analista",
+          "Alta": "2021-09-11",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1156",
+          "Nombre": "J. Trujillo",
+          "Rol": "operador",
+          "Alta": "2021-08-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1157",
+          "Nombre": "R. Otero",
+          "Rol": "analista",
+          "Alta": "2026-02-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1158",
+          "Nombre": "F. Otero",
+          "Rol": "planificador",
+          "Alta": "2023-10-29",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1159",
+          "Nombre": "G. Mora",
+          "Rol": "planificador",
+          "Alta": "2022-05-27",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1160",
+          "Nombre": "S. Franco",
+          "Rol": "administrador",
+          "Alta": "2021-11-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1161",
+          "Nombre": "B. Lozano",
+          "Rol": "analista",
+          "Alta": "2022-06-11",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1162",
+          "Nombre": "O. Hidalgo",
+          "Rol": "operador",
+          "Alta": "2024-12-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1163",
+          "Nombre": "M. Hidalgo",
+          "Rol": "administrador",
+          "Alta": "2022-09-06",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1164",
+          "Nombre": "M. Guerrero",
+          "Rol": "planificador",
+          "Alta": "2024-05-22",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1165",
+          "Nombre": "H. Cano",
+          "Rol": "planificador",
+          "Alta": "2021-05-07",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1166",
+          "Nombre": "D. Herrera",
+          "Rol": "planificador",
+          "Alta": "2025-05-24",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1167",
+          "Nombre": "J. Tapia",
+          "Rol": "mantenimiento",
+          "Alta": "2025-10-30",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1168",
+          "Nombre": "E. Quintana",
+          "Rol": "planificador",
+          "Alta": "2022-04-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1169",
+          "Nombre": "T. Valle",
+          "Rol": "analista",
+          "Alta": "2024-12-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1170",
+          "Nombre": "T. Jaén",
+          "Rol": "operador",
+          "Alta": "2024-05-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1171",
+          "Nombre": "H. Rubio",
+          "Rol": "analista",
+          "Alta": "2025-05-24",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1172",
+          "Nombre": "J. Cano",
+          "Rol": "analista",
+          "Alta": "2022-11-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1173",
+          "Nombre": "P. Fuentes",
+          "Rol": "analista",
+          "Alta": "2026-01-14",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1174",
+          "Nombre": "P. Herrera",
+          "Rol": "administrador",
+          "Alta": "2021-11-22",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1175",
+          "Nombre": "E. Delgado",
+          "Rol": "administrador",
+          "Alta": "2021-12-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1176",
+          "Nombre": "H. Arias",
+          "Rol": "operador",
+          "Alta": "2023-12-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1177",
+          "Nombre": "N. Ortega",
+          "Rol": "operador",
+          "Alta": "2022-09-21",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1178",
+          "Nombre": "I. Luna",
+          "Rol": "mantenimiento",
+          "Alta": "2023-04-13",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1179",
+          "Nombre": "N. Fuentes",
+          "Rol": "operador",
+          "Alta": "2024-08-01",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1180",
+          "Nombre": "T. Nieto",
+          "Rol": "administrador",
+          "Alta": "2026-02-07",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1181",
+          "Nombre": "P. Valle",
+          "Rol": "operador",
+          "Alta": "2023-08-14",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1182",
+          "Nombre": "V. Luna",
+          "Rol": "operador",
+          "Alta": "2024-10-31",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1183",
+          "Nombre": "G. Aguirre",
+          "Rol": "analista",
+          "Alta": "2021-04-11",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1184",
+          "Nombre": "J. Esteban",
+          "Rol": "operador",
+          "Alta": "2021-04-09",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1185",
+          "Nombre": "P. Delgado",
+          "Rol": "operador",
+          "Alta": "2024-03-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1186",
+          "Nombre": "V. Campos",
+          "Rol": "operador",
+          "Alta": "2025-07-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1187",
+          "Nombre": "N. Izquierdo",
+          "Rol": "operador",
+          "Alta": "2025-08-20",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1188",
+          "Nombre": "B. Cano",
+          "Rol": "mantenimiento",
+          "Alta": "2024-10-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1189",
+          "Nombre": "M. Lozano",
+          "Rol": "mantenimiento",
+          "Alta": "2021-06-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1190",
+          "Nombre": "A. Trujillo",
+          "Rol": "planificador",
+          "Alta": "2024-11-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1191",
+          "Nombre": "O. Sanz",
+          "Rol": "operador",
+          "Alta": "2025-04-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1192",
+          "Nombre": "E. Gallego",
+          "Rol": "mantenimiento",
+          "Alta": "2022-12-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1193",
+          "Nombre": "N. Trujillo",
+          "Rol": "planificador",
+          "Alta": "2021-05-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1194",
+          "Nombre": "R. Sanz",
+          "Rol": "administrador",
+          "Alta": "2021-03-18",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1195",
+          "Nombre": "N. Franco",
+          "Rol": "analista",
+          "Alta": "2025-06-14",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1196",
+          "Nombre": "B. Mora",
+          "Rol": "mantenimiento",
+          "Alta": "2024-01-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1197",
+          "Nombre": "E. Hidalgo",
+          "Rol": "analista",
+          "Alta": "2025-06-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1198",
+          "Nombre": "B. Duran",
+          "Rol": "analista",
+          "Alta": "2025-02-16",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1199",
+          "Nombre": "V. Fuentes",
+          "Rol": "operador",
+          "Alta": "2022-04-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1200",
+          "Nombre": "B. Herrera",
+          "Rol": "administrador",
+          "Alta": "2022-12-30",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1201",
+          "Nombre": "T. Díez",
+          "Rol": "analista",
+          "Alta": "2021-05-31",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1202",
+          "Nombre": "M. Quintana",
+          "Rol": "mantenimiento",
+          "Alta": "2023-12-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1203",
+          "Nombre": "N. Vega",
+          "Rol": "mantenimiento",
+          "Alta": "2021-08-28",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1204",
+          "Nombre": "R. Duran",
+          "Rol": "operador",
+          "Alta": "2023-09-06",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1205",
+          "Nombre": "J. Quintana",
+          "Rol": "analista",
+          "Alta": "2021-11-07",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1206",
+          "Nombre": "G. Luna",
+          "Rol": "operador",
+          "Alta": "2025-08-23",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1207",
+          "Nombre": "D. Ibáñez",
+          "Rol": "operador",
+          "Alta": "2021-10-11",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1208",
+          "Nombre": "G. Lozano",
+          "Rol": "planificador",
+          "Alta": "2021-07-21",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1209",
+          "Nombre": "V. Espinosa",
+          "Rol": "administrador",
+          "Alta": "2022-01-22",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1210",
+          "Nombre": "M. Arias",
+          "Rol": "mantenimiento",
+          "Alta": "2024-02-23",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1211",
+          "Nombre": "I. Blanco",
+          "Rol": "administrador",
+          "Alta": "2021-09-06",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1212",
+          "Nombre": "N. Valle",
+          "Rol": "analista",
+          "Alta": "2023-11-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1213",
+          "Nombre": "H. Aguirre",
+          "Rol": "operador",
+          "Alta": "2021-11-03",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1214",
+          "Nombre": "V. Delgado",
+          "Rol": "operador",
+          "Alta": "2025-12-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1215",
+          "Nombre": "G. Bermejo",
+          "Rol": "mantenimiento",
+          "Alta": "2026-01-14",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1216",
+          "Nombre": "H. Lorenzo",
+          "Rol": "analista",
+          "Alta": "2025-02-18",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1217",
+          "Nombre": "V. Vega",
+          "Rol": "operador",
+          "Alta": "2021-12-06",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1218",
+          "Nombre": "B. Guerrero",
+          "Rol": "administrador",
+          "Alta": "2022-06-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1219",
+          "Nombre": "I. Flores",
+          "Rol": "operador",
+          "Alta": "2022-04-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1220",
+          "Nombre": "D. Fuentes",
+          "Rol": "analista",
+          "Alta": "2021-09-16",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1221",
+          "Nombre": "D. Otero",
+          "Rol": "administrador",
+          "Alta": "2021-08-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1222",
+          "Nombre": "V. Cano",
+          "Rol": "analista",
+          "Alta": "2021-06-23",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1223",
+          "Nombre": "L. Cano",
+          "Rol": "analista",
+          "Alta": "2022-06-12",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1224",
+          "Nombre": "G. Díez",
+          "Rol": "operador",
+          "Alta": "2024-10-13",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1225",
+          "Nombre": "S. Trujillo",
+          "Rol": "administrador",
+          "Alta": "2024-01-26",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1226",
+          "Nombre": "T. Trujillo",
+          "Rol": "mantenimiento",
+          "Alta": "2025-01-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1227",
+          "Nombre": "M. Esteban",
+          "Rol": "analista",
+          "Alta": "2024-07-01",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1228",
+          "Nombre": "S. Quintana",
+          "Rol": "operador",
+          "Alta": "2022-02-14",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1229",
+          "Nombre": "F. Zamora",
+          "Rol": "analista",
+          "Alta": "2023-01-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1230",
+          "Nombre": "T. Rubio",
+          "Rol": "analista",
+          "Alta": "2021-08-29",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1231",
+          "Nombre": "B. Calvo",
+          "Rol": "operador",
+          "Alta": "2021-11-21",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1232",
+          "Nombre": "J. Rubio",
+          "Rol": "administrador",
+          "Alta": "2024-10-29",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1233",
+          "Nombre": "O. Díez",
+          "Rol": "administrador",
+          "Alta": "2021-04-03",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1234",
+          "Nombre": "I. Herrera",
+          "Rol": "planificador",
+          "Alta": "2021-02-02",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1235",
+          "Nombre": "C. Quintana",
+          "Rol": "analista",
+          "Alta": "2023-07-14",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1236",
+          "Nombre": "G. Lorenzo",
+          "Rol": "operador",
+          "Alta": "2026-02-06",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1237",
+          "Nombre": "A. Rubio",
+          "Rol": "operador",
+          "Alta": "2025-04-15",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1238",
+          "Nombre": "F. Lozano",
+          "Rol": "operador",
+          "Alta": "2021-07-24",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1239",
+          "Nombre": "B. Quintana",
+          "Rol": "operador",
+          "Alta": "2021-07-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1240",
+          "Nombre": "P. Jaén",
+          "Rol": "planificador",
+          "Alta": "2023-02-07",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1241",
+          "Nombre": "S. Blanco",
+          "Rol": "operador",
+          "Alta": "2021-10-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1242",
+          "Nombre": "D. Bermejo",
+          "Rol": "analista",
+          "Alta": "2025-10-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1243",
+          "Nombre": "B. Rubio",
+          "Rol": "planificador",
+          "Alta": "2021-06-07",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1244",
+          "Nombre": "G. Gil",
+          "Rol": "administrador",
+          "Alta": "2023-12-04",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1245",
+          "Nombre": "R. Fuentes",
+          "Rol": "operador",
+          "Alta": "2025-12-18",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1246",
+          "Nombre": "E. Otero",
+          "Rol": "administrador",
+          "Alta": "2024-05-31",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1247",
+          "Nombre": "A. Hidalgo",
+          "Rol": "planificador",
+          "Alta": "2022-10-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1248",
+          "Nombre": "T. Gallego",
+          "Rol": "operador",
+          "Alta": "2025-09-08",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1249",
+          "Nombre": "F. Díez",
+          "Rol": "planificador",
+          "Alta": "2025-11-02",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1250",
+          "Nombre": "C. Ibáñez",
+          "Rol": "analista",
+          "Alta": "2025-02-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1251",
+          "Nombre": "P. Quintana",
+          "Rol": "analista",
+          "Alta": "2023-09-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1252",
+          "Nombre": "D. Campos",
+          "Rol": "operador",
+          "Alta": "2023-08-10",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1253",
+          "Nombre": "H. Blanco",
+          "Rol": "administrador",
+          "Alta": "2022-07-13",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1254",
+          "Nombre": "E. Rubio",
+          "Rol": "mantenimiento",
+          "Alta": "2025-06-25",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1255",
+          "Nombre": "F. Jaén",
+          "Rol": "administrador",
+          "Alta": "2024-05-22",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1256",
+          "Nombre": "R. Marín",
+          "Rol": "planificador",
+          "Alta": "2021-08-30",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1257",
+          "Nombre": "E. Lorenzo",
+          "Rol": "mantenimiento",
+          "Alta": "2021-08-20",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1258",
+          "Nombre": "A. Delgado",
+          "Rol": "planificador",
+          "Alta": "2025-11-14",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1259",
+          "Nombre": "C. Esteban",
+          "Rol": "mantenimiento",
+          "Alta": "2021-01-29",
+          "Tipo": "baja"
+        },
+        {
+          "Empleado": "E-1260",
+          "Nombre": "R. Campos",
+          "Rol": "operador",
+          "Alta": "2022-11-17",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1261",
+          "Nombre": "P. Izquierdo",
+          "Rol": "operador",
+          "Alta": "2023-08-24",
+          "Tipo": "cambio de función"
+        },
+        {
+          "Empleado": "E-1262",
+          "Nombre": "O. Esteban",
+          "Rol": "operador",
+          "Alta": "2022-06-19",
+          "Tipo": null
+        },
+        {
+          "Empleado": "E-1263",
+          "Nombre": "O. Vega",
+          "Rol": "analista",
+          "Alta": "2021-09-03",
+          "Tipo": null
+        }
+      ]
+    },
+    {
+      "table_ref": "Tabla 2",
+      "numbered": true,
+      "kind": "contenido",
+      "section_ref": "§3",
+      "caption": "Tabla 2. Resumen de la plantilla.",
+      "pages": [
+        11
+      ],
+      "bbox": {
+        "page": 11,
+        "x0": 0.6245,
+        "y0": 1.3557,
+        "x1": 11.0845,
+        "y1": 2.319
+      },
+      "regions": [],
+      "columns": [
+        "Concepto",
+        "Número"
+      ],
+      "rows": [
+        {
+          "Concepto": "Personas registradas",
+          "Número": "264"
+        },
+        {
+          "Concepto": "Bajas y cambios de función en 2026",
+          "Número": "50"
+        },
+        {
+          "Concepto": "Personas activas en la fecha de corte",
+          "Número": "214"
+        }
+      ],
+      "row_ids": [
+        null,
+        null,
+        null
+      ],
+      "row_ubicaciones": [
+        "Tabla 2, «Personas registradas»",
+        "Tabla 2, «Bajas y cambios de función en 2026»",
+        "Tabla 2, «Personas activas en la fecha de corte»"
+      ],
+      "id_column": null,
+      "merged_from": 1,
+      "row_check": null,
+      "column_types": {
+        "Concepto": "texto",
+        "Número": "numero"
+      },
+      "typed_rows": [
+        {
+          "Número": 264.0
+        },
+        {
+          "Número": 50.0
+        },
+        {
+          "Número": 214.0
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "references": [
+    {
+      "origen": "§1",
+      "destino": "REG-ACC-2026",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "REG-FOR-2026",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§1",
+      "destino": "REG-KEY-2026",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§2",
+      "destino": "REG-PER-2026",
+      "tipo": "documento"
+    },
+    {
+      "origen": "§3",
+      "destino": "REG-PER-2026",
+      "tipo": "documento"
+    }
+  ],
+  "docs_referenciados": [
+    "REG-ACC-2026",
+    "REG-FOR-2026",
+    "REG-KEY-2026"
+  ],
+  "known_ids": [
+    "E-1000",
+    "E-1001",
+    "E-1002",
+    "E-1003",
+    "E-1004",
+    "E-1005",
+    "E-1006",
+    "E-1007",
+    "E-1008",
+    "E-1009",
+    "E-1010",
+    "E-1011",
+    "E-1012",
+    "E-1013",
+    "E-1014",
+    "E-1015",
+    "E-1016",
+    "E-1017",
+    "E-1018",
+    "E-1019",
+    "E-1020",
+    "E-1021",
+    "E-1022",
+    "E-1023",
+    "E-1024",
+    "E-1025",
+    "E-1026",
+    "E-1027",
+    "E-1028",
+    "E-1029",
+    "E-1030",
+    "E-1031",
+    "E-1032",
+    "E-1033",
+    "E-1034",
+    "E-1035",
+    "E-1036",
+    "E-1037",
+    "E-1038",
+    "E-1039",
+    "E-1040",
+    "E-1041",
+    "E-1042",
+    "E-1043",
+    "E-1044",
+    "E-1045",
+    "E-1046",
+    "E-1047",
+    "E-1048",
+    "E-1049",
+    "E-1050",
+    "E-1051",
+    "E-1052",
+    "E-1053",
+    "E-1054",
+    "E-1055",
+    "E-1056",
+    "E-1057",
+    "E-1058",
+    "E-1059",
+    "E-1060",
+    "E-1061",
+    "E-1062",
+    "E-1063",
+    "E-1064",
+    "E-1065",
+    "E-1066",
+    "E-1067",
+    "E-1068",
+    "E-1069",
+    "E-1070",
+    "E-1071",
+    "E-1072",
+    "E-1073",
+    "E-1074",
+    "E-1075",
+    "E-1076",
+    "E-1077",
+    "E-1078",
+    "E-1079",
+    "E-1080",
+    "E-1081",
+    "E-1082",
+    "E-1083",
+    "E-1084",
+    "E-1085",
+    "E-1086",
+    "E-1087",
+    "E-1088",
+    "E-1089",
+    "E-1090",
+    "E-1091",
+    "E-1092",
+    "E-1093",
+    "E-1094",
+    "E-1095",
+    "E-1096",
+    "E-1097",
+    "E-1098",
+    "E-1099",
+    "E-1100",
+    "E-1101",
+    "E-1102",
+    "E-1103",
+    "E-1104",
+    "E-1105",
+    "E-1106",
+    "E-1107",
+    "E-1108",
+    "E-1109",
+    "E-1110",
+    "E-1111",
+    "E-1112",
+    "E-1113",
+    "E-1114",
+    "E-1115",
+    "E-1116",
+    "E-1117",
+    "E-1118",
+    "E-1119",
+    "E-1120",
+    "E-1121",
+    "E-1122",
+    "E-1123",
+    "E-1124",
+    "E-1125",
+    "E-1126",
+    "E-1127",
+    "E-1128",
+    "E-1129",
+    "E-1130",
+    "E-1131",
+    "E-1132",
+    "E-1133",
+    "E-1134",
+    "E-1135",
+    "E-1136",
+    "E-1137",
+    "E-1138",
+    "E-1139",
+    "E-1140",
+    "E-1141",
+    "E-1142",
+    "E-1143",
+    "E-1144",
+    "E-1145",
+    "E-1146",
+    "E-1147",
+    "E-1148",
+    "E-1149",
+    "E-1150",
+    "E-1151",
+    "E-1152",
+    "E-1153",
+    "E-1154",
+    "E-1155",
+    "E-1156",
+    "E-1157",
+    "E-1158",
+    "E-1159",
+    "E-1160",
+    "E-1161",
+    "E-1162",
+    "E-1163",
+    "E-1164",
+    "E-1165",
+    "E-1166",
+    "E-1167",
+    "E-1168",
+    "E-1169",
+    "E-1170",
+    "E-1171",
+    "E-1172",
+    "E-1173",
+    "E-1174",
+    "E-1175",
+    "E-1176",
+    "E-1177",
+    "E-1178",
+    "E-1179",
+    "E-1180",
+    "E-1181",
+    "E-1182",
+    "E-1183",
+    "E-1184",
+    "E-1185",
+    "E-1186",
+    "E-1187",
+    "E-1188",
+    "E-1189",
+    "E-1190",
+    "E-1191",
+    "E-1192",
+    "E-1193",
+    "E-1194",
+    "E-1195",
+    "E-1196",
+    "E-1197",
+    "E-1198",
+    "E-1199",
+    "E-1200",
+    "E-1201",
+    "E-1202",
+    "E-1203",
+    "E-1204",
+    "E-1205",
+    "E-1206",
+    "E-1207",
+    "E-1208",
+    "E-1209",
+    "E-1210",
+    "E-1211",
+    "E-1212",
+    "E-1213",
+    "E-1214",
+    "E-1215",
+    "E-1216",
+    "E-1217",
+    "E-1218",
+    "E-1219",
+    "E-1220",
+    "E-1221",
+    "E-1222",
+    "E-1223",
+    "E-1224",
+    "E-1225",
+    "E-1226",
+    "E-1227",
+    "E-1228",
+    "E-1229",
+    "E-1230",
+    "E-1231",
+    "E-1232",
+    "E-1233",
+    "E-1234",
+    "E-1235",
+    "E-1236",
+    "E-1237",
+    "E-1238",
+    "E-1239",
+    "E-1240",
+    "E-1241",
+    "E-1242",
+    "E-1243",
+    "E-1244",
+    "E-1245",
+    "E-1246",
+    "E-1247",
+    "E-1248",
+    "E-1249",
+    "E-1250",
+    "E-1251",
+    "E-1252",
+    "E-1253",
+    "E-1254",
+    "E-1255",
+    "E-1256",
+    "E-1257",
+    "E-1258",
+    "E-1259",
+    "E-1260",
+    "E-1261",
+    "E-1262",
+    "E-1263",
+    "KEY-202"
+  ],
+  "coherencia": [],
+  "personas": [
+    "A. Abad",
+    "A. Delgado",
+    "A. Espinosa",
+    "A. Esteban",
+    "A. Herrera",
+    "A. Hidalgo",
+    "A. Ibáñez",
+    "A. Navas",
+    "A. Prieto",
+    "A. Rubio",
+    "A. Trujillo",
+    "A. Urbano",
+    "B. Abad",
+    "B. Aguirre",
+    "B. Calvo",
+    "B. Cano",
+    "B. Duran",
+    "B. Guerrero",
+    "B. Herrera",
+    "B. Lozano",
+    "B. Mora",
+    "B. Pardo",
+    "B. Quintana",
+    "B. Ramos",
+    "B. Rubio",
+    "B. Sanz",
+    "B. Valle",
+    "C. Cano",
+    "C. Duran",
+    "C. Esteban",
+    "C. Gil",
+    "C. Guerrero",
+    "C. Ibáñez",
+    "C. Izquierdo",
+    "C. Jaén",
+    "C. Quintana",
+    "C. Ramos",
+    "C. Rubio",
+    "C. Valle",
+    "C. Zamora",
+    "D. Arias",
+    "D. Bermejo",
+    "D. Campos",
+    "D. Cano",
+    "D. Díez",
+    "D. Franco",
+    "D. Fuentes",
+    "D. Gil",
+    "D. Herrera",
+    "D. Ibáñez",
+    "D. Luna",
+    "D. Ortega",
+    "D. Otero",
+    "D. Sanz",
+    "D. Soler",
+    "D. Trujillo",
+    "D. Vega",
+    "E. Aguirre",
+    "E. Arias",
+    "E. Bravo",
+    "E. Delgado",
+    "E. Díez",
+    "E. Espinosa",
+    "E. Franco",
+    "E. Gallego",
+    "E. Hidalgo",
+    "E. Lorenzo",
+    "E. Lozano",
+    "E. Marín",
+    "E. Ortega",
+    "E. Otero",
+    "E. Pascual",
+    "E. Quintana",
+    "E. Rubio",
+    "E. Urbano",
+    "E. Yáñez",
+    "F. Arias",
+    "F. Delgado",
+    "F. Duran",
+    "F. Díez",
+    "F. Jaén",
+    "F. Lozano",
+    "F. Otero",
+    "F. Zamora",
+    "G. Aguirre",
+    "G. Bermejo",
+    "G. Calvo",
+    "G. Díez",
+    "G. Espinosa",
+    "G. Esteban",
+    "G. Flores",
+    "G. Franco",
+    "G. Gil",
+    "G. Lorenzo",
+    "G. Lozano",
+    "G. Luna",
+    "G. Mora",
+    "G. Ortega",
+    "G. Pardo",
+    "G. Urbano",
+    "G. Vega",
+    "H. Aguirre",
+    "H. Arias",
+    "H. Blanco",
+    "H. Calvo",
+    "H. Campos",
+    "H. Cano",
+    "H. Espinosa",
+    "H. Esteban",
+    "H. Gil",
+    "H. Lorenzo",
+    "H. Nieto",
+    "H. Pardo",
+    "H. Quintana",
+    "H. Rubio",
+    "H. Sanz",
+    "H. Soler",
+    "H. Vega",
+    "I. Abad",
+    "I. Blanco",
+    "I. Flores",
+    "I. Herrera",
+    "I. Izquierdo",
+    "I. Jaén",
+    "I. Lozano",
+    "I. Luna",
+    "I. Soler",
+    "J. Cano",
+    "J. Esteban",
+    "J. Franco",
+    "J. Ibáñez",
+    "J. Marín",
+    "J. Ortega",
+    "J. Otero",
+    "J. Pardo",
+    "J. Quintana",
+    "J. Rubio",
+    "J. Tapia",
+    "J. Trujillo",
+    "L. Bravo",
+    "L. Campos",
+    "L. Cano",
+    "L. Luna",
+    "L. Mora",
+    "L. Sanz",
+    "L. Soler",
+    "L. Zamora",
+    "M. Abad",
+    "M. Arias",
+    "M. Arroyo",
+    "M. Blanco",
+    "M. Bravo",
+    "M. Esteban",
+    "M. Guerrero",
+    "M. Hidalgo",
+    "M. Ibáñez",
+    "M. Jaén",
+    "M. Lozano",
+    "M. Prieto",
+    "M. Quintana",
+    "M. Rubio",
+    "M. Sanz",
+    "N. Beltrán",
+    "N. Bermejo",
+    "N. Blanco",
+    "N. Bravo",
+    "N. Flores",
+    "N. Franco",
+    "N. Fuentes",
+    "N. Herrera",
+    "N. Izquierdo",
+    "N. Ortega",
+    "N. Trujillo",
+    "N. Valle",
+    "N. Vega",
+    "N. Zamora",
+    "O. Bravo",
+    "O. Calvo",
+    "O. Díez",
+    "O. Esteban",
+    "O. Flores",
+    "O. Fuentes",
+    "O. Hidalgo",
+    "O. Izquierdo",
+    "O. Jaén",
+    "O. Navas",
+    "O. Pardo",
+    "O. Quintana",
+    "O. Sanz",
+    "O. Soler",
+    "O. Vega",
+    "P. Campos",
+    "P. Delgado",
+    "P. Domingo",
+    "P. Díez",
+    "P. Esteban",
+    "P. Fuentes",
+    "P. Gallego",
+    "P. Guerrero",
+    "P. Herrera",
+    "P. Izquierdo",
+    "P. Jaén",
+    "P. Lorenzo",
+    "P. Luna",
+    "P. Marín",
+    "P. Navas",
+    "P. Nieto",
+    "P. Pardo",
+    "P. Quintana",
+    "P. Sanz",
+    "P. Valle",
+    "P. Yáñez",
+    "R. Arias",
+    "R. Calvo",
+    "R. Campos",
+    "R. Cano",
+    "R. Duran",
+    "R. Fuentes",
+    "R. Marín",
+    "R. Otero",
+    "R. Pardo",
+    "R. Prieto",
+    "R. Sanz",
+    "R. Trujillo",
+    "R. Urbano",
+    "S. Bermejo",
+    "S. Blanco",
+    "S. Campos",
+    "S. Franco",
+    "S. Ibáñez",
+    "S. Luna",
+    "S. Pardo",
+    "S. Quintana",
+    "S. Rubio",
+    "S. Trujillo",
+    "T. Arias",
+    "T. Bravo",
+    "T. Cano",
+    "T. Díez",
+    "T. Esteban",
+    "T. Gallego",
+    "T. Jaén",
+    "T. Nieto",
+    "T. Quintana",
+    "T. Rubio",
+    "T. Tapia",
+    "T. Trujillo",
+    "T. Urbano",
+    "T. Valle",
+    "V. Abad",
+    "V. Blanco",
+    "V. Campos",
+    "V. Cano",
+    "V. Delgado",
+    "V. Duran",
+    "V. Espinosa",
+    "V. Esteban",
+    "V. Fuentes",
+    "V. Guerrero",
+    "V. Ibáñez",
+    "V. Lozano",
+    "V. Luna",
+    "V. Mora",
+    "V. Navas",
+    "V. Sanz",
+    "V. Valle",
+    "V. Vega"
+  ],
+  "cell_reviews": [],
+  "warnings": []
+}
