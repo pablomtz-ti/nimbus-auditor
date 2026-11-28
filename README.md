@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>IndesIAhack 2026 · Reto Airbus</b> · auditoría de documentación de seguridad aeronáutica frente a Part-IS (EASA)<br>
-  <b>F1 0,910</b> en el corpus oculto, el más alto del reto · 75 documentos y 568 páginas en ~14 minutos
+  <b>F1 0,910</b> en el corpus oculto · 75 documentos y 568 páginas en ~14 minutos
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ python run_audit.py --input <carpeta_pdfs> --output respuestas.csv
 
 | Métrica | Valor |
 | :--- | :--- |
-| **F1** | **0,910**, la puntuación más alta del reto |
+| **F1** | **0,910** |
 | Precisión | 0,914 (587 aciertos de 642 hallazgos) |
 | Cobertura (recall) | 0,906 |
 | Cláusula de Part-IS correcta | 88 % de los aciertos |
